@@ -1,0 +1,28 @@
+# Local build, staging and release outputs
+OrcusConfig/bin/
+OrcusConfig/release/
+
+# Python bytecode / local environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Compiled artifacts and firmware/updater inputs (never commit vendor binaries)
+*.exe
+*.dll
+*.pdb
+*.zip
+*.hex
+*.bin
+*.fw
+*.log
+
+# Local research/download caches and assistant state
+.workbuddy/
+.panel/
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
