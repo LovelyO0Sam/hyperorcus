@@ -175,7 +175,7 @@ internal partial class Orcus : IDisposable {
         public byte[] Record;
         public bool Pending;
         public int Mode, Flags;
-        public bool Beta5, Beta6, Beta7;
+        public bool Beta5, Beta6, Beta7, Beta8, Beta9, Beta10;
         public byte FineCode, Smooth;
         public bool SameFeel(byte[] r) {
             if(r==null)return false;
@@ -255,7 +255,10 @@ internal partial class Orcus : IDisposable {
                 ValidateUsb(s.Usb);
                 s.Beta6=s.Beta5 && s.Beta4 && (s.Usb[27]&32)!=0;
                 s.Beta7=s.Beta6 && (s.Usb[27]&16)!=0;
-                s.Firmware=s.Beta7?"ZERO  β7":s.Beta6?"ZERO  β6":s.Beta5?"ZERO  β5":s.Beta4?"ZERO  β4":"ZERO  β3";
+                s.Beta8=s.Beta7 && (s.Usb[27]&8)!=0;
+                s.Beta9=s.Beta8 && (s.Usb[27]&4)!=0;
+                s.Beta10=s.Beta9 && (s.Usb[27]&2)!=0;
+                s.Firmware=s.Beta10?"ZERO  β10":s.Beta9?"ZERO  β9":s.Beta8?"ZERO  β8":s.Beta7?"ZERO  β7":s.Beta6?"ZERO  β6":s.Beta5?"ZERO  β5":s.Beta4?"ZERO  β4":"ZERO  β3";
             }
         }
         var fps=Command(5,12);

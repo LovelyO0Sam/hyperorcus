@@ -72,8 +72,8 @@ static class GuiCheck {
             Console.WriteLine("theme draft preserved");
 
             var state=new Orcus.State {
-                Firmware="ZERO  β7",Current="x",Stored="x",Timing="原厂时序",Motion="Thread",
-                Phase="关闭",Link="关闭",Zero=true,Live=true,Supported=true,Beta5=true,Beta6=true,Beta7=true,
+                Firmware="ZERO  β10",Current="x",Stored="x",Timing="原厂时序",Motion="Thread",
+                Phase="关闭",Link="关闭",Zero=true,Live=true,Supported=true,Beta5=true,Beta6=true,Beta7=true,Beta8=true,Beta9=true,Beta10=true,
                 Values=new Orcus.Settings(),Debounce=new byte[][]{new byte[5],new byte[5],new byte[5]},
                 Record=null,Sensor=null,Usb=null
             };

@@ -17,7 +17,7 @@ names = (root/'Timings.cs').read_text(encoding='utf-8-sig')
 for idx,(name,u,slow,fast) in enumerate(PRESETS[1:],1):
     assert f'"{idx:02d}    {name}     ·     {u} / {slow} / {fast}"' in names
 
-release = root/'release'/'beta7'
+release = root/'release'/'beta10'
 report = json.loads((release/'installers.json').read_text())
 for spec in pkg.PACKAGES.values():
     raw = pkg._run('C:/Program Files/7-Zip/7z.exe','x','-so',spec['name'],pkg.PAYLOAD,cwd=release)

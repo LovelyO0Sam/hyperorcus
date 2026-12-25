@@ -1,4 +1,4 @@
-# HyperOrcus · ORCUS ZERO β7 源码
+# HyperOrcus · ORCUS ZERO β10 源码
 
 ## 来源与致谢
 
@@ -16,29 +16,33 @@
 
 ## 项目内容
 
-本仓库保存 ORCUS ZERO **β7** 的源码与离线研究文档。它是当前本地项目 `OrcusConfig/` 的发布快照，不包含构建输出、厂商固件或升级器。β7 的重点如下：
+本仓库保存 ORCUS ZERO **β10** 的源码与离线研究文档。它是当前本地项目 `OrcusConfig/` 的发布快照，不包含构建输出、厂商固件或升级器。β8–β10 的重点如下：
 
-- 修正 Crystal 8K 接收器 CPURAD 的 SOF 捕获：恢复 `STATE+13 = 本次`、`STATE+14 = 上一次` 的 stock 顺序；去掉此前掩盖该回归的测试归一化，并增加 7 步 IRQ→回调序列。
-- 保留 β6 的冷启动/传感器重启设置重放、精细记录范围校验、寄存器/手感/FPS/无线 LOCK/有线 SOF/GUI 修复。
-- 新增 `Usb[27]` 的仅应答 β7 版本位；β7 未新增未知寄存器写入，也没有新增已实测的延迟优化。
-- 接收器 CPUAPP 保持原厂，CPURAD 继续使用 SOF 捕获与 ABS 差分；鼠标核心逻辑沿用 β6。
+- **β8**：有线 SOF 增加 ±1 μs 调相死区；无线 LOCK 倒计时期间跳过队列快照；接收器 CPURAD 把 CAPTURE1 提前到 CC2 写入之前。
+- **β9**：缩短有线 SOF 与 SPI 时间戳入口、精简接收器 8K USB 分流解码；新增 GPIO/运动状态/SOF 启动/无线比较值的仿真与离线波形分析工具。
+- **β10**：接收器 CPURAD 射频状态 6 相位调度分支等价精简（删 `ldrh` 后冗余 `uxth`、复用已在寄存器的 P），660 例 stock/patched 差分仿真逐例比对写序列、结束 PC 与寄存器全部一致，每条路径少 1–5 条指令（均值 2.667）；鼠标只更新 `Usb[27]` bit 1 版本位。
+- **传感器逐帧反馈与无线相位闭环研究**（[SENSORLOCK_GAP.md](OrcusConfig/SENSORLOCK_GAP.md)）：定位逐 SPI burst 软件反馈链（`0x0E07EEE0` 解码 → `k_msgq_put(0x2300DE70)` → `0x0E07EF64` 线程 → `0x0E072D64` 回调）；确认 `0x23002614` 是 GPIOTE Task 输出而非 MOTION 输入、SOF START `0x0E0B1B90` 无静态调用者、`STATE+13/14` 无消费者。`phase_loop.py` 用离线事件模型量化与 SensorLock 的差距：8k/20k 仅读取相位闭环仍是每报告 2/3 帧交替、62.50 ± 12.50 μs，帧捕获锁相是 37 μs 有线 / 80 μs 无线且零抖动。**未实现 SensorLock、曝光锁相或无线 SOF 闭环。**
+- 各版均保留 β6 的冷启动重放、精细记录校验、寄存器/手感/FPS/无线 LOCK/有线 SOF/GUI 修复；接收器 CPUAPP 与原厂射频时间窗保持原样，未写未知传感器寄存器。
 
-**状态：仅完成离线构建、指令仿真和升级包完整性验证；未刷写 β7 实机，也不代表硬件延迟/稳定性已验证。**
+**状态：仅完成离线构建、指令仿真和升级包完整性验证；未刷写 β8/β9/β10 实机，也不代表硬件延迟/稳定性已验证。**
 
 详细功能、试用边界、刷写和回退步骤见 [OrcusConfig/README.md](OrcusConfig/README.md)。研究记录：
 
 - [FRAMESYNC_RESEARCH.md](OrcusConfig/FRAMESYNC_RESEARCH.md)
 - [SOFTWARE_SYNC_RESEARCH.md](OrcusConfig/SOFTWARE_SYNC_RESEARCH.md)
 - [REGISTER_LATENCY_RESEARCH.md](OrcusConfig/REGISTER_LATENCY_RESEARCH.md)
+- [PHASE_RESEARCH.md](OrcusConfig/PHASE_RESEARCH.md) — β9 逐帧反馈与接收器调度
+- [SENSORLOCK_GAP.md](OrcusConfig/SENSORLOCK_GAP.md) — β10 MOTION/SOF 证据链与 SensorLock 可达性
 
 ## 目录
 
 - `OrcusConfig/` — ORCUS 的 C# 配置器、Python 固件生成/staging/验证脚本、回归检查和说明文档。
-  - `stage.py` 从外部 SuperLamzu 检出复制源码，并按 `zero.py`、`wired.py`、`radio8.py`、`fine.py`、`beta6.py`、`beta7.py` 的顺序叠加补丁。
-  - `build.ps1` 生成鼠标与 Crystal 8K 接收器 HEX、升级器并运行发布验证。
-  - `CHANGELOG.md` 记录 β7 的实际改动。
+  - `stage.py` 从外部 SuperLamzu 检出复制源码，并按 `zero.py`、`wired.py`、`radio8.py`、`fine.py`、`beta6.py`、`beta7.py`、`beta8.py`、`beta9.py`、`beta10.py` 的顺序叠加补丁。
+  - `build.ps1` 生成鼠标与 Crystal 8K 接收器 HEX、升级器并运行发布验证；`package-gui.ps1` 运行离线波形/相位模型自检与 GUI 回归。
+  - `beta10_checks.py`（接收器状态 6 差分与相位链证据探针）、`phase_loop.py`（可达性模型）、`phase_trace.py` / `test_phase_trace.py`（波形分析）、`compare_timing.py`（版本时序对照）均无需设备即可运行。
+  - `CHANGELOG.md` 记录 β6–β10 的实际改动。
 
-本仓库**不包含** `OrcusConfig/bin/`、`OrcusConfig/release/`、原厂官方代码或固件、编译的 EXE/HEX/ZIP，以及本地研究目录（如 XA25 固件和 Endgame Gear 工具）。
+本仓库**不包含** `OrcusConfig/bin/`、`OrcusConfig/release/`、原厂官方代码或固件、编译的 EXE/HEX/ZIP、本地采集的 HID 轨迹 JSON，以及本地研究目录（如 XA25 固件和 Endgame Gear 工具）。
 
 ## 依赖与构建
 

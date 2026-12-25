@@ -49,7 +49,7 @@ notes.update({
 })
 def hx(n):
     return f'0x{n:02X}' if n is not None else ''
-with (root/'release/beta7/Orcus-registers.csv').open('w',encoding='utf-8-sig',newline='') as out:
+with (root/'release/beta10/Orcus-registers.csv').open('w',encoding='utf-8-sig',newline='') as out:
     writer = csv.writer(out)
     writer.writerow(['page','register','beta4_extra','mode_varies_A5','read_dependent']+
                     ['变化来源','同变化组','不同取值数','启动值','GUI写入','用途或观察']+[f'mode_{m}_{v}_A5' for m,v in variants])
@@ -61,7 +61,7 @@ with (root/'release/beta7/Orcus-registers.csv').open('w',encoding='utf-8-sig',ne
         control='FPS' if key in ((7,66),(6,83),(6,98)) else '寄存器' if key in ((6,107),(12,77),(24,84),(5,68)) else '无'
         writer.writerow([*map(hx,key),key in extra,*flags,*classify(key),
                          hx(startup.get(key,{}).get('value')),control,notes.get(key,'未定'),*map(hx,values)])
-with (root/'release/beta7/Orcus-startup.csv').open('w',encoding='utf-8-sig',newline='') as out:
+with (root/'release/beta10/Orcus-startup.csv').open('w',encoding='utf-8-sig',newline='') as out:
     writer=csv.writer(out)
     writer.writerow(['page','register','startup_A5','site','in_119'])
     for key,e in sorted(startup.items()):

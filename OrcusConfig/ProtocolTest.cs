@@ -9,7 +9,7 @@ class ProtocolTest {
                 for(int i=0;i<modes.Length;i++){
                     var s=o.Run(modes[i],true,true);
                     var data=s.Sensor;
-                    if(!s.Beta7 || !s.Beta6 || !s.Beta5 || s.Firmware!="ZERO  β7" || data.Length!=42 || data[26]!=68 || data[41]!=16 || !s.Live || s.Mode!=modes[i] || s.Stored!=Orcus.Names[modes[i]] ||
+                    if(!s.Beta10 || !s.Beta9 || !s.Beta8 || !s.Beta7 || !s.Beta6 || !s.Beta5 || s.Firmware!="ZERO  β10" || data.Length!=42 || data[26]!=68 || data[41]!=16 || !s.Live || s.Mode!=modes[i] || s.Stored!=Orcus.Names[modes[i]] ||
                         data[17]!=(i<3?32:0) || data[18]!=smooth[i%3] || data[19]!=smooth[i%3])
                         throw new Exception("Wrong preset, snapshot or stored mode");
                 }

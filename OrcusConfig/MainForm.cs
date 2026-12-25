@@ -111,10 +111,10 @@ sealed partial class MainForm : Form {
         var motion=Card(1,"运动与时序","设备当前状态",18,250,866,240);
         advanced=TextAt(motion,"",22,48,805,165,T.Text,11);
         var update=Card(2,"固件管理","ORCUS H20 8K   /   0.0.1.9",18,15,866,270);
-        TextAt(update,"ZERO  β7     ·     鼠标 + 接收器固件",22,49,800,40,T.Accent,14,true);
-        TextAt(update,"接收器 SOF 修复：恢复“最新 / 上一次”捕获字节的 stock 顺序。\n保留 β6 的冷启动恢复、寄存器调节、帧率跟随、有线 SOF 与无线 LOCK。\n建议鼠标与 Crystal 8K 接收器都更新到 β7；刷写时用 USB 直连并保持供电至 PASS。",22,92,820,93,T.Text,10);
-        Btn(update,"定位鼠标升级包",22,207,163,()=>Locate("02-*.9-ZERO-beta7.exe"),true);
-        Btn(update,"定位接收器升级包",199,207,170,()=>Locate("01-*.9-ZERO-beta7.exe"));
+        TextAt(update,"ZERO  β10     ·     鼠标 + 接收器固件",22,49,800,40,T.Accent,14,true);
+        TextAt(update,"接收器缩短射频状态 6 相位调度路径，保留原厂时间窗与全部比较值。\n鼠标仅更新版本识别位；有线 SOF、无线 LOCK 与原厂配方不变。\nβ10 为实验版本，尚未验证实机延迟；刷写时用 USB 直连并保持供电至 PASS。",22,92,820,93,T.Text,10);
+        Btn(update,"定位鼠标升级包",22,207,163,()=>Locate("02-*.9-ZERO-beta10.exe"),true);
+        Btn(update,"定位接收器升级包",199,207,170,()=>Locate("01-*.9-ZERO-beta10.exe"));
         Btn(update,"查看刷写说明",383,207,153,()=>Locate("刷写说明.md"));
         var warn=Card(2,"恢复与风险","实验版本",18,301,866,189);
         TextAt(warn,"刷写可能导致设备无法启动。升级包不备份、不自动回滚。",22,51,813,32,T.Warn,10,true);
@@ -134,7 +134,7 @@ sealed partial class MainForm : Form {
                 Render();
             };
         }
-        var about=Card(3,"关于","OrcusConfig   /   ZERO β7",18,246,866,244);
+        var about=Card(3,"关于","OrcusConfig   /   ZERO β10",18,246,866,244);
         TextAt(about,"基于 Qiye-Theideamaker 的 ViperV4Pro-OpenConfig 与 SuperLamzu 二次开发。\n非盈利研究用途，禁止商用。\n\n仅适用于 ORCUS H20 8K 有线配置接口。寄存器为零不代表全部滤波关闭，\n实际手感、延迟和稳定性需实机验证。",22,53,814,157,T.Muted,10);
         if(device!=null) LoadTuning(device,-1,true);
         ShowPage(tab);
@@ -185,7 +185,7 @@ sealed partial class MainForm : Form {
         current.Text="当前档位     "+(s==null?"—":s.Current);
         stored.Text="板载记录     "+(s==null?"—":s.Stored);
         footer.Text=s==null?"请使用 USB 数据线连接鼠标。":stale?"上次操作失败，显示最后一次已验证状态；请重新读取后再写入。":!s.Zero?"当前 SUPER 支持读取和分档消抖，请在固件页查看升级说明。":
-            !s.Live?"已连接 ZERO β1   ·   升级到 β2 可按需读取传感器寄存器。":s.Usb==null?"已连接 ZERO β2   ·   建议升级到 β7。":s.Beta7?"已连接 ZERO β7   ·   接收器 SOF 捕获顺序已修正；支持软件读取调相。":s.Beta6?"已连接 ZERO β6   ·   冷启动或传感器重启会重放当前设置。":s.Beta5?"已连接 ZERO β5   ·   支持寄存器调节和帧率跟随。":s.Beta4?"已连接 ZERO β4   ·   支持无线 8K LOCK 和扩展快照。":"已连接 ZERO β3   ·   寄存器自定义和帧率跟随需要 β5。";
+            !s.Live?"已连接 ZERO β1   ·   升级到 β2 可按需读取传感器寄存器。":s.Usb==null?"已连接 ZERO β2   ·   建议升级到 β10。":s.Beta10?"已连接 ZERO β10   ·   接收器状态 6 调度已精简，接收器版本需单独核对。":s.Beta9?"已连接 ZERO β9   ·   已优化有线时间戳路径，接收器版本需单独核对。":s.Beta8?"已连接 ZERO β8   ·   支持有线 SOF 抗抖与无线 LOCK。":s.Beta7?"已连接 ZERO β7   ·   接收器 SOF 捕获顺序已修正；支持软件读取调相。":s.Beta6?"已连接 ZERO β6   ·   冷启动或传感器重启会重放当前设置。":s.Beta5?"已连接 ZERO β5   ·   支持寄存器调节和帧率跟随。":s.Beta4?"已连接 ZERO β4   ·   支持无线 8K LOCK 和扩展快照。":"已连接 ZERO β3   ·   寄存器自定义和帧率跟随需要 β5。";
         var a=s==null?null:s.Sensor;
         reading.Text=a==null?"06:6B    —             0C:4D    —             18:54    —":
             string.Format("06:6B    {0:X2}             0C:4D    {1:X2}             18:54    {2:X2}",a[17],a[18],a[19]);

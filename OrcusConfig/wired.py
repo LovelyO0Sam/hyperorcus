@@ -43,16 +43,21 @@ def install(b,M):
         b.branch(site,entry,name)
 
     def guard():
-        return [*addr('r0',state),'ldrb r1,[r0]','cmp r1,#0','beq out',
-                *addr('r1',M.native_lock.TRANSPORT),'ldrb r1,[r1]','cmp r1,#0','bne out',
-                *addr('r1',M.TIMER_READY),'ldrb r1,[r1]','cmp r1,#1','bne out']
+        # Both byte flags are within a Thumb SUBW of the state base.
+        # No extra loads or scratch registers before the timer capture.
+        for flag in (M.native_lock.TRANSPORT, M.TIMER_READY):
+            if not 0 <= state-flag <= 4095:
+                raise ValueError('Wired flag outside SUBW range')
+        return [*addr('r0',state),'ldrb r1,[r0]','cbz r1,out',
+                f'subw r1,r0,#{state-M.native_lock.TRANSPORT}','ldrb r1,[r1]','cbnz r1,out',
+                f'subw r1,r0,#{state-M.TIMER_READY}','ldrb r1,[r1]','cmp r1,#1','bne out']
 
     # No call, no SPI transaction or busy wait in the USB ISR. Preserve the
     # native 14-bit DSTS frame store. Choose one microframe per report.
     hook(USB,'zero_sof_stamp',[
         'strh.w r3,[r2,#0x368]','push {r0-r3}',*guard(),
         'ldrb r1,[r0,#19]',
-        'cmp r1,#0','beq out','muls r3,r1','tst r3,#7','bne out',
+        'cbz r1,out','muls r3,r1','tst r3,#7','bne out',
         *addr('r2',M.TIMER),'movs r1,#1','str r1,[r2,#0x4c]',
         'ldr.w r1,[r2,#0x54c]','strh r1,[r0,#2]',
         'ldr r3,[sp,#12]','strh r3,[r0,#22]',
@@ -62,7 +67,8 @@ def install(b,M):
     # after native motion DMA launch, before BASEPRI is restored.
     hook(SPI,'zero_spi_stamp',[
         'str.w r8,[r3,#0x108]','str r5,[r3]','push {r0-r3}',*guard(),
-        *addr('r2',M.TIMER),'movs r1,#1','str r1,[r2,#0x48]',
+        # guard() leaves TIMER_READY == 1 in r1.
+        *addr('r2',M.TIMER),'str r1,[r2,#0x48]',
         'ldr.w r1,[r2,#0x548]','strh r1,[r0,#4]',
         'ldr.w r1,[r3,#0x52c]','strb r1,[r0,#24]','lsrs r1,r3,#12','strh r1,[r0,#26]',
         'ldrh r1,[r0,#10]','adds r1,#1','strh r1,[r0,#10]',
@@ -98,6 +104,8 @@ def install(b,M):
         'strh r0,[r4,#6]','subs r0,r5','lsrs r1,r3,#1',
         'cmp r0,r1','it gt','subgt r0,r3','rsbs r1,r1,#0',
         'cmp r0,r1','it lt','addlt r0,r3',
+        # Ignore one tick of timestamp quantization in either direction.
+        'adds r1,r0,#1','cmp r1,#2','it ls','movls r0,#0',
         'ssat r0,#4,r0','add r3,r0','adds r0,#3','cmp r0,#6',
         'ite ls','movls r0,#6','movhi r0,#2','b active',
         'missing:','ldrb r1,[r4,#18]','adds r1,#1','cmp r1,#4','bhs stale',

@@ -18,6 +18,8 @@ __pycache__/
 *.log
 
 # Local research/download caches and assistant state
+# Device motion captures contain host-specific HID paths and are not distributed.
+LAMZU Crystal 8K Dongle_KG47.json
 .workbuddy/
 .panel/
 .vscode/

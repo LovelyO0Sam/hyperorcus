@@ -88,12 +88,22 @@ def exercise(c,init):
                     assert period-8<=interval<=period+7,(ticks,lead,step,phase,interval)
                     phase=(phase+period-previous)%period
                     previous=interval
-                    if phase==lead+6 and interval==period:break
-                assert phase==lead+6 and c.byte(S+1)==6,(ticks,lead,phase,c.byte(S+1))
-                assert int.from_bytes(c.uc.mem_read(S+6,2),'little')==lead
+                    if abs(phase-lead-6)<=1 and interval==period:break
+                assert abs(phase-lead-6)<=1 and c.byte(S+1)==6,(ticks,lead,phase,c.byte(S+1))
+                assert int.from_bytes(c.uc.mem_read(S+6,2),'little') in range(lead-1,lead+2)
                 x(0)
                 assert sample()==stock
                 runs+=1
+        x(48)
+        sample()
+        c.put32(T+0x540,period)
+        for jitter in (-1,0,1)*16:
+            usb(0,54+jitter)
+            assert sample()==period and c.byte(S+1)==6
+        for error in (-2,2):
+            c.put32(T+0x540,period)
+            usb(0,54+error)
+            assert sample()==period+error
         x(64)
         sample()
         usb(0,30)

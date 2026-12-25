@@ -22,7 +22,7 @@ def edit(path, *changes):
     path.write_text(text,encoding='utf8')
 
 
-edit(orcus/'target.py', ("RELEASE = 'SUPER-RC1'", "RELEASE = 'ZERO-beta7'"))
+edit(orcus/'target.py', ("RELEASE = 'SUPER-RC1'", "RELEASE = 'ZERO-beta10'"))
 edit(orcus/'build.py', ('stock/reduced smoothing','ZERO 6 presets: deadzone and dual smoothing'))
 # Dedicated operation 48 keeps RC1 clients from interpreting the new status layout.
 edit(orcus/'mouse.py',
@@ -60,7 +60,7 @@ edit(checks, (old[old.index('def _smoothing_checks'):old.index('def _snapshot_ch
         cpu.run(init, 2)
         _expect(cpu.byte(M.STATE + M.SMOOTHING), 128 | 8 | preset, 'restore ZERO')
     nvm[14] ^= 0x80'''))
-edit(orcus/'package.py', ('Mouse SUPER RC1','Mouse ZERO beta7'))
+edit(orcus/'package.py', ('Mouse SUPER RC1','Mouse ZERO beta10'))
 
 shutil.copy(root/'wired.py',orcus)
 edit(orcus/'mouse.py',
@@ -96,3 +96,12 @@ edit(orcus/'build.py',
 
 import beta7
 beta7.install(edit, stage, orcus, checks)
+
+import beta8
+beta8.install(edit, stage, orcus, checks)
+
+import beta9
+beta9.install(edit, stage, orcus, checks)
+
+import beta10
+beta10.install(edit, stage, orcus, checks)

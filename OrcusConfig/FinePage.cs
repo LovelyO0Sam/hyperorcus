@@ -9,7 +9,7 @@ sealed partial class MainForm {
     Label fineLive,probe,planned;
     Button fineApply,fineSave,fineRead;
     void BuildFine() {
-        var p=Card(8,"传感器寄存器","β7   /   输入十进制，预览十六进制",18,15,866,269);
+        var p=Card(8,"传感器寄存器","β10   /   输入十进制，预览十六进制",18,15,866,269);
         dz=Number(p,"静止死区   ·   06:6B",22,51,0,32,32,190);
         sm=Number(p,"双平滑   ·   0C:4D + 18:54",237,51,0,144,2,226);
         downB=Switch(p,"CPI 降档 B 位","05:44 的 bit 6。开启沿用 SuperLamzu，关闭恢复原厂该位。",496,52,344);

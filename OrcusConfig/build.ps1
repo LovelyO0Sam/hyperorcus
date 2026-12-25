@@ -8,12 +8,12 @@ Push-Location $PSScriptRoot
 try {
     $fw = Join-Path $Source '.venv\Scripts\python.exe'
     Invoke-Checked $fw @('stage.py',$Source)
-    New-Item -ItemType Directory -Force bin\stock,release\beta7 | Out-Null
+    New-Item -ItemType Directory -Force bin\stock,release\beta10 | Out-Null
     Copy-Item "$Stock\LAMZU*.exe" bin\stock
     Push-Location bin\source
     try {
         Invoke-Checked $fw @('-m','ORCUS','patch')
-        Invoke-Checked $fw @('-m','ORCUS','package','--source-dir','..\stock','--output-dir','..\..\release\beta7')
+        Invoke-Checked $fw @('-m','ORCUS','package','--source-dir','..\stock','--output-dir','..\..\release\beta10')
     } finally { Pop-Location }
     & .\package-gui.ps1 -Source $Source
 } finally { Pop-Location }
