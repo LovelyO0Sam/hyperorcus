@@ -1,0 +1,544 @@
+
+==========================================================================================
+Endgame Gear EL1 Firmware Updater 1.03.exe 2500608 8dfdb2ffaf6b792c
+  HIT zlib/deflate fixed lit tree ['0x171c78', '0x171c8c', '0x171ca8', '0x171cc0', '0x171cd0', '0x171ce4', '0x171cec', '0x172178']
+  ascii keyword strings (82):
+      Base Class Descriptor at (
+      Class Hierarchy Descriptor'
+      Type Descriptor'
+     .?AV?$CArray@PAVCMFCRibbonKeyTip@@PAV1@@@
+     .?AV?$CArray@W4LoadArrayObjType@CArchive@@ABW412@@@
+     .?AVCArchiveException@@
+     .?AVCMFCAcceleratorKey@@
+     .?AVCMFCAcceleratorKeyAssignCtrl@@
+     .?AVCMFCRibbonKeyTip@@
+     .?AVCMFCShadowRenderer@@
+     .?AVCMFCShadowWnd@@
+     .?AVCMFCToolBarsKeyboardPropertyPage@@
+     .?AVCMenuHash@@
+     .?AVCPaneDivider@@
+     .?AVCSharedFile@@
+     .?AVCSmartDockingGroupGuidesManager@@
+     .?AVCSmartDockingGroupGuidesWnd@@
+     .PAVCArchiveException@@
+     0CIvU$
+     <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><req
+     AcquireSRWLockExclusive
+     ActivateActCtx
+     AeSbq
+     CArchiveException
+     CMFCShadowRenderer
+     CMFCToolBarsKeyboardPropertyPage
+     CPaneDivider
+     CSharedFile
+     CSmartDockingGroupGuidesManager
+     DeactivateActCtx
+     DestroyAcceleratorTable
+     DestroyCursor
+     DestroyIcon
+     DestroyMenu
+     DestroyPropertySheetPage
+     DestroyWindow
+     DwmSetIconicLivePreviewBitmap
+     G:\project\K26\K26 firmware update V0.12_package_k40_1.04\Release\Endgame Gear EL1 Firmware Updater 1.03.pdb
+     GetActiveWindow
+     GetAsyncKeyState
+     GetDesktopWindow
+     GetKeyNameTextW
+     GetKeyState
+     GetKeyboardLayout
+     GetKeyboardState
+     GetLastActivePopup
+     GetPrivateProfileIntW
+     GetPrivateProfileStringW
+     ImageList_Destroy
+     InflateRect
+     MapVirtualKeyExW
+     MapVirtualKeyW
+     MulDiv
+     OleCreateMenuDescriptor
+     OleDestroyMenuDescriptor
+     RegCloseKey
+     RegCreateKeyExW
+     RegCreateKeyTransactedW
+     RegDeleteKeyExW
+     RegDeleteKeyTransactedW
+     RegDeleteKeyW
+     RegEnumKeyExW
+     RegEnumKeyW
+     RegOpenKeyExW
+     RegOpenKeyTransactedW
+     ReleaseSRWLockExclusive
+     SHAppBarMessage
+     SHGetDesktopFolder
+     SetActiveWindow
+     SetupDiDestroyDeviceInfoList
+     VerifyVersionInfoW
+     WritePrivateProfileStringW
+     `dynamic atexit destructor for '
+     `eh vector destructor iterator'
+     `managed vector destructor iterator'
+     `scalar deleting destructor'
+     `vbase destructor'
+     `vector deleting destructor'
+     `vector destructor iterator'
+     fivSP
+     livF$
+     rO1Iv
+  utf16 keyword strings (68):
+     @Exception thrown in destructor
+     AFX_WM_ONCHANGE_ACTIVE_TAB
+     AFX_WM_ON_CHANGING_ACTIVE_TAB
+     ALWAYS_DESCRIPTION
+     Active
+     ActiveCaption
+     ActiveFinish
+     ActiveStart
+     ActiveText
+     ActiveTitleText
+     BarDkShadow
+     BarShadow
+     BorderInnerActive
+     BorderOuterActive
+     DESCRIPTION
+     DRAW_DESCRIPTION
+     Destination disk drive is full.5Unable to read from %1, it is opened by someone else.AUnable to write to %1, it is read-only or opened by someone else.1Encounte
+     DockingPaneAndPaneDividers
+     EL1 Firmware Updater
+     EL1 Firmware Updater.exe
+     ENABLE_KEYS
+     ENABLE_TOOLTIPS_DESCRIPTION
+     Endgame Gear EL1 Firmware Updater
+     Enter a positive integer.
+     Exception thrown in destructor
+     FWFILE
+     FileDescription
+     IDB_OFFICE2007_RIBBON_KEYTIP_BACK
+     Inactive
+     InactiveCaption
+     InactiveCaptionText
+     InactiveFinish
+     InactiveStart
+     InactiveText
+     InactiveTitleText
+     KEYS
+     KEYS_MENU
+     KEYTIP
+     Link Source Descriptor
+     Loading firmware file failed
+     MAX_DESC_WIDTH
+     MFCPropertyGrid_DescriptionArea
+     MFCPropertyGrid_DescriptionRows
+     MenuShadowColor
+     Mouse firmware current version %.2f
+     NoDrives
+     Object Descriptor
+     Read firmware file failed
+     SIDES
+     Seek failed on %14Encountered a hardware I/O error while accessing %1.3Encountered a sharing violation while accessing %1.3Encountered a locking violation while
+     StatusbarActive
+     StatusbarInactive
+     TOOLBAR_RESETKEYBAORD
+     TextColorActive
+     TextColorInactive
+     Update Firmware
+     Update Succeed, current firmware version is V%.2f
+     Verify that the correct path and file name are given.
+     WAFX_WM_AFTER_TASKBAR_ACTIVATE
+     WControl Panel\Desktop
+     YNative
+     accDescription
+     accKeyboardShortcut
+     commdlg_ShareViolation
+     div-MV
+     div-mv
+     send block data request failed
+     send firmware block data...
+
+==========================================================================================
+Endgame Gear OP1 8k v2 Firmware Updater 1.13.exe 2501632 2c83e3529f481bec
+  HIT zlib/deflate fixed lit tree ['0x171e78', '0x171e8c', '0x171ea8', '0x171ec0', '0x171ed0', '0x171ee4', '0x171eec', '0x172378']
+  ascii keyword strings (78):
+      Base Class Descriptor at (
+      Class Hierarchy Descriptor'
+      Type Descriptor'
+     .?AV?$CArray@PAVCMFCRibbonKeyTip@@PAV1@@@
+     .?AV?$CArray@W4LoadArrayObjType@CArchive@@ABW412@@@
+     .?AVCArchiveException@@
+     .?AVCMFCAcceleratorKey@@
+     .?AVCMFCAcceleratorKeyAssignCtrl@@
+     .?AVCMFCRibbonKeyTip@@
+     .?AVCMFCShadowRenderer@@
+     .?AVCMFCShadowWnd@@
+     .?AVCMFCToolBarsKeyboardPropertyPage@@
+     .?AVCMenuHash@@
+     .?AVCPaneDivider@@
+     .?AVCSharedFile@@
+     .?AVCSmartDockingGroupGuidesManager@@
+     .?AVCSmartDockingGroupGuidesWnd@@
+     .PAVCArchiveException@@
+     <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><req
+     AcquireSRWLockExclusive
+     ActivateActCtx
+     CArchiveException
+     CMFCShadowRenderer
+     CMFCToolBarsKeyboardPropertyPage
+     CPaneDivider
+     CSharedFile
+     CSmartDockingGroupGuidesManager
+     DeactivateActCtx
+     DestroyAcceleratorTable
+     DestroyCursor
+     DestroyIcon
+     DestroyMenu
+     DestroyPropertySheetPage
+     DestroyWindow
+     DwmSetIconicLivePreviewBitmap
+     G:\project\K26\K26 firmware update V0.12_package_k40_1.04\Release\Endgame Gear OP1 8k v2 Firmware Updater 1.13.pdb
+     GetActiveWindow
+     GetAsyncKeyState
+     GetDesktopWindow
+     GetKeyNameTextW
+     GetKeyState
+     GetKeyboardLayout
+     GetKeyboardState
+     GetLastActivePopup
+     GetPrivateProfileIntW
+     GetPrivateProfileStringW
+     ImageList_Destroy
+     InflateRect
+     MapVirtualKeyExW
+     MapVirtualKeyW
+     MulDiv
+     OleCreateMenuDescriptor
+     OleDestroyMenuDescriptor
+     RegCloseKey
+     RegCreateKeyExW
+     RegCreateKeyTransactedW
+     RegDeleteKeyExW
+     RegDeleteKeyTransactedW
+     RegDeleteKeyW
+     RegEnumKeyExW
+     RegEnumKeyW
+     RegOpenKeyExW
+     RegOpenKeyTransactedW
+     ReleaseSRWLockExclusive
+     SHAppBarMessage
+     SHGetDesktopFolder
+     SetActiveWindow
+     SetupDiDestroyDeviceInfoList
+     VerifyVersionInfoW
+     WritePrivateProfileStringW
+     `dynamic atexit destructor for '
+     `eh vector destructor iterator'
+     `managed vector destructor iterator'
+     `scalar deleting destructor'
+     `vbase destructor'
+     `vector deleting destructor'
+     `vector destructor iterator'
+     livF$
+  utf16 keyword strings (68):
+     @Exception thrown in destructor
+     AFX_WM_ONCHANGE_ACTIVE_TAB
+     AFX_WM_ON_CHANGING_ACTIVE_TAB
+     ALWAYS_DESCRIPTION
+     Active
+     ActiveCaption
+     ActiveFinish
+     ActiveStart
+     ActiveText
+     ActiveTitleText
+     BarDkShadow
+     BarShadow
+     BorderInnerActive
+     BorderOuterActive
+     DESCRIPTION
+     DRAW_DESCRIPTION
+     Destination disk drive is full.5Unable to read from %1, it is opened by someone else.AUnable to write to %1, it is read-only or opened by someone else.1Encounte
+     DockingPaneAndPaneDividers
+     ENABLE_KEYS
+     ENABLE_TOOLTIPS_DESCRIPTION
+     Endgame Gear OP1 8k v2 Firmware Updater
+     Enter a positive integer.
+     Exception thrown in destructor
+     FWFILE
+     FileDescription
+     IDB_OFFICE2007_RIBBON_KEYTIP_BACK
+     Inactive
+     InactiveCaption
+     InactiveCaptionText
+     InactiveFinish
+     InactiveStart
+     InactiveText
+     InactiveTitleText
+     KEYS
+     KEYS_MENU
+     KEYTIP
+     Link Source Descriptor
+     Loading firmware file failed
+     MAX_DESC_WIDTH
+     MFCPropertyGrid_DescriptionArea
+     MFCPropertyGrid_DescriptionRows
+     MenuShadowColor
+     Mouse firmware current version %.2f
+     NoDrives
+     OP1 8k v2 Firmware Updater
+     OP1 8k v2 Firmware Updater.exe
+     Object Descriptor
+     Read firmware file failed
+     SIDES
+     Seek failed on %14Encountered a hardware I/O error while accessing %1.3Encountered a sharing violation while accessing %1.3Encountered a locking violation while
+     StatusbarActive
+     StatusbarInactive
+     TOOLBAR_RESETKEYBAORD
+     TextColorActive
+     TextColorInactive
+     Update Firmware
+     Update Succeed, current firmware version is V%.2f
+     Verify that the correct path and file name are given.
+     WAFX_WM_AFTER_TASKBAR_ACTIVATE
+     WControl Panel\Desktop
+     YNative
+     accDescription
+     accKeyboardShortcut
+     commdlg_ShareViolation
+     div-MV
+     div-mv
+     send block data request failed
+     send firmware block data...
+
+==========================================================================================
+Endgame Gear EL1 Configuration Tool v1.01.exe 1831936 29a017a08d262509
+  HIT zlib/deflate fixed lit tree ['0x12c628', '0x12d17c', '0x12d190', '0x12d1ac', '0x12d1c0', '0x12d1c8', '0x12d1e8', '0x12d1f8']
+  ascii keyword strings (77):
+      Base Class Descriptor at (
+      Class Hierarchy Descriptor'
+      Type Descriptor'
+     .?AV?$CArray@W4LoadArrayObjType@CArchive@@ABW412@@@
+     .?AVCArchiveException@@
+     .?AVCKeyboard@@
+     .?AVCMFCAcceleratorKey@@
+     .?AVCMFCAcceleratorKeyAssignCtrl@@
+     .?AVCMFCRibbonKeyTip@@
+     .?AVCMFCShadowRenderer@@
+     .?AVCMFCShadowWnd@@
+     .?AVCMFCToolBarsKeyboardPropertyPage@@
+     .?AVCMenuHash@@
+     .?AVCPaneDivider@@
+     .?AVCSharedFile@@
+     .?AVCSmartDockingGroupGuidesManager@@
+     .?AVCSmartDockingGroupGuidesWnd@@
+     .PAVCArchiveException@@
+     <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><req
+     ActivateActCtx
+     CArchiveException
+     CKeyboard
+     CMFCShadowRenderer
+     CMFCToolBarsKeyboardPropertyPage
+     CPaneDivider
+     CSharedFile
+     CSmartDockingGroupGuidesManager
+     DeactivateActCtx
+     DestroyAcceleratorTable
+     DestroyCursor
+     DestroyIcon
+     DestroyMenu
+     DestroyPropertySheetPage
+     DestroyWindow
+     DwmSetIconicLivePreviewBitmap
+     GetActiveWindow
+     GetAsyncKeyState
+     GetDesktopWindow
+     GetKeyNameTextW
+     GetKeyState
+     GetKeyboardLayout
+     GetKeyboardState
+     GetLastActivePopup
+     GetPrivateProfileIntW
+     GetPrivateProfileStringW
+     IVh\?S
+     ImageList_Destroy
+     InflateRect
+     MapVirtualKeyExW
+     MapVirtualKeyW
+     MulDiv
+     OleCreateMenuDescriptor
+     OleDestroyMenuDescriptor
+     RegCloseKey
+     RegCreateKeyExW
+     RegCreateKeyTransactedW
+     RegDeleteKeyExW
+     RegDeleteKeyTransactedW
+     RegDeleteKeyW
+     RegEnumKeyExW
+     RegEnumKeyW
+     RegOpenKeyExW
+     RegOpenKeyTransactedW
+     SHAppBarMessage
+     SHGetDesktopFolder
+     SetActiveWindow
+     SetupDiDestroyDeviceInfoList
+     WritePrivateProfileStringW
+     `dynamic atexit destructor for '
+     `eh vector destructor iterator'
+     `managed vector destructor iterator'
+     `scalar deleting destructor'
+     `vbase destructor'
+     `vector deleting destructor'
+     `vector destructor iterator'
+     hid_set_nonblocking
+     tIVWj
+  utf16 keyword strings (35):
+     - Attempt to use MSIL code from this assembly during native code initialization
+     AFX_WM_ONCHANGE_ACTIVE_TAB
+     AFX_WM_ON_CHANGING_ACTIVE_TAB
+     ALWAYS_DESCRIPTION
+     Control Panel\Desktop
+     DESCRIPTION
+     DRAW_DESCRIPTION
+     Destination disk drive is full.5Unable to read from %1, it is opened by someone else.AUnable to write to %1, it is read-only or opened by someone else.1Encounte
+     EDockingPaneAndPaneDividers
+     ENABLE_KEYS
+     ENABLE_TOOLTIPS_DESCRIPTION
+     Enter a key:
+     Enter a positive integer.
+     Exception thrown in destructor
+     FileDescription
+     Firmware Version :
+     KEYBOARD KEY
+     KEYS
+     KEYS_MENU
+     KeyboardManager
+     Link Source Descriptor
+     MAX_DESC_WIDTH
+     MFCPropertyGrid_DescriptionArea
+     MFCPropertyGrid_DescriptionRows
+     Native
+     NoDrives
+     Object Descriptor
+     SIDES
+     Seek failed on %14Encountered a hardware I/O error while accessing %1.3Encountered a sharing violation while accessing %1.3Encountered a locking violation while
+     TOOLBAR_RESETKEYBAORD
+     This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
+     Verify that the correct path and file name are given.
+     accDescription
+     accKeyboardShortcut
+     commdlg_ShareViolation
+
+==========================================================================================
+Endgame Gear OP1 8k v2 Configuration Tool v1.07.exe 1836032 e0494dd635e0029f
+  HIT zlib/deflate fixed lit tree ['0x12d428', '0x12df7c', '0x12df90', '0x12dfac', '0x12dfc0', '0x12dfc8', '0x12dfe8', '0x12dff8']
+  ascii keyword strings (77):
+      Base Class Descriptor at (
+      Class Hierarchy Descriptor'
+      Type Descriptor'
+     .?AV?$CArray@W4LoadArrayObjType@CArchive@@ABW412@@@
+     .?AVCArchiveException@@
+     .?AVCKeyboard@@
+     .?AVCMFCAcceleratorKey@@
+     .?AVCMFCAcceleratorKeyAssignCtrl@@
+     .?AVCMFCRibbonKeyTip@@
+     .?AVCMFCShadowRenderer@@
+     .?AVCMFCShadowWnd@@
+     .?AVCMFCToolBarsKeyboardPropertyPage@@
+     .?AVCMenuHash@@
+     .?AVCPaneDivider@@
+     .?AVCSharedFile@@
+     .?AVCSmartDockingGroupGuidesManager@@
+     .?AVCSmartDockingGroupGuidesWnd@@
+     .PAVCArchiveException@@
+     <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><req
+     ActivateActCtx
+     CArchiveException
+     CKeyboard
+     CMFCShadowRenderer
+     CMFCToolBarsKeyboardPropertyPage
+     CPaneDivider
+     CSharedFile
+     CSmartDockingGroupGuidesManager
+     DeactivateActCtx
+     DestroyAcceleratorTable
+     DestroyCursor
+     DestroyIcon
+     DestroyMenu
+     DestroyPropertySheetPage
+     DestroyWindow
+     DwmSetIconicLivePreviewBitmap
+     GetActiveWindow
+     GetAsyncKeyState
+     GetDesktopWindow
+     GetKeyNameTextW
+     GetKeyState
+     GetKeyboardLayout
+     GetKeyboardState
+     GetLastActivePopup
+     GetPrivateProfileIntW
+     GetPrivateProfileStringW
+     IVhDOS
+     ImageList_Destroy
+     InflateRect
+     MapVirtualKeyExW
+     MapVirtualKeyW
+     MulDiv
+     OleCreateMenuDescriptor
+     OleDestroyMenuDescriptor
+     RegCloseKey
+     RegCreateKeyExW
+     RegCreateKeyTransactedW
+     RegDeleteKeyExW
+     RegDeleteKeyTransactedW
+     RegDeleteKeyW
+     RegEnumKeyExW
+     RegEnumKeyW
+     RegOpenKeyExW
+     RegOpenKeyTransactedW
+     SHAppBarMessage
+     SHGetDesktopFolder
+     SetActiveWindow
+     SetupDiDestroyDeviceInfoList
+     WritePrivateProfileStringW
+     `dynamic atexit destructor for '
+     `eh vector destructor iterator'
+     `managed vector destructor iterator'
+     `scalar deleting destructor'
+     `vbase destructor'
+     `vector deleting destructor'
+     `vector destructor iterator'
+     hid_set_nonblocking
+     tIVWj
+  utf16 keyword strings (35):
+     - Attempt to use MSIL code from this assembly during native code initialization
+     AFX_WM_ONCHANGE_ACTIVE_TAB
+     AFX_WM_ON_CHANGING_ACTIVE_TAB
+     ALWAYS_DESCRIPTION
+     Control Panel\Desktop
+     DESCRIPTION
+     DRAW_DESCRIPTION
+     Destination disk drive is full.5Unable to read from %1, it is opened by someone else.AUnable to write to %1, it is read-only or opened by someone else.1Encounte
+     EDockingPaneAndPaneDividers
+     ENABLE_KEYS
+     ENABLE_TOOLTIPS_DESCRIPTION
+     Enter a key:
+     Enter a positive integer.
+     Exception thrown in destructor
+     FileDescription
+     Firmware Version :
+     KEYBOARD KEY
+     KEYS
+     KEYS_MENU
+     KeyboardManager
+     Link Source Descriptor
+     MAX_DESC_WIDTH
+     MFCPropertyGrid_DescriptionArea
+     MFCPropertyGrid_DescriptionRows
+     Native
+     NoDrives
+     Object Descriptor
+     SIDES
+     Seek failed on %14Encountered a hardware I/O error while accessing %1.3Encountered a sharing violation while accessing %1.3Encountered a locking violation while
+     TOOLBAR_RESETKEYBAORD
+     This indicates a bug in your application. It is most likely the result of calling an MSIL-compiled (/clr) function from a native constructor or from DllMain.
+     Verify that the correct path and file name are given.
+     accDescription
+     accKeyboardShortcut
+     commdlg_ShareViolation

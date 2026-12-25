@@ -7,7 +7,7 @@ __pycache__/
 *.py[cod]
 .venv/
 
-# Compiled artifacts and firmware/updater inputs (never commit vendor binaries)
+# Compiled artifacts and build outputs of this project (not committed)
 *.exe
 *.dll
 *.pdb
@@ -17,9 +17,7 @@ __pycache__/
 *.fw
 *.log
 
-# Local research/download caches and assistant state
-# Device motion captures contain host-specific HID paths and are not distributed.
-LAMZU Crystal 8K Dongle_KG47.json
+# Local assistant / editor state
 .workbuddy/
 .panel/
 .vscode/
@@ -28,3 +26,8 @@ LAMZU Crystal 8K Dongle_KG47.json
 # OS files
 Thumbs.db
 .DS_Store
+
+# Publicly downloadable research snapshots are vendored explicitly (see README).
+# Re-include the exe/fw/bin files under xa25/ that the rules above would skip.
+!xa25/
+!xa25/**

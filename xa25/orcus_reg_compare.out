@@ -1,0 +1,135 @@
+SDK mode arrays: {'g_sle_paw3950dm_cfg': 169, 'paw3950dm_High_performance_cfg': 81, 'paw3950dm_LowPowermode_cfg': 81, 'paw3950dm_Officemode_cfg': 81, 'paw3950dm_Cordedmode_low_dpi_cfg': 80, 'paw3950dm_Cordedmode_hight_dpi_cfg': 80}
+SDK distinct addresses: 211 ORCUS 119: 119 Hyperdrako diff table: 88
+ORCUS ∩ SDK: 78  ORCUS ∩ Hyperdrako: 68
+
+=== Focus registers ===
+
+06:54  ORCUS startup=-  modes=0x04,0x08,0x0E
+   ORCUS note=随模式分档，非已知延迟控制 group=8 src=仅模式
+   SDK: absent
+
+06:6D  ORCUS startup=0x78  modes=0x78,0x8F,0xA8
+   ORCUS note=与 06:6E 同组 group=5 src=模式与变体
+   SDK: {'g_sle_paw3950dm_cfg': '0x8f', 'paw3950dm_High_performance_cfg': '0x8f', 'paw3950dm_LowPowermode_cfg': '0x8f', 'paw3950dm_Officemode_cfg': '0x8f', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x8f', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x98'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x8F', 'C': '0x98', 'D': '0x98', 'copy1': '0x8F', 'copy2': '0x8F', 'copy3': '0x8F'}
+
+06:6E  ORCUS startup=0x60  modes=0x60,0x70,0x90
+   ORCUS note=与 06:6D 同组 group=5 src=模式与变体
+   SDK: {'paw3950dm_High_performance_cfg': '0x70', 'paw3950dm_LowPowermode_cfg': '0x70', 'paw3950dm_Officemode_cfg': '0x70', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x70', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x80'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x70', 'C': '0x80', 'D': '0x80', 'copy1': '0x70', 'copy2': '0x70', 'copy3': '0x70'}
+
+18:61  ORCUS startup=0x14  modes=0x0A,0x14,0x1C
+   ORCUS note=与 18:62 同组 group=11 src=模式与变体
+   SDK: {'g_sle_paw3950dm_cfg': '0x1c', 'paw3950dm_High_performance_cfg': '0x1c', 'paw3950dm_LowPowermode_cfg': '0x1c', 'paw3950dm_Officemode_cfg': '0x1c', 'paw3950dm_Cordedmode_low_dpi_cfg': '0xa', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0xa'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x0A', 'C': '0x0A', 'D': '0x0A', 'copy1': '0x1C', 'copy2': '0x1C', 'copy3': '0x1C'}
+
+18:62  ORCUS startup=0x2C  modes=0x1A,0x2C,0x60
+   ORCUS note=与 18:61 同组 group=11 src=模式与变体
+   SDK: {'g_sle_paw3950dm_cfg': '0x60', 'paw3950dm_High_performance_cfg': '0x60', 'paw3950dm_LowPowermode_cfg': '0x60', 'paw3950dm_Officemode_cfg': '0x60', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x1a', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x1a'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x1A', 'C': '0x1A', 'D': '0x1A', 'copy1': '0x60', 'copy2': '0x60', 'copy3': '0x60'}
+
+18:40  ORCUS startup=-  modes=-
+   ORCUS: not written in 119
+   SDK: absent
+
+18:41  ORCUS startup=0x02  modes=-
+   ORCUS: not written in 119
+   SDK: {'g_sle_paw3950dm_cfg': '0x2'}
+
+18:43  ORCUS startup=0x80  modes=-
+   ORCUS: not written in 119
+   SDK: {'g_sle_paw3950dm_cfg': '0x80'}
+
+18:46  ORCUS startup=0x82  modes=-
+   ORCUS: not written in 119
+   SDK: {'g_sle_paw3950dm_cfg': '0x82'}
+
+05:5B  ORCUS startup=-  modes=0xFB,0xFC
+   ORCUS note=仅配方变化，未列入快照白名单，语义未定 group=7 src=仅模式
+   SDK: {'paw3950dm_High_performance_cfg': '0xfb', 'paw3950dm_LowPowermode_cfg': '0xfc', 'paw3950dm_Officemode_cfg': '0xfb', 'paw3950dm_Cordedmode_low_dpi_cfg': '0xfb', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0xfb'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0xFB', 'C': '0xFB', 'D': '0xFB', 'copy1': '0xFB', 'copy2': '0xFC', 'copy3': '0xFB'}
+
+05:61  ORCUS startup=0x31  modes=0x31,0x3B
+   ORCUS note=启动/配方变化，与同页其它值分组不同，语义未定 group=7 src=仅模式
+   SDK: {'g_sle_paw3950dm_cfg': '0x31', 'paw3950dm_High_performance_cfg': '0x31', 'paw3950dm_LowPowermode_cfg': '0x3b', 'paw3950dm_Officemode_cfg': '0x3b', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x31', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x31'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x31', 'C': '0x31', 'D': '0x31', 'copy1': '0x31', 'copy2': '0x3B', 'copy3': '0x3B'}
+
+05:6E  ORCUS startup=0xCF  modes=0xCF,0xDF
+   ORCUS note=启动/配方变化，与同页其它值分组不同，语义未定 group=7 src=仅模式
+   SDK: {'g_sle_paw3950dm_cfg': '0xcf', 'paw3950dm_High_performance_cfg': '0xcf', 'paw3950dm_LowPowermode_cfg': '0xdf', 'paw3950dm_Officemode_cfg': '0xdf', 'paw3950dm_Cordedmode_low_dpi_cfg': '0xcf', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0xcd'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0xCF', 'C': '0xCD', 'D': '0xCD', 'copy1': '0xCF', 'copy2': '0xDF', 'copy3': '0xDF'}
+
+07:42  ORCUS startup=0x28  modes=0x14,0x25,0x28
+   ORCUS note=FPS 时间单位 U group=10 src=模式与变体
+   SDK: {'g_sle_paw3950dm_cfg': '0x28', 'paw3950dm_High_performance_cfg': '0x28', 'paw3950dm_LowPowermode_cfg': '0x28', 'paw3950dm_Officemode_cfg': '0x28', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x14', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x14'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x14', 'C': '0x14', 'D': '0x14', 'copy1': '0x28', 'copy2': '0x28', 'copy3': '0x28'}
+
+06:53  ORCUS startup=0x01  modes=0x01,0x03
+   ORCUS note=FPS 慢速倍率 group=2 src=模式与变体
+   SDK: {'g_sle_paw3950dm_cfg': '0x3', 'paw3950dm_High_performance_cfg': '0x3', 'paw3950dm_LowPowermode_cfg': '0x3', 'paw3950dm_Officemode_cfg': '0x3', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x3', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x2'}
+   Hyperdrako: meaning='frame rate: 0x02=20k fps, 0x03=12k fps' evidence=P vals={'B': '0x03', 'C': '0x02', 'D': '0x02', 'copy1': '0x03', 'copy2': '0x03', 'copy3': '0x03'}
+
+06:62  ORCUS startup=-  modes=0x01,0x02
+   ORCUS note=FPS 快速倍率 group=9 src=模式与变体
+   SDK: {'paw3950dm_High_performance_cfg': '0x1', 'paw3950dm_LowPowermode_cfg': '0x1', 'paw3950dm_Officemode_cfg': '0x1', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x2', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x2'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x02', 'C': '0x02', 'D': '0x02', 'copy1': '0x01', 'copy2': '0x01', 'copy3': '0x01'}
+
+0D:48  ORCUS startup=-  modes=-
+   ORCUS: not written in 119
+   SDK: absent
+
+01:53  ORCUS startup=-  modes=-
+   ORCUS: not written in 119
+   SDK: absent
+
+06:6B  ORCUS startup=0x20  modes=0x20
+   ORCUS note=静止死区候选 group=3 src=恒定
+   SDK: {'g_sle_paw3950dm_cfg': '0x20', 'paw3950dm_High_performance_cfg': '0x20', 'paw3950dm_LowPowermode_cfg': '0x20', 'paw3950dm_Officemode_cfg': '0x20', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x20', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x20'}
+   Hyperdrako: meaning='anti-jitter timeout' evidence=P vals={'B': '0x20', 'C': '0x20', 'D': '0x20', 'copy1': '0x20', 'copy2': '0x20', 'copy3': '0x20'}
+
+0C:4D  ORCUS startup=0x90  modes=0x02,0x10,0x13,0x27,0x90
+   ORCUS note=落地平滑候选 A group=16 src=模式与变体
+   SDK: {'paw3950dm_High_performance_cfg': '0x2', 'paw3950dm_LowPowermode_cfg': '0x2', 'paw3950dm_Officemode_cfg': '0x2', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x90', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x90'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x90', 'C': '0x90', 'D': '0x90', 'copy1': '0x02', 'copy2': '0x02', 'copy3': '0x02'}
+
+18:54  ORCUS startup=0x90  modes=0x02,0x10,0x13,0x27,0x90
+   ORCUS note=落地平滑候选 B group=16 src=模式与变体
+   SDK: {'g_sle_paw3950dm_cfg': '0x2'}
+
+05:44  ORCUS startup=0x04  modes=0x04,0x05
+   ORCUS note=CPI Downshift B 位候选 group=2 src=模式与变体
+   SDK: {'paw3950dm_High_performance_cfg': '0x5', 'paw3950dm_LowPowermode_cfg': '0x5', 'paw3950dm_Officemode_cfg': '0x5', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x5', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x5'}
+   Hyperdrako: meaning='second downshift switch (article Fix B: 0x05->0x45)' evidence=P vals={'B': '0x05', 'C': '0x05', 'D': '0x05', 'copy1': '0x05', 'copy2': '0x05', 'copy3': '0x05'}
+
+05:4E  ORCUS startup=-  modes=-
+   ORCUS: not written in 119
+   SDK: absent
+
+05:4F  ORCUS startup=-  modes=0x22,0xC2
+   ORCUS note=未定 group=2 src=模式与变体
+   SDK: absent
+
+05:51  ORCUS startup=-  modes=0x40
+   ORCUS note=未定 group=3 src=恒定
+   SDK: {'paw3950dm_High_performance_cfg': '0x40', 'paw3950dm_LowPowermode_cfg': '0x40', 'paw3950dm_Officemode_cfg': '0x28', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x40', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x10'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x40', 'C': '0x10', 'D': '0x10', 'copy1': '0x40', 'copy2': '0x40', 'copy3': '0x28'}
+
+05:52  ORCUS startup=-  modes=-
+   ORCUS: not written in 119
+   SDK: absent
+
+00:47  ORCUS startup=0x01  modes=0x01
+   ORCUS note=未定 group=3 src=恒定
+   SDK: {'g_sle_paw3950dm_cfg': '0x1', 'paw3950dm_High_performance_cfg': '0x1', 'paw3950dm_LowPowermode_cfg': '0x1', 'paw3950dm_Officemode_cfg': '0x1', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x1', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x1'}
+   Hyperdrako: meaning='latch/commit written values' evidence=P vals={'B': '0x01', 'C': '0x01', 'D': '0x01', 'copy1': '0x01', 'copy2': '0x01', 'copy3': '0x01'}
+
+18:63  ORCUS startup=0x48  modes=0x48,0xFF
+   ORCUS note=未定 group=15 src=模式与变体
+   SDK: {'g_sle_paw3950dm_cfg': '0xff', 'paw3950dm_High_performance_cfg': '0xff', 'paw3950dm_LowPowermode_cfg': '0xff', 'paw3950dm_Officemode_cfg': '0xff', 'paw3950dm_Cordedmode_low_dpi_cfg': '0x48', 'paw3950dm_Cordedmode_hight_dpi_cfg': '0x48'}
+   Hyperdrako: meaning='' evidence=U vals={'B': '0x48', 'C': '0x48', 'D': '0x48', 'copy1': '0xFF', 'copy2': '0xFF', 'copy3': '0xFF'}
+
+=== ORCUS startup vs SDK g_sle_paw3950dm_cfg (init script) ===
+common 167 of startup 248
+same value 133 different 34
+same: ['00:47=0x01', '00:57=0x20', '00:5B=0x40', '00:64=0x08', '00:65=0x07', '01:43=0xF8', '01:55=0x28', '01:57=0x1A', '01:5A=0x20', '01:5B=0x0C', '05:46=0x1B', '05:61=0x31', '05:6E=0xCF', '06:44=0x23', '06:46=0xB9', '06:61=0x00', '06:63=0x00', '06:6B=0x20', '07:40=0x40', '07:41=0x0F', '07:42=0x28', '07:43=0x00', '07:4A=0x08', '07:51=0x16', '07:53=0x04', '08:63=0x08', '08:6D=0x68', '08:75=0x2C', '08:79=0xC8', '0A:48=0x80', '0A:4F=0xD0', '0A:50=0x25', '0A:52=0x40', '0A:53=0x1F', '0A:56=0x90', '0A:57=0x01', '0A:59=0x3F', '0C:42=0x00', '0C:4E=0x0A', '0C:54=0x1A', '0C:61=0x18', '0D:50=0x66', '0D:5A=0x47', '0D:5B=0x66', '0D:5D=0x6C', '0E:55=0xFC', '0E:56=0xFF', '10:42=0x1C', '10:43=0xD0', '10:45=0x11', '10:46=0x20', '10:48=0x0A', '10:49=0x0F', '10:4B=0x09', '10:4C=0xC4', '14:43=0x73', '14:52=0x19', '14:53=0x50', '14:54=0xD8', '14:63=0x04']
+diff: ['00:22 orcus=0x01 sdk=0x00', '00:40 orcus=0x80 sdk=0x03', '00:55 orcus=0x02 sdk=0x00', '05:5F orcus=0x80 sdk=0x90', '05:6D orcus=0xEA sdk=0xB8', '06:53 orcus=0x01 sdk=0x03', '06:6D orcus=0x78 sdk=0x8F', '08:7A orcus=0x0D sdk=0x10', '08:7C orcus=0x2A sdk=0x34', '09:73 orcus=0x0A sdk=0x0C', '0C:48 orcus=0x01 sdk=0x0A', '0C:4C orcus=0x68 sdk=0x4F', '0C:62 orcus=0x08 sdk=0x18', '0D:5C orcus=0xF4 sdk=0xCB', '0D:70 orcus=0x00 sdk=0x07', '0D:71 orcus=0x28 sdk=0xDC', '0D:72 orcus=0x00 sdk=0x08', '0D:73 orcus=0x29 sdk=0x16', '0D:74 orcus=0x00 sdk=0x07', '0D:75 orcus=0x28 sdk=0xDC', '0D:76 orcus=0x00 sdk=0x08', '0D:77 orcus=0x29 sdk=0x16', '14:62 orcus=0x04 sdk=0x14', '18:4C orcus=0x28 sdk=0x2C', '18:4F orcus=0x71 sdk=0x7F', '18:54 orcus=0x90 sdk=0x02', '18:5B orcus=0x2C sdk=0x1E', '18:5E orcus=0x01 sdk=0x02', '18:61 orcus=0x14 sdk=0x1C', '18:62 orcus=0x2C sdk=0x60', '18:63 orcus=0x48 sdk=0xFF', '18:64 orcus=0x40 sdk=0x00', '18:79 orcus=0x99 sdk=0xCC', '19:56 orcus=0x70 sdk=0x78']

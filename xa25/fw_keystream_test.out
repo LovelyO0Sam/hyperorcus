@@ -1,0 +1,74 @@
+
+==========================================================================================
+EL1_140.bin
+repeated page B index range 29 63 count 35
+B: 16B aligned blocks distinct=64 of 64, chi2=263.5
+unique pages 30 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 64]
+page-pair XOR: eqfrac mean=0.00396 min=0.00000 max=0.01172 | entropy mean=7.8076 | zero-count mean=4.1 (chance=4.0)
+column mode count over 30 unique pages: max=3 mean=1.89 (chance ~2)
+B entropy 7.7959, B zlib 1035
+B vs unique pages equal-byte fractions: [0.0029, 0.002, 0.0039, 0.0049, 0.0049, 0.0049, 0.0039, 0.0049]
+
+==========================================================================================
+OP1_140.bin
+repeated page B index range 31 63 count 33
+B: 16B aligned blocks distinct=64 of 64, chi2=263.5
+unique pages 32 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 64]
+page-pair XOR: eqfrac mean=0.00398 min=0.00000 max=0.01172 | entropy mean=7.8089 | zero-count mean=4.1 (chance=4.0)
+column mode count over 32 unique pages: max=4 mean=1.95 (chance ~2)
+B entropy 7.7959, B zlib 1035
+B vs unique pages equal-byte fractions: [0.0059, 0.0068, 0.0049, 0.0059, 0.0049, 0.002, 0.0068, 0.0059]
+
+==========================================================================================
+EL1_133.bin
+repeated page B index range 29 63 count 35
+B: 16B aligned blocks distinct=64 of 64, chi2=288.0
+unique pages 30 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 64]
+page-pair XOR: eqfrac mean=0.00390 min=0.00000 max=0.01074 | entropy mean=7.8101 | zero-count mean=4.0 (chance=4.0)
+column mode count over 30 unique pages: max=4 mean=1.89 (chance ~2)
+B entropy 7.7903, B zlib 1035
+B vs unique pages equal-byte fractions: [0.0049, 0.0049, 0.002, 0.0029, 0.0029, 0.0029, 0.0039, 0.0]
+
+##########################################################################################
+EL1_133.bin      B sha a6632c2e25048b951b3a reps 35
+EL1_135.bin      B sha fe2e7a5c092065af5dc9 reps 35
+EL1_137.bin      B sha a744b0294fe58e525c60 reps 35
+EL1_140.bin      B sha cefe77fb6c23f0d4cb19 reps 35
+EL1_142.bin      B sha ec43b18e4646be395579 reps 35
+EL1_143.bin      B sha e0cac456c1071191d15a reps 32
+OP1_140.bin      B sha cefe77fb6c23f0d4cb19 reps 33
+OP1_142.bin      B sha ec43b18e4646be395579 reps 33
+OP1_143.bin      B sha e0cac456c1071191d15a reps 33
+B xor EL1_133.bin    ^ EL1_135.bin    : eqfrac=0.0029 ent=7.7894
+B xor EL1_133.bin    ^ EL1_137.bin    : eqfrac=0.0068 ent=7.8065
+B xor EL1_133.bin    ^ EL1_140.bin    : eqfrac=0.0059 ent=7.8023
+B xor EL1_133.bin    ^ EL1_142.bin    : eqfrac=0.0039 ent=7.8234
+B xor EL1_133.bin    ^ EL1_143.bin    : eqfrac=0.0029 ent=7.7890
+B xor EL1_133.bin    ^ OP1_140.bin    : eqfrac=0.0059 ent=7.8023
+B xor EL1_133.bin    ^ OP1_142.bin    : eqfrac=0.0039 ent=7.8234
+B xor EL1_133.bin    ^ OP1_143.bin    : eqfrac=0.0029 ent=7.7890
+B xor EL1_135.bin    ^ EL1_137.bin    : eqfrac=0.0049 ent=7.8077
+B xor EL1_135.bin    ^ EL1_140.bin    : eqfrac=0.0049 ent=7.8069
+B xor EL1_135.bin    ^ EL1_142.bin    : eqfrac=0.0059 ent=7.7682
+B xor EL1_135.bin    ^ EL1_143.bin    : eqfrac=0.0020 ent=7.8036
+B xor EL1_135.bin    ^ OP1_140.bin    : eqfrac=0.0049 ent=7.8069
+B xor EL1_135.bin    ^ OP1_142.bin    : eqfrac=0.0059 ent=7.7682
+B xor EL1_135.bin    ^ OP1_143.bin    : eqfrac=0.0020 ent=7.8036
+B xor EL1_137.bin    ^ EL1_140.bin    : eqfrac=0.0049 ent=7.8127
+B xor EL1_137.bin    ^ EL1_142.bin    : eqfrac=0.0059 ent=7.8060
+B xor EL1_137.bin    ^ EL1_143.bin    : eqfrac=0.0029 ent=7.8202
+B xor EL1_137.bin    ^ OP1_140.bin    : eqfrac=0.0049 ent=7.8127
+B xor EL1_137.bin    ^ OP1_142.bin    : eqfrac=0.0059 ent=7.8060
+B xor EL1_137.bin    ^ OP1_143.bin    : eqfrac=0.0029 ent=7.8202
+B xor EL1_140.bin    ^ EL1_142.bin    : eqfrac=0.0039 ent=7.8260
+B xor EL1_140.bin    ^ EL1_143.bin    : eqfrac=0.0059 ent=7.7970
+B xor EL1_140.bin    ^ OP1_142.bin    : eqfrac=0.0039 ent=7.8260
+B xor EL1_140.bin    ^ OP1_143.bin    : eqfrac=0.0059 ent=7.7970
+B xor EL1_142.bin    ^ EL1_143.bin    : eqfrac=0.0039 ent=7.8466
+B xor EL1_142.bin    ^ OP1_140.bin    : eqfrac=0.0039 ent=7.8260
+B xor EL1_142.bin    ^ OP1_143.bin    : eqfrac=0.0039 ent=7.8466
+B xor EL1_143.bin    ^ OP1_140.bin    : eqfrac=0.0059 ent=7.7970
+B xor EL1_143.bin    ^ OP1_142.bin    : eqfrac=0.0039 ent=7.8466
+B xor OP1_140.bin    ^ OP1_142.bin    : eqfrac=0.0039 ent=7.8260
+B xor OP1_140.bin    ^ OP1_143.bin    : eqfrac=0.0059 ent=7.7970
+B xor OP1_142.bin    ^ OP1_143.bin    : eqfrac=0.0039 ent=7.8466

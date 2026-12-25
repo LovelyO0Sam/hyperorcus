@@ -1,0 +1,753 @@
+
+====================================================================================================
+FILE Endgame Gear EL1 Firmware Updater 1.03.exe size 2500608 sha256 8dfdb2ffaf6b792cb693ed624b2bb6269fac092210171ab9b7f95856b1f8235b
+Machine 0x014c  ImageBase 0x00400000  EntryPoint 0x00140c70  EP section check
+Characteristics 0x0102  DLL? False  Sections:
+   .text      VA=0x00401000 VS=0x0016e2e7 RawPtr=0x00000400 RawSize=0x0016e400 Char=0x60000020 sha=f42d7823e9871dc9
+   .rdata     VA=0x00570000 VS=0x0004ed38 RawPtr=0x0016e800 RawSize=0x0004ee00 Char=0x40000040 sha=e1bfc54690b2ede3
+   .data      VA=0x005bf000 VS=0x00009794 RawPtr=0x001bd600 RawSize=0x00005600 Char=0xc0000040 sha=445547d27954a934
+   .fptable   VA=0x005c9000 VS=0x00000080 RawPtr=0x001c2c00 RawSize=0x00000200 Char=0xc0000040 sha=076a27c79e5ace2a
+   .rsrc      VA=0x005ca000 VS=0x0007e3b0 RawPtr=0x001c2e00 RawSize=0x0007e400 Char=0x40000040 sha=2621bc610d1911a2
+   .reloc     VA=0x00649000 VS=0x00021408 RawPtr=0x00241200 RawSize=0x00021600 Char=0x42000040 sha=8e5d958555e05169
+--- Imports ---
+  HID.DLL              HidD_FreePreparsedData, HidP_GetCaps, HidD_GetPreparsedData, HidD_GetFeature, HidD_SetFeature, HidD_GetAttributes, HidD_GetHidGuid
+  KERNEL32.dll         FreeEnvironmentStringsW, GetEnvironmentStringsW, GetCPInfo, GetOEMCP, GetACP, IsValidCodePage, FindFirstFileExW, SetFilePointerEx, GetConsoleMode, GetConsoleOutputCP, GetTimeZoneInformation, LCMapStringW, ExitProcess, GetStdHandle, GetFileType, GetStringTypeW, QueryPerformanceFrequency, HeapQueryInformation, VirtualQuery, VirtualAlloc, GetSystemInfo, GetModuleHandleExW, FreeLibraryAndExitThread, ExitThread, GetCommandLineW, GetCommandLineA, TerminateProcess, UnhandledExceptionFilter, FlsFree, FlsSetValue, FlsGetValue, FlsAlloc, RtlUnwind, RaiseException, OutputDebugStringW, IsDebuggerPresent, SetEnvironmentVariableW, SetStdHandle, GetModuleHandleA, CreateFileW, CloseHandle, ReadFile, GetLastError, WaitForSingleObject, WriteFile, SizeofResource, LockResource, LoadResource, FindResourceW, Sleep, CreateEventW, GetModuleFileNameW, DeleteFileW, CreateThread, HeapFree, EnterCriticalSection, LeaveCriticalSection, InitializeCriticalSectionEx, HeapSize, HeapReAlloc, HeapAlloc, DecodePointer, DeleteCriticalSection, GetProcessHeap, GetPrivateProfileStringW, GetPrivateProfileIntW, MultiByteToWideChar, WideCharToMultiByte, GlobalAlloc, GlobalSize, GlobalUnlock, GlobalLock, GlobalFree, LocalFree, MulDiv, FormatMessageW, CopyFileW, SetLastError, FileTimeToLocalFileTime, FindClose, FindFirstFileW, FindNextFileW, GetModuleHandleW, GetProcAddress, SystemTimeToTzSpecificLocalTime, FileTimeToSystemTime, GetCurrentProcessId, OutputDebugStringA, GetCurrentThread, GetCurrentThreadId, GetVersionExW, FreeLibrary, WriteConsoleW, LoadLibraryExW, LoadLibraryW, GlobalDeleteAtom, lstrcmpA, lstrcmpW, lstrcpyW, WritePrivateProfileStringW, LoadLibraryA, SetEvent, SetThreadPriority, SuspendThread, ResumeThread, GlobalAddAtomW, EncodePointer, GetSystemDirectoryW, GlobalFindAtomW, CompareStringW, FlushFileBuffers, GetFileSize, GetFullPathNameW, GetVolumeInformationW, LockFile, SetEndOfFile, SetFilePointer, UnlockFile, DuplicateHandle, GetCurrentProcess, lstrcmpiW, InitializeCriticalSectionAndSpinCount, GlobalGetAtomNameW, InitializeCriticalSection, TlsAlloc, TlsGetValue, TlsSetValue, TlsFree, GlobalReAlloc, GlobalHandle, LocalAlloc, LocalReAlloc, GlobalFlags, GetCurrentDirectoryW, GetLocaleInfoW, GetSystemDefaultUILanguage, GetUserDefaultUILanguage, VerSetConditionMask, VerifyVersionInfoW, VirtualProtect, GetFileAttributesW, GetFileAttributesExW, GetFileSizeEx, GetFileTime, SetErrorMode, GetWindowsDirectoryW, SearchPathW, GetTickCount64, GetProfileIntW, GetTempPathW, FindResourceExW, GetTempFileNameW, ReleaseSRWLockExclusive, AcquireSRWLockExclusive, WakeAllConditionVariable, SleepConditionVariableSRW, QueryPerformanceCounter, GetSystemTimeAsFileTime, InitializeSListHead, SetUnhandledExceptionFilter, GetStartupInfoW, IsProcessorFeaturePresent
+  USER32.dll           IsRectEmpty, SetMenuDefaultItem, GetMenuDefaultItem, CreatePopupMenu, NotifyWinEvent, MessageBeep, SetWindowRgn, GetSystemMenu, GetAsyncKeyState, IsZoomed, TrackMouseEvent, GetMenuItemInfoW, DestroyMenu, IntersectRect, InflateRect, KillTimer, SetTimer, DeleteMenu, SystemParametersInfoW, CopyImage, WindowFromPoint, ReleaseCapture, SetCapture, WaitMessage, RealChildWindowFromPoint, LoadCursorW, GetSysColorBrush, CharUpperW, OffsetRect, SetRectEmpty, SendDlgItemMessageA, IsDialogMessageW, SetWindowTextW, CheckDlgButton, MoveWindow, ShowWindow, GetMonitorInfoW, MonitorFromWindow, WinHelpW, GetScrollInfo, SetScrollInfo, GetWindow, GetTopWindow, GetClassLongW, EqualRect, MapWindowPoints, AdjustWindowRectEx, RemovePropW, UpdateLayeredWindow, SetPropW, ShowScrollBar, GetScrollRange, SetScrollRange, GetScrollPos, SetScrollPos, ScrollWindow, RedrawWindow, SetForegroundWindow, GetForegroundWindow, TrackPopupMenu, SetMenu, GetMenu, GetCapture, SetFocus, GetDlgCtrlID, EndDeferWindowPos, DeferWindowPos, BeginDeferWindowPos, SetWindowPlacement, LockWindowUpdate, SetWindowPos, IsChild, IsMenu, DrawFrameControl, GetClassInfoExW, GetClassInfoW, RegisterClassW, CallWindowProcW, DefWindowProcW, GetMessageTime, GetMessagePos, GetClassNameW, InvalidateRect, ModifyMenuW, ToUnicodeEx, GetKeyboardLayout, GetMenuState, GetSubMenu, GetMenuItemID, GetMenuItemCount, InsertMenuW, UpdateWindow, DrawStateW, SetCursor, ShowOwnedPopups, ValidateRect, GetKeyState, IsWindowVisible, PeekMessageW, DispatchMessageW, TranslateMessage, GetMessageW, LoadBitmapW, SetMenuItemInfoW, GetMenuCheckMarkDimensions, SetMenuItemBitmaps, EnableScrollBar, UnionRect, MonitorFromPoint, DestroyIcon, SetLayeredWindowAttributes, EnumDisplayMonitors, MapDialogRect, LoadImageW, BringWindowToTop, LoadAcceleratorsW, TranslateAcceleratorW, InsertMenuItemW, UnpackDDElParam, ReuseDDElParam, OpenClipboard, CloseClipboard, SetClipboardData, EmptyClipboard, DrawIconEx, SetRect, RegisterClipboardFormatW, GetPropW, AppendMenuW, RemoveMenu, IsWindowEnabled, MessageBoxW, GetParent, DrawIcon, GetWindowThreadProcessId, GetLastActivePopup, GetWindowTextW, GetWindowTextLengthW, PostMessageW, PostQuitMessage, RegisterWindowMessageW, IsWindow, DestroyWindow, CreateDialogIndirectParamW, EndDialog, GetDlgItem, GetNextDlgTabItem, GetActiveWindow, SetActiveWindow, GetDesktopWindow, GetKeyNameTextW, MapVirtualKeyW, GetDC, ReleaseDC, CopyRect, LoadMenuW, GetWindowRect, DrawTextW, DrawTextExW, GrayStringW, TabbedTextOutW, GetWindowDC, BeginPaint, EndPaint, ClientToScreen, ScreenToClient, GetSysColor, FillRect, GetFocus, GetCursorPos, PtInRect, SetWindowsHookExW, UnhookWindowsHookEx, CallNextHookEx, CheckMenuItem, EnableMenuItem, GetKeyboardState, CreateAcceleratorTableW, DestroyAcceleratorTable, CopyAcceleratorTableW, DrawEdge, DrawFocusRect, SetClassLongW, SetParent, CreateWindowExW, CharUpperBuffW, SetCursorPos, GetSystemMetrics, GetWindowLongW, SetWindowLongW, UnregisterClassW, EnableWindow, LoadIconW, SendMessageW, IsIconic, GetClientRect, GetMenuStringW, GetWindowRgn, SubtractRect, CreateMenu, GetUpdateRect, GetComboBoxInfo, MapVirtualKeyExW, IsCharLowerW, TranslateMDISysAccel, DefMDIChildProcW, DefFrameProcW, DrawMenuBar, DestroyCursor, GetDoubleClickTime, IsClipboardFormatAvailable, InvertRect, HideCaret, GetIconInfo, GetNextDlgGroupItem, PostThreadMessageW, FrameRect, GetWindowPlacement, CopyIcon
+  GDI32.dll            BitBlt, PatBlt, CreateRectRgnIndirect, GetDeviceCaps, CreateDCW, CopyMetaFileW, DeleteDC, CreateBitmap, GetTextFaceW, SetPixelV, GetWindowOrgEx, GetViewportOrgEx, PtInRegion, GetBoundsRect, FrameRgn, FillRgn, RoundRect, SetPaletteEntries, ExtFloodFill, LPtoDP, GetSystemPaletteEntries, GetPaletteEntries, GetNearestPaletteIndex, CreatePalette, EnumFontFamiliesExW, Rectangle, Polyline, Polygon, CreatePolygonRgn, GetBkColor, Ellipse, CreateEllipticRgn, OffsetRgn, GetRgnBox, GetTextColor, SetDIBColorTable, StretchBlt, SetPixel, RealizePalette, GetTextCharsetInfo, EnumFontFamiliesW, CreateDIBitmap, CreateDIBSection, CreateCompatibleBitmap, CreateRoundRectRgn, DPtoLP, SetRectRgn, CombineRgn, GetTextMetricsW, GetTextExtentPoint32W, CreateFontIndirectW, ScaleWindowExtEx, ScaleViewportExtEx, OffsetWindowOrgEx, OffsetViewportOrgEx, SetWindowOrgEx, SetWindowExtEx, SetViewportOrgEx, SetViewportExtEx, ExtTextOutW, TextOutW, MoveToEx, GetObjectW, SetTextAlign, SetTextColor, SetROP2, SetPolyFillMode, GetLayout, SetLayout, SetMapMode, SetBkMode, SetBkColor, SelectPalette, SelectObject, ExtSelectClipRgn, SelectClipRgn, SaveDC, RestoreDC, RectVisible, PtVisible, LineTo, IntersectClipRect, GetWindowExtEx, GetViewportExtEx, GetStockObject, GetPixel, GetObjectType, GetClipBox, ExcludeClipRect, Escape, DeleteObject, CreateSolidBrush, CreateRectRgn, CreatePatternBrush, CreatePen, CreateHatchBrush, CreateCompatibleDC
+  MSIMG32.dll          AlphaBlend, TransparentBlt
+  WINSPOOL.DRV         DocumentPropertiesW, OpenPrinterW, ClosePrinter
+  ADVAPI32.dll         RegEnumKeyExW, RegSetValueExW, RegCloseKey, RegDeleteValueW, RegQueryValueExW, RegCreateKeyExW, RegDeleteKeyW, RegEnumKeyW, RegOpenKeyExW, RegEnumValueW, RegQueryValueW
+  SHELL32.dll          SHGetMalloc, SHGetPathFromIDListW, SHGetSpecialFolderLocation, SHBrowseForFolderW, SHGetDesktopFolder, SHGetFileInfoW, SHAppBarMessage, DragFinish, DragQueryFileW, ShellExecuteW
+  SHLWAPI.dll          PathFindExtensionW, PathStripToRootW, StrFormatKBSizeW, PathRemoveFileSpecW, PathIsUNCW, PathFindFileNameW
+  UxTheme.dll          GetThemePartSize, GetThemeSysColor, IsAppThemed, DrawThemeText, DrawThemeParentBackground, OpenThemeData, CloseThemeData, GetThemeColor, GetCurrentThemeName, IsThemeBackgroundPartiallyTransparent, GetWindowTheme, DrawThemeBackground
+  ole32.dll            OleTranslateAccelerator, IsAccelerator, OleDestroyMenuDescriptor, OleCreateMenuDescriptor, OleLockRunning, RevokeDragDrop, RegisterDragDrop, CoLockObjectExternal, OleGetClipboard, CoInitializeEx, CreateStreamOnHGlobal, DoDragDrop, CoDisconnectObject, CoInitialize, CoCreateGuid, CoUninitialize, CoCreateInstance, ReleaseStgMedium, OleDuplicateData, CoTaskMemFree, CoTaskMemAlloc
+  OLEAUT32.dll         SystemTimeToVariantTime, VariantTimeToSystemTime, SysAllocString, VariantCopy, VarBstrFromDate, VariantInit, LoadTypeLib, SysStringLen, VariantClear, SysFreeString, SysAllocStringLen, VariantChangeType
+  gdiplus.dll          GdipGetImageWidth, GdipDrawImageRectI, GdipSetInterpolationMode, GdipCreateFromHDC, GdipCreateBitmapFromHBITMAP, GdipDrawImageI, GdipDeleteGraphics, GdipBitmapUnlockBits, GdipBitmapLockBits, GdipCreateBitmapFromScan0, GdipCreateBitmapFromStream, GdipGetImagePaletteSize, GdipGetImagePalette, GdipGetImagePixelFormat, GdipFree, GdipAlloc, GdipCloneImage, GdipDisposeImage, GdiplusShutdown, GdiplusStartup, GdipGetImageGraphicsContext, GdipGetImageHeight
+  SETUPAPI.dll         SetupDiEnumDeviceInterfaces, SetupDiGetDeviceInterfaceDetailW, SetupDiDestroyDeviceInfoList, SetupDiGetClassDevsW
+  OLEACC.dll           AccessibleObjectFromWindow, LresultFromObject, CreateStdAccessibleObject
+  WINMM.dll            PlaySoundW
+  IMM32.dll            ImmReleaseContext, ImmGetOpenStatus, ImmGetContext
+--- Version ---
+   [<Structure: [VS_FIXEDFILEINFO] 0x23DA28 0x0 Signature: 0xFEEF04BD 0x23DA2C 0x4 StrucVersion: 0x10000 0x23DA30 0x8 FileVersionMS: 0x10000 0x23DA34 0xC FileVersionLS: 0x30000 0x23DA38 0x10 ProductVersionMS: 0x10000 0x23DA3C 0x14 ProductVersionLS: 0x30000 0x23DA40 0x18 FileFlagsMask: 0x3F 0x23DA44 0x1C FileFlags: 0x0 0x23DA48 0x20 FileOS: 0x40004 0x23DA4C 0x24 FileType: 0x1 0x23DA50 0x28 FileSubtype: 0x0 0x23DA54 0x2C FileDateMS: 0x0 0x23DA58 0x30 FileDateLS: 0x0>]
+   {b'CompanyName': b'Endgame Gear', b'FileDescription': b'EL1 Firmware Updater', b'FileVersion': b'1.0.3.0', b'InternalName': b'EL1 Firmware Updater.exe', b'LegalCopyright': b'Endgame Gear', b'OriginalFilename': b'EL1 Firmware Updater.exe', b'ProductName': b'EL1 Firmware Updater', b'ProductVersion': b'1.0.3.0'}
+--- Resources ---
+  RES /AFX_DIALOG_LAYOUT/102/1033              rva=0x00244f10 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /FWFILE/133/2052                         rva=0x001e32a8 size=   66560 sha=09ba52978e0b72a4 ent=7.9412 head=fa 70 11 f5 90 77 37 84 18 00 24 d4 dd b2 07 95
+  RES /FWFILE/135/2052                         rva=0x001f36a8 size=   66560 sha=4fb2c174736683e6 ent=7.9414 head=2e eb 73 13 30 04 d1 5f aa dc 0b 9b 8a a9 f0 a2
+  RES /FWFILE/137/2052                         rva=0x00203aa8 size=   66560 sha=9cf31ca802ae2864 ent=7.9492 head=8e 39 98 3e f0 7f 9e 00 4d 2c 73 27 a0 f3 b2 ad
+  RES /FWFILE/140/2052                         rva=0x00213ea8 size=   66560 sha=0e3e299558d94aec ent=7.9438 head=9f 54 9b 4f ff a2 1d 21 2b 21 54 8f ed d6 36 20
+  RES /FWFILE/142/2052                         rva=0x002242a8 size=   66560 sha=8dbf143e1363159d ent=7.9452 head=1c 97 1d f1 e8 1c e9 9d f7 72 8d 9b 03 00 12 64
+  RES /FWFILE/143/2052                         rva=0x002346a8 size=   66560 sha=5d6c46cbcc91fb55 ent=7.9595 head=69 1f 9b 12 f2 26 97 b5 2b ce 52 e0 c5 16 a3 b2
+  RES /1/6/1033                                rva=0x00244f18 size=     308 sha=fbeb3be87e80cb8e ent=3.0270 head=02 00 02 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/7/1033                                rva=0x00245050 size=     180 sha=f64ccc0582bc7c66 ent=2.7427 head=01 00 01 00 28 00 00 00 10 00 00 00 20 00 00 00
+  RES /1/8/1033                                rva=0x00245130 size=     308 sha=652988945185cf5d ent=2.3404 head=0f 00 14 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/9/1033                                rva=0x00245280 size=     308 sha=0b0e16c38a3d5a85 ent=2.3400 head=10 00 08 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/10/1033                               rva=0x002453d0 size=     308 sha=368f9cb089d206a8 ent=2.5165 head=0a 00 0e 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/11/1033                               rva=0x00245520 size=     308 sha=6440c3a38dcfb81d ent=2.4540 head=15 00 0e 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/12/1033                               rva=0x00245670 size=     308 sha=9882a8462ce9de3c ent=2.3486 head=0c 00 12 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/13/1033                               rva=0x002457c0 size=     308 sha=322e92d75b3fec9e ent=2.3451 head=14 00 12 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/14/1033                               rva=0x00245910 size=     308 sha=8db6df648274a0fc ent=2.3486 head=0c 00 0b 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/15/1033                               rva=0x00245a60 size=     308 sha=f9c81ce9b4176b30 ent=2.3111 head=13 00 0a 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/16/1033                               rva=0x00245bb0 size=     308 sha=601635482a9b1864 ent=3.3361 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/17/1033                               rva=0x00245d00 size=     308 sha=2bf742d2beb4c56d ent=2.8131 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/18/1033                               rva=0x00245e50 size=     308 sha=cfc4ff9e46fbb61f ent=3.8149 head=0f 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/19/1033                               rva=0x00245fa0 size=     308 sha=c4a6e3a7a346baec ent=2.1002 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/20/1033                               rva=0x002460f0 size=     308 sha=f273e554605a89aa ent=1.9705 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/21/1033                               rva=0x00246240 size=     308 sha=ebaf4bcc0f0d7ca9 ent=2.2270 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /2/30994/1033                            rva=0x002464b0 size=     184 sha=e7c0005285d1ab59 ent=2.2367 head=28 00 00 00 0c 00 00 00 0a 00 00 00 01 00 04 00
+  RES /2/30996/1033                            rva=0x00246568 size=     324 sha=abdf36bde89a2634 ent=2.8762 head=28 00 00 00 21 00 00 00 0b 00 00 00 01 00 04 00
+  RES /3/1/2052                                rva=0x001cad50 size=    1128 sha=ab6c3c1fec8cc990 ent=4.2461 head=28 00 00 00 10 00 00 00 20 00 00 00 01 00 20 00
+  RES /3/2/2052                                rva=0x001cb1b8 size=    4264 sha=532b1ad23f80cded ent=3.4306 head=28 00 00 00 20 00 00 00 40 00 00 00 01 00 20 00
+  RES /3/3/2052                                rva=0x001cc260 size=    9640 sha=9b71f0ff4a6fdd86 ent=3.0363 head=28 00 00 00 30 00 00 00 60 00 00 00 01 00 20 00
+  RES /3/4/2052                                rva=0x001ce808 size=   16936 sha=32b1a5f4d4306982 ent=3.0169 head=28 00 00 00 40 00 00 00 80 00 00 00 01 00 20 00
+  RES /3/5/2052                                rva=0x001d2a30 size=   67624 sha=d7ac538984d26574 ent=2.0563 head=28 00 00 00 80 00 00 00 00 01 00 00 01 00 20 00
+  RES /5/102/1033                              rva=0x00244aa8 size=     340 sha=6982f3074fa783eb ent=3.2459 head=01 00 ff ff 00 00 00 00 00 00 04 00 48 00 ce 90
+  RES /5/30721/1033                            rva=0x00246390 size=     232 sha=6e113fd8e9f3156a ent=3.0668 head=c4 00 c8 80 00 00 00 00 05 00 09 00 1a 00 b7 00
+  RES /5/30734/1033                            rva=0x00246478 size=      52 sha=4cf716efaf68e0cb ent=2.4167 head=c8 00 c8 80 00 00 00 00 00 00 09 00 1a 00 b7 00
+  RES /6/3841/1033                             rva=0x002466b0 size=     130 sha=d91dc4e26fd86def ent=2.8171 head=04 00 4f 00 70 00 65 00 6e 00 07 00 53 00 61 00
+  RES /6/3842/1033                             rva=0x00246738 size=      42 sha=05e0d5787611ed4f ent=0.9610 head=00 00 05 00 26 00 48 00 69 00 64 00 65 00 00 00
+  RES /6/3843/1033                             rva=0x00246768 size=     388 sha=9665348f07508c6c ent=3.0863 head=1e 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3857/1033                             rva=0x002468f0 size=    1262 sha=fcb87f4b1b4178da ent=3.2702 head=13 00 49 00 6e 00 63 00 6f 00 72 00 72 00 65 00
+  RES /6/3858/1033                             rva=0x00247170 size=     612 sha=eaa0b4fe4704e193 ent=3.1127 head=11 00 45 00 6e 00 74 00 65 00 72 00 20 00 61 00
+  RES /6/3859/1033                             rva=0x00246e90 size=     730 sha=cffcd4956911b3d5 ent=3.1669 head=17 00 55 00 6e 00 65 00 78 00 70 00 65 00 63 00
+  RES /6/3860/1033                             rva=0x00247bb8 size=     138 sha=35b5abb90316b401 ent=2.7109 head=1f 00 25 00 31 00 3a 00 20 00 25 00 32 00 0a 00
+  RES /6/3865/1033                             rva=0x00246de0 size=     172 sha=1b8660b0c53b94f3 ent=2.6390 head=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  RES /6/3866/1033                             rva=0x00247aa8 size=     222 sha=31bff9afbf08a886 ent=2.8781 head=23 00 55 00 6e 00 61 00 62 00 6c 00 65 00 20 00
+  RES /6/3867/1033                             rva=0x002473d8 size=    1192 sha=2b5551644093e58a ent=3.2467 head=12 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3868/1033                             rva=0x00247880 size=     552 sha=e9212b16f2d3292d ent=3.1069 head=12 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3869/1033                             rva=0x00247b88 size=      44 sha=0714c554acd308b3 ent=1.0788 head=06 00 70 00 69 00 78 00 65 00 6c 00 73 00 00 00
+  RES /6/3887/1033                             rva=0x00247c48 size=    1342 sha=a5e23c6071b4faf1 ent=3.1800 head=00 00 07 00 55 00 6e 00 63 00 68 00 65 00 63 00
+  RES /12/30977/1033                           rva=0x00245108 size=      34 sha=01b1735b2f7a0ead ent=2.2545 head=00 00 02 00 02 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/30998/1033                           rva=0x002458f8 size=      20 sha=a2f0549cca7170ae ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/30999/1033                           rva=0x00245268 size=      20 sha=ec26c438d10e3e84 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31000/1033                           rva=0x002457a8 size=      20 sha=8a495f17bc472bfc ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31001/1033                           rva=0x00245658 size=      20 sha=28b8110695851e52 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31002/1033                           rva=0x00245f88 size=      20 sha=da738753c27f2708 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31003/1033                           rva=0x00245508 size=      20 sha=a92f60b25322592e ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31004/1033                           rva=0x00245b98 size=      20 sha=4ecc7f2578fd7b13 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31005/1033                           rva=0x002453b8 size=      20 sha=9c17b4621412d6de ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31006/1033                           rva=0x00245a48 size=      20 sha=ef309b720f166673 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31007/1033                           rva=0x00245ce8 size=      20 sha=12a5b9052dd16bed ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31008/1033                           rva=0x00245e38 size=      20 sha=ee63d4681e762206 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31009/1033                           rva=0x002460d8 size=      20 sha=3f02dcac38fffe30 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31010/1033                           rva=0x00246228 size=      20 sha=b328fe22a904a2e7 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31011/1033                           rva=0x00246378 size=      20 sha=8f51832638675f16 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /14/128/2052                             rva=0x001e3258 size=      76 sha=9595be7d246f12c7 ent=2.8028 head=00 00 01 00 05 00 10 10 00 00 01 00 20 00 68 04
+  RES /16/1/1033                               rva=0x00244c00 size=     780 sha=75786b0cd0a326c0 ent=3.3300 head=0c 03 34 00 00 00 56 00 53 00 5f 00 56 00 45 00
+  RES /24/1/1033                               rva=0x00248188 size=     548 sha=59ba97d56a017667 ent=5.0438 head=ef bb bf 3c 3f 78 6d 6c 20 76 65 72 73 69 6f 6e
+--- Interesting ASCII strings (>=6) ---
+  0x147caa JjlZf;
+  0x16f818 ActivateActCtx
+  0x16f828 DeactivateActCtx
+  0x16fed0 RegOpenKeyTransactedW
+  0x16fee8 RegCreateKeyTransactedW
+  0x171e08 RegDeleteKeyTransactedW
+  0x175030 CArchiveException
+  0x1752bc DllGetVersion
+  0x17568c DwmSetIconicLivePreviewBitmap
+  0x1756ac RegDeleteKeyExW
+  0x180648 CMFCShadowRenderer
+  0x189534 CSharedFile
+  0x18b30c CMFCAutoHideButton
+  0x18edcc CMFCToolBarsKeyboardPropertyPage
+  0x19152c CPaneDivider
+  0x195c38 CMFCAutoHideBar
+  0x196138 CAutoHideDockSite
+  0x1abc3c G:\project\K26\K26 firmware update V0.12_package_k40_1.04\Release\Endgame Gear EL1 Firmware Updater 1.03.pdb
+  0x1abe40 .CRT$XLZ
+  0x1bab9e HidD_GetHidGuid
+  0x1babb0 HidD_GetAttributes
+  0x1babc6 HidD_SetFeature
+  0x1babd8 HidD_GetFeature
+  0x1babea HidD_GetPreparsedData
+  0x1bac02 HidP_GetCaps
+  0x1bac12 HidD_FreePreparsedData
+  0x1bac2a HID.DLL
+  0x1badd6 GetPrivateProfileStringW
+  0x1badf2 GetPrivateProfileIntW
+  0x1bae8a MulDiv
+  0x1bafc0 GetVersionExW
+  0x1bb04c WritePrivateProfileStringW
+  0x1bb324 VerifyVersionInfoW
+  0x1bb428 ReleaseSRWLockExclusive
+  0x1bb442 AcquireSRWLockExclusive
+  0x1bb50e IsProcessorFeaturePresent
+  0x1bb69e GetLastActivePopup
+  0x1bb782 GetActiveWindow
+  0x1bb794 SetActiveWindow
+  0x1bb7ba GetKeyNameTextW
+  0x1bb7cc MapVirtualKeyW
+  0x1bb9ee GetKeyState
+  0x1bbea8 InflateRect
+  0x1bbf06 GetAsyncKeyState
+  0x1bc0a0 UnpackDDElParam
+  0x1bc1ce GetKeyboardLayout
+  0x1bc1e2 GetKeyboardState
+  0x1bc2a4 HideCaret
+  0x1bc35c MapVirtualKeyExW
+  0x1bca68 RegOpenKeyExW
+  0x1bca8a RegCloseKey
+  0x1bcabe RegCreateKeyExW
+  0x1bcad0 RegDeleteKeyW
+  0x1bcae0 RegEnumKeyW
+  0x1bcb10 RegEnumKeyExW
+  0x1bcbe0 SHAppBarMessage
+  0x1bf14c .PAVCArchiveException@@
+  0x1bf834 .?AVCArchiveException@@
+  0x1bf890 .?AV?$CArray@W4LoadArrayObjType@CArchive@@ABW412@@@
+  0x1bfcc0 .?AVCMFCShadowWnd@@
+  0x1c0334 .?AVCMFCCmdUsageCount@@
+  0x1c0b44 .?AVCMFCShadowRenderer@@
+  0x1c0ed0 .?AV?$CList@UAFX_AUTOHIDE_DOCKSITE_SAVE_INFO@@AAU1@@@
+  0x1c133c .?AVCSharedFile@@
+  0x1c15e4 .?AVCMFCAutoHideButton@@
+  0x1c1a08 .?AVCMFCToolBarsKeyboardPropertyPage@@
+  0x1c1b68 .?AV?$CArray@PAVCMFCRibbonKeyTip@@PAV1@@@
+  0x1c1c8c .?AVCMFCAcceleratorKey@@
+  0x1c1dfc .?AVCPaneDivider@@
+  0x1c1f28 .?AVCMFCRibbonKeyTip@@
+  0x1c20bc .?AVCMFCAutoHideBar@@
+  0x1c2120 .?AVCAutoHideDockSite@@
+  0x1c25b0 .?AVCMFCAcceleratorKeyAssignCtrl@@
+  0x21e45d 0CIvU$
+  0x240f8b <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+  0x240fc4 <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel
+
+====================================================================================================
+FILE Endgame Gear OP1 8k v2 Firmware Updater 1.13.exe size 2501632 sha256 2c83e3529f481bece57f830acf5d0809a34e2ceb2693c820201af33389696a03
+Machine 0x014c  ImageBase 0x00400000  EntryPoint 0x00140e90  EP section check
+Characteristics 0x0102  DLL? False  Sections:
+   .text      VA=0x00401000 VS=0x0016e507 RawPtr=0x00000400 RawSize=0x0016e600 Char=0x60000020 sha=8ffe1d6b7a559187
+   .rdata     VA=0x00570000 VS=0x0004ed40 RawPtr=0x0016ea00 RawSize=0x0004ee00 Char=0x40000040 sha=6df527a6feb4accd
+   .data      VA=0x005bf000 VS=0x00009794 RawPtr=0x001bd800 RawSize=0x00005600 Char=0xc0000040 sha=676906cfddc0787c
+   .fptable   VA=0x005c9000 VS=0x00000080 RawPtr=0x001c2e00 RawSize=0x00000200 Char=0xc0000040 sha=076a27c79e5ace2a
+   .rsrc      VA=0x005ca000 VS=0x0007e418 RawPtr=0x001c3000 RawSize=0x0007e600 Char=0x40000040 sha=0efda0efbf0db488
+   .reloc     VA=0x00649000 VS=0x00021440 RawPtr=0x00241600 RawSize=0x00021600 Char=0x42000040 sha=7a5ec01020ddf893
+--- Imports ---
+  HID.DLL              HidD_FreePreparsedData, HidP_GetCaps, HidD_GetPreparsedData, HidD_GetFeature, HidD_SetFeature, HidD_GetAttributes, HidD_GetHidGuid
+  KERNEL32.dll         FreeEnvironmentStringsW, GetEnvironmentStringsW, GetCPInfo, GetOEMCP, GetACP, IsValidCodePage, FindFirstFileExW, SetFilePointerEx, GetConsoleMode, GetConsoleOutputCP, GetTimeZoneInformation, LCMapStringW, ExitProcess, GetStdHandle, GetFileType, GetStringTypeW, QueryPerformanceFrequency, HeapQueryInformation, VirtualQuery, VirtualAlloc, GetSystemInfo, GetModuleHandleExW, FreeLibraryAndExitThread, ExitThread, GetCommandLineW, GetCommandLineA, TerminateProcess, UnhandledExceptionFilter, FlsFree, FlsSetValue, FlsGetValue, FlsAlloc, RtlUnwind, RaiseException, OutputDebugStringW, IsDebuggerPresent, SetEnvironmentVariableW, SetStdHandle, GetModuleHandleA, CreateFileW, CloseHandle, ReadFile, GetLastError, WaitForSingleObject, WriteFile, SizeofResource, LockResource, LoadResource, FindResourceW, Sleep, CreateEventW, GetModuleFileNameW, DeleteFileW, CreateThread, HeapFree, EnterCriticalSection, LeaveCriticalSection, InitializeCriticalSectionEx, HeapSize, HeapReAlloc, HeapAlloc, DecodePointer, DeleteCriticalSection, GetProcessHeap, GetPrivateProfileStringW, GetPrivateProfileIntW, MultiByteToWideChar, WideCharToMultiByte, GlobalAlloc, GlobalSize, GlobalUnlock, GlobalLock, GlobalFree, LocalFree, MulDiv, FormatMessageW, CopyFileW, SetLastError, FileTimeToLocalFileTime, FindClose, FindFirstFileW, FindNextFileW, GetModuleHandleW, GetProcAddress, SystemTimeToTzSpecificLocalTime, FileTimeToSystemTime, GetCurrentProcessId, OutputDebugStringA, GetCurrentThread, GetCurrentThreadId, GetVersionExW, FreeLibrary, WriteConsoleW, LoadLibraryExW, LoadLibraryW, GlobalDeleteAtom, lstrcmpA, lstrcmpW, lstrcpyW, WritePrivateProfileStringW, LoadLibraryA, SetEvent, SetThreadPriority, SuspendThread, ResumeThread, GlobalAddAtomW, EncodePointer, GetSystemDirectoryW, GlobalFindAtomW, CompareStringW, FlushFileBuffers, GetFileSize, GetFullPathNameW, GetVolumeInformationW, LockFile, SetEndOfFile, SetFilePointer, UnlockFile, DuplicateHandle, GetCurrentProcess, lstrcmpiW, InitializeCriticalSectionAndSpinCount, GlobalGetAtomNameW, InitializeCriticalSection, TlsAlloc, TlsGetValue, TlsSetValue, TlsFree, GlobalReAlloc, GlobalHandle, LocalAlloc, LocalReAlloc, GlobalFlags, GetCurrentDirectoryW, GetLocaleInfoW, GetSystemDefaultUILanguage, GetUserDefaultUILanguage, VerSetConditionMask, VerifyVersionInfoW, VirtualProtect, GetFileAttributesW, GetFileAttributesExW, GetFileSizeEx, GetFileTime, SetErrorMode, GetWindowsDirectoryW, SearchPathW, GetTickCount64, GetProfileIntW, GetTempPathW, FindResourceExW, GetTempFileNameW, ReleaseSRWLockExclusive, AcquireSRWLockExclusive, WakeAllConditionVariable, SleepConditionVariableSRW, QueryPerformanceCounter, GetSystemTimeAsFileTime, InitializeSListHead, SetUnhandledExceptionFilter, GetStartupInfoW, IsProcessorFeaturePresent
+  USER32.dll           IsRectEmpty, SetMenuDefaultItem, GetMenuDefaultItem, CreatePopupMenu, NotifyWinEvent, MessageBeep, SetWindowRgn, GetSystemMenu, GetAsyncKeyState, IsZoomed, TrackMouseEvent, GetMenuItemInfoW, DestroyMenu, IntersectRect, InflateRect, KillTimer, SetTimer, DeleteMenu, SystemParametersInfoW, CopyImage, WindowFromPoint, ReleaseCapture, SetCapture, WaitMessage, RealChildWindowFromPoint, LoadCursorW, GetSysColorBrush, CharUpperW, OffsetRect, SetRectEmpty, SendDlgItemMessageA, IsDialogMessageW, SetWindowTextW, CheckDlgButton, MoveWindow, ShowWindow, GetMonitorInfoW, MonitorFromWindow, WinHelpW, GetScrollInfo, SetScrollInfo, GetWindow, GetTopWindow, GetClassLongW, EqualRect, MapWindowPoints, AdjustWindowRectEx, RemovePropW, UpdateLayeredWindow, SetPropW, ShowScrollBar, GetScrollRange, SetScrollRange, GetScrollPos, SetScrollPos, ScrollWindow, RedrawWindow, SetForegroundWindow, GetForegroundWindow, TrackPopupMenu, SetMenu, GetMenu, GetCapture, SetFocus, GetDlgCtrlID, EndDeferWindowPos, DeferWindowPos, BeginDeferWindowPos, SetWindowPlacement, LockWindowUpdate, SetWindowPos, IsChild, IsMenu, DrawFrameControl, GetClassInfoExW, GetClassInfoW, RegisterClassW, CallWindowProcW, DefWindowProcW, GetMessageTime, GetMessagePos, GetClassNameW, InvalidateRect, ModifyMenuW, ToUnicodeEx, GetKeyboardLayout, GetMenuState, GetSubMenu, GetMenuItemID, GetMenuItemCount, InsertMenuW, UpdateWindow, DrawStateW, SetCursor, ShowOwnedPopups, ValidateRect, GetKeyState, IsWindowVisible, PeekMessageW, DispatchMessageW, TranslateMessage, GetMessageW, LoadBitmapW, SetMenuItemInfoW, GetMenuCheckMarkDimensions, SetMenuItemBitmaps, EnableScrollBar, UnionRect, MonitorFromPoint, DestroyIcon, SetLayeredWindowAttributes, EnumDisplayMonitors, MapDialogRect, LoadImageW, BringWindowToTop, LoadAcceleratorsW, TranslateAcceleratorW, InsertMenuItemW, UnpackDDElParam, ReuseDDElParam, OpenClipboard, CloseClipboard, SetClipboardData, EmptyClipboard, DrawIconEx, SetRect, RegisterClipboardFormatW, GetPropW, AppendMenuW, RemoveMenu, IsWindowEnabled, MessageBoxW, GetParent, DrawIcon, GetWindowThreadProcessId, GetLastActivePopup, GetWindowTextW, GetWindowTextLengthW, PostMessageW, PostQuitMessage, RegisterWindowMessageW, IsWindow, DestroyWindow, CreateDialogIndirectParamW, EndDialog, GetDlgItem, GetNextDlgTabItem, GetActiveWindow, SetActiveWindow, GetDesktopWindow, GetKeyNameTextW, MapVirtualKeyW, GetDC, ReleaseDC, CopyRect, LoadMenuW, GetWindowRect, DrawTextW, DrawTextExW, GrayStringW, TabbedTextOutW, GetWindowDC, BeginPaint, EndPaint, ClientToScreen, ScreenToClient, GetSysColor, FillRect, GetFocus, GetCursorPos, PtInRect, SetWindowsHookExW, UnhookWindowsHookEx, CallNextHookEx, CheckMenuItem, EnableMenuItem, GetKeyboardState, CreateAcceleratorTableW, DestroyAcceleratorTable, CopyAcceleratorTableW, DrawEdge, DrawFocusRect, SetClassLongW, SetParent, CreateWindowExW, CharUpperBuffW, SetCursorPos, GetSystemMetrics, GetWindowLongW, SetWindowLongW, UnregisterClassW, EnableWindow, LoadIconW, SendMessageW, IsIconic, GetClientRect, GetMenuStringW, GetWindowRgn, SubtractRect, CreateMenu, GetUpdateRect, GetComboBoxInfo, MapVirtualKeyExW, IsCharLowerW, TranslateMDISysAccel, DefMDIChildProcW, DefFrameProcW, DrawMenuBar, DestroyCursor, GetDoubleClickTime, IsClipboardFormatAvailable, InvertRect, HideCaret, GetIconInfo, GetNextDlgGroupItem, PostThreadMessageW, FrameRect, GetWindowPlacement, CopyIcon
+  GDI32.dll            BitBlt, PatBlt, CreateRectRgnIndirect, GetDeviceCaps, CreateDCW, CopyMetaFileW, DeleteDC, CreateBitmap, GetTextFaceW, SetPixelV, GetWindowOrgEx, GetViewportOrgEx, PtInRegion, GetBoundsRect, FrameRgn, FillRgn, RoundRect, SetPaletteEntries, ExtFloodFill, LPtoDP, GetSystemPaletteEntries, GetPaletteEntries, GetNearestPaletteIndex, CreatePalette, EnumFontFamiliesExW, Rectangle, Polyline, Polygon, CreatePolygonRgn, GetBkColor, Ellipse, CreateEllipticRgn, OffsetRgn, GetRgnBox, GetTextColor, SetDIBColorTable, StretchBlt, SetPixel, RealizePalette, GetTextCharsetInfo, EnumFontFamiliesW, CreateDIBitmap, CreateDIBSection, CreateCompatibleBitmap, CreateRoundRectRgn, DPtoLP, SetRectRgn, CombineRgn, GetTextMetricsW, GetTextExtentPoint32W, CreateFontIndirectW, ScaleWindowExtEx, ScaleViewportExtEx, OffsetWindowOrgEx, OffsetViewportOrgEx, SetWindowOrgEx, SetWindowExtEx, SetViewportOrgEx, SetViewportExtEx, ExtTextOutW, TextOutW, MoveToEx, GetObjectW, SetTextAlign, SetTextColor, SetROP2, SetPolyFillMode, GetLayout, SetLayout, SetMapMode, SetBkMode, SetBkColor, SelectPalette, SelectObject, ExtSelectClipRgn, SelectClipRgn, SaveDC, RestoreDC, RectVisible, PtVisible, LineTo, IntersectClipRect, GetWindowExtEx, GetViewportExtEx, GetStockObject, GetPixel, GetObjectType, GetClipBox, ExcludeClipRect, Escape, DeleteObject, CreateSolidBrush, CreateRectRgn, CreatePatternBrush, CreatePen, CreateHatchBrush, CreateCompatibleDC
+  MSIMG32.dll          AlphaBlend, TransparentBlt
+  WINSPOOL.DRV         DocumentPropertiesW, OpenPrinterW, ClosePrinter
+  ADVAPI32.dll         RegEnumKeyExW, RegSetValueExW, RegCloseKey, RegDeleteValueW, RegQueryValueExW, RegCreateKeyExW, RegDeleteKeyW, RegEnumKeyW, RegOpenKeyExW, RegEnumValueW, RegQueryValueW
+  SHELL32.dll          SHGetMalloc, SHGetPathFromIDListW, SHGetSpecialFolderLocation, SHBrowseForFolderW, SHGetDesktopFolder, SHGetFileInfoW, SHAppBarMessage, DragFinish, DragQueryFileW, ShellExecuteW
+  SHLWAPI.dll          PathFindExtensionW, PathStripToRootW, StrFormatKBSizeW, PathRemoveFileSpecW, PathIsUNCW, PathFindFileNameW
+  UxTheme.dll          GetThemePartSize, GetThemeSysColor, IsAppThemed, DrawThemeText, DrawThemeParentBackground, OpenThemeData, CloseThemeData, GetThemeColor, GetCurrentThemeName, IsThemeBackgroundPartiallyTransparent, GetWindowTheme, DrawThemeBackground
+  ole32.dll            OleTranslateAccelerator, IsAccelerator, OleDestroyMenuDescriptor, OleCreateMenuDescriptor, OleLockRunning, RevokeDragDrop, RegisterDragDrop, CoLockObjectExternal, OleGetClipboard, CoInitializeEx, CreateStreamOnHGlobal, DoDragDrop, CoDisconnectObject, CoInitialize, CoCreateGuid, CoUninitialize, CoCreateInstance, ReleaseStgMedium, OleDuplicateData, CoTaskMemFree, CoTaskMemAlloc
+  OLEAUT32.dll         SystemTimeToVariantTime, VariantTimeToSystemTime, SysAllocString, VariantCopy, VarBstrFromDate, VariantInit, LoadTypeLib, SysStringLen, VariantClear, SysFreeString, SysAllocStringLen, VariantChangeType
+  gdiplus.dll          GdipGetImageWidth, GdipDrawImageRectI, GdipSetInterpolationMode, GdipCreateFromHDC, GdipCreateBitmapFromHBITMAP, GdipDrawImageI, GdipDeleteGraphics, GdipBitmapUnlockBits, GdipBitmapLockBits, GdipCreateBitmapFromScan0, GdipCreateBitmapFromStream, GdipGetImagePaletteSize, GdipGetImagePalette, GdipGetImagePixelFormat, GdipFree, GdipAlloc, GdipCloneImage, GdipDisposeImage, GdiplusShutdown, GdiplusStartup, GdipGetImageGraphicsContext, GdipGetImageHeight
+  SETUPAPI.dll         SetupDiEnumDeviceInterfaces, SetupDiGetDeviceInterfaceDetailW, SetupDiDestroyDeviceInfoList, SetupDiGetClassDevsW
+  OLEACC.dll           AccessibleObjectFromWindow, LresultFromObject, CreateStdAccessibleObject
+  WINMM.dll            PlaySoundW
+  IMM32.dll            ImmReleaseContext, ImmGetOpenStatus, ImmGetContext
+--- Version ---
+   [<Structure: [VS_FIXEDFILEINFO] 0x23DC30 0x0 Signature: 0xFEEF04BD 0x23DC34 0x4 StrucVersion: 0x10000 0x23DC38 0x8 FileVersionMS: 0x10001 0x23DC3C 0xC FileVersionLS: 0x30000 0x23DC40 0x10 ProductVersionMS: 0x10001 0x23DC44 0x14 ProductVersionLS: 0x30000 0x23DC48 0x18 FileFlagsMask: 0x3F 0x23DC4C 0x1C FileFlags: 0x0 0x23DC50 0x20 FileOS: 0x40004 0x23DC54 0x24 FileType: 0x1 0x23DC58 0x28 FileSubtype: 0x0 0x23DC5C 0x2C FileDateMS: 0x0 0x23DC60 0x30 FileDateLS: 0x0>]
+   {b'CompanyName': b'Endgame Gear', b'FileDescription': b'OP1 8k v2 Firmware Updater', b'FileVersion': b'1.1.3.0', b'InternalName': b'OP1 8k v2 Firmware Updater.exe', b'LegalCopyright': b'Endgame Gear', b'OriginalFilename': b'OP1 8k v2 Firmware Updater.exe', b'ProductName': b'OP1 8k v2 Firmware Updater', b'ProductVersion': b'1.1.3.0'}
+--- Resources ---
+  RES /AFX_DIALOG_LAYOUT/102/1033              rva=0x00244f78 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /FWFILE/133/2052                         rva=0x001e32a8 size=   66560 sha=09ba52978e0b72a4 ent=7.9412 head=fa 70 11 f5 90 77 37 84 18 00 24 d4 dd b2 07 95
+  RES /FWFILE/135/2052                         rva=0x001f36a8 size=   66560 sha=4fb2c174736683e6 ent=7.9414 head=2e eb 73 13 30 04 d1 5f aa dc 0b 9b 8a a9 f0 a2
+  RES /FWFILE/137/2052                         rva=0x00203aa8 size=   66560 sha=9cf31ca802ae2864 ent=7.9492 head=8e 39 98 3e f0 7f 9e 00 4d 2c 73 27 a0 f3 b2 ad
+  RES /FWFILE/140/2052                         rva=0x00213ea8 size=   66560 sha=fe381f83e9546b0a ent=7.9523 head=bc 6f c9 28 0d 9d 91 59 cb 72 bb 5a 2f 4d 33 25
+  RES /FWFILE/142/2052                         rva=0x002242a8 size=   66560 sha=89a7fffc96d5bcfd ent=7.9517 head=01 39 80 16 d8 fa bf 6d 04 e3 61 3a 2a 03 a8 23
+  RES /FWFILE/143/2052                         rva=0x002346a8 size=   66560 sha=1a43d81e2583121d ent=7.9553 head=ca f4 e8 24 c8 36 95 f6 9d 55 4d bc 40 f7 4a d3
+  RES /1/6/1033                                rva=0x00244f80 size=     308 sha=fbeb3be87e80cb8e ent=3.0270 head=02 00 02 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/7/1033                                rva=0x002450b8 size=     180 sha=f64ccc0582bc7c66 ent=2.7427 head=01 00 01 00 28 00 00 00 10 00 00 00 20 00 00 00
+  RES /1/8/1033                                rva=0x00245198 size=     308 sha=652988945185cf5d ent=2.3404 head=0f 00 14 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/9/1033                                rva=0x002452e8 size=     308 sha=0b0e16c38a3d5a85 ent=2.3400 head=10 00 08 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/10/1033                               rva=0x00245438 size=     308 sha=368f9cb089d206a8 ent=2.5165 head=0a 00 0e 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/11/1033                               rva=0x00245588 size=     308 sha=6440c3a38dcfb81d ent=2.4540 head=15 00 0e 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/12/1033                               rva=0x002456d8 size=     308 sha=9882a8462ce9de3c ent=2.3486 head=0c 00 12 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/13/1033                               rva=0x00245828 size=     308 sha=322e92d75b3fec9e ent=2.3451 head=14 00 12 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/14/1033                               rva=0x00245978 size=     308 sha=8db6df648274a0fc ent=2.3486 head=0c 00 0b 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/15/1033                               rva=0x00245ac8 size=     308 sha=f9c81ce9b4176b30 ent=2.3111 head=13 00 0a 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/16/1033                               rva=0x00245c18 size=     308 sha=601635482a9b1864 ent=3.3361 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/17/1033                               rva=0x00245d68 size=     308 sha=2bf742d2beb4c56d ent=2.8131 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/18/1033                               rva=0x00245eb8 size=     308 sha=cfc4ff9e46fbb61f ent=3.8149 head=0f 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/19/1033                               rva=0x00246008 size=     308 sha=c4a6e3a7a346baec ent=2.1002 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/20/1033                               rva=0x00246158 size=     308 sha=f273e554605a89aa ent=1.9705 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/21/1033                               rva=0x002462a8 size=     308 sha=ebaf4bcc0f0d7ca9 ent=2.2270 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /2/30994/1033                            rva=0x00246518 size=     184 sha=e7c0005285d1ab59 ent=2.2367 head=28 00 00 00 0c 00 00 00 0a 00 00 00 01 00 04 00
+  RES /2/30996/1033                            rva=0x002465d0 size=     324 sha=abdf36bde89a2634 ent=2.8762 head=28 00 00 00 21 00 00 00 0b 00 00 00 01 00 04 00
+  RES /3/1/2052                                rva=0x001cad50 size=    1128 sha=ab6c3c1fec8cc990 ent=4.2461 head=28 00 00 00 10 00 00 00 20 00 00 00 01 00 20 00
+  RES /3/2/2052                                rva=0x001cb1b8 size=    4264 sha=532b1ad23f80cded ent=3.4306 head=28 00 00 00 20 00 00 00 40 00 00 00 01 00 20 00
+  RES /3/3/2052                                rva=0x001cc260 size=    9640 sha=9b71f0ff4a6fdd86 ent=3.0363 head=28 00 00 00 30 00 00 00 60 00 00 00 01 00 20 00
+  RES /3/4/2052                                rva=0x001ce808 size=   16936 sha=32b1a5f4d4306982 ent=3.0169 head=28 00 00 00 40 00 00 00 80 00 00 00 01 00 20 00
+  RES /3/5/2052                                rva=0x001d2a30 size=   67624 sha=d7ac538984d26574 ent=2.0563 head=28 00 00 00 80 00 00 00 00 01 00 00 01 00 20 00
+  RES /5/102/1033                              rva=0x00244aa8 size=     352 sha=562c01b80f5e1368 ent=3.2815 head=01 00 ff ff 00 00 00 00 00 00 04 00 48 00 ce 90
+  RES /5/30721/1033                            rva=0x002463f8 size=     232 sha=6e113fd8e9f3156a ent=3.0668 head=c4 00 c8 80 00 00 00 00 05 00 09 00 1a 00 b7 00
+  RES /5/30734/1033                            rva=0x002464e0 size=      52 sha=4cf716efaf68e0cb ent=2.4167 head=c8 00 c8 80 00 00 00 00 00 00 09 00 1a 00 b7 00
+  RES /6/3841/1033                             rva=0x00246718 size=     130 sha=d91dc4e26fd86def ent=2.8171 head=04 00 4f 00 70 00 65 00 6e 00 07 00 53 00 61 00
+  RES /6/3842/1033                             rva=0x002467a0 size=      42 sha=05e0d5787611ed4f ent=0.9610 head=00 00 05 00 26 00 48 00 69 00 64 00 65 00 00 00
+  RES /6/3843/1033                             rva=0x002467d0 size=     388 sha=9665348f07508c6c ent=3.0863 head=1e 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3857/1033                             rva=0x00246958 size=    1262 sha=fcb87f4b1b4178da ent=3.2702 head=13 00 49 00 6e 00 63 00 6f 00 72 00 72 00 65 00
+  RES /6/3858/1033                             rva=0x002471d8 size=     612 sha=eaa0b4fe4704e193 ent=3.1127 head=11 00 45 00 6e 00 74 00 65 00 72 00 20 00 61 00
+  RES /6/3859/1033                             rva=0x00246ef8 size=     730 sha=cffcd4956911b3d5 ent=3.1669 head=17 00 55 00 6e 00 65 00 78 00 70 00 65 00 63 00
+  RES /6/3860/1033                             rva=0x00247c20 size=     138 sha=35b5abb90316b401 ent=2.7109 head=1f 00 25 00 31 00 3a 00 20 00 25 00 32 00 0a 00
+  RES /6/3865/1033                             rva=0x00246e48 size=     172 sha=1b8660b0c53b94f3 ent=2.6390 head=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  RES /6/3866/1033                             rva=0x00247b10 size=     222 sha=31bff9afbf08a886 ent=2.8781 head=23 00 55 00 6e 00 61 00 62 00 6c 00 65 00 20 00
+  RES /6/3867/1033                             rva=0x00247440 size=    1192 sha=2b5551644093e58a ent=3.2467 head=12 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3868/1033                             rva=0x002478e8 size=     552 sha=e9212b16f2d3292d ent=3.1069 head=12 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3869/1033                             rva=0x00247bf0 size=      44 sha=0714c554acd308b3 ent=1.0788 head=06 00 70 00 69 00 78 00 65 00 6c 00 73 00 00 00
+  RES /6/3887/1033                             rva=0x00247cb0 size=    1342 sha=a5e23c6071b4faf1 ent=3.1800 head=00 00 07 00 55 00 6e 00 63 00 68 00 65 00 63 00
+  RES /12/30977/1033                           rva=0x00245170 size=      34 sha=01b1735b2f7a0ead ent=2.2545 head=00 00 02 00 02 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/30998/1033                           rva=0x00245960 size=      20 sha=a2f0549cca7170ae ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/30999/1033                           rva=0x002452d0 size=      20 sha=ec26c438d10e3e84 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31000/1033                           rva=0x00245810 size=      20 sha=8a495f17bc472bfc ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31001/1033                           rva=0x002456c0 size=      20 sha=28b8110695851e52 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31002/1033                           rva=0x00245ff0 size=      20 sha=da738753c27f2708 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31003/1033                           rva=0x00245570 size=      20 sha=a92f60b25322592e ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31004/1033                           rva=0x00245c00 size=      20 sha=4ecc7f2578fd7b13 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31005/1033                           rva=0x00245420 size=      20 sha=9c17b4621412d6de ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31006/1033                           rva=0x00245ab0 size=      20 sha=ef309b720f166673 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31007/1033                           rva=0x00245d50 size=      20 sha=12a5b9052dd16bed ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31008/1033                           rva=0x00245ea0 size=      20 sha=ee63d4681e762206 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31009/1033                           rva=0x00246140 size=      20 sha=3f02dcac38fffe30 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31010/1033                           rva=0x00246290 size=      20 sha=b328fe22a904a2e7 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31011/1033                           rva=0x002463e0 size=      20 sha=8f51832638675f16 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /14/128/2052                             rva=0x001e3258 size=      76 sha=9595be7d246f12c7 ent=2.8028 head=00 00 01 00 05 00 10 10 00 00 01 00 20 00 68 04
+  RES /16/1/1033                               rva=0x00244c08 size=     880 sha=63adbc109b5dcb12 ent=3.4064 head=70 03 34 00 00 00 56 00 53 00 5f 00 56 00 45 00
+  RES /24/1/1033                               rva=0x002481f0 size=     548 sha=59ba97d56a017667 ent=5.0438 head=ef bb bf 3c 3f 78 6d 6c 20 76 65 72 73 69 6f 6e
+--- Interesting ASCII strings (>=6) ---
+  0x147eca JjlZf;
+  0x16fa18 ActivateActCtx
+  0x16fa28 DeactivateActCtx
+  0x1700d0 RegOpenKeyTransactedW
+  0x1700e8 RegCreateKeyTransactedW
+  0x172008 RegDeleteKeyTransactedW
+  0x175230 CArchiveException
+  0x1754bc DllGetVersion
+  0x17588c DwmSetIconicLivePreviewBitmap
+  0x1758ac RegDeleteKeyExW
+  0x180848 CMFCShadowRenderer
+  0x189734 CSharedFile
+  0x18b50c CMFCAutoHideButton
+  0x18efcc CMFCToolBarsKeyboardPropertyPage
+  0x19172c CPaneDivider
+  0x195e38 CMFCAutoHideBar
+  0x196338 CAutoHideDockSite
+  0x1abe3c G:\project\K26\K26 firmware update V0.12_package_k40_1.04\Release\Endgame Gear OP1 8k v2 Firmware Updater 1.13.pdb
+  0x1ac044 .CRT$XLZ
+  0x1bada6 HidD_GetHidGuid
+  0x1badb8 HidD_GetAttributes
+  0x1badce HidD_SetFeature
+  0x1bade0 HidD_GetFeature
+  0x1badf2 HidD_GetPreparsedData
+  0x1bae0a HidP_GetCaps
+  0x1bae1a HidD_FreePreparsedData
+  0x1bae32 HID.DLL
+  0x1bafde GetPrivateProfileStringW
+  0x1baffa GetPrivateProfileIntW
+  0x1bb092 MulDiv
+  0x1bb1c8 GetVersionExW
+  0x1bb254 WritePrivateProfileStringW
+  0x1bb52c VerifyVersionInfoW
+  0x1bb630 ReleaseSRWLockExclusive
+  0x1bb64a AcquireSRWLockExclusive
+  0x1bb716 IsProcessorFeaturePresent
+  0x1bb8a6 GetLastActivePopup
+  0x1bb98a GetActiveWindow
+  0x1bb99c SetActiveWindow
+  0x1bb9c2 GetKeyNameTextW
+  0x1bb9d4 MapVirtualKeyW
+  0x1bbbf6 GetKeyState
+  0x1bc0b0 InflateRect
+  0x1bc10e GetAsyncKeyState
+  0x1bc2a8 UnpackDDElParam
+  0x1bc3d6 GetKeyboardLayout
+  0x1bc3ea GetKeyboardState
+  0x1bc4ac HideCaret
+  0x1bc564 MapVirtualKeyExW
+  0x1bcc70 RegOpenKeyExW
+  0x1bcc92 RegCloseKey
+  0x1bccc6 RegCreateKeyExW
+  0x1bccd8 RegDeleteKeyW
+  0x1bcce8 RegEnumKeyW
+  0x1bcd18 RegEnumKeyExW
+  0x1bcde8 SHAppBarMessage
+  0x1bf34c .PAVCArchiveException@@
+  0x1bfa34 .?AVCArchiveException@@
+  0x1bfa90 .?AV?$CArray@W4LoadArrayObjType@CArchive@@ABW412@@@
+  0x1bfec0 .?AVCMFCShadowWnd@@
+  0x1c0534 .?AVCMFCCmdUsageCount@@
+  0x1c0d44 .?AVCMFCShadowRenderer@@
+  0x1c10d0 .?AV?$CList@UAFX_AUTOHIDE_DOCKSITE_SAVE_INFO@@AAU1@@@
+  0x1c153c .?AVCSharedFile@@
+  0x1c17e4 .?AVCMFCAutoHideButton@@
+  0x1c1c08 .?AVCMFCToolBarsKeyboardPropertyPage@@
+  0x1c1d68 .?AV?$CArray@PAVCMFCRibbonKeyTip@@PAV1@@@
+  0x1c1e8c .?AVCMFCAcceleratorKey@@
+  0x1c1ffc .?AVCPaneDivider@@
+  0x1c2128 .?AVCMFCRibbonKeyTip@@
+  0x1c22bc .?AVCMFCAutoHideBar@@
+  0x1c2320 .?AVCAutoHideDockSite@@
+  0x1c27b0 .?AVCMFCAcceleratorKeyAssignCtrl@@
+  0x2411f3 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+  0x24122c <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel
+
+====================================================================================================
+FILE Endgame Gear EL1 Configuration Tool v1.01.exe size 1831936 sha256 29a017a08d2625093bc45d3b1b73025c5b8927d7325229dc948dfe207cb04562
+Machine 0x014c  ImageBase 0x00400000  EntryPoint 0x001068cf  EP section check
+Characteristics 0x0102  DLL? False  Sections:
+   .text      VA=0x00401000 VS=0x0012a7d1 RawPtr=0x00000400 RawSize=0x0012a800 Char=0x60000020 sha=af756c6a4e7604a1
+   .rdata     VA=0x0052c000 VS=0x00045502 RawPtr=0x0012ac00 RawSize=0x00045600 Char=0x40000040 sha=c7b5b9ff9ce5ed66
+   .data      VA=0x00572000 VS=0x0000e3bc RawPtr=0x00170200 RawSize=0x00005e00 Char=0xc0000040 sha=b651203d9740e6ff
+   .rsrc      VA=0x00581000 VS=0x0001eaa0 RawPtr=0x00176000 RawSize=0x0001ec00 Char=0x40000040 sha=539f552334224eb7
+   .reloc     VA=0x005a0000 VS=0x0002a746 RawPtr=0x00194c00 RawSize=0x0002a800 Char=0x42000040 sha=f13d3c3d4c81be68
+--- Imports ---
+  HID.DLL              HidD_FreePreparsedData, HidP_GetCaps, HidD_GetPreparsedData, HidD_GetFeature, HidD_SetFeature, HidD_GetAttributes, HidD_GetHidGuid
+  KERNEL32.dll         LCMapStringW, GetConsoleCP, GetConsoleMode, WriteConsoleW, SetEnvironmentVariableA, lstrlenW, WideCharToMultiByte, GetLastError, FindResourceW, SizeofResource, LoadResource, LockResource, Sleep, CreateFileA, FreeLibrary, WaitForSingleObject, WriteFile, FormatMessageW, IsValidCodePage, ReadFile, GetOverlappedResult, GetProcAddress, ResetEvent, LoadLibraryA, CreateEventW, DeviceIoControl, CancelIo, CloseHandle, LocalFree, CreateFileW, InitializeCriticalSection, EnterCriticalSection, LeaveCriticalSection, GetPrivateProfileIntW, GetModuleFileNameW, lstrcpyW, FindFirstFileW, FindClose, WritePrivateProfileStringW, GetPrivateProfileStringW, MulDiv, FreeResource, GlobalAlloc, GlobalLock, GlobalUnlock, GetOEMCP, GetACP, GetCPInfo, IsDebuggerPresent, UnhandledExceptionFilter, TerminateProcess, QueryPerformanceCounter, HeapCreate, SetHandleCount, GetEnvironmentStringsW, FreeEnvironmentStringsW, GetStdHandle, SetUnhandledExceptionFilter, GetFileType, SetStdHandle, VirtualQuery, GetSystemInfo, VirtualAlloc, GetSystemTimeAsFileTime, HeapSize, HeapQueryInformation, ExitProcess, HeapReAlloc, RaiseException, RtlUnwind, GetTimeZoneInformation, IsProcessorFeaturePresent, DeleteCriticalSection, GetStringTypeW, ExitThread, DecodePointer, GlobalSize, DeleteFileW, EncodePointer, HeapAlloc, HeapFree, GetStartupInfoW, HeapSetInformation, GetCommandLineW, FindResourceExW, VirtualProtect, SearchPathW, GetProfileIntW, InitializeCriticalSectionAndSpinCount, GetNumberFormatW, GetWindowsDirectoryW, GetTempPathW, GetTempFileNameW, SetErrorMode, GetCurrentDirectoryW, GlobalGetAtomNameW, InterlockedIncrement, GlobalFlags, TlsFree, LocalReAlloc, TlsSetValue, TlsAlloc, GlobalHandle, GlobalReAlloc, TlsGetValue, LocalAlloc, GetCurrentThread, GetUserDefaultUILanguage, ConvertDefaultLocale, GetSystemDefaultUILanguage, GetLocaleInfoW, InterlockedExchange, lstrcmpA, lstrlenA, InterlockedDecrement, ReleaseActCtx, CreateActCtxW, GetFileTime, GetFileSizeEx, GetFileAttributesW, FileTimeToLocalFileTime, FileTimeToSystemTime, GetFileAttributesExW, GetFullPathNameW, GetVolumeInformationW, GetCurrentProcess, DuplicateHandle, GetFileSize, SetEndOfFile, UnlockFile, LockFile, FlushFileBuffers, SetFilePointer, CreateThread, lstrcmpiW, ResumeThread, SetThreadPriority, MultiByteToWideChar, CopyFileW, GetCurrentProcessId, GlobalFree, GetCurrentThreadId, GlobalAddAtomW, GlobalFindAtomW, GlobalDeleteAtom, GetVersionExW, GetModuleHandleW, CompareStringW, LoadLibraryW, ActivateActCtx, DeactivateActCtx, SetLastError, lstrcmpW, ReleaseMutex, GetTickCount
+  USER32.dll           CloseClipboard, SetClipboardData, OpenClipboard, GetNextDlgGroupItem, LoadImageW, CopyImage, GetIconInfo, HideCaret, InvertRect, LockWindowUpdate, BringWindowToTop, SetCursorPos, SetRect, CreateAcceleratorTableW, LoadAcceleratorsW, GetKeyboardState, GetKeyboardLayout, ToUnicodeEx, CopyAcceleratorTableW, DrawFocusRect, DrawFrameControl, DrawEdge, DrawIconEx, SetClassLongW, DestroyAcceleratorTable, SetParent, DestroyIcon, WaitMessage, UnregisterClassW, GetMenuDefaultItem, SetMenuDefaultItem, IsMenu, MonitorFromPoint, UpdateLayeredWindow, EnableScrollBar, UnionRect, IsRectEmpty, IsZoomed, GetAsyncKeyState, NotifyWinEvent, ReleaseCapture, SetCapture, KillTimer, SetTimer, RedrawWindow, SetWindowRgn, GetSystemMenu, OffsetRect, RealChildWindowFromPoint, GetSysColorBrush, LoadCursorW, SetLayeredWindowAttributes, EnumDisplayMonitors, SetRectEmpty, ShowOwnedPopups, SetCursor, PostQuitMessage, IntersectRect, SystemParametersInfoW, DestroyMenu, InflateRect, GetMessageW, TranslateMessage, ValidateRect, GetCursorPos, EndPaint, BeginPaint, GetWindowDC, ClientToScreen, GrayStringW, DrawTextExW, DrawTextW, TabbedTextOutW, RemoveMenu, GetWindowThreadProcessId, GetDesktopWindow, GetActiveWindow, CreateDialogIndirectParamW, GetNextDlgTabItem, EndDialog, EmptyClipboard, SubtractRect, SetMenuItemBitmaps, GetMenuCheckMarkDimensions, ModifyMenuW, GetMenuState, EnableMenuItem, CheckMenuItem, IsWindowEnabled, ShowWindow, MoveWindow, IsDialogMessageW, SetDlgItemTextW, CheckDlgButton, RegisterWindowMessageW, SendDlgItemMessageW, SendDlgItemMessageA, WinHelpW, IsChild, GetCapture, GetClassLongW, SetPropW, GetPropW, RemovePropW, SetFocus, GetWindowTextLengthW, GetWindowTextW, GetForegroundWindow, GetLastActivePopup, SetActiveWindow, DispatchMessageW, BeginDeferWindowPos, EndDeferWindowPos, GetDlgItem, GetTopWindow, DestroyWindow, GetMessageTime, GetMessagePos, PeekMessageW, MonitorFromWindow, GetMonitorInfoW, MapWindowPoints, ScrollWindow, TrackPopupMenu, GetKeyState, SetMenu, SetScrollRange, GetScrollRange, SetScrollPos, GetScrollPos, SetForegroundWindow, ShowScrollBar, IsWindowVisible, GetMenuItemID, MessageBoxW, CreateWindowExW, GetClassInfoExW, GetClassInfoW, RegisterClassW, GetSysColor, AdjustWindowRectEx, ScreenToClient, EqualRect, DeferWindowPos, RegisterClipboardFormatW, FrameRect, TranslateAcceleratorW, InsertMenuItemW, ReuseDDElParam, UnpackDDElParam, CopyIcon, CharUpperBuffW, PostThreadMessageW, DefFrameProcW, DefMDIChildProcW, DrawMenuBar, TranslateMDISysAccel, GetScrollInfo, SetScrollInfo, PtInRect, SetWindowPlacement, GetWindowPlacement, DefWindowProcW, CallWindowProcW, GetMenu, SetWindowPos, GetWindow, LoadMenuW, GetWindowRgn, MapDialogRect, MapVirtualKeyW, DestroyCursor, GetClassNameW, LoadBitmapW, FillRect, MapVirtualKeyExW, IsCharLowerW, GetDoubleClickTime, GetUpdateRect, IsClipboardFormatAvailable, CreateMenu, GetKeyNameTextW, DrawStateW, DrawIcon, GetClientRect, IsIconic, LoadIconW, MessageBeep, GetParent, UpdateWindow, InvalidateRect, CopyRect, WindowFromPoint, SetWindowLongW, GetWindowLongW, GetSystemMetrics, ReleaseDC, GetDC, SetWindowTextW, GetDlgCtrlID, GetSubMenu, GetMenuItemInfoW, GetMenuStringW, UnhookWindowsHookEx, SetWindowsHookExW, CallNextHookEx, PostMessageW, IsWindow, DeleteMenu, GetMenuItemCount, GetWindowRect, InsertMenuW, AppendMenuW, CreatePopupMenu, RegisterDeviceNotificationW, GetFocus, SendMessageW, EnableWindow, CharUpperW
+  GDI32.dll            SetPolyFillMode, SetROP2, SetMapMode, GetClipBox, ExcludeClipRect, IntersectClipRect, LineTo, MoveToEx, SetTextAlign, GetLayout, SetLayout, SelectClipRgn, CreateRectRgn, GetViewportExtEx, GetWindowExtEx, BitBlt, GetPixel, PtVisible, RectVisible, TextOutW, ExtTextOutW, Escape, SelectObject, SetViewportOrgEx, OffsetViewportOrgEx, SetViewportExtEx, ScaleViewportExtEx, SetWindowOrgEx, OffsetWindowOrgEx, SetWindowExtEx, ScaleWindowExtEx, ExtSelectClipRgn, CreatePatternBrush, CreateCompatibleDC, SelectPalette, GetObjectType, SaveDC, CreatePen, SetBkMode, SetRectRgn, CombineRgn, DPtoLP, CreateDIBitmap, CreateCompatibleBitmap, GetTextMetricsW, EnumFontFamiliesW, GetTextCharsetInfo, CreateRoundRectRgn, CreateDIBSection, CreatePolygonRgn, GetBkColor, GetTextColor, CreateEllipticRgn, Polyline, Ellipse, Polygon, CreatePalette, GetPaletteEntries, GetNearestPaletteIndex, RealizePalette, GetSystemPaletteEntries, OffsetRgn, GetRgnBox, SetDIBColorTable, StretchBlt, SetPixel, Rectangle, EnumFontFamiliesExW, ExtFloodFill, SetPaletteEntries, LPtoDP, GetWindowOrgEx, GetViewportOrgEx, PtInRegion, FillRgn, FrameRgn, GetBoundsRect, GetTextFaceW, SetPixelV, CreateHatchBrush, RestoreDC, CreateDCW, CopyMetaFileW, PatBlt, CreateRectRgnIndirect, CreateBitmap, SetBkColor, SetTextColor, CreateSolidBrush, CreateFontW, GetTextExtentPoint32W, DeleteDC, GetDeviceCaps, CreateFontIndirectW, GetObjectW, GetStockObject, DeleteObject
+  MSIMG32.dll          AlphaBlend, TransparentBlt
+  COMDLG32.dll         GetFileTitleW
+  WINSPOOL.DRV         ClosePrinter, OpenPrinterW, DocumentPropertiesW
+  ADVAPI32.dll         RegSetValueExW, RegCloseKey, RegDeleteValueW, RegQueryValueExW, RegCreateKeyExW, RegDeleteKeyW, RegEnumKeyW, RegQueryValueW, RegOpenKeyExW, RegEnumKeyExW, RegEnumValueW
+  SHELL32.dll          SHAppBarMessage, SHGetFileInfoW, SHGetDesktopFolder, SHGetSpecialFolderLocation, SHGetMalloc, DragQueryFileW, DragFinish, ShellExecuteW, SHBrowseForFolderW, SHGetPathFromIDListW
+  COMCTL32.dll         InitCommonControlsEx, ImageList_GetIconSize
+  SHLWAPI.dll          PathIsUNCW, PathFindExtensionW, PathFindFileNameW, PathStripToRootW, PathRemoveFileSpecW
+  ole32.dll            DoDragDrop, CoInitialize, CoUninitialize, CoInitializeEx, CoCreateInstance, OleCreateMenuDescriptor, OleDestroyMenuDescriptor, OleTranslateAccelerator, IsAccelerator, OleLockRunning, OleGetClipboard, RegisterDragDrop, CoLockObjectExternal, RevokeDragDrop, CoCreateGuid, CoTaskMemAlloc, ReleaseStgMedium, CoTaskMemFree, CreateStreamOnHGlobal, OleDuplicateData
+  OLEAUT32.dll         VariantClear, VarBstrFromDate, SystemTimeToVariantTime, VariantTimeToSystemTime, SysAllocString, SysStringLen, SysFreeString, VariantInit, VariantChangeType, SysAllocStringLen
+  gdiplus.dll          GdipAlloc, GdipDrawImageI, GdipGetImageGraphicsContext, GdipBitmapUnlockBits, GdipBitmapLockBits, GdipCreateBitmapFromScan0, GdipCreateBitmapFromStream, GdipGetImagePalette, GdipGetImagePaletteSize, GdipGetImagePixelFormat, GdipGetImageHeight, GdipGetImageWidth, GdipDrawImageRectI, GdipSetInterpolationMode, GdipCreateBitmapFromHBITMAP, GdiplusShutdown, GdiplusStartup, GdipDeleteGraphics, GdipCreateFromHDC, GdipDisposeImage, GdipCloneImage, GdipFree
+  SETUPAPI.dll         SetupDiGetClassDevsA, SetupDiEnumDeviceInfo, SetupDiGetDeviceRegistryPropertyA, SetupDiGetDeviceInterfaceDetailA, SetupDiEnumDeviceInterfaces, SetupDiGetClassDevsW, SetupDiGetDeviceInterfaceDetailW, SetupDiDestroyDeviceInfoList
+  OLEACC.dll           LresultFromObject, AccessibleObjectFromWindow, CreateStdAccessibleObject
+  IMM32.dll            ImmGetOpenStatus, ImmReleaseContext, ImmGetContext
+  WINMM.dll            PlaySoundW
+--- Version ---
+   [<Structure: [VS_FIXEDFILEINFO] 0x194494 0x0 Signature: 0xFEEF04BD 0x194498 0x4 StrucVersion: 0x10000 0x19449C 0x8 FileVersionMS: 0x10000 0x1944A0 0xC FileVersionLS: 0x10000 0x1944A4 0x10 ProductVersionMS: 0x10000 0x1944A8 0x14 ProductVersionLS: 0x10000 0x1944AC 0x18 FileFlagsMask: 0x3F 0x1944B0 0x1C FileFlags: 0x0 0x1944B4 0x20 FileOS: 0x40004 0x1944B8 0x24 FileType: 0x1 0x1944BC 0x28 FileSubtype: 0x0 0x1944C0 0x2C FileDateMS: 0x0 0x1944C4 0x30 FileDateLS: 0x0>]
+   {b'CompanyName': b'Endgame Gear', b'FileDescription': b'EL1 Configuration Tool', b'FileVersion': b'1.0.1.0', b'InternalName': b'EL1 Configuration Tool', b'LegalCopyright': b'Endgame Gear', b'OriginalFilename': b'EL1 Configuration Tool.exe', b'ProductName': b'EL1 Configuration Tool', b'ProductVersion': b'1.0.1.0'}
+--- Resources ---
+  RES /AFX_DIALOG_LAYOUT/102/1033              rva=0x00181f1c size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/135/2052              rva=0x00181f20 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/139/2052              rva=0x00181f24 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/140/2052              rva=0x00181f28 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/150/2052              rva=0x00181f2c size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/152/2052              rva=0x00181f30 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /1/6/1033                                rva=0x00181f34 size=     308 sha=fbeb3be87e80cb8e ent=3.0270 head=02 00 02 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/7/1033                                rva=0x00182068 size=     180 sha=f64ccc0582bc7c66 ent=2.7427 head=01 00 01 00 28 00 00 00 10 00 00 00 20 00 00 00
+  RES /1/8/1033                                rva=0x0018211c size=     308 sha=652988945185cf5d ent=2.3404 head=0f 00 14 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/9/1033                                rva=0x00182250 size=     308 sha=0b0e16c38a3d5a85 ent=2.3400 head=10 00 08 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/10/1033                               rva=0x00182384 size=     308 sha=368f9cb089d206a8 ent=2.5165 head=0a 00 0e 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/11/1033                               rva=0x001824b8 size=     308 sha=6440c3a38dcfb81d ent=2.4540 head=15 00 0e 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/12/1033                               rva=0x001825ec size=     308 sha=9882a8462ce9de3c ent=2.3486 head=0c 00 12 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/13/1033                               rva=0x00182720 size=     308 sha=322e92d75b3fec9e ent=2.3451 head=14 00 12 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/14/1033                               rva=0x00182854 size=     308 sha=8db6df648274a0fc ent=2.3486 head=0c 00 0b 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/15/1033                               rva=0x00182988 size=     308 sha=f9c81ce9b4176b30 ent=2.3111 head=13 00 0a 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/16/1033                               rva=0x00182abc size=     308 sha=601635482a9b1864 ent=3.3361 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/17/1033                               rva=0x00182bf0 size=     308 sha=2bf742d2beb4c56d ent=2.8131 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/18/1033                               rva=0x00182d24 size=     308 sha=cfc4ff9e46fbb61f ent=3.8149 head=0f 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/19/1033                               rva=0x00182e58 size=     308 sha=c4a6e3a7a346baec ent=2.1002 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/20/1033                               rva=0x00182f8c size=     308 sha=f273e554605a89aa ent=1.9705 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/21/1033                               rva=0x001830c0 size=     308 sha=ebaf4bcc0f0d7ca9 ent=2.2270 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /2/30994/1033                            rva=0x001831f4 size=     184 sha=e7c0005285d1ab59 ent=2.2367 head=28 00 00 00 0c 00 00 00 0a 00 00 00 01 00 04 00
+  RES /2/30996/1033                            rva=0x001832ac size=     324 sha=abdf36bde89a2634 ent=2.8762 head=28 00 00 00 21 00 00 00 0b 00 00 00 01 00 04 00
+  RES /3/1/2052                                rva=0x001833f0 size=    1128 sha=ab6c3c1fec8cc990 ent=4.2461 head=28 00 00 00 10 00 00 00 20 00 00 00 01 00 20 00
+  RES /3/2/2052                                rva=0x00183858 size=    4264 sha=532b1ad23f80cded ent=3.4306 head=28 00 00 00 20 00 00 00 40 00 00 00 01 00 20 00
+  RES /3/3/2052                                rva=0x00184900 size=    9640 sha=9b71f0ff4a6fdd86 ent=3.0363 head=28 00 00 00 30 00 00 00 60 00 00 00 01 00 20 00
+  RES /3/4/2052                                rva=0x00186ea8 size=   16936 sha=32b1a5f4d4306982 ent=3.0169 head=28 00 00 00 40 00 00 00 80 00 00 00 01 00 20 00
+  RES /3/5/2052                                rva=0x0018b0d0 size=   67624 sha=d7ac538984d26574 ent=2.0563 head=28 00 00 00 80 00 00 00 00 01 00 00 01 00 20 00
+  RES /5/102/1033                              rva=0x0019b8f8 size=     538 sha=34a085884e7d2b25 ent=3.3741 head=01 00 ff ff 00 00 00 00 00 00 04 00 48 00 ce 90
+  RES /5/131/2052                              rva=0x0019bb14 size=     368 sha=4e36c97021ee0461 ent=3.2529 head=01 00 ff ff 00 00 00 00 00 00 00 00 c8 00 c8 80
+  RES /5/135/2052                              rva=0x0019bc84 size=    2192 sha=042d10ec26140ed5 ent=3.3857 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/137/2052                              rva=0x0019c514 size=     644 sha=40a9687bef38f585 ent=3.2034 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/139/2052                              rva=0x0019c798 size=     958 sha=301fed5ccf0359a9 ent=3.2999 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/140/2052                              rva=0x0019cb58 size=     700 sha=6520360112615db2 ent=3.3319 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/150/2052                              rva=0x0019ce14 size=     440 sha=8d94ae9c13d42ed8 ent=3.2555 head=01 00 ff ff 00 00 00 00 00 00 00 00 c8 00 c8 80
+  RES /5/152/2052                              rva=0x0019cfcc size=     376 sha=e79a5f2d2917bb1b ent=3.1425 head=01 00 ff ff 00 00 00 00 00 00 00 00 c8 00 c8 80
+  RES /5/153/2052                              rva=0x0019d144 size=    1496 sha=71b0abbe0292679b ent=3.4405 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/30721/1033                            rva=0x0019d71c size=     232 sha=6e113fd8e9f3156a ent=3.0668 head=c4 00 c8 80 00 00 00 00 05 00 09 00 1a 00 b7 00
+  RES /5/30734/1033                            rva=0x0019d804 size=      52 sha=4cf716efaf68e0cb ent=2.4167 head=c8 00 c8 80 00 00 00 00 00 00 09 00 1a 00 b7 00
+  RES /6/3841/1033                             rva=0x0019d838 size=     130 sha=d91dc4e26fd86def ent=2.8171 head=04 00 4f 00 70 00 65 00 6e 00 07 00 53 00 61 00
+  RES /6/3842/1033                             rva=0x0019d8bc size=      42 sha=05e0d5787611ed4f ent=0.9610 head=00 00 05 00 26 00 48 00 69 00 64 00 65 00 00 00
+  RES /6/3843/1033                             rva=0x0019d8e8 size=     388 sha=9665348f07508c6c ent=3.0863 head=1e 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3857/1033                             rva=0x0019da6c size=    1254 sha=0519d7704cb64bab ent=3.2578 head=13 00 49 00 6e 00 63 00 6f 00 72 00 72 00 65 00
+  RES /6/3858/1033                             rva=0x0019df54 size=     612 sha=eaa0b4fe4704e193 ent=3.1127 head=11 00 45 00 6e 00 74 00 65 00 72 00 20 00 61 00
+  RES /6/3859/1033                             rva=0x0019e1b8 size=     730 sha=cffcd4956911b3d5 ent=3.1669 head=17 00 55 00 6e 00 65 00 78 00 70 00 65 00 63 00
+  RES /6/3860/1033                             rva=0x0019e494 size=     138 sha=35b5abb90316b401 ent=2.7109 head=1f 00 25 00 31 00 3a 00 20 00 25 00 32 00 0a 00
+  RES /6/3865/1033                             rva=0x0019e520 size=     172 sha=1b8660b0c53b94f3 ent=2.6390 head=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  RES /6/3866/1033                             rva=0x0019e5cc size=     222 sha=31bff9afbf08a886 ent=2.8781 head=23 00 55 00 6e 00 61 00 62 00 6c 00 65 00 20 00
+  RES /6/3867/1033                             rva=0x0019e6ac size=    1192 sha=2b5551644093e58a ent=3.2467 head=12 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3868/1033                             rva=0x0019eb54 size=     552 sha=e9212b16f2d3292d ent=3.1069 head=12 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3869/1033                             rva=0x0019ed7c size=      44 sha=0714c554acd308b3 ent=1.0788 head=06 00 70 00 69 00 78 00 65 00 6c 00 73 00 00 00
+  RES /6/3887/1033                             rva=0x0019eda8 size=    1340 sha=267abecc36a0c7b6 ent=3.1767 head=00 00 07 00 55 00 6e 00 63 00 68 00 65 00 63 00
+  RES /12/30977/1033                           rva=0x0019f2e4 size=      34 sha=01b1735b2f7a0ead ent=2.2545 head=00 00 02 00 02 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/30998/1033                           rva=0x0019f308 size=      20 sha=a2f0549cca7170ae ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/30999/1033                           rva=0x0019f31c size=      20 sha=ec26c438d10e3e84 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31000/1033                           rva=0x0019f330 size=      20 sha=8a495f17bc472bfc ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31001/1033                           rva=0x0019f344 size=      20 sha=28b8110695851e52 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31002/1033                           rva=0x0019f358 size=      20 sha=da738753c27f2708 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31003/1033                           rva=0x0019f36c size=      20 sha=a92f60b25322592e ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31004/1033                           rva=0x0019f380 size=      20 sha=4ecc7f2578fd7b13 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31005/1033                           rva=0x0019f394 size=      20 sha=9c17b4621412d6de ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31006/1033                           rva=0x0019f3a8 size=      20 sha=ef309b720f166673 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31007/1033                           rva=0x0019f3bc size=      20 sha=12a5b9052dd16bed ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31008/1033                           rva=0x0019f3d0 size=      20 sha=ee63d4681e762206 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31009/1033                           rva=0x0019f3e4 size=      20 sha=3f02dcac38fffe30 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31010/1033                           rva=0x0019f3f8 size=      20 sha=b328fe22a904a2e7 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31011/1033                           rva=0x0019f40c size=      20 sha=8f51832638675f16 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /14/128/2052                             rva=0x0019f420 size=      76 sha=9595be7d246f12c7 ent=2.8028 head=00 00 01 00 05 00 10 10 00 00 01 00 20 00 68 04
+  RES /16/1/1033                               rva=0x0019f46c size=     788 sha=2ebc456ccd3b7bed ent=3.2926 head=14 03 34 00 00 00 56 00 53 00 5f 00 56 00 45 00
+  RES /24/1/1033                               rva=0x0019f780 size=     607 sha=45cb3493020782cf ent=4.9490 head=3c 61 73 73 65 6d 62 6c 79 20 78 6d 6c 6e 73 3d
+  RES /240/135/2052                            rva=0x0019f9e0 size=      42 sha=24d132f8472c099b ent=2.4623 head=fb 03 03 04 02 00 00 00 31 00 fb 03 03 04 02 00
+  RES /240/137/2052                            rva=0x0019fa0c size=      23 sha=259cafb8ddb3aca2 ent=3.5884 head=0e 04 03 04 0d 00 00 00 53 69 6e 67 65 6c 20 63
+  RES /240/140/2052                            rva=0x0019fa24 size=     122 sha=cfb6ff63b6e818c2 ent=4.3217 head=3a 04 03 04 0a 00 00 00 46 6f 72 63 65 20 4f 66
+--- Interesting ASCII strings (>=6) ---
+  0x054d8a IVh\?S
+  0x12f590 RegOpenKeyTransactedW
+  0x12f5c4 RegCreateKeyTransactedW
+  0x12f5f0 RegDeleteKeyTransactedW
+  0x12fb60 CArchiveException
+  0x1313c0 DllGetVersion
+  0x131488 RegDeleteKeyExW
+  0x131a54 DwmSetIconicLivePreviewBitmap
+  0x13c548 CMFCShadowRenderer
+  0x13fc88 CPaneDivider
+  0x144c40 CMFCAutoHideButton
+  0x1455a8 CMFCAutoHideBar
+  0x145dd0 CAutoHideDockSite
+  0x1477c4 CSharedFile
+  0x149c70 CMFCToolBarsKeyboardPropertyPage
+  0x152f94 GetLastActivePopup
+  0x152fa8 GetActiveWindow
+  0x1544dc hid.dll
+  0x1544e4 HidD_GetAttributes
+  0x1544f8 HidD_GetSerialNumberString
+  0x154514 HidD_GetManufacturerString
+  0x154530 HidD_GetProductString
+  0x154548 HidD_SetFeature
+  0x154558 HidD_GetFeature
+  0x154568 HidD_GetIndexedString
+  0x154580 HidD_GetPreparsedData
+  0x154598 HidD_FreePreparsedData
+  0x1545b0 HidP_GetCaps
+  0x1545c0 HidD_SetNumInputBuffers
+  0x1545d8 HIDClass
+  0x1545fc CKeyboard
+  0x16d662 HidD_GetHidGuid
+  0x16d6ee HID.DLL
+  0x16d8d0 GetPrivateProfileIntW
+  0x16d928 WritePrivateProfileStringW
+  0x16d946 GetPrivateProfileStringW
+  0x16d962 MulDiv
+  0x16da10 DeactivateActCtx
+  0x16da24 ActivateActCtx
+  0x16da6c GetVersionExW
+  0x16e148 IsProcessorFeaturePresent
+  0x16e63e GetKeyState
+  0x16e744 SetActiveWindow
+  0x16e932 GetKeyNameTextW
+  0x16e944 MapVirtualKeyW
+  0x16ea9a InflateRect
+  0x16ec26 GetAsyncKeyState
+  0x16ed9c GetKeyboardLayout
+  0x16edb0 GetKeyboardState
+  0x16ee42 HideCaret
+  0x16ef38 UnpackDDElParam
+  0x16f02a MapVirtualKeyExW
+  0x16f746 RegOpenKeyExW
+  0x16f768 RegCloseKey
+  0x16f79c RegCreateKeyExW
+  0x16f7ae RegDeleteKeyW
+  0x16f7be RegEnumKeyW
+  0x16f7ee RegEnumKeyExW
+  0x16f89e SHAppBarMessage
+  0x16ffd4 hid_close
+  0x16ffde hid_enumerate
+  0x16ffec hid_error
+  0x16fff6 hid_exit
+  0x16ffff hid_free_enumeration
+  0x170014 hid_get_feature_report
+  0x17002b hid_get_indexed_string
+  0x170042 hid_get_manufacturer_string
+  0x17005e hid_get_product_string
+  0x170075 hid_get_serial_number_string
+  0x170092 hid_init
+  0x17009b hid_open
+  0x1700a4 hid_open_path
+  0x1700b2 hid_read
+  0x1700bb hid_read_timeout
+  0x1700cc hid_send_feature_report
+  0x1700e4 hid_set_nonblocking
+  0x1700f8 hid_write
+  0x170de0 .PAVCArchiveException@@
+  0x170f54 .?AVCArchiveException@@
+  0x171150 .?AVCMFCShadowWnd@@
+  0x171260 .?AV?$CArray@W4LoadArrayObjType@CArchive@@ABW412@@@
+  0x171814 .?AV?$CList@UAFX_AUTOHIDE_DOCKSITE_SAVE_INFO@@AAU1@@@
+  0x171f98 .?AVCMFCCmdUsageCount@@
+  0x172728 .?AVCMFCShadowRenderer@@
+  0x172d2c .?AVCPaneDivider@@
+  0x1733d8 .?AVCMFCAutoHideButton@@
+  0x1733fc .?AVCMFCAcceleratorKey@@
+  0x173494 .?AVCMFCAutoHideBar@@
+  0x173524 .?AVCAutoHideDockSite@@
+  0x173708 .?AVCSharedFile@@
+  0x17395c .?AVCMFCToolBarsKeyboardPropertyPage@@
+  0x173b74 .?AVCMFCRibbonKeyTip@@
+  0x17446c .?AVCMFCAcceleratorKeyAssignCtrl@@
+  0x175b9c .?AVCKeyboard@@
+  0x194780 <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel
+
+====================================================================================================
+FILE Endgame Gear OP1 8k v2 Configuration Tool v1.07.exe size 1836032 sha256 e0494dd635e0029fcac1a90e6fa09b00f3ab72d3cfd2abf33e33425153c36c4f
+Machine 0x014c  ImageBase 0x00400000  EntryPoint 0x00107651  EP section check
+Characteristics 0x0102  DLL? False  Sections:
+   .text      VA=0x00401000 VS=0x0012b591 RawPtr=0x00000400 RawSize=0x0012b600 Char=0x60000020 sha=59105ef46060b1c1
+   .rdata     VA=0x0052d000 VS=0x00045698 RawPtr=0x0012ba00 RawSize=0x00045800 Char=0x40000040 sha=81101f5dd80ab184
+   .data      VA=0x00573000 VS=0x0000e3bc RawPtr=0x00171200 RawSize=0x00005e00 Char=0xc0000040 sha=a6d93f465020289c
+   .rsrc      VA=0x00582000 VS=0x0001eae8 RawPtr=0x00177000 RawSize=0x0001ec00 Char=0x40000040 sha=8864aca130833ddc
+   .reloc     VA=0x005a1000 VS=0x0002a7a2 RawPtr=0x00195c00 RawSize=0x0002a800 Char=0x42000040 sha=58341ae19e211a1a
+--- Imports ---
+  HID.DLL              HidD_FreePreparsedData, HidP_GetCaps, HidD_GetPreparsedData, HidD_GetFeature, HidD_SetFeature, HidD_GetAttributes, HidD_GetHidGuid
+  KERNEL32.dll         LCMapStringW, GetConsoleCP, GetConsoleMode, WriteConsoleW, SetEnvironmentVariableA, lstrlenW, WideCharToMultiByte, GetLastError, FindResourceW, SizeofResource, LoadResource, LockResource, Sleep, CreateFileA, FreeLibrary, WaitForSingleObject, WriteFile, FormatMessageW, GetOEMCP, ReadFile, GetOverlappedResult, GetProcAddress, ResetEvent, LoadLibraryA, CreateEventW, DeviceIoControl, CancelIo, CloseHandle, LocalFree, CreateFileW, InitializeCriticalSection, EnterCriticalSection, LeaveCriticalSection, GetTimeZoneInformation, GetPrivateProfileIntW, GetModuleFileNameW, lstrcpyW, FindFirstFileW, FindClose, WritePrivateProfileStringW, GetPrivateProfileStringW, MulDiv, FreeResource, GlobalAlloc, GlobalLock, GlobalUnlock, GetACP, GetCPInfo, IsDebuggerPresent, UnhandledExceptionFilter, TerminateProcess, QueryPerformanceCounter, HeapCreate, SetHandleCount, GetEnvironmentStringsW, FreeEnvironmentStringsW, GetStdHandle, SetUnhandledExceptionFilter, GetFileType, SetStdHandle, VirtualQuery, GetSystemInfo, VirtualAlloc, GetSystemTimeAsFileTime, HeapSize, HeapQueryInformation, ExitProcess, HeapReAlloc, RaiseException, RtlUnwind, ExitThread, IsProcessorFeaturePresent, GetStringTypeW, DeleteCriticalSection, IsValidCodePage, DecodePointer, EncodePointer, GlobalSize, DeleteFileW, HeapAlloc, HeapFree, GetStartupInfoW, HeapSetInformation, GetCommandLineW, FindResourceExW, VirtualProtect, SearchPathW, GetProfileIntW, InitializeCriticalSectionAndSpinCount, GetNumberFormatW, GetWindowsDirectoryW, GetTempPathW, GetTempFileNameW, SetErrorMode, GetCurrentDirectoryW, GlobalGetAtomNameW, InterlockedIncrement, GlobalFlags, TlsFree, LocalReAlloc, TlsSetValue, TlsAlloc, GlobalHandle, GlobalReAlloc, TlsGetValue, LocalAlloc, GetCurrentThread, GetUserDefaultUILanguage, ConvertDefaultLocale, GetSystemDefaultUILanguage, GetLocaleInfoW, InterlockedExchange, lstrcmpA, lstrlenA, InterlockedDecrement, ReleaseActCtx, CreateActCtxW, GetFileTime, GetFileSizeEx, GetFileAttributesW, FileTimeToLocalFileTime, FileTimeToSystemTime, GetFileAttributesExW, GetFullPathNameW, GetVolumeInformationW, GetCurrentProcess, DuplicateHandle, GetFileSize, SetEndOfFile, UnlockFile, LockFile, FlushFileBuffers, SetFilePointer, lstrcmpiW, CreateThread, ResumeThread, SetThreadPriority, MultiByteToWideChar, CopyFileW, GetCurrentProcessId, GlobalFree, GetCurrentThreadId, GlobalAddAtomW, GlobalFindAtomW, GlobalDeleteAtom, GetVersionExW, GetModuleHandleW, CompareStringW, LoadLibraryW, ActivateActCtx, DeactivateActCtx, SetLastError, lstrcmpW, ReleaseMutex, CreateMutexW, GetTickCount
+  USER32.dll           CloseClipboard, SetClipboardData, OpenClipboard, GetNextDlgGroupItem, LoadImageW, CopyImage, GetIconInfo, HideCaret, InvertRect, LockWindowUpdate, BringWindowToTop, SetCursorPos, SetRect, CreateAcceleratorTableW, LoadAcceleratorsW, GetKeyboardState, GetKeyboardLayout, ToUnicodeEx, CopyAcceleratorTableW, DrawFocusRect, DrawFrameControl, DrawEdge, DrawIconEx, SetClassLongW, DestroyAcceleratorTable, SetParent, DestroyIcon, WaitMessage, UnregisterClassW, GetMenuDefaultItem, SetMenuDefaultItem, IsMenu, MonitorFromPoint, UpdateLayeredWindow, EnableScrollBar, UnionRect, IsRectEmpty, IsZoomed, GetAsyncKeyState, NotifyWinEvent, ReleaseCapture, SetCapture, KillTimer, SetTimer, RedrawWindow, SetWindowRgn, GetSystemMenu, OffsetRect, RealChildWindowFromPoint, GetSysColorBrush, LoadCursorW, SetLayeredWindowAttributes, EnumDisplayMonitors, SetRectEmpty, ShowOwnedPopups, SetCursor, PostQuitMessage, IntersectRect, SystemParametersInfoW, DestroyMenu, InflateRect, GetMessageW, TranslateMessage, ValidateRect, GetCursorPos, EndPaint, BeginPaint, GetWindowDC, ClientToScreen, GrayStringW, DrawTextExW, DrawTextW, TabbedTextOutW, RemoveMenu, GetWindowThreadProcessId, GetDesktopWindow, GetActiveWindow, CreateDialogIndirectParamW, GetNextDlgTabItem, EndDialog, EmptyClipboard, SubtractRect, SetMenuItemBitmaps, GetMenuCheckMarkDimensions, ModifyMenuW, GetMenuState, EnableMenuItem, CheckMenuItem, IsWindowEnabled, ShowWindow, MoveWindow, IsDialogMessageW, SetDlgItemTextW, CheckDlgButton, RegisterWindowMessageW, SendDlgItemMessageW, SendDlgItemMessageA, WinHelpW, IsChild, GetCapture, GetClassLongW, SetPropW, GetPropW, RemovePropW, SetFocus, GetWindowTextLengthW, GetWindowTextW, GetForegroundWindow, GetLastActivePopup, SetActiveWindow, DispatchMessageW, BeginDeferWindowPos, EndDeferWindowPos, GetDlgItem, GetTopWindow, DestroyWindow, GetMessageTime, GetMessagePos, PeekMessageW, MonitorFromWindow, GetMonitorInfoW, MapWindowPoints, ScrollWindow, TrackPopupMenu, GetKeyState, SetMenu, SetScrollRange, GetScrollRange, SetScrollPos, GetScrollPos, SetForegroundWindow, ShowScrollBar, IsWindowVisible, GetMenuItemID, MessageBoxW, CreateWindowExW, GetClassInfoExW, GetClassInfoW, RegisterClassW, GetSysColor, AdjustWindowRectEx, ScreenToClient, EqualRect, DeferWindowPos, RegisterClipboardFormatW, FrameRect, TranslateAcceleratorW, InsertMenuItemW, ReuseDDElParam, UnpackDDElParam, CopyIcon, CharUpperBuffW, PostThreadMessageW, DefFrameProcW, DefMDIChildProcW, DrawMenuBar, TranslateMDISysAccel, GetScrollInfo, SetScrollInfo, PtInRect, SetWindowPlacement, GetWindowPlacement, DefWindowProcW, CallWindowProcW, GetMenu, SetWindowPos, GetWindow, LoadMenuW, GetWindowRgn, MapDialogRect, MapVirtualKeyW, DestroyCursor, GetClassNameW, LoadBitmapW, FillRect, MapVirtualKeyExW, IsCharLowerW, GetDoubleClickTime, GetUpdateRect, IsClipboardFormatAvailable, CreateMenu, GetKeyNameTextW, DrawStateW, DrawIcon, GetClientRect, IsIconic, LoadIconW, MessageBeep, GetParent, UpdateWindow, InvalidateRect, CopyRect, WindowFromPoint, SetWindowLongW, GetWindowLongW, GetSystemMetrics, ReleaseDC, GetDC, SetWindowTextW, GetDlgCtrlID, GetSubMenu, GetMenuItemInfoW, GetMenuStringW, UnhookWindowsHookEx, SetWindowsHookExW, CallNextHookEx, PostMessageW, IsWindow, DeleteMenu, GetMenuItemCount, GetWindowRect, InsertMenuW, AppendMenuW, CreatePopupMenu, RegisterDeviceNotificationW, GetFocus, SendMessageW, EnableWindow, CharUpperW
+  GDI32.dll            SetPolyFillMode, SetROP2, SetMapMode, GetClipBox, ExcludeClipRect, IntersectClipRect, LineTo, MoveToEx, SetTextAlign, GetLayout, SetLayout, SelectClipRgn, CreateRectRgn, GetViewportExtEx, GetWindowExtEx, BitBlt, GetPixel, PtVisible, RectVisible, TextOutW, ExtTextOutW, Escape, SelectObject, SetViewportOrgEx, OffsetViewportOrgEx, SetViewportExtEx, ScaleViewportExtEx, SetWindowOrgEx, OffsetWindowOrgEx, SetWindowExtEx, ScaleWindowExtEx, ExtSelectClipRgn, CreatePatternBrush, CreateCompatibleDC, SelectPalette, GetObjectType, SaveDC, CreatePen, SetBkMode, SetRectRgn, CombineRgn, DPtoLP, CreateDIBitmap, CreateCompatibleBitmap, GetTextMetricsW, EnumFontFamiliesW, GetTextCharsetInfo, CreateRoundRectRgn, CreateDIBSection, CreatePolygonRgn, GetBkColor, GetTextColor, CreateEllipticRgn, Polyline, Ellipse, Polygon, CreatePalette, GetPaletteEntries, GetNearestPaletteIndex, RealizePalette, GetSystemPaletteEntries, OffsetRgn, GetRgnBox, SetDIBColorTable, StretchBlt, SetPixel, Rectangle, EnumFontFamiliesExW, ExtFloodFill, SetPaletteEntries, LPtoDP, GetWindowOrgEx, GetViewportOrgEx, PtInRegion, FillRgn, FrameRgn, GetBoundsRect, GetTextFaceW, SetPixelV, CreateHatchBrush, RestoreDC, CreateDCW, CopyMetaFileW, PatBlt, CreateRectRgnIndirect, CreateBitmap, SetBkColor, SetTextColor, CreateSolidBrush, CreateFontW, GetTextExtentPoint32W, DeleteDC, GetDeviceCaps, CreateFontIndirectW, GetObjectW, GetStockObject, DeleteObject
+  MSIMG32.dll          AlphaBlend, TransparentBlt
+  COMDLG32.dll         GetFileTitleW
+  WINSPOOL.DRV         ClosePrinter, OpenPrinterW, DocumentPropertiesW
+  ADVAPI32.dll         RegSetValueExW, RegCloseKey, RegDeleteValueW, RegQueryValueExW, RegCreateKeyExW, RegDeleteKeyW, RegEnumKeyW, RegQueryValueW, RegOpenKeyExW, RegEnumKeyExW, RegEnumValueW
+  SHELL32.dll          SHAppBarMessage, SHGetFileInfoW, SHGetDesktopFolder, SHGetSpecialFolderLocation, SHGetMalloc, DragQueryFileW, DragFinish, ShellExecuteW, SHBrowseForFolderW, SHGetPathFromIDListW
+  COMCTL32.dll         InitCommonControlsEx, ImageList_GetIconSize
+  SHLWAPI.dll          PathIsUNCW, PathFindExtensionW, PathFindFileNameW, PathStripToRootW, PathRemoveFileSpecW
+  ole32.dll            DoDragDrop, CoInitialize, CoUninitialize, CoInitializeEx, CoCreateInstance, OleCreateMenuDescriptor, OleDestroyMenuDescriptor, OleTranslateAccelerator, IsAccelerator, OleLockRunning, OleGetClipboard, RegisterDragDrop, CoLockObjectExternal, RevokeDragDrop, CoCreateGuid, CoTaskMemAlloc, ReleaseStgMedium, CoTaskMemFree, CreateStreamOnHGlobal, OleDuplicateData
+  OLEAUT32.dll         VariantClear, VarBstrFromDate, SystemTimeToVariantTime, VariantTimeToSystemTime, SysAllocString, SysStringLen, SysFreeString, VariantInit, VariantChangeType, SysAllocStringLen
+  gdiplus.dll          GdipAlloc, GdipDrawImageI, GdipGetImageGraphicsContext, GdipBitmapUnlockBits, GdipBitmapLockBits, GdipCreateBitmapFromScan0, GdipCreateBitmapFromStream, GdipGetImagePalette, GdipGetImagePaletteSize, GdipGetImagePixelFormat, GdipGetImageHeight, GdipGetImageWidth, GdipDrawImageRectI, GdipSetInterpolationMode, GdipCreateBitmapFromHBITMAP, GdiplusShutdown, GdiplusStartup, GdipDeleteGraphics, GdipCreateFromHDC, GdipDisposeImage, GdipCloneImage, GdipFree
+  SETUPAPI.dll         SetupDiGetClassDevsA, SetupDiEnumDeviceInfo, SetupDiGetDeviceRegistryPropertyA, SetupDiGetDeviceInterfaceDetailA, SetupDiEnumDeviceInterfaces, SetupDiGetClassDevsW, SetupDiGetDeviceInterfaceDetailW, SetupDiDestroyDeviceInfoList
+  OLEACC.dll           LresultFromObject, AccessibleObjectFromWindow, CreateStdAccessibleObject
+  IMM32.dll            ImmGetOpenStatus, ImmReleaseContext, ImmGetContext
+  WINMM.dll            PlaySoundW
+--- Version ---
+   [<Structure: [VS_FIXEDFILEINFO] 0x1954AC 0x0 Signature: 0xFEEF04BD 0x1954B0 0x4 StrucVersion: 0x10000 0x1954B4 0x8 FileVersionMS: 0x10000 0x1954B8 0xC FileVersionLS: 0x70000 0x1954BC 0x10 ProductVersionMS: 0x10000 0x1954C0 0x14 ProductVersionLS: 0x70000 0x1954C4 0x18 FileFlagsMask: 0x3F 0x1954C8 0x1C FileFlags: 0x0 0x1954CC 0x20 FileOS: 0x40004 0x1954D0 0x24 FileType: 0x1 0x1954D4 0x28 FileSubtype: 0x0 0x1954D8 0x2C FileDateMS: 0x0 0x1954DC 0x30 FileDateLS: 0x0>]
+   {b'CompanyName': b'Endgame Gear', b'FileDescription': b'OP1 8k v2 Configuration Tool', b'FileVersion': b'1.0.7.0', b'InternalName': b'OP1 8k v2 Configuration Tool', b'LegalCopyright': b'Endgame Gear', b'OriginalFilename': b'OP1 8k v2 Configuration Tool.exe', b'ProductName': b'OP1 8k v2 Configuration Tool', b'ProductVersion': b'1.0.7.0'}
+--- Resources ---
+  RES /AFX_DIALOG_LAYOUT/102/1033              rva=0x00182f1c size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/135/2052              rva=0x00182f20 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/139/2052              rva=0x00182f24 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/140/2052              rva=0x00182f28 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/150/2052              rva=0x00182f2c size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /AFX_DIALOG_LAYOUT/152/2052              rva=0x00182f30 size=       2 sha=96a296d224f285c6 ent=-0.0000 head=00 00
+  RES /1/6/1033                                rva=0x00182f34 size=     308 sha=fbeb3be87e80cb8e ent=3.0270 head=02 00 02 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/7/1033                                rva=0x00183068 size=     180 sha=f64ccc0582bc7c66 ent=2.7427 head=01 00 01 00 28 00 00 00 10 00 00 00 20 00 00 00
+  RES /1/8/1033                                rva=0x0018311c size=     308 sha=652988945185cf5d ent=2.3404 head=0f 00 14 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/9/1033                                rva=0x00183250 size=     308 sha=0b0e16c38a3d5a85 ent=2.3400 head=10 00 08 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/10/1033                               rva=0x00183384 size=     308 sha=368f9cb089d206a8 ent=2.5165 head=0a 00 0e 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/11/1033                               rva=0x001834b8 size=     308 sha=6440c3a38dcfb81d ent=2.4540 head=15 00 0e 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/12/1033                               rva=0x001835ec size=     308 sha=9882a8462ce9de3c ent=2.3486 head=0c 00 12 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/13/1033                               rva=0x00183720 size=     308 sha=322e92d75b3fec9e ent=2.3451 head=14 00 12 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/14/1033                               rva=0x00183854 size=     308 sha=8db6df648274a0fc ent=2.3486 head=0c 00 0b 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/15/1033                               rva=0x00183988 size=     308 sha=f9c81ce9b4176b30 ent=2.3111 head=13 00 0a 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/16/1033                               rva=0x00183abc size=     308 sha=601635482a9b1864 ent=3.3361 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/17/1033                               rva=0x00183bf0 size=     308 sha=2bf742d2beb4c56d ent=2.8131 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/18/1033                               rva=0x00183d24 size=     308 sha=cfc4ff9e46fbb61f ent=3.8149 head=0f 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/19/1033                               rva=0x00183e58 size=     308 sha=c4a6e3a7a346baec ent=2.1002 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/20/1033                               rva=0x00183f8c size=     308 sha=f273e554605a89aa ent=1.9705 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /1/21/1033                               rva=0x001840c0 size=     308 sha=ebaf4bcc0f0d7ca9 ent=2.2270 head=10 00 0f 00 28 00 00 00 20 00 00 00 40 00 00 00
+  RES /2/30994/1033                            rva=0x001841f4 size=     184 sha=e7c0005285d1ab59 ent=2.2367 head=28 00 00 00 0c 00 00 00 0a 00 00 00 01 00 04 00
+  RES /2/30996/1033                            rva=0x001842ac size=     324 sha=abdf36bde89a2634 ent=2.8762 head=28 00 00 00 21 00 00 00 0b 00 00 00 01 00 04 00
+  RES /3/1/2052                                rva=0x001843f0 size=    1128 sha=ab6c3c1fec8cc990 ent=4.2461 head=28 00 00 00 10 00 00 00 20 00 00 00 01 00 20 00
+  RES /3/2/2052                                rva=0x00184858 size=    4264 sha=532b1ad23f80cded ent=3.4306 head=28 00 00 00 20 00 00 00 40 00 00 00 01 00 20 00
+  RES /3/3/2052                                rva=0x00185900 size=    9640 sha=9b71f0ff4a6fdd86 ent=3.0363 head=28 00 00 00 30 00 00 00 60 00 00 00 01 00 20 00
+  RES /3/4/2052                                rva=0x00187ea8 size=   16936 sha=32b1a5f4d4306982 ent=3.0169 head=28 00 00 00 40 00 00 00 80 00 00 00 01 00 20 00
+  RES /3/5/2052                                rva=0x0018c0d0 size=   67624 sha=d7ac538984d26574 ent=2.0563 head=28 00 00 00 80 00 00 00 00 01 00 00 01 00 20 00
+  RES /5/102/1033                              rva=0x0019c8f8 size=     550 sha=2400dfa4d8a4bda5 ent=3.4007 head=01 00 ff ff 00 00 00 00 00 00 04 00 48 00 ce 90
+  RES /5/131/2052                              rva=0x0019cb20 size=     380 sha=9660619c44e95a52 ent=3.2875 head=01 00 ff ff 00 00 00 00 00 00 00 00 c8 00 c8 80
+  RES /5/135/2052                              rva=0x0019cc9c size=    2192 sha=042d10ec26140ed5 ent=3.3857 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/137/2052                              rva=0x0019d52c size=     644 sha=40a9687bef38f585 ent=3.2034 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/139/2052                              rva=0x0019d7b0 size=     958 sha=301fed5ccf0359a9 ent=3.2999 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/140/2052                              rva=0x0019db70 size=     700 sha=6520360112615db2 ent=3.3319 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/150/2052                              rva=0x0019de2c size=     440 sha=8d94ae9c13d42ed8 ent=3.2555 head=01 00 ff ff 00 00 00 00 00 00 00 00 c8 00 c8 80
+  RES /5/152/2052                              rva=0x0019dfe4 size=     376 sha=e79a5f2d2917bb1b ent=3.1425 head=01 00 ff ff 00 00 00 00 00 00 00 00 c8 00 c8 80
+  RES /5/153/2052                              rva=0x0019e15c size=    1496 sha=71b0abbe0292679b ent=3.4405 head=01 00 ff ff 00 00 00 00 00 00 00 00 48 00 08 40
+  RES /5/30721/1033                            rva=0x0019e734 size=     232 sha=6e113fd8e9f3156a ent=3.0668 head=c4 00 c8 80 00 00 00 00 05 00 09 00 1a 00 b7 00
+  RES /5/30734/1033                            rva=0x0019e81c size=      52 sha=4cf716efaf68e0cb ent=2.4167 head=c8 00 c8 80 00 00 00 00 00 00 09 00 1a 00 b7 00
+  RES /6/3841/1033                             rva=0x0019e850 size=     130 sha=d91dc4e26fd86def ent=2.8171 head=04 00 4f 00 70 00 65 00 6e 00 07 00 53 00 61 00
+  RES /6/3842/1033                             rva=0x0019e8d4 size=      42 sha=05e0d5787611ed4f ent=0.9610 head=00 00 05 00 26 00 48 00 69 00 64 00 65 00 00 00
+  RES /6/3843/1033                             rva=0x0019e900 size=     388 sha=9665348f07508c6c ent=3.0863 head=1e 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3857/1033                             rva=0x0019ea84 size=    1254 sha=0519d7704cb64bab ent=3.2578 head=13 00 49 00 6e 00 63 00 6f 00 72 00 72 00 65 00
+  RES /6/3858/1033                             rva=0x0019ef6c size=     612 sha=eaa0b4fe4704e193 ent=3.1127 head=11 00 45 00 6e 00 74 00 65 00 72 00 20 00 61 00
+  RES /6/3859/1033                             rva=0x0019f1d0 size=     730 sha=cffcd4956911b3d5 ent=3.1669 head=17 00 55 00 6e 00 65 00 78 00 70 00 65 00 63 00
+  RES /6/3860/1033                             rva=0x0019f4ac size=     138 sha=35b5abb90316b401 ent=2.7109 head=1f 00 25 00 31 00 3a 00 20 00 25 00 32 00 0a 00
+  RES /6/3865/1033                             rva=0x0019f538 size=     172 sha=1b8660b0c53b94f3 ent=2.6390 head=00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  RES /6/3866/1033                             rva=0x0019f5e4 size=     222 sha=31bff9afbf08a886 ent=2.8781 head=23 00 55 00 6e 00 61 00 62 00 6c 00 65 00 20 00
+  RES /6/3867/1033                             rva=0x0019f6c4 size=    1192 sha=2b5551644093e58a ent=3.2467 head=12 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3868/1033                             rva=0x0019fb6c size=     552 sha=e9212b16f2d3292d ent=3.1069 head=12 00 4e 00 6f 00 20 00 65 00 72 00 72 00 6f 00
+  RES /6/3869/1033                             rva=0x0019fd94 size=      44 sha=0714c554acd308b3 ent=1.0788 head=06 00 70 00 69 00 78 00 65 00 6c 00 73 00 00 00
+  RES /6/3887/1033                             rva=0x0019fdc0 size=    1340 sha=267abecc36a0c7b6 ent=3.1767 head=00 00 07 00 55 00 6e 00 63 00 68 00 65 00 63 00
+  RES /12/30977/1033                           rva=0x001a02fc size=      34 sha=01b1735b2f7a0ead ent=2.2545 head=00 00 02 00 02 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/30998/1033                           rva=0x001a0320 size=      20 sha=a2f0549cca7170ae ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/30999/1033                           rva=0x001a0334 size=      20 sha=ec26c438d10e3e84 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31000/1033                           rva=0x001a0348 size=      20 sha=8a495f17bc472bfc ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31001/1033                           rva=0x001a035c size=      20 sha=28b8110695851e52 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31002/1033                           rva=0x001a0370 size=      20 sha=da738753c27f2708 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31003/1033                           rva=0x001a0384 size=      20 sha=a92f60b25322592e ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31004/1033                           rva=0x001a0398 size=      20 sha=4ecc7f2578fd7b13 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31005/1033                           rva=0x001a03ac size=      20 sha=9c17b4621412d6de ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31006/1033                           rva=0x001a03c0 size=      20 sha=ef309b720f166673 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31007/1033                           rva=0x001a03d4 size=      20 sha=12a5b9052dd16bed ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31008/1033                           rva=0x001a03e8 size=      20 sha=ee63d4681e762206 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31009/1033                           rva=0x001a03fc size=      20 sha=3f02dcac38fffe30 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31010/1033                           rva=0x001a0410 size=      20 sha=b328fe22a904a2e7 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /12/31011/1033                           rva=0x001a0424 size=      20 sha=8f51832638675f16 ent=2.0192 head=00 00 02 00 01 00 20 00 40 00 01 00 01 00 34 01
+  RES /14/128/2052                             rva=0x001a0438 size=      76 sha=9595be7d246f12c7 ent=2.8028 head=00 00 01 00 05 00 10 10 00 00 01 00 20 00 68 04
+  RES /16/1/1033                               rva=0x001a0484 size=     836 sha=dd2a0da01cc3de8d ent=3.3922 head=44 03 34 00 00 00 56 00 53 00 5f 00 56 00 45 00
+  RES /24/1/1033                               rva=0x001a07c8 size=     607 sha=45cb3493020782cf ent=4.9490 head=3c 61 73 73 65 6d 62 6c 79 20 78 6d 6c 6e 73 3d
+  RES /240/135/2052                            rva=0x001a0a28 size=      42 sha=24d132f8472c099b ent=2.4623 head=fb 03 03 04 02 00 00 00 31 00 fb 03 03 04 02 00
+  RES /240/137/2052                            rva=0x001a0a54 size=      23 sha=259cafb8ddb3aca2 ent=3.5884 head=0e 04 03 04 0d 00 00 00 53 69 6e 67 65 6c 20 63
+  RES /240/140/2052                            rva=0x001a0a6c size=     122 sha=cfb6ff63b6e818c2 ent=4.3217 head=3a 04 03 04 0a 00 00 00 46 6f 72 63 65 20 4f 66
+--- Interesting ASCII strings (>=6) ---
+  0x055bf4 IVhDOS
+  0x130378 RegOpenKeyTransactedW
+  0x1303ac RegCreateKeyTransactedW
+  0x1303d8 RegDeleteKeyTransactedW
+  0x130948 CArchiveException
+  0x1321a8 DllGetVersion
+  0x132270 RegDeleteKeyExW
+  0x13283c DwmSetIconicLivePreviewBitmap
+  0x13d348 CMFCShadowRenderer
+  0x140a88 CPaneDivider
+  0x145a40 CMFCAutoHideButton
+  0x1463a8 CMFCAutoHideBar
+  0x146bd0 CAutoHideDockSite
+  0x1485c4 CSharedFile
+  0x14aa70 CMFCToolBarsKeyboardPropertyPage
+  0x153d94 GetLastActivePopup
+  0x153da8 GetActiveWindow
+  0x1552dc hid.dll
+  0x1552e4 HidD_GetAttributes
+  0x1552f8 HidD_GetSerialNumberString
+  0x155314 HidD_GetManufacturerString
+  0x155330 HidD_GetProductString
+  0x155348 HidD_SetFeature
+  0x155358 HidD_GetFeature
+  0x155368 HidD_GetIndexedString
+  0x155380 HidD_GetPreparsedData
+  0x155398 HidD_FreePreparsedData
+  0x1553b0 HidP_GetCaps
+  0x1553c0 HidD_SetNumInputBuffers
+  0x1553d8 HIDClass
+  0x1553fc CKeyboard
+  0x16e5da HidD_GetHidGuid
+  0x16e666 HID.DLL
+  0x16e848 GetPrivateProfileIntW
+  0x16e8a0 WritePrivateProfileStringW
+  0x16e8be GetPrivateProfileStringW
+  0x16e8da MulDiv
+  0x16e998 DeactivateActCtx
+  0x16e9ac ActivateActCtx
+  0x16e9f4 GetVersionExW
+  0x16f0d0 IsProcessorFeaturePresent
+  0x16f5c6 GetKeyState
+  0x16f6cc SetActiveWindow
+  0x16f8ba GetKeyNameTextW
+  0x16f8cc MapVirtualKeyW
+  0x16fa22 InflateRect
+  0x16fbae GetAsyncKeyState
+  0x16fd24 GetKeyboardLayout
+  0x16fd38 GetKeyboardState
+  0x16fdca HideCaret
+  0x16fec0 UnpackDDElParam
+  0x16ffb2 MapVirtualKeyExW
+  0x1706ce RegOpenKeyExW
+  0x1706f0 RegCloseKey
+  0x170724 RegCreateKeyExW
+  0x170736 RegDeleteKeyW
+  0x170746 RegEnumKeyW
+  0x170776 RegEnumKeyExW
+  0x170826 SHAppBarMessage
+  0x170f6a hid_close
+  0x170f74 hid_enumerate
+  0x170f82 hid_error
+  0x170f8c hid_exit
+  0x170f95 hid_free_enumeration
+  0x170faa hid_get_feature_report
+  0x170fc1 hid_get_indexed_string
+  0x170fd8 hid_get_manufacturer_string
+  0x170ff4 hid_get_product_string
+  0x17100b hid_get_serial_number_string
+  0x171028 hid_init
+  0x171031 hid_open
+  0x17103a hid_open_path
+  0x171048 hid_read
+  0x171051 hid_read_timeout
+  0x171062 hid_send_feature_report
+  0x17107a hid_set_nonblocking
+  0x17108e hid_write
+  0x171de0 .PAVCArchiveException@@
+  0x171f54 .?AVCArchiveException@@
+  0x172150 .?AVCMFCShadowWnd@@
+  0x172260 .?AV?$CArray@W4LoadArrayObjType@CArchive@@ABW412@@@
+  0x172814 .?AV?$CList@UAFX_AUTOHIDE_DOCKSITE_SAVE_INFO@@AAU1@@@
+  0x172f98 .?AVCMFCCmdUsageCount@@
+  0x173728 .?AVCMFCShadowRenderer@@
+  0x173d2c .?AVCPaneDivider@@
+  0x1743d8 .?AVCMFCAutoHideButton@@
+  0x1743fc .?AVCMFCAcceleratorKey@@
+  0x174494 .?AVCMFCAutoHideBar@@
+  0x174524 .?AVCAutoHideDockSite@@
+  0x174708 .?AVCSharedFile@@
+  0x17495c .?AVCMFCToolBarsKeyboardPropertyPage@@
+  0x174b74 .?AVCMFCRibbonKeyTip@@
+  0x17546c .?AVCMFCAcceleratorKeyAssignCtrl@@
+  0x176b9c .?AVCKeyboard@@
+  0x1957c8 <assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0"><trustInfo xmlns="urn:schemas-microsoft-com:asm.v3"><security><requestedPrivileges><requestedExecutionLevel

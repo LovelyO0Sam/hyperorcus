@@ -1,0 +1,1812 @@
+insns 450323 imagebase 0x400000 text 0x401000 size 0x16e2e7
+
+=== KEY IMPORT XREFS (call/jmp/ref sites) ===
+KERNEL32.dll!FindResourceW                 16 refs ['0x401fd8', '0x40210e', '0x402230', '0x404347', '0x409f18', '0x409fc7', '0x40a009', '0x40a37c', '0x412148', '0x412bc8', '0x4284bd', '0x43e371', '0x44e705', '0x4ae9e2', '0x4b4e74', '0x4cb63f']
+KERNEL32.dll!SizeofResource                6 refs ['0x402010', '0x402140', '0x402263', '0x40435a', '0x412bd7', '0x44e72c']
+KERNEL32.dll!LoadResource                  15 refs ['0x401fec', '0x402121', '0x402244', '0x404378', '0x409f26', '0x409fd3', '0x40a015', '0x40a388', '0x412154', '0x412be4', '0x4284cd', '0x43e386', '0x44e713', '0x4b4e80', '0x4cb64f']
+KERNEL32.dll!LockResource                  14 refs ['0x402000', '0x402130', '0x402253', '0x404387', '0x409f33', '0x40a020', '0x40a266', '0x40a398', '0x41215f', '0x412bef', '0x4284dc', '0x43e398', '0x44e71e', '0x4cb65e']
+HID.DLL!HidD_SetFeature                    2 refs ['0x401e4d', '0x401e98']
+HID.DLL!HidD_GetFeature                    4 refs ['0x401ee2', '0x401ef5', '0x401f48', '0x401f92']
+HID.DLL!HidP_GetCaps                       1 refs ['0x401cce']
+HID.DLL!HidD_GetAttributes                 1 refs ['0x401c9c']
+HID.DLL!HidD_GetPreparsedData              1 refs ['0x401cc0']
+KERNEL32.dll!CreateFileW                   5 refs ['0x401c85', '0x41811c', '0x4184d4', '0x44e399', '0x48e56b']
+KERNEL32.dll!WriteFile                     1 refs ['0x418725']
+KERNEL32.dll!ReadFile                      1 refs ['0x41854f']
+KERNEL32.dll!CreateThread                  2 refs ['0x54b559', '0x54b5e1']
+KERNEL32.dll!GetPrivateProfileStringW      1 refs ['0x40990e']
+
+STRING b'FWFILE' occurrences []
+
+STRING b'F\x00W\x00F\x00I\x00L\x00E\x00' occurrences ['0x1a24a0', '0x1c3b1a']
+   off=0x1a24a0 va=0x5a3ca0 refs=[]
+   off=0x1c3b1a va=0x5cad1a refs=[]
+
+STRING b'CONFIG' occurrences []
+
+STRING b'firmware' occurrences ['0x1abc4f']
+   off=0x1abc4f va=0x5ad44f refs=[]
+
+STRING b'Firmware' occurrences ['0x1abc8f']
+   off=0x1abc8f va=0x5ad48f refs=[]
+
+=== RESOURCE ID IMMEDIATE REFS ===
+  imm 133      (0x85    )  23 sites ['0x40d8f3', '0x466e8a', '0x4832bf', '0x484bb8', '0x48a484', '0x48b4e9', '0x48c483', '0x48cb60', '0x48d0c0', '0x4a6a58', '0x4a9862', '0x4ad188', '0x4ad1b1', '0x4e5260', '0x4e5c5b', '0x4e5dd9', '0x4ed9e7', '0x5014bd', '0x501791', '0x509df1', '0x509e79', '0x51da87', '0x54874f']
+  imm 135      (0x87    )   7 sites ['0x40e3f6', '0x4138ad', '0x415221', '0x43d999', '0x43dbba', '0x4a98d4', '0x4ad1cf']
+  imm 137      (0x89    )   5 sites ['0x417e36', '0x417e5b', '0x418e13', '0x4a992a', '0x4ad252']
+  imm 140      (0x8c    )  17 sites ['0x40f18c', '0x43ac29', '0x4475ef', '0x447c5d', '0x447dde', '0x447ec9', '0x448045', '0x45270e', '0x48625d', '0x486490', '0x49e1be', '0x4a99cd', '0x4ad288', '0x4dcb15', '0x4dd45a', '0x4dd49f', '0x4e8e78']
+  imm 142      (0x8e    )   7 sites ['0x415460', '0x4a9a4c', '0x4a9a9e', '0x4a9b03', '0x4a9b62', '0x4ad2ac', '0x548e43']
+  imm 143      (0x8f    )   7 sites ['0x40433e', '0x4a9a63', '0x4ad2b8', '0x4ad30e', '0x4ad33f', '0x4ad376', '0x4ad3ad']
+  imm 2052     (0x804   )   0 sites []
+  imm 2052     (0x804   )   0 sites []
+  imm 66560    (0x10400 )   0 sites []
+  imm 66560    (0x10400 )   0 sites []
+  imm 65536    (0x10000 )  43 sites ['0x410950', '0x41096c', '0x418467', '0x42b045', '0x42e3f7', '0x431aed', '0x4322ac', '0x433778', '0x44c7b9', '0x452bec', '0x45ce2c', '0x46771c', '0x4684fb', '0x4685eb', '0x468ca7', '0x469519', '0x469848', '0x46b213', '0x473be7', '0x474510', '0x480dd5', '0x491b1c', '0x492312', '0x49ada3']
+  imm 65536    (0x10000 )  43 sites ['0x410950', '0x41096c', '0x418467', '0x42b045', '0x42e3f7', '0x431aed', '0x4322ac', '0x433778', '0x44c7b9', '0x452bec', '0x45ce2c', '0x46771c', '0x4684fb', '0x4685eb', '0x468ca7', '0x469519', '0x469848', '0x46b213', '0x473be7', '0x474510', '0x480dd5', '0x491b1c', '0x492312', '0x49ada3']
+  imm 1024     (0x400   )  83 sites ['0x402c5e', '0x402da1', '0x4043ab', '0x40442e', '0x404452', '0x4044d7', '0x405837', '0x4058ba', '0x405a43', '0x405af4', '0x405b27', '0x406821', '0x406efe', '0x40a306', '0x40afc3', '0x40e3d3', '0x40e47d', '0x41087e', '0x41089a', '0x410938', '0x41c32c', '0x41c765', '0x41e7c1', '0x42187f']
+  imm 1024     (0x400   )  83 sites ['0x402c5e', '0x402da1', '0x4043ab', '0x40442e', '0x404452', '0x4044d7', '0x405837', '0x4058ba', '0x405a43', '0x405af4', '0x405b27', '0x406821', '0x406efe', '0x40a306', '0x40afc3', '0x40e3d3', '0x40e47d', '0x41087e', '0x41089a', '0x410938', '0x41c32c', '0x41c765', '0x41e7c1', '0x42187f']
+  imm 8        (0x8     ) 2052 sites ['0x401e33', '0x40238a', '0x402536', '0x4025d3', '0x402852', '0x40287a', '0x402965', '0x402adc', '0x402b48', '0x402b76', '0x402c6c', '0x402d88', '0x402e01', '0x402f4e', '0x402f92', '0x403013', '0x403039', '0x403096', '0x403120', '0x403146', '0x403190', '0x40319d', '0x4031a5', '0x40335f']
+  imm 64       (0x40    ) 162 sites ['0x402ba5', '0x402bbe', '0x4047da', '0x404821', '0x40483b', '0x404a76', '0x404a90', '0x404c57', '0x404c6d', '0x404c97', '0x404cb1', '0x404d5a', '0x404da2', '0x404dbc', '0x404f2c', '0x404f65', '0x404fa2', '0x404fbc', '0x408fbf', '0x40b095', '0x40b296', '0x40d8d1', '0x40e4ce', '0x4107fb']
+  imm 65       (0x41    )  45 sites ['0x409b58', '0x411573', '0x411577', '0x41157b', '0x41a8d1', '0x41a8d5', '0x41a8d9', '0x41a8dd', '0x41a8e1', '0x41b77b', '0x41b77f', '0x41b783', '0x41b787', '0x41b78b', '0x41b78f', '0x41b793', '0x41b797', '0x41b79b', '0x41b79f', '0x41b7a3', '0x41b7a7', '0x41b7ab', '0x41b7af', '0x41b7b3']
+
+=== CONTEXT DISASSEMBLY ===
+
+--- KERNEL32.dll!FindResourceW @ 0x401fd8 ---
+  0x00401fb6  5b                           pop ebx
+  0x00401fb7  8be5                         mov esp, ebp
+  0x00401fb9  5d                           pop ebp
+  0x00401fba  c3                           ret 
+  0x00401fbb  cc                           int3 
+  0x00401fbc  cc                           int3 
+  0x00401fbd  cc                           int3 
+  0x00401fbe  cc                           int3 
+  0x00401fbf  cc                           int3 
+  0x00401fc0  55                           push ebp
+  0x00401fc1  8bec                         mov ebp, esp
+  0x00401fc3  53                           push ebx
+  0x00401fc4  8b5d08                       mov ebx, dword ptr [ebp + 8]
+  0x00401fc7  57                           push edi
+  0x00401fc8  8b7d0c                       mov edi, dword ptr [ebp + 0xc]
+  0x00401fcb  8bc7                         mov eax, edi
+  0x00401fcd  c1e804                       shr eax, 4
+  0x00401fd0  40                           inc eax
+  0x00401fd1  6a06                         push 6
+  0x00401fd3  0fb7c0                       movzx eax, ax
+  0x00401fd6  50                           push eax
+  0x00401fd7  53                           push ebx
+  0x00401fd8  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00401fde  89450c                       mov dword ptr [ebp + 0xc], eax
+  0x00401fe1  85c0                         test eax, eax
+  0x00401fe3  7504                         jne 0x401fe9
+  0x00401fe5  5f                           pop edi
+  0x00401fe6  5b                           pop ebx
+  0x00401fe7  5d                           pop ebp
+  0x00401fe8  c3                           ret 
+  0x00401fe9  56                           push esi
+  0x00401fea  50                           push eax
+  0x00401feb  53                           push ebx
+  0x00401fec  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00401ff2  85c0                         test eax, eax
+  0x00401ff4  7509                         jne 0x401fff
+  0x00401ff6  33f6                         xor esi, esi
+  0x00401ff8  8bc6                         mov eax, esi
+
+--- KERNEL32.dll!FindResourceW @ 0x40210e ---
+  0x004020e4  53                           push ebx
+  0x004020e5  57                           push edi
+  0x004020e6  8b7d08                       mov edi, dword ptr [ebp + 8]
+  0x004020e9  57                           push edi
+  0x004020ea  894dfc                       mov dword ptr [ebp - 4], ecx
+  0x004020ed  e85b430000                   call 0x40644d
+  0x004020f2  8bd8                         mov ebx, eax
+  0x004020f4  85db                         test ebx, ebx
+  0x004020f6  7508                         jne 0x402100
+  0x004020f8  5f                           pop edi
+  0x004020f9  5b                           pop ebx
+  0x004020fa  8be5                         mov esp, ebp
+  0x004020fc  5d                           pop ebp
+  0x004020fd  c20400                       ret 4
+  0x00402100  8bc7                         mov eax, edi
+  0x00402102  c1e804                       shr eax, 4
+  0x00402105  56                           push esi
+  0x00402106  40                           inc eax
+  0x00402107  6a06                         push 6
+  0x00402109  0fb7c0                       movzx eax, ax
+  0x0040210c  50                           push eax
+  0x0040210d  53                           push ebx
+  0x0040210e  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00402114  894508                       mov dword ptr [ebp + 8], eax
+  0x00402117  85c0                         test eax, eax
+  0x00402119  0f84af000000                 je 0x4021ce
+  0x0040211f  50                           push eax
+  0x00402120  53                           push ebx
+  0x00402121  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00402127  85c0                         test eax, eax
+  0x00402129  7504                         jne 0x40212f
+  0x0040212b  33f6                         xor esi, esi
+  0x0040212d  eb43                         jmp 0x402172
+  0x0040212f  50                           push eax
+  0x00402130  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402136  8bf0                         mov esi, eax
+  0x00402138  85f6                         test esi, esi
+  0x0040213a  7436                         je 0x402172
+
+--- KERNEL32.dll!FindResourceW @ 0x402230 ---
+  0x004021f7  53                           push ebx
+  0x004021f8  32db                         xor bl, bl
+  0x004021fa  894dfc                       mov dword ptr [ebp - 4], ecx
+  0x004021fd  85d2                         test edx, edx
+  0x004021ff  0f84e2000000                 je 0x4022e7
+  0x00402205  8bc2                         mov eax, edx
+  0x00402207  c1e810                       shr eax, 0x10
+  0x0040220a  85c0                         test eax, eax
+  0x0040220c  0f85d5000000                 jne 0x4022e7
+  0x00402212  57                           push edi
+  0x00402213  0fb7fa                       movzx edi, dx
+  0x00402216  57                           push edi
+  0x00402217  e831420000                   call 0x40644d
+  0x0040221c  8bd8                         mov ebx, eax
+  0x0040221e  85db                         test ebx, ebx
+  0x00402220  0f84be000000                 je 0x4022e4
+  0x00402226  8bc7                         mov eax, edi
+  0x00402228  c1e804                       shr eax, 4
+  0x0040222b  6a06                         push 6
+  0x0040222d  40                           inc eax
+  0x0040222e  50                           push eax
+  0x0040222f  53                           push ebx
+  0x00402230  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00402236  894508                       mov dword ptr [ebp + 8], eax
+  0x00402239  85c0                         test eax, eax
+  0x0040223b  0f84a3000000                 je 0x4022e4
+  0x00402241  56                           push esi
+  0x00402242  50                           push eax
+  0x00402243  53                           push ebx
+  0x00402244  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040224a  85c0                         test eax, eax
+  0x0040224c  7504                         jne 0x402252
+  0x0040224e  33f6                         xor esi, esi
+  0x00402250  eb41                         jmp 0x402293
+  0x00402252  50                           push eax
+  0x00402253  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402259  8bf0                         mov esi, eax
+  0x0040225b  85f6                         test esi, esi
+
+--- KERNEL32.dll!FindResourceW @ 0x404347 ---
+  0x0040431f  cc                           int3 
+  0x00404320  8b81d0000000                 mov eax, dword ptr [ecx + 0xd0]
+  0x00404326  c3                           ret 
+  0x00404327  cc                           int3 
+  0x00404328  cc                           int3 
+  0x00404329  cc                           int3 
+  0x0040432a  cc                           int3 
+  0x0040432b  cc                           int3 
+  0x0040432c  cc                           int3 
+  0x0040432d  cc                           int3 
+  0x0040432e  cc                           int3 
+  0x0040432f  cc                           int3 
+  0x00404330  55                           push ebp
+  0x00404331  8bec                         mov ebp, esp
+  0x00404333  83ec08                       sub esp, 8
+  0x00404336  53                           push ebx
+  0x00404337  56                           push esi
+  0x00404338  57                           push edi
+  0x00404339  68a03c5a00                   push 0x5a3ca0
+  0x0040433e  688f000000                   push 0x8f
+  0x00404343  6a00                         push 0
+  0x00404345  8bf9                         mov edi, ecx
+  0x00404347  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040434d  8bd8                         mov ebx, eax
+  0x0040434f  85db                         test ebx, ebx
+  0x00404351  0f84a7010000                 je 0x4044fe
+  0x00404357  53                           push ebx
+  0x00404358  6a00                         push 0
+  0x0040435a  ff159c025700                 call dword ptr [0x57029c]
+  0x00404360  8bf0                         mov esi, eax
+  0x00404362  8bce                         mov ecx, esi
+  0x00404364  c1e90a                       shr ecx, 0xa
+  0x00404367  898f5c020000                 mov dword ptr [edi + 0x25c], ecx
+  0x0040436d  c1e10a                       shl ecx, 0xa
+  0x00404370  53                           push ebx
+  0x00404371  2bf1                         sub esi, ecx
+  0x00404373  6a00                         push 0
+  0x00404375  8975f8                       mov dword ptr [ebp - 8], esi
+
+--- KERNEL32.dll!FindResourceW @ 0x409f18 ---
+  0x00409ee1  5f                           pop edi
+  0x00409ee2  5e                           pop esi
+  0x00409ee3  5b                           pop ebx
+  0x00409ee4  c9                           leave 
+  0x00409ee5  c3                           ret 
+  0x00409ee6  55                           push ebp
+  0x00409ee7  8bec                         mov ebp, esp
+  0x00409ee9  51                           push ecx
+  0x00409eea  53                           push ebx
+  0x00409eeb  56                           push esi
+  0x00409eec  8bf1                         mov esi, ecx
+  0x00409eee  57                           push edi
+  0x00409eef  83be8400000000               cmp dword ptr [esi + 0x84], 0
+  0x00409ef6  8b9e8c000000                 mov ebx, dword ptr [esi + 0x8c]
+  0x00409efc  8bbe88000000                 mov edi, dword ptr [esi + 0x88]
+  0x00409f02  742a                         je 0x409f2e
+  0x00409f04  e8bcd90000                   call 0x4178c5
+  0x00409f09  6a05                         push 5
+  0x00409f0b  ffb684000000                 push dword ptr [esi + 0x84]
+  0x00409f11  8b400c                       mov eax, dword ptr [eax + 0xc]
+  0x00409f14  50                           push eax
+  0x00409f15  8945fc                       mov dword ptr [ebp - 4], eax
+  0x00409f18  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00409f1e  85c0                         test eax, eax
+  0x00409f20  740c                         je 0x409f2e
+  0x00409f22  50                           push eax
+  0x00409f23  ff75fc                       push dword ptr [ebp - 4]
+  0x00409f26  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00409f2c  8bf8                         mov edi, eax
+  0x00409f2e  85ff                         test edi, edi
+  0x00409f30  7409                         je 0x409f3b
+  0x00409f32  57                           push edi
+  0x00409f33  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00409f39  8bd8                         mov ebx, eax
+  0x00409f3b  33d2                         xor edx, edx
+  0x00409f3d  42                           inc edx
+  0x00409f3e  85db                         test ebx, ebx
+  0x00409f40  7447                         je 0x409f89
+
+--- KERNEL32.dll!FindResourceW @ 0x409fc7 ---
+  0x00409f8d  5b                           pop ebx
+  0x00409f8e  c9                           leave 
+  0x00409f8f  c3                           ret 
+  0x00409f90  55                           push ebp
+  0x00409f91  8bec                         mov ebp, esp
+  0x00409f93  53                           push ebx
+  0x00409f94  56                           push esi
+  0x00409f95  8bf1                         mov esi, ecx
+  0x00409f97  57                           push edi
+  0x00409f98  8b7d08                       mov edi, dword ptr [ebp + 8]
+  0x00409f9b  89be84000000                 mov dword ptr [esi + 0x84], edi
+  0x00409fa1  f7c70000ffff                 test edi, 0xffff0000
+  0x00409fa7  7512                         jne 0x409fbb
+  0x00409fa9  83be8000000000               cmp dword ptr [esi + 0x80], 0
+  0x00409fb0  7509                         jne 0x409fbb
+  0x00409fb2  0fb7c7                       movzx eax, di
+  0x00409fb5  898680000000                 mov dword ptr [esi + 0x80], eax
+  0x00409fbb  e805d90000                   call 0x4178c5
+  0x00409fc0  6a05                         push 5
+  0x00409fc2  57                           push edi
+  0x00409fc3  8b580c                       mov ebx, dword ptr [eax + 0xc]
+  0x00409fc6  53                           push ebx
+  0x00409fc7  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00409fcd  85c0                         test eax, eax
+  0x00409fcf  741a                         je 0x409feb
+  0x00409fd1  50                           push eax
+  0x00409fd2  53                           push ebx
+  0x00409fd3  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00409fd9  85c0                         test eax, eax
+  0x00409fdb  740e                         je 0x409feb
+  0x00409fdd  53                           push ebx
+  0x00409fde  ff750c                       push dword ptr [ebp + 0xc]
+  0x00409fe1  8bce                         mov ecx, esi
+  0x00409fe3  50                           push eax
+  0x00409fe4  e873020000                   call 0x40a25c
+  0x00409fe9  eb02                         jmp 0x409fed
+  0x00409feb  33c0                         xor eax, eax
+  0x00409fed  5f                           pop edi
+
+--- KERNEL32.dll!FindResourceW @ 0x40a009 ---
+  0x00409fdd  53                           push ebx
+  0x00409fde  ff750c                       push dword ptr [ebp + 0xc]
+  0x00409fe1  8bce                         mov ecx, esi
+  0x00409fe3  50                           push eax
+  0x00409fe4  e873020000                   call 0x40a25c
+  0x00409fe9  eb02                         jmp 0x409fed
+  0x00409feb  33c0                         xor eax, eax
+  0x00409fed  5f                           pop edi
+  0x00409fee  5e                           pop esi
+  0x00409fef  5b                           pop ebx
+  0x00409ff0  5d                           pop ebp
+  0x00409ff1  c20800                       ret 8
+  0x00409ff4  55                           push ebp
+  0x00409ff5  8bec                         mov ebp, esp
+  0x00409ff7  56                           push esi
+  0x00409ff8  57                           push edi
+  0x00409ff9  8bf9                         mov edi, ecx
+  0x00409ffb  e8c5d80000                   call 0x4178c5
+  0x0040a000  6a05                         push 5
+  0x0040a002  ff7508                       push dword ptr [ebp + 8]
+  0x0040a005  8b700c                       mov esi, dword ptr [eax + 0xc]
+  0x0040a008  56                           push esi
+  0x0040a009  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040a00f  85c0                         test eax, eax
+  0x0040a011  7421                         je 0x40a034
+  0x0040a013  50                           push eax
+  0x0040a014  56                           push esi
+  0x0040a015  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040a01b  85c0                         test eax, eax
+  0x0040a01d  7415                         je 0x40a034
+  0x0040a01f  50                           push eax
+  0x0040a020  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040a026  56                           push esi
+  0x0040a027  ff750c                       push dword ptr [ebp + 0xc]
+  0x0040a02a  8bcf                         mov ecx, edi
+  0x0040a02c  50                           push eax
+  0x0040a02d  e80a000000                   call 0x40a03c
+  0x0040a032  eb02                         jmp 0x40a036
+
+--- KERNEL32.dll!FindResourceW @ 0x40a37c ---
+  0x0040a32f  5e                           pop esi
+  0x0040a330  5d                           pop ebp
+  0x0040a331  c20c00                       ret 0xc
+  0x0040a334  6a24                         push 0x24
+  0x0040a336  b805105600                   mov eax, 0x561005
+  0x0040a33b  e8506e1300                   call 0x541190
+  0x0040a340  8bf9                         mov edi, ecx
+  0x0040a342  897ddc                       mov dword ptr [ebp - 0x24], edi
+  0x0040a345  8b9f8c000000                 mov ebx, dword ptr [edi + 0x8c]
+  0x0040a34b  8bb788000000                 mov esi, dword ptr [edi + 0x88]
+  0x0040a351  895de8                       mov dword ptr [ebp - 0x18], ebx
+  0x0040a354  e86cd50000                   call 0x4178c5
+  0x0040a359  83bf8400000000               cmp dword ptr [edi + 0x84], 0
+  0x0040a360  8b400c                       mov eax, dword ptr [eax + 0xc]
+  0x0040a363  8945e0                       mov dword ptr [ebp - 0x20], eax
+  0x0040a366  742b                         je 0x40a393
+  0x0040a368  e858d50000                   call 0x4178c5
+  0x0040a36d  6a05                         push 5
+  0x0040a36f  ffb784000000                 push dword ptr [edi + 0x84]
+  0x0040a375  8b580c                       mov ebx, dword ptr [eax + 0xc]
+  0x0040a378  53                           push ebx
+  0x0040a379  895de0                       mov dword ptr [ebp - 0x20], ebx
+  0x0040a37c  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040a382  85c0                         test eax, eax
+  0x0040a384  7421                         je 0x40a3a7
+  0x0040a386  50                           push eax
+  0x0040a387  53                           push ebx
+  0x0040a388  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040a38e  8b5de8                       mov ebx, dword ptr [ebp - 0x18]
+  0x0040a391  8bf0                         mov esi, eax
+  0x0040a393  85f6                         test esi, esi
+  0x0040a395  740c                         je 0x40a3a3
+  0x0040a397  56                           push esi
+  0x0040a398  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040a39e  8bd8                         mov ebx, eax
+  0x0040a3a0  8945e8                       mov dword ptr [ebp - 0x18], eax
+  0x0040a3a3  85db                         test ebx, ebx
+  0x0040a3a5  7508                         jne 0x40a3af
+
+--- KERNEL32.dll!FindResourceW @ 0x412148 ---
+  0x00412116  e8b1fe1200                   call 0x541fcc
+  0x0041211b  33c9                         xor ecx, ecx
+  0x0041211d  85c0                         test eax, eax
+  0x0041211f  0f48c8                       cmovs ecx, eax
+  0x00412122  8bc1                         mov eax, ecx
+  0x00412124  c3                           ret 
+  0x00412125  33c0                         xor eax, eax
+  0x00412127  c3                           ret 
+  0x00412128  55                           push ebp
+  0x00412129  8bec                         mov ebp, esp
+  0x0041212b  53                           push ebx
+  0x0041212c  56                           push esi
+  0x0041212d  33f6                         xor esi, esi
+  0x0041212f  8bd9                         mov ebx, ecx
+  0x00412131  57                           push edi
+  0x00412132  397508                       cmp dword ptr [ebp + 8], esi
+  0x00412135  7430                         je 0x412167
+  0x00412137  e889570000                   call 0x4178c5
+  0x0041213c  68f0000000                   push 0xf0
+  0x00412141  ff7508                       push dword ptr [ebp + 8]
+  0x00412144  8b780c                       mov edi, dword ptr [eax + 0xc]
+  0x00412147  57                           push edi
+  0x00412148  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0041214e  85c0                         test eax, eax
+  0x00412150  7415                         je 0x412167
+  0x00412152  50                           push eax
+  0x00412153  57                           push edi
+  0x00412154  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0041215a  85c0                         test eax, eax
+  0x0041215c  7411                         je 0x41216f
+  0x0041215e  50                           push eax
+  0x0041215f  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00412165  8bf0                         mov esi, eax
+  0x00412167  56                           push esi
+  0x00412168  8bcb                         mov ecx, ebx
+  0x0041216a  e810590000                   call 0x417a7f
+  0x0041216f  5f                           pop edi
+  0x00412170  5e                           pop esi
+
+--- KERNEL32.dll!FindResourceW @ 0x412bc8 ---
+  0x00412b8f  51                           push ecx
+  0x00412b90  53                           push ebx
+  0x00412b91  56                           push esi
+  0x00412b92  8bf1                         mov esi, ecx
+  0x00412b94  57                           push edi
+  0x00412b95  85f6                         test esi, esi
+  0x00412b97  747c                         je 0x412c15
+  0x00412b99  837e2000                     cmp dword ptr [esi + 0x20], 0
+  0x00412b9d  7476                         je 0x412c15
+  0x00412b9f  ff7620                       push dword ptr [esi + 0x20]
+  0x00412ba2  ff1554075700                 call dword ptr [0x570754]
+  0x00412ba8  85c0                         test eax, eax
+  0x00412baa  7469                         je 0x412c15
+  0x00412bac  837d0800                     cmp dword ptr [ebp + 8], 0
+  0x00412bb0  7463                         je 0x412c15
+  0x00412bb2  33ff                         xor edi, edi
+  0x00412bb4  897dfc                       mov dword ptr [ebp - 4], edi
+  0x00412bb7  e8094d0000                   call 0x4178c5
+  0x00412bbc  6848455700                   push 0x574548
+  0x00412bc1  ff7508                       push dword ptr [ebp + 8]
+  0x00412bc4  8b580c                       mov ebx, dword ptr [eax + 0xc]
+  0x00412bc7  53                           push ebx
+  0x00412bc8  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00412bce  8945f8                       mov dword ptr [ebp - 8], eax
+  0x00412bd1  85c0                         test eax, eax
+  0x00412bd3  7422                         je 0x412bf7
+  0x00412bd5  50                           push eax
+  0x00412bd6  53                           push ebx
+  0x00412bd7  ff159c025700                 call dword ptr [0x57029c]
+  0x00412bdd  ff75f8                       push dword ptr [ebp - 8]
+  0x00412be0  8945fc                       mov dword ptr [ebp - 4], eax
+  0x00412be3  53                           push ebx
+  0x00412be4  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00412bea  85c0                         test eax, eax
+  0x00412bec  7427                         je 0x412c15
+  0x00412bee  50                           push eax
+  0x00412bef  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00412bf5  8bf8                         mov edi, eax
+
+--- KERNEL32.dll!FindResourceW @ 0x4284bd ---
+  0x0042848a  ffd6                         call esi
+  0x0042848c  5f                           pop edi
+  0x0042848d  5e                           pop esi
+  0x0042848e  c9                           leave 
+  0x0042848f  c21c00                       ret 0x1c
+  0x00428492  55                           push ebp
+  0x00428493  8bec                         mov ebp, esp
+  0x00428495  83ec20                       sub esp, 0x20
+  0x00428498  53                           push ebx
+  0x00428499  56                           push esi
+  0x0042849a  57                           push edi
+  0x0042849b  8b7d08                       mov edi, dword ptr [ebp + 8]
+  0x0042849e  8bd9                         mov ebx, ecx
+  0x004284a0  895de8                       mov dword ptr [ebp - 0x18], ebx
+  0x004284a3  85ff                         test edi, edi
+  0x004284a5  0f844d020000                 je 0x4286f8
+  0x004284ab  e815f4feff                   call 0x4178c5
+  0x004284b0  68f1000000                   push 0xf1
+  0x004284b5  8b700c                       mov esi, dword ptr [eax + 0xc]
+  0x004284b8  0fb7c7                       movzx eax, di
+  0x004284bb  50                           push eax
+  0x004284bc  56                           push esi
+  0x004284bd  ff15a8025700                 call dword ptr [0x5702a8]
+  0x004284c3  85c0                         test eax, eax
+  0x004284c5  0f8429020000                 je 0x4286f4
+  0x004284cb  50                           push eax
+  0x004284cc  56                           push esi
+  0x004284cd  ff15a4025700                 call dword ptr [0x5702a4]
+  0x004284d3  85c0                         test eax, eax
+  0x004284d5  0f8419020000                 je 0x4286f4
+  0x004284db  50                           push eax
+  0x004284dc  ff15a0025700                 call dword ptr [0x5702a0]
+  0x004284e2  8bf8                         mov edi, eax
+  0x004284e4  85ff                         test edi, edi
+  0x004284e6  0f8408020000                 je 0x4286f4
+  0x004284ec  0fb74706                     movzx eax, word ptr [edi + 6]
+  0x004284f0  6a04                         push 4
+  0x004284f2  59                           pop ecx
+
+--- KERNEL32.dll!FindResourceW @ 0x43e371 ---
+  0x0043e349  ffd6                         call esi
+  0x0043e34b  f7d8                         neg eax
+  0x0043e34d  5f                           pop edi
+  0x0043e34e  1bc0                         sbb eax, eax
+  0x0043e350  40                           inc eax
+  0x0043e351  5e                           pop esi
+  0x0043e352  c3                           ret 
+  0x0043e353  55                           push ebp
+  0x0043e354  8bec                         mov ebp, esp
+  0x0043e356  51                           push ecx
+  0x0043e357  53                           push ebx
+  0x0043e358  56                           push esi
+  0x0043e359  57                           push edi
+  0x0043e35a  8b7d08                       mov edi, dword ptr [ebp + 8]
+  0x0043e35d  8bd9                         mov ebx, ecx
+  0x0043e35f  895dfc                       mov dword ptr [ebp - 4], ebx
+  0x0043e362  f6470401                     test byte ptr [edi + 4], 1
+  0x0043e366  8b770c                       mov esi, dword ptr [edi + 0xc]
+  0x0043e369  753e                         jne 0x43e3a9
+  0x0043e36b  6a05                         push 5
+  0x0043e36d  56                           push esi
+  0x0043e36e  ff7708                       push dword ptr [edi + 8]
+  0x0043e371  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0043e377  8bf0                         mov esi, eax
+  0x0043e379  85f6                         test esi, esi
+  0x0043e37b  7505                         jne 0x43e382
+  0x0043e37d  e8d3e7fcff                   call 0x40cb55
+  0x0043e382  56                           push esi
+  0x0043e383  ff7708                       push dword ptr [edi + 8]
+  0x0043e386  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0043e38c  8bf0                         mov esi, eax
+  0x0043e38e  85f6                         test esi, esi
+  0x0043e390  7505                         jne 0x43e397
+  0x0043e392  e8bee7fcff                   call 0x40cb55
+  0x0043e397  56                           push esi
+  0x0043e398  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0043e39e  8bf0                         mov esi, eax
+  0x0043e3a0  85f6                         test esi, esi
+
+--- KERNEL32.dll!SizeofResource @ 0x402010 ---
+  0x00401fe7  5d                           pop ebp
+  0x00401fe8  c3                           ret 
+  0x00401fe9  56                           push esi
+  0x00401fea  50                           push eax
+  0x00401feb  53                           push ebx
+  0x00401fec  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00401ff2  85c0                         test eax, eax
+  0x00401ff4  7509                         jne 0x401fff
+  0x00401ff6  33f6                         xor esi, esi
+  0x00401ff8  8bc6                         mov eax, esi
+  0x00401ffa  5e                           pop esi
+  0x00401ffb  5f                           pop edi
+  0x00401ffc  5b                           pop ebx
+  0x00401ffd  5d                           pop ebp
+  0x00401ffe  c3                           ret 
+  0x00401fff  50                           push eax
+  0x00402000  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402006  8bf0                         mov esi, eax
+  0x00402008  85f6                         test esi, esi
+  0x0040200a  74ea                         je 0x401ff6
+  0x0040200c  ff750c                       push dword ptr [ebp + 0xc]
+  0x0040200f  53                           push ebx
+  0x00402010  ff159c025700                 call dword ptr [0x57029c]
+  0x00402016  8d0c06                       lea ecx, [esi + eax]
+  0x00402019  83e70f                       and edi, 0xf
+  0x0040201c  7614                         jbe 0x402032
+  0x0040201e  6690                         nop 
+  0x00402020  3bf1                         cmp esi, ecx
+  0x00402022  73d2                         jae 0x401ff6
+  0x00402024  0fb706                       movzx eax, word ptr [esi]
+  0x00402027  8d3446                       lea esi, [esi + eax*2]
+  0x0040202a  83c602                       add esi, 2
+  0x0040202d  83ef01                       sub edi, 1
+  0x00402030  75ee                         jne 0x402020
+  0x00402032  3bf1                         cmp esi, ecx
+  0x00402034  73c0                         jae 0x401ff6
+  0x00402036  33c0                         xor eax, eax
+  0x00402038  663906                       cmp word ptr [esi], ax
+
+--- KERNEL32.dll!SizeofResource @ 0x402140 ---
+  0x00402107  6a06                         push 6
+  0x00402109  0fb7c0                       movzx eax, ax
+  0x0040210c  50                           push eax
+  0x0040210d  53                           push ebx
+  0x0040210e  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00402114  894508                       mov dword ptr [ebp + 8], eax
+  0x00402117  85c0                         test eax, eax
+  0x00402119  0f84af000000                 je 0x4021ce
+  0x0040211f  50                           push eax
+  0x00402120  53                           push ebx
+  0x00402121  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00402127  85c0                         test eax, eax
+  0x00402129  7504                         jne 0x40212f
+  0x0040212b  33f6                         xor esi, esi
+  0x0040212d  eb43                         jmp 0x402172
+  0x0040212f  50                           push eax
+  0x00402130  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402136  8bf0                         mov esi, eax
+  0x00402138  85f6                         test esi, esi
+  0x0040213a  7436                         je 0x402172
+  0x0040213c  ff7508                       push dword ptr [ebp + 8]
+  0x0040213f  53                           push ebx
+  0x00402140  ff159c025700                 call dword ptr [0x57029c]
+  0x00402146  8d0c06                       lea ecx, [esi + eax]
+  0x00402149  83e70f                       and edi, 0xf
+  0x0040214c  7614                         jbe 0x402162
+  0x0040214e  6690                         nop 
+  0x00402150  3bf1                         cmp esi, ecx
+  0x00402152  7312                         jae 0x402166
+  0x00402154  0fb706                       movzx eax, word ptr [esi]
+  0x00402157  8d3446                       lea esi, [esi + eax*2]
+  0x0040215a  83c602                       add esi, 2
+  0x0040215d  83ef01                       sub edi, 1
+  0x00402160  75ee                         jne 0x402150
+  0x00402162  3bf1                         cmp esi, ecx
+  0x00402164  7204                         jb 0x40216a
+  0x00402166  33f6                         xor esi, esi
+  0x00402168  eb08                         jmp 0x402172
+
+--- KERNEL32.dll!SizeofResource @ 0x402263 ---
+  0x0040222d  40                           inc eax
+  0x0040222e  50                           push eax
+  0x0040222f  53                           push ebx
+  0x00402230  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00402236  894508                       mov dword ptr [ebp + 8], eax
+  0x00402239  85c0                         test eax, eax
+  0x0040223b  0f84a3000000                 je 0x4022e4
+  0x00402241  56                           push esi
+  0x00402242  50                           push eax
+  0x00402243  53                           push ebx
+  0x00402244  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040224a  85c0                         test eax, eax
+  0x0040224c  7504                         jne 0x402252
+  0x0040224e  33f6                         xor esi, esi
+  0x00402250  eb41                         jmp 0x402293
+  0x00402252  50                           push eax
+  0x00402253  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402259  8bf0                         mov esi, eax
+  0x0040225b  85f6                         test esi, esi
+  0x0040225d  7434                         je 0x402293
+  0x0040225f  ff7508                       push dword ptr [ebp + 8]
+  0x00402262  53                           push ebx
+  0x00402263  ff159c025700                 call dword ptr [0x57029c]
+  0x00402269  8d0c06                       lea ecx, [esi + eax]
+  0x0040226c  83e70f                       and edi, 0xf
+  0x0040226f  7612                         jbe 0x402283
+  0x00402271  3bf1                         cmp esi, ecx
+  0x00402273  7312                         jae 0x402287
+  0x00402275  0fb706                       movzx eax, word ptr [esi]
+  0x00402278  8d3446                       lea esi, [esi + eax*2]
+  0x0040227b  83c602                       add esi, 2
+  0x0040227e  83ef01                       sub edi, 1
+  0x00402281  75ee                         jne 0x402271
+  0x00402283  3bf1                         cmp esi, ecx
+  0x00402285  7204                         jb 0x40228b
+  0x00402287  33f6                         xor esi, esi
+  0x00402289  eb08                         jmp 0x402293
+  0x0040228b  33c0                         xor eax, eax
+
+--- KERNEL32.dll!SizeofResource @ 0x40435a ---
+  0x0040432a  cc                           int3 
+  0x0040432b  cc                           int3 
+  0x0040432c  cc                           int3 
+  0x0040432d  cc                           int3 
+  0x0040432e  cc                           int3 
+  0x0040432f  cc                           int3 
+  0x00404330  55                           push ebp
+  0x00404331  8bec                         mov ebp, esp
+  0x00404333  83ec08                       sub esp, 8
+  0x00404336  53                           push ebx
+  0x00404337  56                           push esi
+  0x00404338  57                           push edi
+  0x00404339  68a03c5a00                   push 0x5a3ca0
+  0x0040433e  688f000000                   push 0x8f
+  0x00404343  6a00                         push 0
+  0x00404345  8bf9                         mov edi, ecx
+  0x00404347  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040434d  8bd8                         mov ebx, eax
+  0x0040434f  85db                         test ebx, ebx
+  0x00404351  0f84a7010000                 je 0x4044fe
+  0x00404357  53                           push ebx
+  0x00404358  6a00                         push 0
+  0x0040435a  ff159c025700                 call dword ptr [0x57029c]
+  0x00404360  8bf0                         mov esi, eax
+  0x00404362  8bce                         mov ecx, esi
+  0x00404364  c1e90a                       shr ecx, 0xa
+  0x00404367  898f5c020000                 mov dword ptr [edi + 0x25c], ecx
+  0x0040436d  c1e10a                       shl ecx, 0xa
+  0x00404370  53                           push ebx
+  0x00404371  2bf1                         sub esi, ecx
+  0x00404373  6a00                         push 0
+  0x00404375  8975f8                       mov dword ptr [ebp - 8], esi
+  0x00404378  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040437e  85c0                         test eax, eax
+  0x00404380  0f8478010000                 je 0x4044fe
+  0x00404386  50                           push eax
+  0x00404387  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040438d  89877c5a0200                 mov dword ptr [edi + 0x25a7c], eax
+
+--- KERNEL32.dll!SizeofResource @ 0x412bd7 ---
+  0x00412b97  747c                         je 0x412c15
+  0x00412b99  837e2000                     cmp dword ptr [esi + 0x20], 0
+  0x00412b9d  7476                         je 0x412c15
+  0x00412b9f  ff7620                       push dword ptr [esi + 0x20]
+  0x00412ba2  ff1554075700                 call dword ptr [0x570754]
+  0x00412ba8  85c0                         test eax, eax
+  0x00412baa  7469                         je 0x412c15
+  0x00412bac  837d0800                     cmp dword ptr [ebp + 8], 0
+  0x00412bb0  7463                         je 0x412c15
+  0x00412bb2  33ff                         xor edi, edi
+  0x00412bb4  897dfc                       mov dword ptr [ebp - 4], edi
+  0x00412bb7  e8094d0000                   call 0x4178c5
+  0x00412bbc  6848455700                   push 0x574548
+  0x00412bc1  ff7508                       push dword ptr [ebp + 8]
+  0x00412bc4  8b580c                       mov ebx, dword ptr [eax + 0xc]
+  0x00412bc7  53                           push ebx
+  0x00412bc8  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00412bce  8945f8                       mov dword ptr [ebp - 8], eax
+  0x00412bd1  85c0                         test eax, eax
+  0x00412bd3  7422                         je 0x412bf7
+  0x00412bd5  50                           push eax
+  0x00412bd6  53                           push ebx
+  0x00412bd7  ff159c025700                 call dword ptr [0x57029c]
+  0x00412bdd  ff75f8                       push dword ptr [ebp - 8]
+  0x00412be0  8945fc                       mov dword ptr [ebp - 4], eax
+  0x00412be3  53                           push ebx
+  0x00412be4  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00412bea  85c0                         test eax, eax
+  0x00412bec  7427                         je 0x412c15
+  0x00412bee  50                           push eax
+  0x00412bef  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00412bf5  8bf8                         mov edi, eax
+  0x00412bf7  ff75fc                       push dword ptr [ebp - 4]
+  0x00412bfa  57                           push edi
+  0x00412bfb  56                           push esi
+  0x00412bfc  e8019d0200                   call 0x43c902
+  0x00412c01  8bf8                         mov edi, eax
+  0x00412c03  83c40c                       add esp, 0xc
+
+--- KERNEL32.dll!SizeofResource @ 0x44e72c ---
+  0x0044e6f2  7508                         jne 0x44e6fc
+  0x0044e6f4  e8cc91fcff                   call 0x4178c5
+  0x0044e6f9  8b700c                       mov esi, dword ptr [eax + 0xc]
+  0x0044e6fc  6834b05700                   push 0x57b034
+  0x0044e701  ff7508                       push dword ptr [ebp + 8]
+  0x0044e704  56                           push esi
+  0x0044e705  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0044e70b  8bf8                         mov edi, eax
+  0x0044e70d  85ff                         test edi, edi
+  0x0044e70f  742d                         je 0x44e73e
+  0x0044e711  57                           push edi
+  0x0044e712  56                           push esi
+  0x0044e713  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0044e719  85c0                         test eax, eax
+  0x0044e71b  7421                         je 0x44e73e
+  0x0044e71d  50                           push eax
+  0x0044e71e  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0044e724  8bd8                         mov ebx, eax
+  0x0044e726  85db                         test ebx, ebx
+  0x0044e728  7414                         je 0x44e73e
+  0x0044e72a  57                           push edi
+  0x0044e72b  56                           push esi
+  0x0044e72c  ff159c025700                 call dword ptr [0x57029c]
+  0x0044e732  8b4dfc                       mov ecx, dword ptr [ebp - 4]
+  0x0044e735  50                           push eax
+  0x0044e736  53                           push ebx
+  0x0044e737  e80b000000                   call 0x44e747
+  0x0044e73c  eb02                         jmp 0x44e740
+  0x0044e73e  33c0                         xor eax, eax
+  0x0044e740  5f                           pop edi
+  0x0044e741  5e                           pop esi
+  0x0044e742  5b                           pop ebx
+  0x0044e743  c9                           leave 
+  0x0044e744  c20800                       ret 8
+  0x0044e747  55                           push ebp
+  0x0044e748  8bec                         mov ebp, esp
+  0x0044e74a  51                           push ecx
+  0x0044e74b  56                           push esi
+
+--- KERNEL32.dll!LoadResource @ 0x401fec ---
+  0x00401fc3  53                           push ebx
+  0x00401fc4  8b5d08                       mov ebx, dword ptr [ebp + 8]
+  0x00401fc7  57                           push edi
+  0x00401fc8  8b7d0c                       mov edi, dword ptr [ebp + 0xc]
+  0x00401fcb  8bc7                         mov eax, edi
+  0x00401fcd  c1e804                       shr eax, 4
+  0x00401fd0  40                           inc eax
+  0x00401fd1  6a06                         push 6
+  0x00401fd3  0fb7c0                       movzx eax, ax
+  0x00401fd6  50                           push eax
+  0x00401fd7  53                           push ebx
+  0x00401fd8  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00401fde  89450c                       mov dword ptr [ebp + 0xc], eax
+  0x00401fe1  85c0                         test eax, eax
+  0x00401fe3  7504                         jne 0x401fe9
+  0x00401fe5  5f                           pop edi
+  0x00401fe6  5b                           pop ebx
+  0x00401fe7  5d                           pop ebp
+  0x00401fe8  c3                           ret 
+  0x00401fe9  56                           push esi
+  0x00401fea  50                           push eax
+  0x00401feb  53                           push ebx
+  0x00401fec  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00401ff2  85c0                         test eax, eax
+  0x00401ff4  7509                         jne 0x401fff
+  0x00401ff6  33f6                         xor esi, esi
+  0x00401ff8  8bc6                         mov eax, esi
+  0x00401ffa  5e                           pop esi
+  0x00401ffb  5f                           pop edi
+  0x00401ffc  5b                           pop ebx
+  0x00401ffd  5d                           pop ebp
+  0x00401ffe  c3                           ret 
+  0x00401fff  50                           push eax
+  0x00402000  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402006  8bf0                         mov esi, eax
+  0x00402008  85f6                         test esi, esi
+  0x0040200a  74ea                         je 0x401ff6
+  0x0040200c  ff750c                       push dword ptr [ebp + 0xc]
+
+--- KERNEL32.dll!LoadResource @ 0x402121 ---
+  0x004020f2  8bd8                         mov ebx, eax
+  0x004020f4  85db                         test ebx, ebx
+  0x004020f6  7508                         jne 0x402100
+  0x004020f8  5f                           pop edi
+  0x004020f9  5b                           pop ebx
+  0x004020fa  8be5                         mov esp, ebp
+  0x004020fc  5d                           pop ebp
+  0x004020fd  c20400                       ret 4
+  0x00402100  8bc7                         mov eax, edi
+  0x00402102  c1e804                       shr eax, 4
+  0x00402105  56                           push esi
+  0x00402106  40                           inc eax
+  0x00402107  6a06                         push 6
+  0x00402109  0fb7c0                       movzx eax, ax
+  0x0040210c  50                           push eax
+  0x0040210d  53                           push ebx
+  0x0040210e  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00402114  894508                       mov dword ptr [ebp + 8], eax
+  0x00402117  85c0                         test eax, eax
+  0x00402119  0f84af000000                 je 0x4021ce
+  0x0040211f  50                           push eax
+  0x00402120  53                           push ebx
+  0x00402121  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00402127  85c0                         test eax, eax
+  0x00402129  7504                         jne 0x40212f
+  0x0040212b  33f6                         xor esi, esi
+  0x0040212d  eb43                         jmp 0x402172
+  0x0040212f  50                           push eax
+  0x00402130  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402136  8bf0                         mov esi, eax
+  0x00402138  85f6                         test esi, esi
+  0x0040213a  7436                         je 0x402172
+  0x0040213c  ff7508                       push dword ptr [ebp + 8]
+  0x0040213f  53                           push ebx
+  0x00402140  ff159c025700                 call dword ptr [0x57029c]
+  0x00402146  8d0c06                       lea ecx, [esi + eax]
+  0x00402149  83e70f                       and edi, 0xf
+  0x0040214c  7614                         jbe 0x402162
+
+--- KERNEL32.dll!LoadResource @ 0x402244 ---
+  0x0040220a  85c0                         test eax, eax
+  0x0040220c  0f85d5000000                 jne 0x4022e7
+  0x00402212  57                           push edi
+  0x00402213  0fb7fa                       movzx edi, dx
+  0x00402216  57                           push edi
+  0x00402217  e831420000                   call 0x40644d
+  0x0040221c  8bd8                         mov ebx, eax
+  0x0040221e  85db                         test ebx, ebx
+  0x00402220  0f84be000000                 je 0x4022e4
+  0x00402226  8bc7                         mov eax, edi
+  0x00402228  c1e804                       shr eax, 4
+  0x0040222b  6a06                         push 6
+  0x0040222d  40                           inc eax
+  0x0040222e  50                           push eax
+  0x0040222f  53                           push ebx
+  0x00402230  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00402236  894508                       mov dword ptr [ebp + 8], eax
+  0x00402239  85c0                         test eax, eax
+  0x0040223b  0f84a3000000                 je 0x4022e4
+  0x00402241  56                           push esi
+  0x00402242  50                           push eax
+  0x00402243  53                           push ebx
+  0x00402244  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040224a  85c0                         test eax, eax
+  0x0040224c  7504                         jne 0x402252
+  0x0040224e  33f6                         xor esi, esi
+  0x00402250  eb41                         jmp 0x402293
+  0x00402252  50                           push eax
+  0x00402253  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402259  8bf0                         mov esi, eax
+  0x0040225b  85f6                         test esi, esi
+  0x0040225d  7434                         je 0x402293
+  0x0040225f  ff7508                       push dword ptr [ebp + 8]
+  0x00402262  53                           push ebx
+  0x00402263  ff159c025700                 call dword ptr [0x57029c]
+  0x00402269  8d0c06                       lea ecx, [esi + eax]
+  0x0040226c  83e70f                       and edi, 0xf
+  0x0040226f  7612                         jbe 0x402283
+
+--- KERNEL32.dll!LoadResource @ 0x404378 ---
+  0x00404337  56                           push esi
+  0x00404338  57                           push edi
+  0x00404339  68a03c5a00                   push 0x5a3ca0
+  0x0040433e  688f000000                   push 0x8f
+  0x00404343  6a00                         push 0
+  0x00404345  8bf9                         mov edi, ecx
+  0x00404347  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040434d  8bd8                         mov ebx, eax
+  0x0040434f  85db                         test ebx, ebx
+  0x00404351  0f84a7010000                 je 0x4044fe
+  0x00404357  53                           push ebx
+  0x00404358  6a00                         push 0
+  0x0040435a  ff159c025700                 call dword ptr [0x57029c]
+  0x00404360  8bf0                         mov esi, eax
+  0x00404362  8bce                         mov ecx, esi
+  0x00404364  c1e90a                       shr ecx, 0xa
+  0x00404367  898f5c020000                 mov dword ptr [edi + 0x25c], ecx
+  0x0040436d  c1e10a                       shl ecx, 0xa
+  0x00404370  53                           push ebx
+  0x00404371  2bf1                         sub esi, ecx
+  0x00404373  6a00                         push 0
+  0x00404375  8975f8                       mov dword ptr [ebp - 8], esi
+  0x00404378  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040437e  85c0                         test eax, eax
+  0x00404380  0f8478010000                 je 0x4044fe
+  0x00404386  50                           push eax
+  0x00404387  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040438d  89877c5a0200                 mov dword ptr [edi + 0x25a7c], eax
+  0x00404393  33db                         xor ebx, ebx
+  0x00404395  8b875c020000                 mov eax, dword ptr [edi + 0x25c]
+  0x0040439b  85c0                         test eax, eax
+  0x0040439d  0f8ea5000000                 jle 0x404448
+  0x004043a3  8bf3                         mov esi, ebx
+  0x004043a5  8d8760020000                 lea eax, [edi + 0x260]
+  0x004043ab  6800040000                   push 0x400
+  0x004043b0  c1e60a                       shl esi, 0xa
+  0x004043b3  03c6                         add eax, esi
+  0x004043b5  6a00                         push 0
+
+--- KERNEL32.dll!LoadResource @ 0x409f26 ---
+  0x00409ee6  55                           push ebp
+  0x00409ee7  8bec                         mov ebp, esp
+  0x00409ee9  51                           push ecx
+  0x00409eea  53                           push ebx
+  0x00409eeb  56                           push esi
+  0x00409eec  8bf1                         mov esi, ecx
+  0x00409eee  57                           push edi
+  0x00409eef  83be8400000000               cmp dword ptr [esi + 0x84], 0
+  0x00409ef6  8b9e8c000000                 mov ebx, dword ptr [esi + 0x8c]
+  0x00409efc  8bbe88000000                 mov edi, dword ptr [esi + 0x88]
+  0x00409f02  742a                         je 0x409f2e
+  0x00409f04  e8bcd90000                   call 0x4178c5
+  0x00409f09  6a05                         push 5
+  0x00409f0b  ffb684000000                 push dword ptr [esi + 0x84]
+  0x00409f11  8b400c                       mov eax, dword ptr [eax + 0xc]
+  0x00409f14  50                           push eax
+  0x00409f15  8945fc                       mov dword ptr [ebp - 4], eax
+  0x00409f18  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00409f1e  85c0                         test eax, eax
+  0x00409f20  740c                         je 0x409f2e
+  0x00409f22  50                           push eax
+  0x00409f23  ff75fc                       push dword ptr [ebp - 4]
+  0x00409f26  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00409f2c  8bf8                         mov edi, eax
+  0x00409f2e  85ff                         test edi, edi
+  0x00409f30  7409                         je 0x409f3b
+  0x00409f32  57                           push edi
+  0x00409f33  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00409f39  8bd8                         mov ebx, eax
+  0x00409f3b  33d2                         xor edx, edx
+  0x00409f3d  42                           inc edx
+  0x00409f3e  85db                         test ebx, ebx
+  0x00409f40  7447                         je 0x409f89
+  0x00409f42  0fb74b02                     movzx ecx, word ptr [ebx + 2]
+  0x00409f46  bfffff0000                   mov edi, 0xffff
+  0x00409f4b  6a14                         push 0x14
+  0x00409f4d  5e                           pop esi
+  0x00409f4e  6a0c                         push 0xc
+
+--- KERNEL32.dll!LoadResource @ 0x409fd3 ---
+  0x00409f93  53                           push ebx
+  0x00409f94  56                           push esi
+  0x00409f95  8bf1                         mov esi, ecx
+  0x00409f97  57                           push edi
+  0x00409f98  8b7d08                       mov edi, dword ptr [ebp + 8]
+  0x00409f9b  89be84000000                 mov dword ptr [esi + 0x84], edi
+  0x00409fa1  f7c70000ffff                 test edi, 0xffff0000
+  0x00409fa7  7512                         jne 0x409fbb
+  0x00409fa9  83be8000000000               cmp dword ptr [esi + 0x80], 0
+  0x00409fb0  7509                         jne 0x409fbb
+  0x00409fb2  0fb7c7                       movzx eax, di
+  0x00409fb5  898680000000                 mov dword ptr [esi + 0x80], eax
+  0x00409fbb  e805d90000                   call 0x4178c5
+  0x00409fc0  6a05                         push 5
+  0x00409fc2  57                           push edi
+  0x00409fc3  8b580c                       mov ebx, dword ptr [eax + 0xc]
+  0x00409fc6  53                           push ebx
+  0x00409fc7  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00409fcd  85c0                         test eax, eax
+  0x00409fcf  741a                         je 0x409feb
+  0x00409fd1  50                           push eax
+  0x00409fd2  53                           push ebx
+  0x00409fd3  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00409fd9  85c0                         test eax, eax
+  0x00409fdb  740e                         je 0x409feb
+  0x00409fdd  53                           push ebx
+  0x00409fde  ff750c                       push dword ptr [ebp + 0xc]
+  0x00409fe1  8bce                         mov ecx, esi
+  0x00409fe3  50                           push eax
+  0x00409fe4  e873020000                   call 0x40a25c
+  0x00409fe9  eb02                         jmp 0x409fed
+  0x00409feb  33c0                         xor eax, eax
+  0x00409fed  5f                           pop edi
+  0x00409fee  5e                           pop esi
+  0x00409fef  5b                           pop ebx
+  0x00409ff0  5d                           pop ebp
+  0x00409ff1  c20800                       ret 8
+  0x00409ff4  55                           push ebp
+
+--- KERNEL32.dll!LoadResource @ 0x40a015 ---
+  0x00409fe9  eb02                         jmp 0x409fed
+  0x00409feb  33c0                         xor eax, eax
+  0x00409fed  5f                           pop edi
+  0x00409fee  5e                           pop esi
+  0x00409fef  5b                           pop ebx
+  0x00409ff0  5d                           pop ebp
+  0x00409ff1  c20800                       ret 8
+  0x00409ff4  55                           push ebp
+  0x00409ff5  8bec                         mov ebp, esp
+  0x00409ff7  56                           push esi
+  0x00409ff8  57                           push edi
+  0x00409ff9  8bf9                         mov edi, ecx
+  0x00409ffb  e8c5d80000                   call 0x4178c5
+  0x0040a000  6a05                         push 5
+  0x0040a002  ff7508                       push dword ptr [ebp + 8]
+  0x0040a005  8b700c                       mov esi, dword ptr [eax + 0xc]
+  0x0040a008  56                           push esi
+  0x0040a009  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040a00f  85c0                         test eax, eax
+  0x0040a011  7421                         je 0x40a034
+  0x0040a013  50                           push eax
+  0x0040a014  56                           push esi
+  0x0040a015  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040a01b  85c0                         test eax, eax
+  0x0040a01d  7415                         je 0x40a034
+  0x0040a01f  50                           push eax
+  0x0040a020  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040a026  56                           push esi
+  0x0040a027  ff750c                       push dword ptr [ebp + 0xc]
+  0x0040a02a  8bcf                         mov ecx, edi
+  0x0040a02c  50                           push eax
+  0x0040a02d  e80a000000                   call 0x40a03c
+  0x0040a032  eb02                         jmp 0x40a036
+  0x0040a034  33c0                         xor eax, eax
+  0x0040a036  5f                           pop edi
+  0x0040a037  5e                           pop esi
+  0x0040a038  5d                           pop ebp
+  0x0040a039  c20800                       ret 8
+
+--- KERNEL32.dll!LoadResource @ 0x40a388 ---
+  0x0040a33b  e8506e1300                   call 0x541190
+  0x0040a340  8bf9                         mov edi, ecx
+  0x0040a342  897ddc                       mov dword ptr [ebp - 0x24], edi
+  0x0040a345  8b9f8c000000                 mov ebx, dword ptr [edi + 0x8c]
+  0x0040a34b  8bb788000000                 mov esi, dword ptr [edi + 0x88]
+  0x0040a351  895de8                       mov dword ptr [ebp - 0x18], ebx
+  0x0040a354  e86cd50000                   call 0x4178c5
+  0x0040a359  83bf8400000000               cmp dword ptr [edi + 0x84], 0
+  0x0040a360  8b400c                       mov eax, dword ptr [eax + 0xc]
+  0x0040a363  8945e0                       mov dword ptr [ebp - 0x20], eax
+  0x0040a366  742b                         je 0x40a393
+  0x0040a368  e858d50000                   call 0x4178c5
+  0x0040a36d  6a05                         push 5
+  0x0040a36f  ffb784000000                 push dword ptr [edi + 0x84]
+  0x0040a375  8b580c                       mov ebx, dword ptr [eax + 0xc]
+  0x0040a378  53                           push ebx
+  0x0040a379  895de0                       mov dword ptr [ebp - 0x20], ebx
+  0x0040a37c  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040a382  85c0                         test eax, eax
+  0x0040a384  7421                         je 0x40a3a7
+  0x0040a386  50                           push eax
+  0x0040a387  53                           push ebx
+  0x0040a388  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040a38e  8b5de8                       mov ebx, dword ptr [ebp - 0x18]
+  0x0040a391  8bf0                         mov esi, eax
+  0x0040a393  85f6                         test esi, esi
+  0x0040a395  740c                         je 0x40a3a3
+  0x0040a397  56                           push esi
+  0x0040a398  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040a39e  8bd8                         mov ebx, eax
+  0x0040a3a0  8945e8                       mov dword ptr [ebp - 0x18], eax
+  0x0040a3a3  85db                         test ebx, ebx
+  0x0040a3a5  7508                         jne 0x40a3af
+  0x0040a3a7  83c8ff                       or eax, 0xffffffff
+  0x0040a3aa  e960010000                   jmp 0x40a50f
+  0x0040a3af  8bcf                         mov ecx, edi
+  0x0040a3b1  e89d050000                   call 0x40a953
+  0x0040a3b6  8bd8                         mov ebx, eax
+
+--- KERNEL32.dll!LoadResource @ 0x412154 ---
+  0x00412124  c3                           ret 
+  0x00412125  33c0                         xor eax, eax
+  0x00412127  c3                           ret 
+  0x00412128  55                           push ebp
+  0x00412129  8bec                         mov ebp, esp
+  0x0041212b  53                           push ebx
+  0x0041212c  56                           push esi
+  0x0041212d  33f6                         xor esi, esi
+  0x0041212f  8bd9                         mov ebx, ecx
+  0x00412131  57                           push edi
+  0x00412132  397508                       cmp dword ptr [ebp + 8], esi
+  0x00412135  7430                         je 0x412167
+  0x00412137  e889570000                   call 0x4178c5
+  0x0041213c  68f0000000                   push 0xf0
+  0x00412141  ff7508                       push dword ptr [ebp + 8]
+  0x00412144  8b780c                       mov edi, dword ptr [eax + 0xc]
+  0x00412147  57                           push edi
+  0x00412148  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0041214e  85c0                         test eax, eax
+  0x00412150  7415                         je 0x412167
+  0x00412152  50                           push eax
+  0x00412153  57                           push edi
+  0x00412154  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0041215a  85c0                         test eax, eax
+  0x0041215c  7411                         je 0x41216f
+  0x0041215e  50                           push eax
+  0x0041215f  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00412165  8bf0                         mov esi, eax
+  0x00412167  56                           push esi
+  0x00412168  8bcb                         mov ecx, ebx
+  0x0041216a  e810590000                   call 0x417a7f
+  0x0041216f  5f                           pop edi
+  0x00412170  5e                           pop esi
+  0x00412171  5b                           pop ebx
+  0x00412172  5d                           pop ebp
+  0x00412173  c20400                       ret 4
+  0x00412176  8b490c                       mov ecx, dword ptr [ecx + 0xc]
+  0x00412179  85c9                         test ecx, ecx
+
+--- KERNEL32.dll!LoadResource @ 0x412be4 ---
+  0x00412ba2  ff1554075700                 call dword ptr [0x570754]
+  0x00412ba8  85c0                         test eax, eax
+  0x00412baa  7469                         je 0x412c15
+  0x00412bac  837d0800                     cmp dword ptr [ebp + 8], 0
+  0x00412bb0  7463                         je 0x412c15
+  0x00412bb2  33ff                         xor edi, edi
+  0x00412bb4  897dfc                       mov dword ptr [ebp - 4], edi
+  0x00412bb7  e8094d0000                   call 0x4178c5
+  0x00412bbc  6848455700                   push 0x574548
+  0x00412bc1  ff7508                       push dword ptr [ebp + 8]
+  0x00412bc4  8b580c                       mov ebx, dword ptr [eax + 0xc]
+  0x00412bc7  53                           push ebx
+  0x00412bc8  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00412bce  8945f8                       mov dword ptr [ebp - 8], eax
+  0x00412bd1  85c0                         test eax, eax
+  0x00412bd3  7422                         je 0x412bf7
+  0x00412bd5  50                           push eax
+  0x00412bd6  53                           push ebx
+  0x00412bd7  ff159c025700                 call dword ptr [0x57029c]
+  0x00412bdd  ff75f8                       push dword ptr [ebp - 8]
+  0x00412be0  8945fc                       mov dword ptr [ebp - 4], eax
+  0x00412be3  53                           push ebx
+  0x00412be4  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00412bea  85c0                         test eax, eax
+  0x00412bec  7427                         je 0x412c15
+  0x00412bee  50                           push eax
+  0x00412bef  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00412bf5  8bf8                         mov edi, eax
+  0x00412bf7  ff75fc                       push dword ptr [ebp - 4]
+  0x00412bfa  57                           push edi
+  0x00412bfb  56                           push esi
+  0x00412bfc  e8019d0200                   call 0x43c902
+  0x00412c01  8bf8                         mov edi, eax
+  0x00412c03  83c40c                       add esp, 0xc
+  0x00412c06  85ff                         test edi, edi
+  0x00412c08  7407                         je 0x412c11
+  0x00412c0a  8bce                         mov ecx, esi
+  0x00412c0c  e81afdffff                   call 0x41292b
+
+--- KERNEL32.dll!LoadResource @ 0x4284cd ---
+  0x00428492  55                           push ebp
+  0x00428493  8bec                         mov ebp, esp
+  0x00428495  83ec20                       sub esp, 0x20
+  0x00428498  53                           push ebx
+  0x00428499  56                           push esi
+  0x0042849a  57                           push edi
+  0x0042849b  8b7d08                       mov edi, dword ptr [ebp + 8]
+  0x0042849e  8bd9                         mov ebx, ecx
+  0x004284a0  895de8                       mov dword ptr [ebp - 0x18], ebx
+  0x004284a3  85ff                         test edi, edi
+  0x004284a5  0f844d020000                 je 0x4286f8
+  0x004284ab  e815f4feff                   call 0x4178c5
+  0x004284b0  68f1000000                   push 0xf1
+  0x004284b5  8b700c                       mov esi, dword ptr [eax + 0xc]
+  0x004284b8  0fb7c7                       movzx eax, di
+  0x004284bb  50                           push eax
+  0x004284bc  56                           push esi
+  0x004284bd  ff15a8025700                 call dword ptr [0x5702a8]
+  0x004284c3  85c0                         test eax, eax
+  0x004284c5  0f8429020000                 je 0x4286f4
+  0x004284cb  50                           push eax
+  0x004284cc  56                           push esi
+  0x004284cd  ff15a4025700                 call dword ptr [0x5702a4]
+  0x004284d3  85c0                         test eax, eax
+  0x004284d5  0f8419020000                 je 0x4286f4
+  0x004284db  50                           push eax
+  0x004284dc  ff15a0025700                 call dword ptr [0x5702a0]
+  0x004284e2  8bf8                         mov edi, eax
+  0x004284e4  85ff                         test edi, edi
+  0x004284e6  0f8408020000                 je 0x4286f4
+  0x004284ec  0fb74706                     movzx eax, word ptr [edi + 6]
+  0x004284f0  6a04                         push 4
+  0x004284f2  59                           pop ecx
+  0x004284f3  f7e1                         mul ecx
+  0x004284f5  6aff                         push -1
+  0x004284f7  59                           pop ecx
+  0x004284f8  0f42c1                       cmovb eax, ecx
+  0x004284fb  50                           push eax
+
+--- KERNEL32.dll!LoadResource @ 0x43e386 ---
+  0x0043e353  55                           push ebp
+  0x0043e354  8bec                         mov ebp, esp
+  0x0043e356  51                           push ecx
+  0x0043e357  53                           push ebx
+  0x0043e358  56                           push esi
+  0x0043e359  57                           push edi
+  0x0043e35a  8b7d08                       mov edi, dword ptr [ebp + 8]
+  0x0043e35d  8bd9                         mov ebx, ecx
+  0x0043e35f  895dfc                       mov dword ptr [ebp - 4], ebx
+  0x0043e362  f6470401                     test byte ptr [edi + 4], 1
+  0x0043e366  8b770c                       mov esi, dword ptr [edi + 0xc]
+  0x0043e369  753e                         jne 0x43e3a9
+  0x0043e36b  6a05                         push 5
+  0x0043e36d  56                           push esi
+  0x0043e36e  ff7708                       push dword ptr [edi + 8]
+  0x0043e371  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0043e377  8bf0                         mov esi, eax
+  0x0043e379  85f6                         test esi, esi
+  0x0043e37b  7505                         jne 0x43e382
+  0x0043e37d  e8d3e7fcff                   call 0x40cb55
+  0x0043e382  56                           push esi
+  0x0043e383  ff7708                       push dword ptr [edi + 8]
+  0x0043e386  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0043e38c  8bf0                         mov esi, eax
+  0x0043e38e  85f6                         test esi, esi
+  0x0043e390  7505                         jne 0x43e397
+  0x0043e392  e8bee7fcff                   call 0x40cb55
+  0x0043e397  56                           push esi
+  0x0043e398  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0043e39e  8bf0                         mov esi, eax
+  0x0043e3a0  85f6                         test esi, esi
+  0x0043e3a2  7505                         jne 0x43e3a9
+  0x0043e3a4  e8ace7fcff                   call 0x40cb55
+  0x0043e3a9  e81795fdff                   call 0x4178c5
+  0x0043e3ae  83783c00                     cmp dword ptr [eax + 0x3c], 0
+  0x0043e3b2  740a                         je 0x43e3be
+  0x0043e3b4  56                           push esi
+  0x0043e3b5  8bcb                         mov ecx, ebx
+
+--- KERNEL32.dll!LockResource @ 0x402000 ---
+  0x00401fd8  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00401fde  89450c                       mov dword ptr [ebp + 0xc], eax
+  0x00401fe1  85c0                         test eax, eax
+  0x00401fe3  7504                         jne 0x401fe9
+  0x00401fe5  5f                           pop edi
+  0x00401fe6  5b                           pop ebx
+  0x00401fe7  5d                           pop ebp
+  0x00401fe8  c3                           ret 
+  0x00401fe9  56                           push esi
+  0x00401fea  50                           push eax
+  0x00401feb  53                           push ebx
+  0x00401fec  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00401ff2  85c0                         test eax, eax
+  0x00401ff4  7509                         jne 0x401fff
+  0x00401ff6  33f6                         xor esi, esi
+  0x00401ff8  8bc6                         mov eax, esi
+  0x00401ffa  5e                           pop esi
+  0x00401ffb  5f                           pop edi
+  0x00401ffc  5b                           pop ebx
+  0x00401ffd  5d                           pop ebp
+  0x00401ffe  c3                           ret 
+  0x00401fff  50                           push eax
+  0x00402000  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402006  8bf0                         mov esi, eax
+  0x00402008  85f6                         test esi, esi
+  0x0040200a  74ea                         je 0x401ff6
+  0x0040200c  ff750c                       push dword ptr [ebp + 0xc]
+  0x0040200f  53                           push ebx
+  0x00402010  ff159c025700                 call dword ptr [0x57029c]
+  0x00402016  8d0c06                       lea ecx, [esi + eax]
+  0x00402019  83e70f                       and edi, 0xf
+  0x0040201c  7614                         jbe 0x402032
+  0x0040201e  6690                         nop 
+  0x00402020  3bf1                         cmp esi, ecx
+  0x00402022  73d2                         jae 0x401ff6
+  0x00402024  0fb706                       movzx eax, word ptr [esi]
+  0x00402027  8d3446                       lea esi, [esi + eax*2]
+  0x0040202a  83c602                       add esi, 2
+
+--- KERNEL32.dll!LockResource @ 0x402130 ---
+  0x004020fc  5d                           pop ebp
+  0x004020fd  c20400                       ret 4
+  0x00402100  8bc7                         mov eax, edi
+  0x00402102  c1e804                       shr eax, 4
+  0x00402105  56                           push esi
+  0x00402106  40                           inc eax
+  0x00402107  6a06                         push 6
+  0x00402109  0fb7c0                       movzx eax, ax
+  0x0040210c  50                           push eax
+  0x0040210d  53                           push ebx
+  0x0040210e  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00402114  894508                       mov dword ptr [ebp + 8], eax
+  0x00402117  85c0                         test eax, eax
+  0x00402119  0f84af000000                 je 0x4021ce
+  0x0040211f  50                           push eax
+  0x00402120  53                           push ebx
+  0x00402121  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00402127  85c0                         test eax, eax
+  0x00402129  7504                         jne 0x40212f
+  0x0040212b  33f6                         xor esi, esi
+  0x0040212d  eb43                         jmp 0x402172
+  0x0040212f  50                           push eax
+  0x00402130  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402136  8bf0                         mov esi, eax
+  0x00402138  85f6                         test esi, esi
+  0x0040213a  7436                         je 0x402172
+  0x0040213c  ff7508                       push dword ptr [ebp + 8]
+  0x0040213f  53                           push ebx
+  0x00402140  ff159c025700                 call dword ptr [0x57029c]
+  0x00402146  8d0c06                       lea ecx, [esi + eax]
+  0x00402149  83e70f                       and edi, 0xf
+  0x0040214c  7614                         jbe 0x402162
+  0x0040214e  6690                         nop 
+  0x00402150  3bf1                         cmp esi, ecx
+  0x00402152  7312                         jae 0x402166
+  0x00402154  0fb706                       movzx eax, word ptr [esi]
+  0x00402157  8d3446                       lea esi, [esi + eax*2]
+  0x0040215a  83c602                       add esi, 2
+
+--- KERNEL32.dll!LockResource @ 0x402253 ---
+  0x0040221c  8bd8                         mov ebx, eax
+  0x0040221e  85db                         test ebx, ebx
+  0x00402220  0f84be000000                 je 0x4022e4
+  0x00402226  8bc7                         mov eax, edi
+  0x00402228  c1e804                       shr eax, 4
+  0x0040222b  6a06                         push 6
+  0x0040222d  40                           inc eax
+  0x0040222e  50                           push eax
+  0x0040222f  53                           push ebx
+  0x00402230  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00402236  894508                       mov dword ptr [ebp + 8], eax
+  0x00402239  85c0                         test eax, eax
+  0x0040223b  0f84a3000000                 je 0x4022e4
+  0x00402241  56                           push esi
+  0x00402242  50                           push eax
+  0x00402243  53                           push ebx
+  0x00402244  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040224a  85c0                         test eax, eax
+  0x0040224c  7504                         jne 0x402252
+  0x0040224e  33f6                         xor esi, esi
+  0x00402250  eb41                         jmp 0x402293
+  0x00402252  50                           push eax
+  0x00402253  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00402259  8bf0                         mov esi, eax
+  0x0040225b  85f6                         test esi, esi
+  0x0040225d  7434                         je 0x402293
+  0x0040225f  ff7508                       push dword ptr [ebp + 8]
+  0x00402262  53                           push ebx
+  0x00402263  ff159c025700                 call dword ptr [0x57029c]
+  0x00402269  8d0c06                       lea ecx, [esi + eax]
+  0x0040226c  83e70f                       and edi, 0xf
+  0x0040226f  7612                         jbe 0x402283
+  0x00402271  3bf1                         cmp esi, ecx
+  0x00402273  7312                         jae 0x402287
+  0x00402275  0fb706                       movzx eax, word ptr [esi]
+  0x00402278  8d3446                       lea esi, [esi + eax*2]
+  0x0040227b  83c602                       add esi, 2
+  0x0040227e  83ef01                       sub edi, 1
+
+--- KERNEL32.dll!LockResource @ 0x404387 ---
+  0x00404343  6a00                         push 0
+  0x00404345  8bf9                         mov edi, ecx
+  0x00404347  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040434d  8bd8                         mov ebx, eax
+  0x0040434f  85db                         test ebx, ebx
+  0x00404351  0f84a7010000                 je 0x4044fe
+  0x00404357  53                           push ebx
+  0x00404358  6a00                         push 0
+  0x0040435a  ff159c025700                 call dword ptr [0x57029c]
+  0x00404360  8bf0                         mov esi, eax
+  0x00404362  8bce                         mov ecx, esi
+  0x00404364  c1e90a                       shr ecx, 0xa
+  0x00404367  898f5c020000                 mov dword ptr [edi + 0x25c], ecx
+  0x0040436d  c1e10a                       shl ecx, 0xa
+  0x00404370  53                           push ebx
+  0x00404371  2bf1                         sub esi, ecx
+  0x00404373  6a00                         push 0
+  0x00404375  8975f8                       mov dword ptr [ebp - 8], esi
+  0x00404378  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040437e  85c0                         test eax, eax
+  0x00404380  0f8478010000                 je 0x4044fe
+  0x00404386  50                           push eax
+  0x00404387  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040438d  89877c5a0200                 mov dword ptr [edi + 0x25a7c], eax
+  0x00404393  33db                         xor ebx, ebx
+  0x00404395  8b875c020000                 mov eax, dword ptr [edi + 0x25c]
+  0x0040439b  85c0                         test eax, eax
+  0x0040439d  0f8ea5000000                 jle 0x404448
+  0x004043a3  8bf3                         mov esi, ebx
+  0x004043a5  8d8760020000                 lea eax, [edi + 0x260]
+  0x004043ab  6800040000                   push 0x400
+  0x004043b0  c1e60a                       shl esi, 0xa
+  0x004043b3  03c6                         add eax, esi
+  0x004043b5  6a00                         push 0
+  0x004043b7  50                           push eax
+  0x004043b8  e823ea1300                   call 0x542de0
+  0x004043bd  83c40c                       add esp, 0xc
+  0x004043c0  8d1437                       lea edx, [edi + esi]
+
+--- KERNEL32.dll!LockResource @ 0x409f33 ---
+  0x00409eec  8bf1                         mov esi, ecx
+  0x00409eee  57                           push edi
+  0x00409eef  83be8400000000               cmp dword ptr [esi + 0x84], 0
+  0x00409ef6  8b9e8c000000                 mov ebx, dword ptr [esi + 0x8c]
+  0x00409efc  8bbe88000000                 mov edi, dword ptr [esi + 0x88]
+  0x00409f02  742a                         je 0x409f2e
+  0x00409f04  e8bcd90000                   call 0x4178c5
+  0x00409f09  6a05                         push 5
+  0x00409f0b  ffb684000000                 push dword ptr [esi + 0x84]
+  0x00409f11  8b400c                       mov eax, dword ptr [eax + 0xc]
+  0x00409f14  50                           push eax
+  0x00409f15  8945fc                       mov dword ptr [ebp - 4], eax
+  0x00409f18  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00409f1e  85c0                         test eax, eax
+  0x00409f20  740c                         je 0x409f2e
+  0x00409f22  50                           push eax
+  0x00409f23  ff75fc                       push dword ptr [ebp - 4]
+  0x00409f26  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00409f2c  8bf8                         mov edi, eax
+  0x00409f2e  85ff                         test edi, edi
+  0x00409f30  7409                         je 0x409f3b
+  0x00409f32  57                           push edi
+  0x00409f33  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00409f39  8bd8                         mov ebx, eax
+  0x00409f3b  33d2                         xor edx, edx
+  0x00409f3d  42                           inc edx
+  0x00409f3e  85db                         test ebx, ebx
+  0x00409f40  7447                         je 0x409f89
+  0x00409f42  0fb74b02                     movzx ecx, word ptr [ebx + 2]
+  0x00409f46  bfffff0000                   mov edi, 0xffff
+  0x00409f4b  6a14                         push 0x14
+  0x00409f4d  5e                           pop esi
+  0x00409f4e  6a0c                         push 0xc
+  0x00409f50  58                           pop eax
+  0x00409f51  663bcf                       cmp cx, di
+  0x00409f54  897dfc                       mov dword ptr [ebp - 4], edi
+  0x00409f57  6a12                         push 0x12
+  0x00409f59  0f45f0                       cmovne esi, eax
+
+--- KERNEL32.dll!LockResource @ 0x40a020 ---
+  0x00409fef  5b                           pop ebx
+  0x00409ff0  5d                           pop ebp
+  0x00409ff1  c20800                       ret 8
+  0x00409ff4  55                           push ebp
+  0x00409ff5  8bec                         mov ebp, esp
+  0x00409ff7  56                           push esi
+  0x00409ff8  57                           push edi
+  0x00409ff9  8bf9                         mov edi, ecx
+  0x00409ffb  e8c5d80000                   call 0x4178c5
+  0x0040a000  6a05                         push 5
+  0x0040a002  ff7508                       push dword ptr [ebp + 8]
+  0x0040a005  8b700c                       mov esi, dword ptr [eax + 0xc]
+  0x0040a008  56                           push esi
+  0x0040a009  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040a00f  85c0                         test eax, eax
+  0x0040a011  7421                         je 0x40a034
+  0x0040a013  50                           push eax
+  0x0040a014  56                           push esi
+  0x0040a015  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040a01b  85c0                         test eax, eax
+  0x0040a01d  7415                         je 0x40a034
+  0x0040a01f  50                           push eax
+  0x0040a020  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040a026  56                           push esi
+  0x0040a027  ff750c                       push dword ptr [ebp + 0xc]
+  0x0040a02a  8bcf                         mov ecx, edi
+  0x0040a02c  50                           push eax
+  0x0040a02d  e80a000000                   call 0x40a03c
+  0x0040a032  eb02                         jmp 0x40a036
+  0x0040a034  33c0                         xor eax, eax
+  0x0040a036  5f                           pop edi
+  0x0040a037  5e                           pop esi
+  0x0040a038  5d                           pop ebp
+  0x0040a039  c20800                       ret 8
+  0x0040a03c  6a48                         push 0x48
+  0x0040a03e  b8e80f5600                   mov eax, 0x560fe8
+  0x0040a043  e848711300                   call 0x541190
+  0x0040a048  8bf9                         mov edi, ecx
+
+--- KERNEL32.dll!LockResource @ 0x40a266 ---
+  0x0040a22d  f60010                       test byte ptr [eax], 0x10
+  0x0040a230  7509                         jne 0x40a23b
+  0x0040a232  56                           push esi
+  0x0040a233  ff1558075700                 call dword ptr [0x570758]
+  0x0040a239  33f6                         xor esi, esi
+  0x0040a23b  85db                         test ebx, ebx
+  0x0040a23d  740e                         je 0x40a24d
+  0x0040a23f  53                           push ebx
+  0x0040a240  ff1500035700                 call dword ptr [0x570300]
+  0x0040a246  53                           push ebx
+  0x0040a247  ff1508035700                 call dword ptr [0x570308]
+  0x0040a24d  33c0                         xor eax, eax
+  0x0040a24f  85f6                         test esi, esi
+  0x0040a251  0f95c0                       setne al
+  0x0040a254  e8776e1300                   call 0x5410d0
+  0x0040a259  c20c00                       ret 0xc
+  0x0040a25c  55                           push ebp
+  0x0040a25d  8bec                         mov ebp, esp
+  0x0040a25f  56                           push esi
+  0x0040a260  57                           push edi
+  0x0040a261  ff7508                       push dword ptr [ebp + 8]
+  0x0040a264  8bf1                         mov esi, ecx
+  0x0040a266  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040a26c  8bf8                         mov edi, eax
+  0x0040a26e  8b450c                       mov eax, dword ptr [ebp + 0xc]
+  0x0040a271  85c0                         test eax, eax
+  0x0040a273  7505                         jne 0x40a27a
+  0x0040a275  e8b6cdffff                   call 0x407030
+  0x0040a27a  ff7510                       push dword ptr [ebp + 0x10]
+  0x0040a27d  8bce                         mov ecx, esi
+  0x0040a27f  c7869000000000000000         mov dword ptr [esi + 0x90], 0
+  0x0040a289  50                           push eax
+  0x0040a28a  57                           push edi
+  0x0040a28b  e8acfdffff                   call 0x40a03c
+  0x0040a290  5f                           pop edi
+  0x0040a291  5e                           pop esi
+  0x0040a292  5d                           pop ebp
+  0x0040a293  c20c00                       ret 0xc
+
+--- KERNEL32.dll!LockResource @ 0x40a398 ---
+  0x0040a354  e86cd50000                   call 0x4178c5
+  0x0040a359  83bf8400000000               cmp dword ptr [edi + 0x84], 0
+  0x0040a360  8b400c                       mov eax, dword ptr [eax + 0xc]
+  0x0040a363  8945e0                       mov dword ptr [ebp - 0x20], eax
+  0x0040a366  742b                         je 0x40a393
+  0x0040a368  e858d50000                   call 0x4178c5
+  0x0040a36d  6a05                         push 5
+  0x0040a36f  ffb784000000                 push dword ptr [edi + 0x84]
+  0x0040a375  8b580c                       mov ebx, dword ptr [eax + 0xc]
+  0x0040a378  53                           push ebx
+  0x0040a379  895de0                       mov dword ptr [ebp - 0x20], ebx
+  0x0040a37c  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0040a382  85c0                         test eax, eax
+  0x0040a384  7421                         je 0x40a3a7
+  0x0040a386  50                           push eax
+  0x0040a387  53                           push ebx
+  0x0040a388  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0040a38e  8b5de8                       mov ebx, dword ptr [ebp - 0x18]
+  0x0040a391  8bf0                         mov esi, eax
+  0x0040a393  85f6                         test esi, esi
+  0x0040a395  740c                         je 0x40a3a3
+  0x0040a397  56                           push esi
+  0x0040a398  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0040a39e  8bd8                         mov ebx, eax
+  0x0040a3a0  8945e8                       mov dword ptr [ebp - 0x18], eax
+  0x0040a3a3  85db                         test ebx, ebx
+  0x0040a3a5  7508                         jne 0x40a3af
+  0x0040a3a7  83c8ff                       or eax, 0xffffffff
+  0x0040a3aa  e960010000                   jmp 0x40a50f
+  0x0040a3af  8bcf                         mov ecx, edi
+  0x0040a3b1  e89d050000                   call 0x40a953
+  0x0040a3b6  8bd8                         mov ebx, eax
+  0x0040a3b8  895dd4                       mov dword ptr [ebp - 0x2c], ebx
+  0x0040a3bb  e8506a0000                   call 0x410e10
+  0x0040a3c0  33f6                         xor esi, esi
+  0x0040a3c2  8975ec                       mov dword ptr [ebp - 0x14], esi
+  0x0040a3c5  8975e4                       mov dword ptr [ebp - 0x1c], esi
+  0x0040a3c8  8975d8                       mov dword ptr [ebp - 0x28], esi
+
+--- KERNEL32.dll!LockResource @ 0x41215f ---
+  0x00412129  8bec                         mov ebp, esp
+  0x0041212b  53                           push ebx
+  0x0041212c  56                           push esi
+  0x0041212d  33f6                         xor esi, esi
+  0x0041212f  8bd9                         mov ebx, ecx
+  0x00412131  57                           push edi
+  0x00412132  397508                       cmp dword ptr [ebp + 8], esi
+  0x00412135  7430                         je 0x412167
+  0x00412137  e889570000                   call 0x4178c5
+  0x0041213c  68f0000000                   push 0xf0
+  0x00412141  ff7508                       push dword ptr [ebp + 8]
+  0x00412144  8b780c                       mov edi, dword ptr [eax + 0xc]
+  0x00412147  57                           push edi
+  0x00412148  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0041214e  85c0                         test eax, eax
+  0x00412150  7415                         je 0x412167
+  0x00412152  50                           push eax
+  0x00412153  57                           push edi
+  0x00412154  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0041215a  85c0                         test eax, eax
+  0x0041215c  7411                         je 0x41216f
+  0x0041215e  50                           push eax
+  0x0041215f  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00412165  8bf0                         mov esi, eax
+  0x00412167  56                           push esi
+  0x00412168  8bcb                         mov ecx, ebx
+  0x0041216a  e810590000                   call 0x417a7f
+  0x0041216f  5f                           pop edi
+  0x00412170  5e                           pop esi
+  0x00412171  5b                           pop ebx
+  0x00412172  5d                           pop ebp
+  0x00412173  c20400                       ret 4
+  0x00412176  8b490c                       mov ecx, dword ptr [ecx + 0xc]
+  0x00412179  85c9                         test ecx, ecx
+  0x0041217b  7503                         jne 0x412180
+  0x0041217d  33c0                         xor eax, eax
+  0x0041217f  c3                           ret 
+  0x00412180  8b01                         mov eax, dword ptr [ecx]
+
+--- KERNEL32.dll!LockResource @ 0x412bef ---
+  0x00412bb0  7463                         je 0x412c15
+  0x00412bb2  33ff                         xor edi, edi
+  0x00412bb4  897dfc                       mov dword ptr [ebp - 4], edi
+  0x00412bb7  e8094d0000                   call 0x4178c5
+  0x00412bbc  6848455700                   push 0x574548
+  0x00412bc1  ff7508                       push dword ptr [ebp + 8]
+  0x00412bc4  8b580c                       mov ebx, dword ptr [eax + 0xc]
+  0x00412bc7  53                           push ebx
+  0x00412bc8  ff15a8025700                 call dword ptr [0x5702a8]
+  0x00412bce  8945f8                       mov dword ptr [ebp - 8], eax
+  0x00412bd1  85c0                         test eax, eax
+  0x00412bd3  7422                         je 0x412bf7
+  0x00412bd5  50                           push eax
+  0x00412bd6  53                           push ebx
+  0x00412bd7  ff159c025700                 call dword ptr [0x57029c]
+  0x00412bdd  ff75f8                       push dword ptr [ebp - 8]
+  0x00412be0  8945fc                       mov dword ptr [ebp - 4], eax
+  0x00412be3  53                           push ebx
+  0x00412be4  ff15a4025700                 call dword ptr [0x5702a4]
+  0x00412bea  85c0                         test eax, eax
+  0x00412bec  7427                         je 0x412c15
+  0x00412bee  50                           push eax
+  0x00412bef  ff15a0025700                 call dword ptr [0x5702a0]
+  0x00412bf5  8bf8                         mov edi, eax
+  0x00412bf7  ff75fc                       push dword ptr [ebp - 4]
+  0x00412bfa  57                           push edi
+  0x00412bfb  56                           push esi
+  0x00412bfc  e8019d0200                   call 0x43c902
+  0x00412c01  8bf8                         mov edi, eax
+  0x00412c03  83c40c                       add esp, 0xc
+  0x00412c06  85ff                         test edi, edi
+  0x00412c08  7407                         je 0x412c11
+  0x00412c0a  8bce                         mov ecx, esi
+  0x00412c0c  e81afdffff                   call 0x41292b
+  0x00412c11  8bc7                         mov eax, edi
+  0x00412c13  eb02                         jmp 0x412c17
+  0x00412c15  33c0                         xor eax, eax
+  0x00412c17  5f                           pop edi
+
+--- KERNEL32.dll!LockResource @ 0x4284dc ---
+  0x00428499  56                           push esi
+  0x0042849a  57                           push edi
+  0x0042849b  8b7d08                       mov edi, dword ptr [ebp + 8]
+  0x0042849e  8bd9                         mov ebx, ecx
+  0x004284a0  895de8                       mov dword ptr [ebp - 0x18], ebx
+  0x004284a3  85ff                         test edi, edi
+  0x004284a5  0f844d020000                 je 0x4286f8
+  0x004284ab  e815f4feff                   call 0x4178c5
+  0x004284b0  68f1000000                   push 0xf1
+  0x004284b5  8b700c                       mov esi, dword ptr [eax + 0xc]
+  0x004284b8  0fb7c7                       movzx eax, di
+  0x004284bb  50                           push eax
+  0x004284bc  56                           push esi
+  0x004284bd  ff15a8025700                 call dword ptr [0x5702a8]
+  0x004284c3  85c0                         test eax, eax
+  0x004284c5  0f8429020000                 je 0x4286f4
+  0x004284cb  50                           push eax
+  0x004284cc  56                           push esi
+  0x004284cd  ff15a4025700                 call dword ptr [0x5702a4]
+  0x004284d3  85c0                         test eax, eax
+  0x004284d5  0f8419020000                 je 0x4286f4
+  0x004284db  50                           push eax
+  0x004284dc  ff15a0025700                 call dword ptr [0x5702a0]
+  0x004284e2  8bf8                         mov edi, eax
+  0x004284e4  85ff                         test edi, edi
+  0x004284e6  0f8408020000                 je 0x4286f4
+  0x004284ec  0fb74706                     movzx eax, word ptr [edi + 6]
+  0x004284f0  6a04                         push 4
+  0x004284f2  59                           pop ecx
+  0x004284f3  f7e1                         mul ecx
+  0x004284f5  6aff                         push -1
+  0x004284f7  59                           pop ecx
+  0x004284f8  0f42c1                       cmovb eax, ecx
+  0x004284fb  50                           push eax
+  0x004284fc  e80506ffff                   call 0x418b06
+  0x00428501  8bf0                         mov esi, eax
+  0x00428503  8975f4                       mov dword ptr [ebp - 0xc], esi
+  0x00428506  59                           pop ecx
+
+--- KERNEL32.dll!LockResource @ 0x43e398 ---
+  0x0043e35a  8b7d08                       mov edi, dword ptr [ebp + 8]
+  0x0043e35d  8bd9                         mov ebx, ecx
+  0x0043e35f  895dfc                       mov dword ptr [ebp - 4], ebx
+  0x0043e362  f6470401                     test byte ptr [edi + 4], 1
+  0x0043e366  8b770c                       mov esi, dword ptr [edi + 0xc]
+  0x0043e369  753e                         jne 0x43e3a9
+  0x0043e36b  6a05                         push 5
+  0x0043e36d  56                           push esi
+  0x0043e36e  ff7708                       push dword ptr [edi + 8]
+  0x0043e371  ff15a8025700                 call dword ptr [0x5702a8]
+  0x0043e377  8bf0                         mov esi, eax
+  0x0043e379  85f6                         test esi, esi
+  0x0043e37b  7505                         jne 0x43e382
+  0x0043e37d  e8d3e7fcff                   call 0x40cb55
+  0x0043e382  56                           push esi
+  0x0043e383  ff7708                       push dword ptr [edi + 8]
+  0x0043e386  ff15a4025700                 call dword ptr [0x5702a4]
+  0x0043e38c  8bf0                         mov esi, eax
+  0x0043e38e  85f6                         test esi, esi
+  0x0043e390  7505                         jne 0x43e397
+  0x0043e392  e8bee7fcff                   call 0x40cb55
+  0x0043e397  56                           push esi
+  0x0043e398  ff15a0025700                 call dword ptr [0x5702a0]
+  0x0043e39e  8bf0                         mov esi, eax
+  0x0043e3a0  85f6                         test esi, esi
+  0x0043e3a2  7505                         jne 0x43e3a9
+  0x0043e3a4  e8ace7fcff                   call 0x40cb55
+  0x0043e3a9  e81795fdff                   call 0x4178c5
+  0x0043e3ae  83783c00                     cmp dword ptr [eax + 0x3c], 0
+  0x0043e3b2  740a                         je 0x43e3be
+  0x0043e3b4  56                           push esi
+  0x0043e3b5  8bcb                         mov ecx, ebx
+  0x0043e3b7  e8d0f6ffff                   call 0x43da8c
+  0x0043e3bc  8bf0                         mov esi, eax
+  0x0043e3be  ff750c                       push dword ptr [ebp + 0xc]
+  0x0043e3c1  56                           push esi
+  0x0043e3c2  e8e4010000                   call 0x43e5ab
+  0x0043e3c7  8bd8                         mov ebx, eax
+
+--- HID.DLL!HidD_SetFeature @ 0x401e4d ---
+  0x00401e29  cc                           int3 
+  0x00401e2a  cc                           int3 
+  0x00401e2b  cc                           int3 
+  0x00401e2c  cc                           int3 
+  0x00401e2d  cc                           int3 
+  0x00401e2e  cc                           int3 
+  0x00401e2f  cc                           int3 
+  0x00401e30  55                           push ebp
+  0x00401e31  8bec                         mov ebp, esp
+  0x00401e33  83ec08                       sub esp, 8
+  0x00401e36  a10c865c00                   mov eax, dword ptr [0x5c860c]
+  0x00401e3b  53                           push ebx
+  0x00401e3c  56                           push esi
+  0x00401e3d  33f6                         xor esi, esi
+  0x00401e3f  8955fc                       mov dword ptr [ebp - 4], edx
+  0x00401e42  894df8                       mov dword ptr [ebp - 8], ecx
+  0x00401e45  57                           push edi
+  0x00401e46  85c0                         test eax, eax
+  0x00401e48  740c                         je 0x401e56
+  0x00401e4a  52                           push edx
+  0x00401e4b  51                           push ecx
+  0x00401e4c  50                           push eax
+  0x00401e4d  ff15c8015700                 call dword ptr [0x5701c8]
+  0x00401e53  0fb6f0                       movzx esi, al
+  0x00401e56  85f6                         test esi, esi
+  0x00401e58  7563                         jne 0x401ebd
+  0x00401e5a  ff1590025700                 call dword ptr [0x570290]
+  0x00401e60  83f815                       cmp eax, 0x15
+  0x00401e63  7416                         je 0x401e7b
+  0x00401e65  83f817                       cmp eax, 0x17
+  0x00401e68  7411                         je 0x401e7b
+  0x00401e6a  83f81d                       cmp eax, 0x1d
+  0x00401e6d  740c                         je 0x401e7b
+  0x00401e6f  83f857                       cmp eax, 0x57
+  0x00401e72  7407                         je 0x401e7b
+  0x00401e74  3d5b060000                   cmp eax, 0x65b
+  0x00401e79  7542                         jne 0x401ebd
+  0x00401e7b  8b1dac025700                 mov ebx, dword ptr [0x5702ac]
+
+--- HID.DLL!HidD_SetFeature @ 0x401e98 ---
+  0x00401e56  85f6                         test esi, esi
+  0x00401e58  7563                         jne 0x401ebd
+  0x00401e5a  ff1590025700                 call dword ptr [0x570290]
+  0x00401e60  83f815                       cmp eax, 0x15
+  0x00401e63  7416                         je 0x401e7b
+  0x00401e65  83f817                       cmp eax, 0x17
+  0x00401e68  7411                         je 0x401e7b
+  0x00401e6a  83f81d                       cmp eax, 0x1d
+  0x00401e6d  740c                         je 0x401e7b
+  0x00401e6f  83f857                       cmp eax, 0x57
+  0x00401e72  7407                         je 0x401e7b
+  0x00401e74  3d5b060000                   cmp eax, 0x65b
+  0x00401e79  7542                         jne 0x401ebd
+  0x00401e7b  8b1dac025700                 mov ebx, dword ptr [0x5702ac]
+  0x00401e81  bf01000000                   mov edi, 1
+  0x00401e86  a10c865c00                   mov eax, dword ptr [0x5c860c]
+  0x00401e8b  33f6                         xor esi, esi
+  0x00401e8d  85c0                         test eax, eax
+  0x00401e8f  7410                         je 0x401ea1
+  0x00401e91  ff75fc                       push dword ptr [ebp - 4]
+  0x00401e94  ff75f8                       push dword ptr [ebp - 8]
+  0x00401e97  50                           push eax
+  0x00401e98  ff15c8015700                 call dword ptr [0x5701c8]
+  0x00401e9e  0fb6f0                       movzx esi, al
+  0x00401ea1  83fe01                       cmp esi, 1
+  0x00401ea4  7417                         je 0x401ebd
+  0x00401ea6  6a0a                         push 0xa
+  0x00401ea8  ffd3                         call ebx
+  0x00401eaa  47                           inc edi
+  0x00401eab  83ff04                       cmp edi, 4
+  0x00401eae  7cd6                         jl 0x401e86
+  0x00401eb0  85f6                         test esi, esi
+  0x00401eb2  7509                         jne 0x401ebd
+  0x00401eb4  5f                           pop edi
+  0x00401eb5  5e                           pop esi
+  0x00401eb6  33c0                         xor eax, eax
+  0x00401eb8  5b                           pop ebx
+  0x00401eb9  8be5                         mov esp, ebp

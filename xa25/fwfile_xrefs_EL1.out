@@ -1,0 +1,54 @@
+
+wide FWFILE @file 0x1a24a0 VA 0x5a3ca0 : 1 push sites ['0x404339']
+
+--- context around 0x404339 ---
+  0x00404339  push 0x5a3ca0
+  0x0040433e  push 0x8f
+  0x00404343  push 0
+  0x00404345  mov edi, ecx
+  0x00404347  call dword ptr [0x5702a8]
+  0x0040434d  mov ebx, eax
+  0x0040434f  test ebx, ebx
+  0x00404351  je 0x4044fe
+  0x00404357  push ebx
+  0x00404358  push 0
+  0x0040435a  call dword ptr [0x57029c]
+  0x00404360  mov esi, eax
+  0x00404362  mov ecx, esi
+  0x00404364  shr ecx, 0xa
+  0x00404367  mov dword ptr [edi + 0x25c], ecx
+  0x0040436d  shl ecx, 0xa
+  0x00404370  push ebx
+  0x00404371  sub esi, ecx
+  0x00404373  push 0
+  0x00404375  mov dword ptr [ebp - 8], esi
+  0x00404378  call dword ptr [0x5702a4]
+  0x0040437e  test eax, eax
+  0x00404380  je 0x4044fe
+  0x00404386  push eax
+  0x00404387  call dword ptr [0x5702a0]
+  0x0040438d  mov dword ptr [edi + 0x25a7c], eax
+  0x00404393  xor ebx, ebx
+  0x00404395  mov eax, dword ptr [edi + 0x25c]
+  0x0040439b  test eax, eax
+  0x0040439d  jle 0x404448
+  0x004043a3  mov esi, ebx
+  0x004043a5  lea eax, [edi + 0x260]
+  0x004043ab  push 0x400
+  0x004043b0  shl esi, 0xa
+  0x004043b3  add eax, esi
+  0x004043b5  push 0
+  0x004043b7  push eax
+  0x004043b8  call 0x542de0
+  0x004043bd  add esp, 0xc
+  0x004043c0  lea edx, [edi + esi]
+  0x004043c3  xor ecx, ecx
+  0x004043c5  nop word ptr [eax + eax]
+  0x004043d0  mov eax, dword ptr [edi + 0x25a7c]
+  0x004043d6  movzx eax, byte ptr [eax]
+  0x004043d9  mov byte ptr [edx + ecx + 0x260], al
+  0x004043e0  mov eax, dword ptr [edi + 0x25a7c]
+  0x004043e6  inc eax
+  0x004043e7  mov dword ptr [edi + 0x25a7c], eax
+
+wide FWFILE @file 0x1c3b1a VA 0x5cad1a : 0 push sites []

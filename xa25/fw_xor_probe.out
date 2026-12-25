@@ -1,0 +1,102 @@
+
+==========================================================================================
+EL1_133.bin len 66560
+  1024B aligned: distinct=31  counts=[35, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  top-1024B occurrences at block idx: [29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  mod-1024 column mode counts: min=35 max=37 mean=35.12  >=8: 1024  >=16: 1024  >=32: 1024
+  assume plaintext-const=0xff -> key sha=6ff1ef26e4df365a  decrypted: 0xFF=0.540 0x00=0.002 ent=4.6680 zlib=29908
+    decrypted head64: a9 89 af 6a ab 32 d2 3a 72 50 26 d4 b7 85 fe 9f 63 43 d6 db 02 94 23 1b 0e b4 b0 e6 75 90 f0 5d 0d ac 28 21 53 e9 25 02 c9 07 77 aa 53 f9 65 c6 ae 19 86 0d b1 92 24 ce 53 6d e2 7c dc 1b 01 46
+  assume plaintext-const=0x00 -> key sha=a6632c2e25048b95  decrypted: 0xFF=0.002 0x00=0.540 ent=4.6680 zlib=29908
+    decrypted head64: 56 76 50 95 54 cd 2d c5 8d af d9 2b 48 7a 01 60 9c bc 29 24 fd 6b dc e4 f1 4b 4f 19 8a 6f 0f a2 f2 53 d7 de ac 16 da fd 36 f8 88 55 ac 06 9a 39 51 e6 79 f2 4e 6d db 31 ac 92 1d 83 23 e4 fe b9
+
+==========================================================================================
+EL1_135.bin len 66560
+  1024B aligned: distinct=31  counts=[35, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  top-1024B occurrences at block idx: [29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  mod-1024 column mode counts: min=35 max=37 mean=35.13  >=8: 1024  >=16: 1024  >=32: 1024
+  assume plaintext-const=0xff -> key sha=1bc662dea7155a81  decrypted: 0xFF=0.540 0x00=0.002 ent=4.6664 zlib=29913
+    decrypted head64: bf c1 59 12 a4 d9 ef b4 76 25 9d e1 d9 bf a9 4d c5 d2 14 31 d0 3a c9 7d ff a9 78 fe be ab 7f 7d 1c 53 8d 91 0c db c2 30 64 cc 56 76 02 3a 18 67 c6 2d a6 dd c6 fd a0 fb a5 80 a6 8a d1 dc 94 75
+  assume plaintext-const=0x00 -> key sha=fe2e7a5c092065af  decrypted: 0xFF=0.002 0x00=0.540 ent=4.6664 zlib=29913
+    decrypted head64: 40 3e a6 ed 5b 26 10 4b 89 da 62 1e 26 40 56 b2 3a 2d eb ce 2f c5 36 82 00 56 87 01 41 54 80 82 e3 ac 72 6e f3 24 3d cf 9b 33 a9 89 fd c5 e7 98 39 d2 59 22 39 02 5f 04 5a 7f 59 75 2e 23 6b 8a
+
+==========================================================================================
+EL1_137.bin len 66560
+  1024B aligned: distinct=31  counts=[35, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  top-1024B occurrences at block idx: [29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  mod-1024 column mode counts: min=35 max=37 mean=35.11  >=8: 1024  >=16: 1024  >=32: 1024
+  assume plaintext-const=0xff -> key sha=2dfe5a6a4923f79c  decrypted: 0xFF=0.540 0x00=0.002 ent=4.6696 zlib=29913
+    decrypted head64: 63 54 1a db 0f 41 0d c8 e2 c5 e9 2a b7 d5 40 62 95 10 a2 ce 80 06 33 41 ee 9f ad b6 0a a5 0a 34 ae c8 12 ce b9 a0 6e a0 4e e5 4e d9 7a c5 e5 05 7c 6a b2 9e a3 83 bb 12 5f 0b f1 ef 9e a3 c6 8e
+  assume plaintext-const=0x00 -> key sha=a744b0294fe58e52  decrypted: 0xFF=0.002 0x00=0.540 ent=4.6696 zlib=29913
+    decrypted head64: 9c ab e5 24 f0 be f2 37 1d 3a 16 d5 48 2a bf 9d 6a ef 5d 31 7f f9 cc be 11 60 52 49 f5 5a f5 cb 51 37 ed 31 46 5f 91 5f b1 1a b1 26 85 3a 1a fa 83 95 4d 61 5c 7c 44 ed a0 f4 0e 10 61 5c 39 71
+
+==========================================================================================
+EL1_140.bin len 66560
+  1024B aligned: distinct=31  counts=[35, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  top-1024B occurrences at block idx: [29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  mod-1024 column mode counts: min=35 max=37 mean=35.12  >=8: 1024  >=16: 1024  >=32: 1024
+  assume plaintext-const=0xff -> key sha=4e5f48850e1f77eb  decrypted: 0xFF=0.540 0x00=0.002 ent=4.6670 zlib=29910
+    decrypted head64: 1e 2f 1a 22 c9 25 70 07 6d f0 c3 2c 82 23 8f ba 28 08 29 69 20 7d 4e 5e fd d2 e3 7b cc 94 9a a8 2e 44 c4 76 ba 32 51 2b 9b 3b 87 dd e8 24 64 1a 19 c7 3a 4c 4f 34 76 08 8a 38 93 fe d6 f5 39 86
+  assume plaintext-const=0x00 -> key sha=cefe77fb6c23f0d4  decrypted: 0xFF=0.002 0x00=0.540 ent=4.6670 zlib=29910
+    decrypted head64: e1 d0 e5 dd 36 da 8f f8 92 0f 3c d3 7d dc 70 45 d7 f7 d6 96 df 82 b1 a1 02 2d 1c 84 33 6b 65 57 d1 bb 3b 89 45 cd ae d4 64 c4 78 22 17 db 9b e5 e6 38 c5 b3 b0 cb 89 f7 75 c7 6c 01 29 0a c6 79
+
+==========================================================================================
+EL1_142.bin len 66560
+  1024B aligned: distinct=31  counts=[35, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  top-1024B occurrences at block idx: [29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  mod-1024 column mode counts: min=35 max=37 mean=35.11  >=8: 1024  >=16: 1024  >=32: 1024
+  assume plaintext-const=0xff -> key sha=485c9a1bbc724e52  decrypted: 0xFF=0.540 0x00=0.002 ent=4.6689 zlib=29910
+    decrypted head64: 85 94 97 f7 ea 0b d5 0a 55 b6 da 83 a1 c2 71 90 7a 99 fc 97 9f 20 2e 23 7a 05 66 2b c5 19 cd b7 65 52 f9 13 89 a3 54 7c 49 11 70 76 89 3e 5c 18 ec c9 2a 72 40 86 45 ad 67 94 ec e5 73 95 2d e6
+  assume plaintext-const=0x00 -> key sha=ec43b18e4646be39  decrypted: 0xFF=0.002 0x00=0.540 ent=4.6689 zlib=29910
+    decrypted head64: 7a 6b 68 08 15 f4 2a f5 aa 49 25 7c 5e 3d 8e 6f 85 66 03 68 60 df d1 dc 85 fa 99 d4 3a e6 32 48 9a ad 06 ec 76 5c ab 83 b6 ee 8f 89 76 c1 a3 e7 13 36 d5 8d bf 79 ba 52 98 6b 13 1a 8c 6a d2 19
+
+==========================================================================================
+EL1_143.bin len 66560
+  1024B aligned: distinct=34  counts=[32, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  top-1024B occurrences at block idx: [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  mod-1024 column mode counts: min=32 max=34 mean=32.13  >=8: 1024  >=16: 1024  >=32: 1024
+  assume plaintext-const=0xff -> key sha=46344f079f302d6b  decrypted: 0xFF=0.494 0x00=0.002 ent=5.0408 zlib=32882
+    decrypted head64: 2e ff 86 7d 03 e1 7f e4 49 ca 99 f2 79 38 b5 c5 87 92 f5 a0 49 39 61 fd 2e 53 27 1a 22 74 11 58 77 07 ef ce 65 93 99 70 03 3f da 16 58 ab 1a ca 2c 27 8b 00 f5 51 87 7c 0b 69 f0 20 7c a3 3e c2
+  assume plaintext-const=0x00 -> key sha=e0cac456c1071191  decrypted: 0xFF=0.002 0x00=0.494 ent=5.0408 zlib=32881
+    decrypted head64: d1 00 79 82 fc 1e 80 1b b6 35 66 0d 86 c7 4a 3a 78 6d 0a 5f b6 c6 9e 02 d1 ac d8 e5 dd 8b ee a7 88 f8 10 31 9a 6c 66 8f fc c0 25 e9 a7 54 e5 35 d3 d8 74 ff 0a ae 78 83 f4 96 0f df 83 5c c1 3d
+
+==========================================================================================
+OP1_140.bin len 66560
+  1024B aligned: distinct=33  counts=[33, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  top-1024B occurrences at block idx: [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  mod-1024 column mode counts: min=33 max=35 mean=33.14  >=8: 1024  >=16: 1024  >=32: 1024
+  assume plaintext-const=0xff -> key sha=4e5f48850e1f77eb  decrypted: 0xFF=0.510 0x00=0.002 ent=4.9157 zlib=31953
+    decrypted head64: 3d 14 48 45 3b 1a fc 7f 8d a3 2c f9 40 b8 8a bf a9 23 5d b5 63 c6 ef 20 a7 88 01 d3 26 68 ae 6b 4b 39 f7 65 c7 b8 ec 38 66 a7 79 b4 cf ed b6 e3 a5 13 67 16 f4 2a 59 43 8f 65 54 bf 7a aa 9e a0
+  assume plaintext-const=0x00 -> key sha=cefe77fb6c23f0d4  decrypted: 0xFF=0.002 0x00=0.510 ent=4.9157 zlib=31953
+    decrypted head64: c2 eb b7 ba c4 e5 03 80 72 5c d3 06 bf 47 75 40 56 dc a2 4a 9c 39 10 df 58 77 fe 2c d9 97 51 94 b4 c6 08 9a 38 47 13 c7 99 58 86 4b 30 12 49 1c 5a ec 98 e9 0b d5 a6 bc 70 9a ab 40 85 55 61 5f
+
+==========================================================================================
+OP1_142.bin len 66560
+  1024B aligned: distinct=33  counts=[33, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  top-1024B occurrences at block idx: [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  mod-1024 column mode counts: min=33 max=35 mean=33.14  >=8: 1024  >=16: 1024  >=32: 1024
+  assume plaintext-const=0xff -> key sha=485c9a1bbc724e52  decrypted: 0xFF=0.510 0x00=0.002 ent=4.9162 zlib=31952
+    decrypted head64: 98 3a 0a 10 da ed 83 fa a6 27 36 22 88 c1 cb d7 9d 0b c3 ec 84 94 05 38 e5 52 10 6c c6 62 92 ab 33 25 cc 5f e4 fe e2 1f 7a 88 c5 a0 8b 2f b1 37 9d 78 61 83 66 71 c0 08 03 2f 27 23 b5 90 2f 9f
+  assume plaintext-const=0x00 -> key sha=ec43b18e4646be39  decrypted: 0xFF=0.002 0x00=0.510 ent=4.9162 zlib=31952
+    decrypted head64: 67 c5 f5 ef 25 12 7c 05 59 d8 c9 dd 77 3e 34 28 62 f4 3c 13 7b 6b fa c7 1a ad ef 93 39 9d 6d 54 cc da 33 a0 1b 01 1d e0 85 77 3a 5f 74 d0 4e c8 62 87 9e 7c 99 8e 3f f7 fc d0 d8 dc 4a 6f d0 60
+
+==========================================================================================
+OP1_143.bin len 66560
+  1024B aligned: distinct=33  counts=[33, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  top-1024B occurrences at block idx: [31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  mod-1024 column mode counts: min=33 max=35 mean=33.13  >=8: 1024  >=16: 1024  >=32: 1024
+  assume plaintext-const=0xff -> key sha=46344f079f302d6b  decrypted: 0xFF=0.510 0x00=0.002 ent=4.9166 zlib=31952
+    decrypted head64: 8d 14 f5 4b 39 f1 7d a7 ff 51 86 ae fc d9 5c a4 b3 66 85 f6 ba f7 a3 07 fe f7 e1 4b 2a 28 92 5e 97 97 da e9 e6 9f b2 1f 42 c0 b4 bf 84 73 16 81 be f5 77 72 79 58 4d 2d 4a f1 cd 39 58 d3 01 75
+  assume plaintext-const=0x00 -> key sha=e0cac456c1071191  decrypted: 0xFF=0.002 0x00=0.510 ent=4.9166 zlib=31952
+    decrypted head64: 72 eb 0a b4 c6 0e 82 58 00 ae 79 51 03 26 a3 5b 4c 99 7a 09 45 08 5c f8 01 08 1e b4 d5 d7 6d a1 68 68 25 16 19 60 4d e0 bd 3f 4b 40 7b 8c e9 7e 41 0a 88 8d 86 a7 b2 d2 b5 0e 32 c6 a7 2c fe 8a
+
+##########################################################################################
+Comparing 16B-block equality patterns:
+  first pattern classes: 1984 of 4160
+  EL1_133.bin      vs EL1_135.bin      identical-relation=True (same class ids at 4160/4160)
+  EL1_133.bin      vs EL1_137.bin      identical-relation=True (same class ids at 4160/4160)
+  EL1_133.bin      vs EL1_140.bin      identical-relation=True (same class ids at 4160/4160)
+  EL1_133.bin      vs EL1_142.bin      identical-relation=True (same class ids at 4160/4160)
+  EL1_133.bin      vs EL1_143.bin      identical-relation=False (same class ids at 1920/4160)
+  EL1_133.bin      vs OP1_140.bin      identical-relation=False (same class ids at 1920/4160)
+  EL1_133.bin      vs OP1_142.bin      identical-relation=False (same class ids at 1920/4160)
+  EL1_133.bin      vs OP1_143.bin      identical-relation=False (same class ids at 1920/4160)
