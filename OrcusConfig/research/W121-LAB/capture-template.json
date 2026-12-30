@@ -1,0 +1,61 @@
+{
+  "format": "w121-capture-v1",
+  "time_unit": "ns",
+  "timestamp_order": "monotonic_unwrapped_per_segment",
+  "capture_kind": "orcus_external",
+  "device": "LAMZU ORCUS ZERO H20",
+  "capture_source": "REPLACE with instrument/model, timestamp export, experiment and trace IDs",
+  "clock": {
+    "same_domain": false,
+    "optical_clock_id": "",
+    "usb_clock_id": "",
+    "common_clock_evidence": "",
+    "usb_sof_source": "unknown"
+  },
+  "calibration": {
+    "status": "unknown",
+    "reference": "",
+    "calibration_date": "",
+    "optical_event_definition": "",
+    "edge_extraction_evidence": "",
+    "dark_control_passed": false,
+    "waveform_reviewed": false,
+    "no_clipping": false,
+    "threshold_calibrated": false,
+    "uncertainty_includes_offset_resolution_timewalk": false,
+    "uncertainty_includes_timebase_sync": false,
+    "optical_sample_interval_ns": null,
+    "min_optical_pulse_width_ns": null,
+    "detector_bandwidth_hz": null,
+    "signal_snr": null,
+    "usb_timestamp_resolution_ns": null,
+    "relative_uncertainty_ns": null,
+    "optical_offset_ns": null
+  },
+  "USB_target": {
+    "verified_target_only": false,
+    "endpoint": "",
+    "evidence": ""
+  },
+  "exposure_mapping": {
+    "status": "unverified",
+    "one_pulse_per_exposure": false,
+    "device": "LAMZU ORCUS ZERO H20",
+    "marker_definition": "",
+    "optical_role": "",
+    "evidence": ""
+  },
+  "external_marker_evidence": "",
+  "external_marker_clock_id": "",
+  "external_marker_uncertainty_ns": null,
+  "segments": [
+    {
+      "id": "replace-with-capture-id",
+      "start": 0,
+      "end": 0,
+      "continuous": false,
+      "role": "unknown",
+      "condition": "replace with actual conditions and record boundaries"
+    }
+  ]
+}

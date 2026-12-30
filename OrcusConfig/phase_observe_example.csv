@@ -1,0 +1,8 @@
+time_us,event,epoch,clock_id,sample_id,slot,target_slot
+0,sof,trial,scope,,100,
+100,spi_start,trial,scope,one,,101
+108,spi_end,trial,scope,one,,
+120,usb_submit,trial,scope,one,,
+125,sof,trial,scope,,101,
+132,usb_report,trial,scope,one,,
+250,sof,trial,scope,,102,

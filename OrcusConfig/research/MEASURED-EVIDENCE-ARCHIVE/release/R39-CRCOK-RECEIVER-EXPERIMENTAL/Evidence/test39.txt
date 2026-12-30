@@ -1,0 +1,49 @@
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+{'sof': 58, 'tag': 44, 'host': 104, 'total': 208, 'read': 48, 'record': 40, 'read_record': 88, 'tail': 62}
+head 88 tail 58 host 116 host_end 0x230034b4
+wrappers 0x23003854 20 0x230034b4 24 end 0x230034cc literal 0x23008b39
+sof/tag/host/total 90 22 94 208 head/tail/setup 88 78 148
+PASS R39 CRCOK setup guards + tail CC7 hardware capture

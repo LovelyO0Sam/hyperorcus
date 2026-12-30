@@ -1,0 +1,6 @@
+profile=1 hz=8000 nativeMS=0 timing=35    16k-cal     ·     24 / 2 / 2 id=35 pending=False usb=35 wireless=True lock8=True lead=35 direct=True
+00-05-23-23-00-32-01-01-18-02-02-01
+active=00-05-23-23-00-32-01-01-18-02-02-01
+active=00-05-26-26-00-32-01-01-19-04-04-01
+active=00-05-23-23-00-32-01-01-18-02-02-01
+restored 35; no save

@@ -1,0 +1,4178 @@
+{
+  "schema": "orcus-sensor-timing-gate-audit/1",
+  "date": "2026-12-25",
+  "method": "Exact ORCUS 0.0.1.9 Thumb scripts executed in the existing Unicorn harness; all SPI reads return the stated stub; all SPI writes are captured, not issued. No HID, device, firmware output or MMIO access.",
+  "stock_image_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "sdk_reference": {
+    "source": "D:\\code\\xa25\\paw3950_sdk_modes.c",
+    "sha256": "2414064cc6d1938819870cfd4583c6be44cdbc33aa961089360c6f23c1e54334",
+    "bank7_setup": [
+      {
+        "reg": "0x40",
+        "value": "0x41"
+      },
+      {
+        "reg": "0x41",
+        "value": "0x0F"
+      },
+      {
+        "reg": "0x42",
+        "value": "0x28"
+      },
+      {
+        "reg": "0x43",
+        "value": "0x00"
+      },
+      {
+        "reg": "0x4A",
+        "value": "0x08"
+      },
+      {
+        "reg": "0x51",
+        "value": "0x16"
+      },
+      {
+        "reg": "0x53",
+        "value": "0x04"
+      }
+    ],
+    "has_07_40_open": true,
+    "has_07_40_close_later": true,
+    "note": "Public PAW3950 SDK reference only; this is not an ORCUS datasheet."
+  },
+  "runs": [
+    {
+      "read_stub_value": "0x00",
+      "nonempty_cases": 28,
+      "empty_dispatch_cases": [
+        "dispatch_mode_1_variant_0",
+        "dispatch_mode_1_variant_1",
+        "dispatch_mode_1_variant_2",
+        "dispatch_mode_1_variant_3",
+        "dispatch_mode_5_variant_0",
+        "dispatch_mode_5_variant_1",
+        "dispatch_mode_5_variant_2",
+        "dispatch_mode_5_variant_3",
+        "dispatch_mode_8_variant_0",
+        "dispatch_mode_8_variant_1",
+        "dispatch_mode_8_variant_2",
+        "dispatch_mode_8_variant_3"
+      ],
+      "cases": [
+        {
+          "name": "stock_startup",
+          "entry": "0x0E087D96",
+          "args": [],
+          "events": 268,
+          "timing_values": {
+            "07:42": "0x28",
+            "06:53": "0x01"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 8,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E087DA4"
+              },
+              {
+                "reg": "0x41",
+                "value": "0x0F",
+                "site": "0x0E087DAC"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087DB4"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E087DBC"
+              },
+              {
+                "reg": "0x4A",
+                "value": "0x08",
+                "site": "0x0E087DC4"
+              },
+              {
+                "reg": "0x51",
+                "value": "0x16",
+                "site": "0x0E087DCC"
+              },
+              {
+                "reg": "0x53",
+                "value": "0x04",
+                "site": "0x0E087DD4"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E0885D4"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_0",
+          "entry": "0x0E085ECE",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E085EDC"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E085FD4"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E085FDC"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086316"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_1",
+          "entry": "0x0E086326",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086334"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E08642C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086434"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08676E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_2",
+          "entry": "0x0E08677E",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08678C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086884"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08688C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086BC6"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_3",
+          "entry": "0x0E086BD6",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086BE4"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086CDC"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086CE4"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08701E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_4",
+          "entry": "0x0E08702E",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08703C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087134"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08713C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087476"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_5",
+          "entry": "0x0E087486",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0874B0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0875A8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0875B0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E0878D2"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_6",
+          "entry": "0x0E0878E2",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086334"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E08642C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086434"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08676E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23004EDA"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x23004FD2"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23004FDA"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E085EDC"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E085FD4"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E085FDC"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086316"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086334"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E08642C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086434"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08676E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            0
+          ],
+          "events": 135,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x25"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23006444"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x25",
+                "site": "0x2300653C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23006544"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FF2"
+              }
+            ],
+            "period_values": [
+              "0x25"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            1
+          ],
+          "events": 139,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x02",
+            "07:42": "0x14"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005BC2"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x14",
+                "site": "0x23005CBA"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005CC2"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FE2"
+              }
+            ],
+            "period_values": [
+              "0x14"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            2
+          ],
+          "events": 135,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x25"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x2300601A"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x25",
+                "site": "0x23006112"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x2300611A"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FF2"
+              }
+            ],
+            "period_values": [
+              "0x25"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            3
+          ],
+          "events": 135,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x25"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23006444"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x25",
+                "site": "0x2300653C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23006544"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FF2"
+              }
+            ],
+            "period_values": [
+              "0x25"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08703C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087134"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08713C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087476"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08678C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086884"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08688C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086BC6"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086BE4"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086CDC"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086CE4"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08701E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08703C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087134"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08713C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087476"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005786"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x2300587E"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005886"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0874B0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0875A8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0875B0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E0878D2"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005386"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x2300547E"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005486"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005786"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x2300587E"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005886"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        }
+      ]
+    },
+    {
+      "read_stub_value": "0xA5",
+      "nonempty_cases": 28,
+      "empty_dispatch_cases": [
+        "dispatch_mode_1_variant_0",
+        "dispatch_mode_1_variant_1",
+        "dispatch_mode_1_variant_2",
+        "dispatch_mode_1_variant_3",
+        "dispatch_mode_5_variant_0",
+        "dispatch_mode_5_variant_1",
+        "dispatch_mode_5_variant_2",
+        "dispatch_mode_5_variant_3",
+        "dispatch_mode_8_variant_0",
+        "dispatch_mode_8_variant_1",
+        "dispatch_mode_8_variant_2",
+        "dispatch_mode_8_variant_3"
+      ],
+      "cases": [
+        {
+          "name": "stock_startup",
+          "entry": "0x0E087D96",
+          "args": [],
+          "events": 268,
+          "timing_values": {
+            "07:42": "0x28",
+            "06:53": "0x01"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 8,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E087DA4"
+              },
+              {
+                "reg": "0x41",
+                "value": "0x0F",
+                "site": "0x0E087DAC"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087DB4"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E087DBC"
+              },
+              {
+                "reg": "0x4A",
+                "value": "0x08",
+                "site": "0x0E087DC4"
+              },
+              {
+                "reg": "0x51",
+                "value": "0x16",
+                "site": "0x0E087DCC"
+              },
+              {
+                "reg": "0x53",
+                "value": "0x04",
+                "site": "0x0E087DD4"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E0885D4"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_0",
+          "entry": "0x0E085ECE",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E085EDC"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E085FD4"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E085FDC"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086316"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_1",
+          "entry": "0x0E086326",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086334"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E08642C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086434"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08676E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_2",
+          "entry": "0x0E08677E",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08678C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086884"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08688C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086BC6"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_3",
+          "entry": "0x0E086BD6",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086BE4"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086CDC"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086CE4"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08701E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_4",
+          "entry": "0x0E08702E",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08703C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087134"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08713C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087476"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_5",
+          "entry": "0x0E087486",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0874B0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0875A8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0875B0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E0878D2"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_6",
+          "entry": "0x0E0878E2",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086334"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E08642C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086434"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08676E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23004EDA"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x23004FD2"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23004FDA"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E085EDC"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E085FD4"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E085FDC"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086316"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086334"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E08642C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086434"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08676E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            0
+          ],
+          "events": 135,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x25"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23006444"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x25",
+                "site": "0x2300653C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23006544"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FF2"
+              }
+            ],
+            "period_values": [
+              "0x25"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            1
+          ],
+          "events": 139,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x02",
+            "07:42": "0x14"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005BC2"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x14",
+                "site": "0x23005CBA"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005CC2"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FE2"
+              }
+            ],
+            "period_values": [
+              "0x14"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            2
+          ],
+          "events": 135,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x25"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x2300601A"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x25",
+                "site": "0x23006112"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x2300611A"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FF2"
+              }
+            ],
+            "period_values": [
+              "0x25"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            3
+          ],
+          "events": 135,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x25"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23006444"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x25",
+                "site": "0x2300653C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23006544"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FF2"
+              }
+            ],
+            "period_values": [
+              "0x25"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08703C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087134"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08713C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087476"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08678C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086884"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08688C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086BC6"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086BE4"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086CDC"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086CE4"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08701E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08703C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087134"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08713C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087476"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005786"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x2300587E"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005886"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0874B0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0875A8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0875B0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E0878D2"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005386"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x2300547E"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005486"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005786"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x2300587E"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005886"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        }
+      ]
+    },
+    {
+      "read_stub_value": "0xFF",
+      "nonempty_cases": 28,
+      "empty_dispatch_cases": [
+        "dispatch_mode_1_variant_0",
+        "dispatch_mode_1_variant_1",
+        "dispatch_mode_1_variant_2",
+        "dispatch_mode_1_variant_3",
+        "dispatch_mode_5_variant_0",
+        "dispatch_mode_5_variant_1",
+        "dispatch_mode_5_variant_2",
+        "dispatch_mode_5_variant_3",
+        "dispatch_mode_8_variant_0",
+        "dispatch_mode_8_variant_1",
+        "dispatch_mode_8_variant_2",
+        "dispatch_mode_8_variant_3"
+      ],
+      "cases": [
+        {
+          "name": "stock_startup",
+          "entry": "0x0E087D96",
+          "args": [],
+          "events": 268,
+          "timing_values": {
+            "07:42": "0x28",
+            "06:53": "0x01"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 8,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E087DA4"
+              },
+              {
+                "reg": "0x41",
+                "value": "0x0F",
+                "site": "0x0E087DAC"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087DB4"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E087DBC"
+              },
+              {
+                "reg": "0x4A",
+                "value": "0x08",
+                "site": "0x0E087DC4"
+              },
+              {
+                "reg": "0x51",
+                "value": "0x16",
+                "site": "0x0E087DCC"
+              },
+              {
+                "reg": "0x53",
+                "value": "0x04",
+                "site": "0x0E087DD4"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E0885D4"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_0",
+          "entry": "0x0E085ECE",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E085EDC"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E085FD4"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E085FDC"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086316"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_1",
+          "entry": "0x0E086326",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086334"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E08642C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086434"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08676E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_2",
+          "entry": "0x0E08677E",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08678C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086884"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08688C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086BC6"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_3",
+          "entry": "0x0E086BD6",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086BE4"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086CDC"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086CE4"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08701E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_4",
+          "entry": "0x0E08702E",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08703C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087134"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08713C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087476"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_5",
+          "entry": "0x0E087486",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0874B0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0875A8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0875B0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E0878D2"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "stock_flash_recipe_6",
+          "entry": "0x0E0878E2",
+          "args": [],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_2_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            2,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0878F0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0879E8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0879F0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087D2E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086334"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E08642C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086434"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08676E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23004EDA"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x23004FD2"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23004FDA"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E085EDC"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E085FD4"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E085FDC"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086316"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_3_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            3,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086334"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E08642C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086434"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08676E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            0
+          ],
+          "events": 135,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x25"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23006444"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x25",
+                "site": "0x2300653C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23006544"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FF2"
+              }
+            ],
+            "period_values": [
+              "0x25"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            1
+          ],
+          "events": 139,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x02",
+            "07:42": "0x14"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005BC2"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x14",
+                "site": "0x23005CBA"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005CC2"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FE2"
+              }
+            ],
+            "period_values": [
+              "0x14"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            2
+          ],
+          "events": 135,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x25"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x2300601A"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x25",
+                "site": "0x23006112"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x2300611A"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FF2"
+              }
+            ],
+            "period_values": [
+              "0x25"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_4_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            4,
+            3
+          ],
+          "events": 135,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x25"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23006444"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x25",
+                "site": "0x2300653C"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23006544"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005FF2"
+              }
+            ],
+            "period_values": [
+              "0x25"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08703C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087134"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08713C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087476"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08678C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086884"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08688C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E086BC6"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E086BE4"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E086CDC"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E086CE4"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E08701E"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_6_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            6,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E08703C"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E087134"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E08713C"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E087476"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_0",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            0
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005786"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x2300587E"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005886"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_1",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            1
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x03",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x0E0874B0"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x0E0875A8"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x0E0875B0"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x0E0878D2"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_2",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            2
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005386"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x2300547E"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005486"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        },
+        {
+          "name": "dispatch_mode_7_variant_3",
+          "entry": "0x23004EAC",
+          "args": [
+            7,
+            3
+          ],
+          "events": 136,
+          "timing_values": {
+            "06:53": "0x01",
+            "06:62": "0x01",
+            "07:42": "0x28"
+          },
+          "bracket": {
+            "open_value": 65,
+            "close_value": 64,
+            "opens_with_bit0_set": true,
+            "closes_with_bit0_clear": true,
+            "base_bits_unchanged": true,
+            "writes_while_bank7_selected": 4,
+            "bank7_writes": [
+              {
+                "reg": "0x40",
+                "value": "0x41",
+                "site": "0x23005786"
+              },
+              {
+                "reg": "0x42",
+                "value": "0x28",
+                "site": "0x2300587E"
+              },
+              {
+                "reg": "0x43",
+                "value": "0x00",
+                "site": "0x23005886"
+              },
+              {
+                "reg": "0x40",
+                "value": "0x40",
+                "site": "0x23005314"
+              }
+            ],
+            "period_values": [
+              "0x28"
+            ],
+            "period_inside_bracket": true
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "captured_nonempty_scripts": 84,
+    "scripts_with_07_40_1_to_0_bracket": 84,
+    "all_timing_writes_inside_bracket": true,
+    "07_40_only_values": [
+      "0x41",
+      "0x40"
+    ],
+    "period_07_42_values_in_model_reads": [
+      "0x14",
+      "0x25",
+      "0x28"
+    ],
+    "complete_timing_triples_07_42_06_53_06_62": [
+      [
+        "0x14",
+        "0x03",
+        "0x02"
+      ],
+      [
+        "0x25",
+        "0x01",
+        "0x01"
+      ],
+      [
+        "0x28",
+        "0x01",
+        "0x01"
+      ],
+      [
+        "0x28",
+        "0x03",
+        "0x01"
+      ]
+    ]
+  },
+  "interpretation": {
+    "established": [
+      "In every captured stock startup/recipe script, Bank 07 timing programming occurs while 07:40.bit0 is 1 and the last 07:40 write clears it to 0.",
+      "The stock ORCUS startup Bank 07 sequence is byte-for-byte identical to a public PAW3950 SDK initialization group, followed by its 07:40=0x40 close.",
+      "No captured stock script writes 07:42 outside the 07:40 bracket."
+    ],
+    "not_established": [
+      "That 07:40.bit0 is an exposure/frame-capture trigger rather than a configuration/update gate.",
+      "That a per-read 07:40 toggle creates or locks an exposure phase; the reviewed Nuitfanee proposal has no implementation or hardware result.",
+      "That ORCUS PAW NEXT I accepts the same timing values, step size, safety window or frame response as PAW3950/PAW3955.",
+      "That the current mod's post-recipe FPS writes without a 07:40 bracket are physically safe; this audit only exposes the sequencing difference."
+    ],
+    "next_needed": [
+      "Authoritative ORCUS/PAW NEXT I frame timing and 07:40/07:42 semantics.",
+      "External or hardware-captured per-frame reference and proof it tracks exposure, not SPI completion.",
+      "Measured actuator response and failure/recovery envelope on a recoverable unit before any closed loop."
+    ]
+  },
+  "hardware_touched": false,
+  "firmware_generated": false
+}

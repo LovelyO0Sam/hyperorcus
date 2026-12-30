@@ -1,0 +1,20 @@
+{
+  "route_order": 10,
+  "realign": 21,
+  "diagnostics": 5,
+  "factory_equal": 192,
+  "ordinary": 768,
+  "hard_recovery": 16,
+  "bench_guard": 1,
+  "hw_pages": 3,
+  "reinit_cmd": 2,
+  "bench": 6,
+  "boot_init": 2,
+  "random_state_fallback": 2,
+  "hw_feed": 3,
+  "real_pipeline": 4,
+  "sync_fail": 1,
+  "vector421": "0xe087269",
+  "spi_start": "18f02aba",
+  "sha256": "ade0e6077c8b014e5e88c6ef1b276a57d9d80465bd59e37a86800fd35b0848e8"
+}

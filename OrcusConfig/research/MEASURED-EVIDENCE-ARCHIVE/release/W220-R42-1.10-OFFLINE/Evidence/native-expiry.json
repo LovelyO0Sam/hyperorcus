@@ -1,0 +1,9 @@
+{
+  "hostless_slots": 16384,
+  "markers": 4096,
+  "manual_stop_slots": 513,
+  "invalid_gap_cases": 72,
+  "stale": 3,
+  "sequence_faults": 4,
+  "physical_tested": false
+}

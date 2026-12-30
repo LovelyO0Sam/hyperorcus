@@ -1,0 +1,58 @@
+{
+  "scope": "real wired ORCUS 37B0:0042, E7 firmware, manually moved during each acquisition",
+  "baseline_restored_after_each": true,
+  "saved_to_onboard_flash": false,
+  "each_window_length_us": 1000,
+  "event_log_capacity": 14,
+  "conditions": [
+    {
+      "label": "16k-cal",
+      "sensor_timing_id": 35,
+      "file": "measurements/e7-moving-20261226-095641.jsonl",
+      "windows": 70,
+      "valid": 70,
+      "windows_with_events": 70,
+      "events": 423,
+      "mean_events_per_window": 6.043,
+      "event_overflow": 0,
+      "max_events": 10,
+      "internal_spi_increments": 414
+    },
+    {
+      "label": "20k preset",
+      "sensor_timing_id": 1,
+      "file": "measurements/e7-moving-20261226-100107.jsonl",
+      "windows": 55,
+      "valid": 55,
+      "windows_with_events": 55,
+      "events": 362,
+      "mean_events_per_window": 6.582,
+      "event_overflow": 0,
+      "max_events": 10,
+      "internal_spi_increments": 331
+    },
+    {
+      "label": "8k preset",
+      "sensor_timing_id": 13,
+      "file": "measurements/e7-moving-20261226-100148.jsonl",
+      "windows": 55,
+      "valid": 55,
+      "windows_with_events": 54,
+      "events": 319,
+      "mean_events_per_window": 5.8,
+      "event_overflow": 0,
+      "max_events": 10,
+      "internal_spi_increments": 292
+    }
+  ],
+  "ratio_20k_to_8k_events": 1.135,
+  "nominal_fps_ratio_20k_to_8k": 2.5,
+  "frame_clock_verified": false,
+  "notes": [
+    "These timing IDs are nominal presets, not independently measured physical sensor frame rates.",
+    "Motion was human-controlled; speed and trajectory were not instrumented, so density is not a calibrated frequency.",
+    "The decisive observation is qualitative: increasing nominal frame rate 2.5x did not produce the expected event density or saturate the 14-event buffer in any window.",
+    "E7 checks wired transport only, records at most 14 P0.08 transitions over 1 ms, and never writes a peripheral register.",
+    "GRTC origins are independent across windows and cannot be joined across GETs."
+  ]
+}

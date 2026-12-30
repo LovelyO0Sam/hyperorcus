@@ -1,0 +1,23 @@
+2026-12-27T13:28:31.5923995Z,00A100003A0196007909A054C2477C0201000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+remaining_native_entries=0 qualified_entries=0 unpaired=0 valid=0 rejected=0 no qualified sample Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+One bounded passive run; press Enter to confirm, other input cancels.
+2026-12-27T13:28:31.6251695Z,00A100003A01160079401808B7487C0201000000000000000000000000000000000000000000000000000000000000000000000000004000000000000000000000
+remaining_native_entries=16384 qualified_entries=0 unpaired=0 valid=0 rejected=0 no qualified sample Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+2026-12-27T13:28:31.8574496Z,00A100003A019600798BA651C3477C02012000000000000000000000000000000000000000090008000A00200000000000000000002038000000000000B2010000
+remaining_native_entries=14368 qualified_entries=32 unpaired=0 valid=32 rejected=0 min/last/max=8/9/10 us Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+2026-12-27T13:28:32.0899720Z,00A100003A0196007935F99BE4477C02014000000000000000000000000000000000000000090008000A00400000000000000000003F30000000000000B2010000
+remaining_native_entries=12351 qualified_entries=64 unpaired=0 valid=64 rejected=0 min/last/max=8/9/10 us Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+remaining_native_entries=10334 qualified_entries=95 unpaired=0 valid=95 rejected=0 min/last/max=8/9/10 us Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+2026-12-27T13:28:32.3221595Z,00A100003A01960079B3CF770F477C02015F00000000000000000000000000000000000000090008000A005F0000000000000000005E28000000000000B2010000
+2026-12-27T13:28:32.5545249Z,00A100003A01960079B9C185DF477C02017F00000000000000000000000000000000000000090008000A007F0000000000000000007C20000000000000B2010000
+remaining_native_entries=8316 qualified_entries=127 unpaired=0 valid=127 rejected=0 min/last/max=8/9/10 us Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+2026-12-27T13:28:32.7867527Z,00A100003A019600791BC9CFEC477C02019E00000000000000000000000000000000000000090008000A009E000000000000000000A018000000000000B2010000
+remaining_native_entries=6304 qualified_entries=158 unpaired=0 valid=158 rejected=0 min/last/max=8/9/10 us Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+2026-12-27T13:28:33.0184185Z,00A100003A01960079F1711FFC477C0201BE00000000000000000000000000000000000000090008000A00BE000000000000000000BE10000000000000B2010000
+remaining_native_entries=4286 qualified_entries=190 unpaired=0 valid=190 rejected=0 min/last/max=8/9/10 us Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+2026-12-27T13:28:33.2505890Z,00A100003A01960079E879A217477C0201DD000000000000000000000000000000000000000A0008000A00DD000000000000000000E508000000000000B2010000
+remaining_native_entries=2277 qualified_entries=221 unpaired=0 valid=221 rejected=0 min/last/max=8/10/10 us Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+2026-12-27T13:28:33.4824900Z,00A100003A0196007941CC2B16477C0201FC00000000000000000000000000000000000000090008000A00FC0000000000000000000201000000000000B2010000
+remaining_native_entries=258 qualified_entries=252 unpaired=0 valid=252 rejected=0 min/last/max=8/9/10 us Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.
+2026-12-27T13:28:33.7144449Z,00A100003A01960079F545F9D1477C02010001000000000000000000000000000000000000090008000A00000100000000000000000000000000000000B2010000
+remaining_native_entries=0 qualified_entries=256 unpaired=0 valid=256 rejected=0 min/last/max=8/9/10 us Software preparation interval between same-invocation qualified entry mark and post-START mark; not exposure, electrical start or end-to-end latency.

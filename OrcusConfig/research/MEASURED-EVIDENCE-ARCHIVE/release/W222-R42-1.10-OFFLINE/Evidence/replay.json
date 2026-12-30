@@ -1,0 +1,15 @@
+{
+  "host_slots": 8000,
+  "synthetic_dma_ends": 40000,
+  "callbacks": 8000,
+  "dropped_ack_groups": 261,
+  "accepted_references": 1738,
+  "short": 0,
+  "long": 0,
+  "physical_tested": false,
+  "usb_reports_measured": false,
+  "callback_stub": false,
+  "rf_queue_dequeues": 8000,
+  "rf_notification_stub": true,
+  "forced_irq_delivery": true
+}

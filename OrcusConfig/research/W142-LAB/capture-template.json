@@ -1,0 +1,56 @@
+{
+  "format": "w142-period-audit-v1",
+  "split_declared_before_data": false,
+  "analysis_plan_evidence": "",
+  "rows": [
+    {
+      "sample_id": "",
+      "acquisition_id": "",
+      "device_instance": "",
+      "source_kind": "orcus_external",
+      "capture_evidence": "",
+      "firmware_sha256": "",
+      "raw_trace_sha256": "",
+      "w121_report_sha256": "",
+      "split": "",
+      "p": null,
+      "context": {
+        "link": "",
+        "polling_hz": null,
+        "profile": "",
+        "surface": "",
+        "motion_state": "",
+        "power_state": "",
+        "temperature_band": "",
+        "other_settings_fingerprint": "",
+        "measurement_chain_id": ""
+      },
+      "period": {
+        "unit": "us",
+        "median_us": null,
+        "min_us": null,
+        "max_us": null,
+        "intervals": 0,
+        "short_intervals": null,
+        "long_intervals": null,
+        "continuous": false,
+        "role": "unknown"
+      },
+      "calibration": {
+        "source": "optical_pulse",
+        "documented": false,
+        "resolution_timewalk_included": false,
+        "waveform_and_dark_control": false,
+        "positive_reference_checked": false,
+        "optical_clock_id": "",
+        "measurement_evidence": "",
+        "marker_definition": "",
+        "per_edge_bound_ns": null,
+        "clock_scale_bound_ppm": null,
+        "exposure_mapping": "unverified"
+      },
+      "native_entry": "",
+      "native_binding_evidence": ""
+    }
+  ]
+}

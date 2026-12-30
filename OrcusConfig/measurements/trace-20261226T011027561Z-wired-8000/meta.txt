@@ -1,0 +1,9 @@
+schema=ORCUS-host-batch-v1
+mode=wired
+nominal_rate=8000
+seconds=10
+qpc_frequency=10000000
+status=invalid: raw input device topology changed
+batch_count=0
+target_pid=0042
+timing=host_message_dispatch_and_batch_drain_not_physical_USB_or_exposure

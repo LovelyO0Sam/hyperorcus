@@ -1,0 +1,13 @@
+{
+  "W81": {
+    "cases": 120,
+    "spi_to_callback": 13,
+    "cross_version_rejects": 4
+  },
+  "W161": {
+    "cases": 120,
+    "spi_to_callback": 6,
+    "cross_version_rejects": 4
+  },
+  "model_only": true
+}

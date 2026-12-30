@@ -1,0 +1,4 @@
+Original host device inventory omitted; retained version and sensor/profile readback only.
+2026-12-28T09:18:24.8671821+08:00
+0042 MI_00 unique, MI_02 GET W134 / 0x0134 map OK
+W134 / 0x0134 profile 1 rate 8000 stage 1 X 3200 Y 3200 sensor 4 sleep 1500 speed 3

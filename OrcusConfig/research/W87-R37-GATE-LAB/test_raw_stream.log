@@ -1,0 +1,1 @@
+{'synthetic_only': True, 'valid': 1, 'rejected': 6, 'summary': {'demo': True, 'frames': 5, 'clock': 'browser_performance_now', 'median_interval_us': 1050.0, 'max_interval_us': 6500, 'equal_adjacent': 2, 'longest_equal_run': 2, 'flat_frames': 5, 'optical_exposure_verified': False, 'stall_verified': False}}

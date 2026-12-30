@@ -1,0 +1,74 @@
+{
+  "run_id": "repeat-20261225T035646",
+  "state": "cancelled",
+  "stage": 4,
+  "plan": [
+    "idle",
+    "moving",
+    "lifted",
+    "idle",
+    "moving",
+    "lifted"
+  ],
+  "completed": [
+    {
+      "device": {
+        "vid": "37B0",
+        "pid": "0042",
+        "usb_bcd": "0401",
+        "interface": 2,
+        "usage_page": "ffff",
+        "feature_bytes": 65,
+        "mode": "wired USB",
+        "native_version": "0.0.1.9",
+        "identity_query_matches_baseline": true,
+        "firmware_family": "ZERO beta7-compatible (not image attestation)"
+      },
+      "trial": "idle-repeat-20261225T035646-1",
+      "rows": 92,
+      "distinct_tags": 92,
+      "duration_s": 20.16,
+      "file": "gpio-live-idle-repeat-20261225T035646-1.csv"
+    },
+    {
+      "device": {
+        "vid": "37B0",
+        "pid": "0042",
+        "usb_bcd": "0401",
+        "interface": 2,
+        "usage_page": "ffff",
+        "feature_bytes": 65,
+        "mode": "wired USB",
+        "native_version": "0.0.1.9",
+        "identity_query_matches_baseline": true,
+        "firmware_family": "ZERO beta7-compatible (not image attestation)"
+      },
+      "trial": "moving-repeat-20261225T035646-2",
+      "rows": 91,
+      "distinct_tags": 91,
+      "duration_s": 20.02,
+      "file": "gpio-live-moving-repeat-20261225T035646-2.csv"
+    },
+    {
+      "device": {
+        "vid": "37B0",
+        "pid": "0042",
+        "usb_bcd": "0401",
+        "interface": 2,
+        "usage_page": "ffff",
+        "feature_bytes": 65,
+        "mode": "wired USB",
+        "native_version": "0.0.1.9",
+        "identity_query_matches_baseline": true,
+        "firmware_family": "ZERO beta7-compatible (not image attestation)"
+      },
+      "trial": "lifted-repeat-20261225T035646-3",
+      "rows": 91,
+      "distinct_tags": 91,
+      "duration_s": 20.06,
+      "file": "gpio-live-lifted-repeat-20261225T035646-3.csv"
+    }
+  ],
+  "reason": "用户已取消",
+  "elapsed_s": 98.82
+}

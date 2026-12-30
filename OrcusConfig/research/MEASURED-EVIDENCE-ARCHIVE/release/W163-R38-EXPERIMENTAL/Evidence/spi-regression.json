@@ -1,0 +1,26 @@
+{
+  "parent_source_sha256": "a0d93ef82d4c0dd3aae99fbf4771a4e93c14459987d01fd047ca4f8e3ac7a45c",
+  "mouse_stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "candidate_hex_sha256": "6b9ab84177e3b461d0426de35c6d1d00d99bb08c0b250703230d77d7d8cb40e8",
+  "w127_to_w161_spi_changes": "unchanged launch, checked END and SOF branches",
+  "ordinary_6B": {
+    "w127_total": 108,
+    "w161_total": 108,
+    "w127_to_cs": 36,
+    "w161_to_cs": 36,
+    "w127_to_start": 103,
+    "w161_to_start": 103,
+    "cs_to_start_both": 67
+  },
+  "cases": 320,
+  "successful_SPI_starts": 35,
+  "accepted_motion_lifecycles": 96,
+  "foreground_irq_interleavings": 36,
+  "instructions_removed_histogram": {
+    "0": 320
+  },
+  "abi_note": "LR volatile before a subsequent BL on early rejects; all callee-saved registers, r0-r12, SP, APSR, BASEPRI, PRIMASK compared; original LR on stack returned via POP PC.",
+  "real_device_io": false,
+  "flash": false,
+  "real_latency_measured": false
+}

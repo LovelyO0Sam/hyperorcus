@@ -1,0 +1,358 @@
+{
+  "moving": {
+    "total": 40,
+    "valid": 40,
+    "low": 599,
+    "samples": 1280,
+    "changes_per_burst": {
+      "2": 16,
+      "0": 5,
+      "3": 4,
+      "4": 1,
+      "1": 14
+    },
+    "gaps": {
+      "3": 1138,
+      "108": 8,
+      "37": 16,
+      "33": 4,
+      "84": 1,
+      "99": 1,
+      "101": 3,
+      "8": 1,
+      "107": 2,
+      "102": 2,
+      "105": 4,
+      "36": 16,
+      "35": 19,
+      "96": 1,
+      "51": 1,
+      "39": 3,
+      "87": 1,
+      "106": 3,
+      "112": 1,
+      "34": 6,
+      "7": 1,
+      "88": 3,
+      "91": 3,
+      "115": 2,
+      "109": 2,
+      "104": 2,
+      "38": 1,
+      "83": 1,
+      "41": 1,
+      "13": 2,
+      "11": 3,
+      "92": 1,
+      "117": 1,
+      "85": 3,
+      "31": 1,
+      "89": 2,
+      "121": 1,
+      "90": 3,
+      "103": 2,
+      "111": 3,
+      "42": 1,
+      "113": 1,
+      "81": 1,
+      "82": 1,
+      "80": 1,
+      "12": 3,
+      "43": 1,
+      "50": 1,
+      "14": 1
+    },
+    "falling_by_gap": {
+      "3": 20,
+      "36": 4,
+      "51": 1,
+      "34": 2,
+      "38": 1,
+      "37": 2,
+      "12": 1,
+      "50": 1
+    },
+    "rising_by_gap": {
+      "84": 1,
+      "105": 3,
+      "96": 1,
+      "3": 9,
+      "88": 2,
+      "115": 2,
+      "108": 2,
+      "89": 1,
+      "121": 1,
+      "90": 2,
+      "104": 1,
+      "91": 1,
+      "111": 2,
+      "106": 1,
+      "36": 1
+    },
+    "frame_clock_verified": false
+  },
+  "idle": {
+    "total": 40,
+    "valid": 40,
+    "low": 0,
+    "samples": 1280,
+    "changes_per_burst": {
+      "0": 40
+    },
+    "gaps": {
+      "3": 1119,
+      "38": 15,
+      "33": 10,
+      "6": 3,
+      "37": 12,
+      "11": 17,
+      "42": 2,
+      "36": 11,
+      "40": 7,
+      "35": 15,
+      "13": 5,
+      "34": 14,
+      "12": 13,
+      "10": 4,
+      "39": 5,
+      "32": 11,
+      "8": 1,
+      "31": 8,
+      "84": 1,
+      "7": 2,
+      "14": 2,
+      "43": 1,
+      "22": 1,
+      "45": 1
+    },
+    "falling_by_gap": {},
+    "rising_by_gap": {},
+    "frame_clock_verified": false
+  },
+  "excluded": "e5-idle-20261226-090842.jsonl",
+  "telemetry": {
+    "status": {
+      "n": 240,
+      "span_s": 59.819,
+      "sof_hz": 7999.8,
+      "spi_hz": 7999.8,
+      "counter_delta": 0,
+      "delta_hist": {
+        "0": 163,
+        "-1": 38,
+        "1": 38
+      },
+      "states": {
+        "6": 218,
+        "2": 22
+      },
+      "lead_ticks": {
+        "35": 115,
+        "38": 6,
+        "37": 41,
+        "36": 20,
+        "41": 2,
+        "34": 25,
+        "31": 9,
+        "29": 2,
+        "32": 6,
+        "33": 5,
+        "39": 5,
+        "30": 1,
+        "45": 1,
+        "43": 1,
+        "40": 1
+      },
+      "timer_ticks": {
+        "125": 160,
+        "128": 6,
+        "127": 41,
+        "131": 2,
+        "121": 9,
+        "119": 2,
+        "122": 6,
+        "123": 5,
+        "129": 5,
+        "120": 1,
+        "132": 2,
+        "130": 1
+      }
+    },
+    "mixed": {
+      "n": 120,
+      "span_s": 59.569,
+      "sof_hz": 7999.81,
+      "spi_hz": 7999.79,
+      "counter_delta": 1,
+      "delta_hist": {
+        "1": 12,
+        "0": 96,
+        "-1": 11
+      },
+      "states": {
+        "6": 112,
+        "2": 8
+      },
+      "lead_ticks": {
+        "32": 4,
+        "35": 66,
+        "37": 17,
+        "36": 12,
+        "39": 1,
+        "38": 3,
+        "40": 2,
+        "34": 8,
+        "33": 2,
+        "31": 4,
+        "43": 1
+      },
+      "timer_ticks": {
+        "122": 4,
+        "125": 86,
+        "127": 17,
+        "129": 1,
+        "128": 3,
+        "130": 2,
+        "123": 2,
+        "121": 4,
+        "132": 1
+      }
+    },
+    "bursts": 120,
+    "failures": 0
+  },
+  "monitoring": {
+    "start": "2026-12-26T09:18:56.2735835+08:00",
+    "end": "2026-12-26T09:28:12.1582576+08:00",
+    "samples": 396,
+    "duration_s": 555.885,
+    "max_poll_gap_s": 1.66,
+    "errors": 0,
+    "bootloader_seen": false,
+    "mouse": {
+      "not_ready": 0,
+      "arrival_changes": []
+    },
+    "receiver": {
+      "not_ready": 0,
+      "arrival_changes": []
+    }
+  },
+  "trace_checks": [
+    {
+      "trace": "trace-20261226T011027561Z-wired-8000",
+      "mode": "wired",
+      "batches": 0,
+      "removal_events": [],
+      "eligible": false,
+      "reasons": [
+        "invalid: raw input device topology changed",
+        "insufficient batches",
+        "not confirmed foreground"
+      ]
+    },
+    {
+      "trace": "trace-20261226T011047391Z-wired-8000",
+      "mode": "wired",
+      "batches": 1305,
+      "removal_events": [],
+      "eligible": false,
+      "reasons": [
+        "not confirmed foreground"
+      ]
+    },
+    {
+      "trace": "trace-20261226T011118785Z-wired-8000",
+      "mode": "wired",
+      "batches": 1311,
+      "removal_events": [],
+      "eligible": false,
+      "reasons": [
+        "not confirmed foreground"
+      ]
+    },
+    {
+      "trace": "trace-20261226T011230080Z-wired-8000",
+      "mode": "wired",
+      "batches": 50641,
+      "removal_events": [
+        "2026-12-26T01:12:39.7758519Z",
+        "2026-12-26T01:12:39.5074399Z"
+      ],
+      "eligible": false,
+      "reasons": [
+        "invalid: target mouse removed",
+        "physical parent removal during planned interval"
+      ]
+    },
+    {
+      "trace": "trace-20261226T011310978Z-wired-8000",
+      "mode": "wired",
+      "batches": 0,
+      "removal_events": [
+        "2026-12-26T01:13:18.1696667Z",
+        "2026-12-26T01:13:14.4155013Z",
+        "2026-12-26T01:13:12.2246595Z",
+        "2026-12-26T01:13:11.2436745Z"
+      ],
+      "eligible": false,
+      "reasons": [
+        "insufficient batches",
+        "physical parent removal during planned interval"
+      ]
+    },
+    {
+      "trace": "trace-20261226T011437593Z-wireless-8000",
+      "mode": "wireless",
+      "batches": 47925,
+      "removal_events": [],
+      "eligible": true,
+      "reasons": []
+    },
+    {
+      "trace": "trace-20261226T011735960Z-wired-8000",
+      "mode": "wired",
+      "batches": 1177,
+      "removal_events": [
+        "2026-12-26T01:17:37.5510223Z",
+        "2026-12-26T01:17:36.1719340Z"
+      ],
+      "eligible": false,
+      "reasons": [
+        "invalid: target mouse removed",
+        "physical parent removal during planned interval"
+      ]
+    },
+    {
+      "trace": "trace-20261226T012406155Z-wired-8000",
+      "mode": "wired",
+      "batches": 0,
+      "removal_events": [],
+      "eligible": false,
+      "reasons": [
+        "invalid: insufficient target events",
+        "insufficient batches",
+        "not confirmed foreground"
+      ]
+    }
+  ],
+  "host": [
+    {
+      "trace": "trace-20261226T011437593Z-wireless-8000",
+      "events": 49192,
+      "events_per_second": 4919.2,
+      "moving": 49192,
+      "multi_batches": 511,
+      "largest_batch": 10,
+      "dispatch_intervals": {
+        "n": 47924,
+        "median_us": 144.9,
+        "p99_us": 577.5,
+        "max_us": 3666.8
+      },
+      "over_250us": 13862
+    }
+  ],
+  "physical_latency_measured": false,
+  "sensorlock": false
+}

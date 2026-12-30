@@ -1,0 +1,13 @@
+{
+  "cases": 440,
+  "all_exact": true,
+  "actual_image_difference_bytes": 7032,
+  "helper_bytes": 42,
+  "helper_address": "0xe0862f0",
+  "instruction_delta": {
+    "(False, -3)": 288,
+    "(True, 7)": 152
+  },
+  "physical_tested": false,
+  "receiver_changed": false
+}

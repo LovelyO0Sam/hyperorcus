@@ -1,0 +1,23 @@
+2026-12-27T13:19:23.9762031Z,00A100003A0196007925A2FA1A477B0101000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+remaining=0 samples=0 valid=0 invalid=0 MSP=unobserved PSP=unobserved context_mask=0x0 last=0 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+One bounded passive stack sample. Enter to confirm, other input cancels.
+2026-12-27T13:19:24.0086557Z,00A100003A0116007948BF99F3487B0101000000000000000000000000000000000000000000000000000000000000000000000000004000000000000000000000
+remaining=16384 samples=0 valid=0 invalid=0 MSP=unobserved PSP=unobserved context_mask=0x0 last=0 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+2026-12-27T13:19:24.2409652Z,00A100003A019600791EF6D5F3477B01017E0000007E00000018070000000000007E0000000000000000000000C00700000000000024380000C007000001000000
+remaining=14372 samples=126 valid=126 invalid=0 MSP=1816..1984 bytes (n=126) PSP=unobserved context_mask=0x1 last=1984 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+2026-12-27T13:19:24.4727144Z,00A100003A01960079C23EB965477B0101FC000000FC0000001807000000000000FC0000000000000000000000C00700000000000045300000C007000001000000
+remaining=12357 samples=252 valid=252 invalid=0 MSP=1816..1984 bytes (n=252) PSP=unobserved context_mask=0x1 last=1984 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+2026-12-27T13:19:24.7051430Z,00A100003A0196007958E3061B477B01017A0100007A01000018070000000000007A0100000000000000000000C007000000000000662800006807000001000000
+remaining=10342 samples=378 valid=378 invalid=0 MSP=1816..1984 bytes (n=378) PSP=unobserved context_mask=0x1 last=1896 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+2026-12-27T13:19:24.9371454Z,00A100003A019600799C4854F5477B0101F8010000F80100001807000000000000F80100000000000000000000C00700000000000086200000C007000001000000
+remaining=8326 samples=504 valid=504 invalid=0 MSP=1816..1984 bytes (n=504) PSP=unobserved context_mask=0x1 last=1984 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+2026-12-27T13:19:25.1695653Z,00A100003A0196007920AFF49C477B010176020000760200001807000000000000760200000000000000000000C007000000000000A5180000C007000001000000
+remaining=6309 samples=630 valid=630 invalid=0 MSP=1816..1984 bytes (n=630) PSP=unobserved context_mask=0x1 last=1984 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+2026-12-27T13:19:25.4013167Z,00A100003A0196007978783BE3477B0101F4020000F40200001807000000000000F40200000000000000000000C007000000000000C4100000C007000001000000
+remaining=4292 samples=756 valid=756 invalid=0 MSP=1816..1984 bytes (n=756) PSP=unobserved context_mask=0x1 last=1984 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+2026-12-27T13:19:25.6328396Z,00A100003A0196007941D6F8E6477B010172030000720300001807000000000000720300000000000000000000C007000000000000EA080000C007000001000000
+remaining=2282 samples=882 valid=882 invalid=0 MSP=1816..1984 bytes (n=882) PSP=unobserved context_mask=0x1 last=1984 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+2026-12-27T13:19:25.8640798Z,00A100003A01960079AFF471D8477B0101EF030000EF0300001807000000000000EF0300000000000000000000C00700000000000012010000C007000001000000
+remaining=274 samples=1007 valid=1007 invalid=0 MSP=1816..1984 bytes (n=1007) PSP=unobserved context_mask=0x1 last=1984 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.
+2026-12-27T13:19:26.0958622Z,00A100003A0196007996494EAD477B010100040000000400001807000000000000000400000000000000000000C00700000000000000000000C007000001000000
+remaining=0 samples=1024 valid=1024 invalid=0 MSP=1816..1984 bytes (n=1024) PSP=unobserved context_mask=0x1 last=1984 bytes. Sampled native SPI entry after original prologue; not worst-case consumption or optical latency.

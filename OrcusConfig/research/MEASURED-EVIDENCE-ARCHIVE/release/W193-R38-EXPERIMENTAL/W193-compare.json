@@ -1,0 +1,120 @@
+{
+  "before": {
+    "stock_rx_amount": 7,
+    "stock_tx_amount": 7,
+    "stock_tx": "16 00 00 00 00 00 00",
+    "stock_rx": "FF 24 BF 00 00 00 00",
+    "registers": {
+      "ENABLE": "0x7",
+      "PRESCALER": "0x2",
+      "CONFIG": "0x6",
+      "RXDELAY": "0x1",
+      "CSNDUR": "0x2",
+      "CSNPOL": "0x0",
+      "ORC": "0xff",
+      "SCK": "0x3",
+      "MOSI": "0x5",
+      "MISO": "0x6",
+      "CSN": "0xffffffff",
+      "STALLSTAT": "0x1",
+      "RX_PTR": "0x2fc0e814",
+      "RX_MAX": "0x7",
+      "RX_AMOUNT": "0x7",
+      "TX_PTR": "0x2fc0e800",
+      "TX_MAX": "0x7",
+      "TX_AMOUNT": "0x7",
+      "INTENSET": "0x4",
+      "SHORTS": "0x0",
+      "SUBSCRIBE_START": "0x0",
+      "P0_OUT": "0x9c",
+      "P0_PIN_CNF7": "0x3",
+      "P0_IN": "0x148"
+    },
+    "stats": {
+      "mode": 0,
+      "phase": 0,
+      "mask": "0x0",
+      "status": "0x0",
+      "frames": 0,
+      "errors": 0,
+      "last": "00000000",
+      "decoded": 0,
+      "feed_rx": "00 00 00 00 00 00 00"
+    }
+  },
+  "start": {
+    "mode": 3,
+    "phase": 0,
+    "mask": "0x7",
+    "status": "0x11",
+    "frames": 1048,
+    "errors": 0,
+    "last": "00FF0707",
+    "decoded": 1048,
+    "feed_rx": "FF 24 BF 00 00 00 00"
+  },
+  "feed": {
+    "stock_rx_amount": 7,
+    "stock_tx_amount": 7,
+    "stock_tx": "16 00 00 00 00 00 00",
+    "stock_rx": "FF 24 BF 00 00 00 00",
+    "registers": {
+      "ENABLE": "0x7",
+      "PRESCALER": "0x2",
+      "CONFIG": "0x6",
+      "RXDELAY": "0x1",
+      "CSNDUR": "0x2",
+      "CSNPOL": "0x0",
+      "ORC": "0xff",
+      "SCK": "0x3",
+      "MOSI": "0x5",
+      "MISO": "0x6",
+      "CSN": "0xffffffff",
+      "STALLSTAT": "0x1",
+      "RX_PTR": "0x2fc0e814",
+      "RX_MAX": "0x7",
+      "RX_AMOUNT": "0x7",
+      "TX_PTR": "0x2fc0e800",
+      "TX_MAX": "0x7",
+      "TX_AMOUNT": "0x7",
+      "INTENSET": "0x4",
+      "SHORTS": "0x0",
+      "SUBSCRIBE_START": "0x80000000",
+      "P0_OUT": "0x1c",
+      "P0_PIN_CNF7": "0x3",
+      "P0_IN": "0x148"
+    },
+    "stats": {
+      "mode": 3,
+      "phase": 0,
+      "mask": "0x7",
+      "status": "0x11",
+      "frames": 18013,
+      "errors": 0,
+      "last": "00FF0707",
+      "decoded": 18013,
+      "feed_rx": "FF 24 BF 00 00 00 00"
+    }
+  },
+  "changed": {
+    "SUBSCRIBE_START": [
+      "0x0",
+      "0x80000000"
+    ],
+    "P0_OUT": [
+      "0x9c",
+      "0x1c"
+    ]
+  },
+  "stopped": {
+    "mode": 0,
+    "phase": 0,
+    "mask": "0x7",
+    "status": "0x11",
+    "frames": 18261,
+    "errors": 0,
+    "last": "00FF0707",
+    "decoded": 18261,
+    "feed_rx": "FF 24 BF 00 00 00 00"
+  }
+}

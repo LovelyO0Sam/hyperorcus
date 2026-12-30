@@ -1,0 +1,52 @@
+[
+  {
+    "pid": "0036",
+    "speed_code": 2,
+    "config": 1,
+    "interrupt_in": [
+      {
+        "address": "0x81",
+        "max_packet": 8,
+        "bInterval": 1,
+        "hs_service_us": 125
+      },
+      {
+        "address": "0x82",
+        "max_packet": 64,
+        "bInterval": 1,
+        "hs_service_us": 125
+      },
+      {
+        "address": "0x83",
+        "max_packet": 64,
+        "bInterval": 1,
+        "hs_service_us": 125
+      }
+    ]
+  },
+  {
+    "pid": "0042",
+    "speed_code": 2,
+    "config": 1,
+    "interrupt_in": [
+      {
+        "address": "0x81",
+        "max_packet": 8,
+        "bInterval": 1,
+        "hs_service_us": 125
+      },
+      {
+        "address": "0x82",
+        "max_packet": 64,
+        "bInterval": 1,
+        "hs_service_us": 125
+      },
+      {
+        "address": "0x83",
+        "max_packet": 64,
+        "bInterval": 1,
+        "hs_service_us": 125
+      }
+    ]
+  }
+]

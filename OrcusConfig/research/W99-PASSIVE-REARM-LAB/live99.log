@@ -1,0 +1,23 @@
+2026-12-27T12:50:23.4434564Z,00A100003A019600798CCFB23C47799902000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+remaining_native_starts=0 callbacks=0 motion6=0 motion8=0 valid=0 rejected=0 no qualified sample bins=0x00. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+One bounded passive run; press Enter to confirm, other input cancels.
+2026-12-27T12:50:23.4753399Z,00A100003A01160079338DFE3448799902000000000000000000000000000000000000000000000000000000000000000000000000004000000000000000000000
+remaining_native_starts=16384 callbacks=0 motion6=0 motion8=0 valid=0 rejected=0 no qualified sample bins=0x00. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+remaining_native_starts=14376 callbacks=2008 motion6=2008 motion8=0 valid=31 rejected=0 min/last/max=10/11/15 us bins=0x01. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+2026-12-27T12:50:23.7065687Z,00A100003A01960079B93F664A47799902D80700001F0000000B000A000F0000001F0000001A75C00000000000D80700000000000028380000800F000001000000
+2026-12-27T12:50:23.9380753Z,00A100003A01960079511964A347799902B20F00003E0000000B000A000F0000003E000000B8F1C30000000000B20F0000000000004E300000001F000001000000
+remaining_native_starts=12366 callbacks=4018 motion6=4018 motion8=0 valid=62 rejected=0 min/last/max=10/11/15 us bins=0x01. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+2026-12-27T12:50:24.1691971Z,00A100003A01960079EF5816AE47799902891700005E0000000A000A000F0000005E000000FB8AC70000000000891700000000000077280000002F000001000000
+remaining_native_starts=10359 callbacks=6025 motion6=6025 motion8=0 valid=94 rejected=0 min/last/max=10/10/15 us bins=0x01. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+remaining_native_starts=8350 callbacks=8034 motion6=8034 motion8=0 valid=125 rejected=0 min/last/max=10/11/15 us bins=0x01. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+2026-12-27T12:50:24.4005749Z,00A100003A01960079D74392AA47799902621F00007D0000000B000A000F0000007D0000009207CB0000000000621F0000000000009E200000803E000001000000
+2026-12-27T12:50:24.6323090Z,00A100003A0196007916D731C347799902392700009C0000000B000A000F0000009C0000004F84CE00000000003927000000000000C6180000004E000001000000
+remaining_native_starts=6342 callbacks=10041 motion6=10041 motion8=0 valid=156 rejected=0 min/last/max=10/11/15 us bins=0x01. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+remaining_native_starts=4329 callbacks=12054 motion6=12054 motion8=0 valid=188 rejected=0 min/last/max=10/12/16 us bins=0x03. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+2026-12-27T12:50:24.8640224Z,00A100003A01960079707EB11347799902162F0000BC0000000C000A0010000000BC000000E11DD20000000000162F000000000000E9100000005E000003000000
+2026-12-27T12:50:25.0952902Z,00A100003A01960079D5D72F2F47799902F1360000DB0000000B000A0010000000DB000000A79AD50000000000F1360000000000000F090000806D000003000000
+remaining_native_starts=2319 callbacks=14065 motion6=14065 motion8=0 valid=219 rejected=0 min/last/max=10/11/16 us bins=0x03. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+2026-12-27T12:50:25.3265191Z,00A100003A01960079D297454947799902C93E0000FB0000000B000A0010000000FB0000003634D90000000000C93E00000000000037010000807D000003000000
+remaining_native_starts=311 callbacks=16073 motion6=16073 motion8=0 valid=251 rejected=0 min/last/max=10/11/16 us bins=0x03. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.
+2026-12-27T12:50:25.5583981Z,00A100003A01960079C1D5108747799902FF3F0000FF0000000C000A0010000000FF00000066A7D90000000000FF3F00000000000000000000807F000003000000
+remaining_native_starts=0 callbacks=16383 motion6=16383 motion8=0 valid=255 rejected=0 min/last/max=10/12/16 us bins=0x03. Software START-after-qualification to callback-entry; not exposure or electrical SPI latency.

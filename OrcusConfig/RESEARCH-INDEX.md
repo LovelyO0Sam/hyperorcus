@@ -340,3 +340,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 - [W98-A-SPLIT-PREFLIGHT-LAB](research/W98-A-SPLIT-PREFLIGHT-LAB/)
 - [W99-PASSIVE-REARM-LAB](research/W99-PASSIVE-REARM-LAB/)
 - [WHEEL-IDLE-OWNER-REFERENCE](research/WHEEL-IDLE-OWNER-REFERENCE/)
+
+## Sensor and register measurement evidence
+
+- [Measurement archive, original register tables and SHA-256 manifest](research/MEASURED-EVIDENCE-ARCHIVE/README.md)
+- [Original measurement traces](measurements/)

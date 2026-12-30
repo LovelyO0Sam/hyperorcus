@@ -1,0 +1,84 @@
+{
+  "offline": true,
+  "ordinary": 576,
+  "wake": 64,
+  "late": 192,
+  "nested": [
+    {
+      "kind": "reset",
+      "resets": 1,
+      "callbacks": [
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "reset",
+      "resets": 2,
+      "callbacks": [
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "reset",
+      "resets": 8,
+      "callbacks": [
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "reset",
+      "resets": 256,
+      "callbacks": [
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "overflow",
+      "resets": 0,
+      "callbacks": [
+        [
+          "native",
+          "01010b00ebff"
+        ],
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": true,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "newcallback",
+      "resets": 1,
+      "callbacks": [
+        [
+          "new-config",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    }
+  ]
+}

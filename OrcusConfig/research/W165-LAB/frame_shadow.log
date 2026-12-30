@@ -1,0 +1,2 @@
+316 [(235430536, 235430626), (235431264, 235431738), (235432376, 235432850)]
+{'thumb_bytes': 268, 'synthetic_cases': 224, 'accepted': 5, 'stale_rejections': 10, 'hardware': False, 'linked_to_W165': False, 'delay_limits': [12, 108], 'route': 'synthetic RAM flag only'}

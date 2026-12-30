@@ -1,0 +1,91 @@
+{
+  "run_id": "live-20261225T034710",
+  "state": "completed",
+  "stage": 4,
+  "plan": [
+    "idle",
+    "moving",
+    "idle",
+    "moving"
+  ],
+  "completed": [
+    {
+      "device": {
+        "vid": "37B0",
+        "pid": "0042",
+        "usb_bcd": "0401",
+        "interface": 2,
+        "usage_page": "ffff",
+        "feature_bytes": 65,
+        "mode": "wired USB",
+        "native_version": "0.0.1.9",
+        "identity_query_matches_baseline": true,
+        "firmware_family": "ZERO beta7-compatible (not image attestation)"
+      },
+      "trial": "idle-live-20261225T034710-1",
+      "rows": 50,
+      "distinct_tags": 50,
+      "duration_s": 10.01,
+      "file": "gpio-live-idle-live-20261225T034710-1.csv"
+    },
+    {
+      "device": {
+        "vid": "37B0",
+        "pid": "0042",
+        "usb_bcd": "0401",
+        "interface": 2,
+        "usage_page": "ffff",
+        "feature_bytes": 65,
+        "mode": "wired USB",
+        "native_version": "0.0.1.9",
+        "identity_query_matches_baseline": true,
+        "firmware_family": "ZERO beta7-compatible (not image attestation)"
+      },
+      "trial": "moving-live-20261225T034710-2",
+      "rows": 50,
+      "distinct_tags": 50,
+      "duration_s": 10.01,
+      "file": "gpio-live-moving-live-20261225T034710-2.csv"
+    },
+    {
+      "device": {
+        "vid": "37B0",
+        "pid": "0042",
+        "usb_bcd": "0401",
+        "interface": 2,
+        "usage_page": "ffff",
+        "feature_bytes": 65,
+        "mode": "wired USB",
+        "native_version": "0.0.1.9",
+        "identity_query_matches_baseline": true,
+        "firmware_family": "ZERO beta7-compatible (not image attestation)"
+      },
+      "trial": "idle-live-20261225T034710-3",
+      "rows": 50,
+      "distinct_tags": 50,
+      "duration_s": 10.01,
+      "file": "gpio-live-idle-live-20261225T034710-3.csv"
+    },
+    {
+      "device": {
+        "vid": "37B0",
+        "pid": "0042",
+        "usb_bcd": "0401",
+        "interface": 2,
+        "usage_page": "ffff",
+        "feature_bytes": 65,
+        "mode": "wired USB",
+        "native_version": "0.0.1.9",
+        "identity_query_matches_baseline": true,
+        "firmware_family": "ZERO beta7-compatible (not image attestation)"
+      },
+      "trial": "moving-live-20261225T034710-4",
+      "rows": 50,
+      "distinct_tags": 50,
+      "duration_s": 10.01,
+      "file": "gpio-live-moving-live-20261225T034710-4.csv"
+    }
+  ],
+  "reason": "",
+  "elapsed_s": 61.47
+}

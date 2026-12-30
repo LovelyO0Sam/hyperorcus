@@ -1,0 +1,55 @@
+{
+  "mouse": "W209 schema 0209, PID 0042, mode 3 after manual reconnect",
+  "receiver": "R41 PID 0036, 4152 read confirmed",
+  "updater": "Mouse showed FAIL at 99%, initially 0043. Manual replug restored normal enumeration. No rollback or reflash.",
+  "wired": {
+    "mode": "wired",
+    "duration": 25.174361950019374,
+    "rows": 120,
+    "delta": {
+      "frame": 201052,
+      "short": 0,
+      "long": 0,
+      "errors": 0,
+      "recoveries": 0
+    },
+    "estimated_frame_rate": 7986.4,
+    "sources": [
+      1
+    ],
+    "captures": 0,
+    "pair_counter_values": 1,
+    "optical_verified": false
+  },
+  "wireless_first": {
+    "mode": "radio",
+    "duration": 18.161229999997886,
+    "rows": 78,
+    "delta": {
+      "frame": 116680,
+      "short": 0,
+      "long": 0,
+      "errors": 0,
+      "recoveries": 0
+    },
+    "estimated_frame_rate": 6424.7,
+    "sources": [
+      2
+    ],
+    "captures": 0,
+    "pair_counter_values": 1,
+    "optical_verified": false
+  },
+  "wireless_second": {
+    "requests": 78,
+    "matches": 77,
+    "hz": 6420.2,
+    "lags": 77,
+    "refs": 77,
+    "accepted": 77
+  },
+  "feedback_restored": true,
+  "control_corrections_observed": false,
+  "exposure_verified": false,
+  "root_cause": null
+}

@@ -1,0 +1,173 @@
+{
+  "e6-idle-20261226-093141.jsonl": {
+    "windows": {
+      "windows": 40,
+      "usable": 40
+    },
+    "low": 295,
+    "spi": 71,
+    "falls": 12,
+    "rises": 10,
+    "rise_with_spi": 6,
+    "paired_spans": 31,
+    "interior_falls": {
+      "0": 29,
+      "1": 2
+    },
+    "observed_tick_spans": [
+      126,
+      169,
+      122,
+      80,
+      230,
+      21,
+      82,
+      193,
+      123,
+      158,
+      18,
+      226,
+      129,
+      161,
+      161,
+      233,
+      125,
+      18,
+      230,
+      21,
+      87,
+      162,
+      84,
+      125,
+      123,
+      49,
+      123,
+      21,
+      229,
+      118,
+      126
+    ],
+    "frame_clock_verified": false
+  },
+  "e6-idle-20261226-093211.jsonl": {
+    "windows": {
+      "windows": 40,
+      "usable": 40
+    },
+    "low": 0,
+    "spi": 63,
+    "falls": 0,
+    "rises": 0,
+    "rise_with_spi": 0,
+    "paired_spans": 23,
+    "interior_falls": {
+      "0": 23
+    },
+    "observed_tick_spans": [
+      120,
+      114,
+      86,
+      89,
+      124,
+      163,
+      130,
+      115,
+      160,
+      125,
+      125,
+      120,
+      124,
+      89,
+      125,
+      89,
+      122,
+      118,
+      124,
+      89,
+      123,
+      122,
+      89
+    ],
+    "frame_clock_verified": false
+  },
+  "e6-moving-20261226-093231.jsonl": {
+    "windows": {
+      "windows": 40,
+      "usable": 40
+    },
+    "low": 242,
+    "spi": 61,
+    "falls": 15,
+    "rises": 17,
+    "rise_with_spi": 16,
+    "paired_spans": 21,
+    "interior_falls": {
+      "0": 20,
+      "1": 1
+    },
+    "observed_tick_spans": [
+      119,
+      58,
+      125,
+      117,
+      62,
+      125,
+      87,
+      161,
+      232,
+      170,
+      44,
+      133,
+      158,
+      159,
+      21,
+      87,
+      15,
+      128,
+      124,
+      163,
+      21
+    ],
+    "frame_clock_verified": false
+  },
+  "e6-moving-20261226-093438.jsonl": {
+    "windows": {
+      "windows": 22,
+      "usable": 21,
+      "diagnostic": 1
+    },
+    "low": 277,
+    "spi": 41,
+    "falls": 7,
+    "rises": 10,
+    "rise_with_spi": 6,
+    "paired_spans": 20,
+    "interior_falls": {
+      "0": 16,
+      "1": 4
+    },
+    "observed_tick_spans": [
+      122,
+      128,
+      228,
+      127,
+      21,
+      125,
+      246,
+      40,
+      234,
+      90,
+      94,
+      126,
+      125,
+      127,
+      227,
+      138,
+      12,
+      126,
+      18,
+      225
+    ],
+    "frame_clock_verified": false
+  }
+}

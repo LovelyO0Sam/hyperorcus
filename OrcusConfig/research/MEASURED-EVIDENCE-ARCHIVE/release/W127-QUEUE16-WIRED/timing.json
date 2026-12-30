@@ -1,0 +1,9 @@
+{
+  "offline_only": true,
+  "wired_invocations": 32,
+  "wired_events": 16,
+  "rf_invocations": 96,
+  "restored": 16,
+  "equal_primary_stale_secondary": 16,
+  "other_dispatch_not_followed": 64
+}

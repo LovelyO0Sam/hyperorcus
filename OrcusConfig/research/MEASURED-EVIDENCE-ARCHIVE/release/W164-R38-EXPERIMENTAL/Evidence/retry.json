@@ -1,0 +1,8 @@
+{
+  "stop_end": 112,
+  "irq": 4,
+  "length_pass": 2,
+  "length_discard": 240,
+  "unresponsive_held": 4096,
+  "physical": false
+}

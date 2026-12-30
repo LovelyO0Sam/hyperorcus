@@ -1,0 +1,303 @@
+{
+  "sha": "6389312be25b4f99630ba695103215291d47a53e1b4ad11f80ac2b1bd08cc40a",
+  "offline": true,
+  "allocations": [
+    {
+      "name": "stock_pairs0",
+      "address": "0x0E085EF8",
+      "bytes": 132
+    },
+    {
+      "name": "stock_pairs1",
+      "address": "0x0E085F7C",
+      "bytes": 132
+    },
+    {
+      "name": "stock_pairs2",
+      "address": "0x0E086000",
+      "bytes": 132
+    },
+    {
+      "name": "stock_pairs3",
+      "address": "0x0E086350",
+      "bytes": 132
+    },
+    {
+      "name": "stock_pairs4",
+      "address": "0x0E0863D4",
+      "bytes": 132
+    },
+    {
+      "name": "stock_pairs5",
+      "address": "0x0E086458",
+      "bytes": 132
+    },
+    {
+      "name": "stock_pairs_rmw_tail",
+      "address": "0x0E0867A8",
+      "bytes": 130
+    },
+    {
+      "name": "init65",
+      "address": "0x0E086084",
+      "bytes": 40
+    },
+    {
+      "name": "stats",
+      "address": "0x0E0864DC",
+      "bytes": 72
+    },
+    {
+      "name": "core71",
+      "address": "0x0E08682A",
+      "bytes": 176
+    },
+    {
+      "name": "timer_control71",
+      "address": "0x0E086C00",
+      "bytes": 352
+    },
+    {
+      "name": "native_rate_release71",
+      "address": "0x0E0860AC",
+      "bytes": 40
+    },
+    {
+      "name": "sof_stamp69",
+      "address": "0x0E0868DA",
+      "bytes": 162
+    },
+    {
+      "name": "spi_phase72",
+      "address": "0x0E086D60",
+      "bytes": 96
+    },
+    {
+      "name": "spi_sample72",
+      "address": "0x0E087058",
+      "bytes": 64
+    },
+    {
+      "name": "spi_entry72",
+      "address": "0x0E087098",
+      "bytes": 136
+    },
+    {
+      "name": "push_bounds",
+      "address": "0x0E086DC0",
+      "bytes": 28
+    },
+    {
+      "name": "arm71",
+      "address": "0x0E087120",
+      "bytes": 88
+    },
+    {
+      "name": "read_only",
+      "address": "0x0E0874D4",
+      "bytes": 284
+    },
+    {
+      "name": "rf_owner78",
+      "address": "0x0E087178",
+      "bytes": 124
+    },
+    {
+      "name": "rf_link76",
+      "address": "0x0E0875F0",
+      "bytes": 72
+    },
+    {
+      "name": "rf_apply78",
+      "address": "0x0E087638",
+      "bytes": 116
+    },
+    {
+      "name": "rf_restore78",
+      "address": "0x0E0871F4",
+      "bytes": 66
+    },
+    {
+      "name": "rf_boundary78",
+      "address": "0x0E08790C",
+      "bytes": 136
+    },
+    {
+      "name": "enqueue85",
+      "address": "0x0E086524",
+      "bytes": 16
+    },
+    {
+      "name": "rf_entry76",
+      "address": "0x0E087994",
+      "bytes": 344
+    },
+    {
+      "name": "tail0xe085ece",
+      "address": "0x0E086108",
+      "bytes": 128
+    },
+    {
+      "name": "tail0xe086326",
+      "address": "0x0E086188",
+      "bytes": 128
+    },
+    {
+      "name": "tail0xe08677e",
+      "address": "0x0E086208",
+      "bytes": 128
+    },
+    {
+      "name": "identity161",
+      "address": "0x0E086560",
+      "bytes": 316
+    },
+    {
+      "name": "putXY",
+      "address": "0x0E0869B8",
+      "bytes": 244
+    },
+    {
+      "name": "getXY",
+      "address": "0x0E086AAC",
+      "bytes": 76
+    },
+    {
+      "name": "dispatch",
+      "address": "0x0E086AF8",
+      "bytes": 36
+    },
+    {
+      "name": "block",
+      "address": "0x0E086B1C",
+      "bytes": 16
+    },
+    {
+      "name": "clear",
+      "address": "0x0E086B2C",
+      "bytes": 16
+    },
+    {
+      "name": "boot",
+      "address": "0x0E086B3C",
+      "bytes": 16
+    },
+    {
+      "name": "forward16",
+      "address": "0x0E08669C",
+      "bytes": 84
+    }
+  ],
+  "savings": {
+    "0": 100,
+    "1": 100,
+    "-1": 1200,
+    "33": 1200
+  },
+  "button_life": 64,
+  "aux_life": 320,
+  "nested": 72,
+  "mouse_life": 32,
+  "wired": 32,
+  "radio": 8,
+  "producer": 2304,
+  "rf": {
+    "scenarios": 8,
+    "ordinary_acks": 208,
+    "dropped_acks": 200,
+    "duplicate_retries": 200,
+    "native_queue_wrap_and_reset_same": true,
+    "aa_sender_ownership_not_implemented": true,
+    "hardware_measured": false,
+    "details": [
+      {
+        "rate": 16,
+        "epoch": 0,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 16,
+        "epoch": 1,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 32,
+        "epoch": 0,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 32,
+        "epoch": 1,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 64,
+        "epoch": 0,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 64,
+        "epoch": 1,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 128,
+        "epoch": 0,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 128,
+        "epoch": 1,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      }
+    ]
+  }
+}
