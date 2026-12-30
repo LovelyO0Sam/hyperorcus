@@ -1,0 +1,52 @@
+{
+  "model_only": true,
+  "hardware_tested": false,
+  "results": {
+    "tail_queue_W95": {
+      "backlog_cases": 128,
+      "capacity": 8,
+      "overflow_on_ninth": true,
+      "native_ring2_init": true,
+      "ring2_dequeue_cases": 8,
+      "ring2_full_push_pop": true,
+      "phase_lifecycle_isolation_cases": 6,
+      "startup_order_cases": 2,
+      "preemption_preserves_order": true,
+      "blocked_waiter_cases": 16,
+      "failed_get_protected": true,
+      "physical_tested": false
+    },
+    "ring_read_W95": {
+      "W60": {
+        "valid": 96,
+        "rejected": 0,
+        "overread": 112
+      },
+      "W61": {
+        "valid": 96,
+        "rejected": 112,
+        "overread": 0
+      },
+      "valid_instruction_delta": [
+        -1
+      ]
+    },
+    "single_status_W95": {
+      "native_status_cases": 1024,
+      "one_read_and_instruction_saved": true,
+      "physical_tested": false
+    },
+    "ring_bounds_W95": {
+      "W59": {
+        "valid": 144,
+        "refused": 24,
+        "overrun": 6
+      },
+      "W60": {
+        "valid": 144,
+        "refused": 96,
+        "overrun": 0
+      }
+    }
+  }
+}

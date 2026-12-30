@@ -1,0 +1,41 @@
+﻿using System;
+using System.Diagnostics;
+namespace OrcusMonitor119 {
+ sealed class Recovery {
+  public int Count;
+  int before,idle,after;
+  int[] coverage=new int[2];
+  long previous=-1,worst,first=-1;
+  int segment=-1;
+  public void Add(long tick){
+   long ms=tick*1000/Stopwatch.Frequency;
+   if(ms<0||ms>=20000)return;
+   Count++;
+   if(ms>=7000&&ms<13000)idle++;
+   if(ms>=15000&&first<0)first=ms;
+   int s=ms>=1000&&ms<4500?0:ms>=16000&&ms<19500?1:-1;
+   if(s<0)return;
+   coverage[s]|=1<<(int)((ms-(s==0?1000:16000))/500);
+   if(s==0)before++;else after++;
+   if(segment==s)worst=Math.Max(worst,tick-previous);
+   segment=s;previous=tick;
+  }
+  public override string ToString(){
+   string status=before<30||coverage[0]!=127?"前段移动不足":idle!=0?"静止段有位移，无法判定":after<30||coverage[1]!=127?"恢复段输入不足或有空窗":"静止后再次收到持续位移";
+   return status+"\n前段 / 静止 / 恢复段非零包   "+before+" / "+idle+" / "+after+
+    "\n恢复提示预定时刻到首包   "+(first<0?"未收到":(first-15000)+" ms")+
+    "\n移动段内最大相邻间隔   "+(worst*1000.0/Stopwatch.Frequency).ToString("F2")+" ms"+
+    "\n包含手部反应、窗口调度和系统合包，不代表设备延迟。";
+  }
+  public static void Test(){
+   Recovery r=new Recovery();long t=Stopwatch.Frequency;
+   for(int j=0;j<35;j++){r.Add(t+j*t/10);}
+   if(r.before!=35||r.after!=0||r.first!=-1)throw new Exception();
+   for(int j=0;j<35;j++)r.Add(16*t+j*t/10);
+   if(r.worst>t/10+1||r.first!=16000||r.after!=35||r.coverage[0]!=127||r.coverage[1]!=127)throw new Exception();
+   r=new Recovery();for(int i=0;i<100;i++)r.Add(16*t+i);if(r.coverage[1]!=1)throw new Exception();
+   r=new Recovery();r.Add(7*t);r.Add(13*t);r.Add(20*t);
+   if(r.idle!=1||r.Count!=2||r.first!=-1)throw new Exception();
+  }
+ }
+}

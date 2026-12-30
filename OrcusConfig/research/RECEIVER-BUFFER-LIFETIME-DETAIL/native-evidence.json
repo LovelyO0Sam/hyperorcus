@@ -1,0 +1,64 @@
+{
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "scope": "ordinary generic configuration reset and disable software only",
+  "physical_tested": false,
+  "model_only": true,
+  "device_access": false,
+  "native_groups": 2,
+  "normal": {
+    "lower_dequeue_fixture_status": 0,
+    "actual_inner_config_set_return": 0,
+    "actual_outer_disable_return": 0,
+    "events": [
+      "lock",
+      "endpoint_disable_boundary",
+      "endpoint_dequeue_boundary",
+      "scheduler_yield_boundary",
+      "ordinary_class_readiness_callback",
+      "controller_disable_boundary",
+      "unlock"
+    ],
+    "ordinary_class_ready_false": true,
+    "software_config_zero": true,
+    "software_enabled_false": true,
+    "ep_active_bitmap_zero": true,
+    "ordinary_ring_unchanged": true,
+    "app_busy_still_one": true,
+    "descriptor_release_not_observed": true,
+    "ordinary_completion_not_observed": true,
+    "borrowed_pointer_and_bytes_unchanged": true,
+    "driver_and_scheduler_behavior_unknown": true
+  },
+  "generic_dequeue_failure": {
+    "lower_dequeue_fixture_status": -5,
+    "actual_inner_config_set_return": -5,
+    "actual_outer_disable_return": 0,
+    "events": [
+      "lock",
+      "endpoint_disable_boundary",
+      "endpoint_dequeue_boundary",
+      "ordinary_class_readiness_callback",
+      "controller_disable_boundary",
+      "unlock"
+    ],
+    "ordinary_class_ready_false": true,
+    "software_config_zero": true,
+    "software_enabled_false": true,
+    "ep_active_bitmap_zero": true,
+    "ordinary_ring_unchanged": true,
+    "app_busy_still_one": true,
+    "descriptor_release_not_observed": true,
+    "ordinary_completion_not_observed": true,
+    "borrowed_pointer_and_bytes_unchanged": true,
+    "driver_and_scheduler_behavior_unknown": true
+  },
+  "explicit_stubs": [
+    "ordinary allocation and endpoint admission",
+    "ordinary descriptor final release",
+    "stack lock/unlock",
+    "UDC endpoint disable/dequeue",
+    "scheduler yield",
+    "UDC controller disable"
+  ],
+  "no_actual_cancellation_or_completion_simulated": true
+}

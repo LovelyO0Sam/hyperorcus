@@ -1,0 +1,68 @@
+{
+  "model_only": true,
+  "physical_schedule_reachability_proven": false,
+  "rows": [
+    {
+      "schedule": [
+        "capture_A",
+        "read_A",
+        "clear_A",
+        "capture_B",
+        "read_B",
+        "clear_B"
+      ],
+      "observed": {
+        "A": [
+          "A",
+          20
+        ],
+        "B": [
+          "B",
+          22
+        ]
+      },
+      "wrong_identity": 0,
+      "missing": 0
+    },
+    {
+      "schedule": [
+        "capture_A",
+        "read_A",
+        "capture_B",
+        "clear_A",
+        "read_B",
+        "clear_B"
+      ],
+      "observed": {
+        "A": [
+          "A",
+          20
+        ],
+        "B": null
+      },
+      "wrong_identity": 0,
+      "missing": 1
+    },
+    {
+      "schedule": [
+        "capture_A",
+        "capture_B",
+        "read_A",
+        "clear_A",
+        "read_B",
+        "clear_B"
+      ],
+      "observed": {
+        "A": [
+          "B",
+          22
+        ],
+        "B": null
+      },
+      "wrong_identity": 1,
+      "missing": 1
+    }
+  ],
+  "wrong_schedules": 1,
+  "missing_schedules": 2
+}

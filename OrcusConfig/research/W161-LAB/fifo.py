@@ -1,0 +1,66 @@
+"""Private motion-only Thumb paths. No edits to common kernel code."""
+from pair import assemble
+def patch(b,q):
+ assert q.SAMPLE==0x2300e04e and q.Q==0x2300de70 and q.BUF==0x2300de98
+ assert b.image.get(q.THREAD,36)==q.OLD_THREAD
+ extra=set()
+ def edit(p,n,ops):
+  raw=assemble(ops,p)
+  assert len(raw)==n,(hex(p),raw.hex(),n)
+  b.edit(p,raw,'W134 motion snapshot')
+  extra.update(range(p,p+n))
+ def clone(name,start,end,ops):
+  # Verbatim PC-independent stock prologue including the original lock.
+  prefix=b.image.get(start,end-start)
+  a=b.pools[0][0]
+  assert not a%4
+  addr=b.alloc(name,prefix+assemble(ops,a+len(prefix)),4)
+  assert a==addr
+  return addr
+ # Sample[0] is a sticky handoff token, 0 invalid, 4..7 accepted, 128 resetting.
+ # Sample[2:6] holds one nibble per aligned slot, indexed by low address bits.
+ # Put's direct path resumes before native wait-list unlink and four-byte copy.
+ latch=['ldr r1,=0x2300e04e','ldrb r2,[r1]','cmp r2,#128','beq blocked','strb r3,[r1]','blocked:']
+ put=clone('putXY',0xe07d3e0,0xe07d400,[
+   'blo room','bhi abnormal',
+   # Equal count and capacity: recycle exactly the oldest slot under BASEPRI.
+   'cmp r0,#8','bne abnormal','ldr r2,[r4,#24]','ldr r3,[r4,#28]','cmp r2,r3','bne abnormal',
+   'adds r2,#4','ldr r3,[r4,#20]','cmp r2,r3','it eq','ldreq r2,[r4,#16]',
+   'str r2,[r4,#24]','subs r0,#1','str r0,[r4,#32]','b ring',
+   'abnormal:','b.w #0xe07d488','room:','ldr r5,[r4]','cmp r5,r4','beq ring','cbz r5,ring',
+   'ldrb r3,[r6,#-4]',*latch,'b.w #0xe07d40a',
+   'ring:','ldr r0,[r4,#28]','ldr r1,[r6]','str r1,[r0]',
+   'and r0,r0,#28','ldr r1,=0x2300e050','ldr r2,[r1]',
+   'movs r3,#15','lsls r3,r0','bics r2,r3','ldrb r3,[r6,#-4]',
+   'lsls r3,r0','orrs r2,r3','str r2,[r1]','b.w #0xe07d448','.ltorg'])
+ get=clone('getXY',0xe07d494,0xe07d4b0,[
+   'bne queued','b.w #0xe07d528','queued:','ldr r1,[r4,#24]','ldr r2,[r1]','str r2,[r0]',
+   'and r1,r1,#28','ldr r3,=0x2300e050','ldr r3,[r3]','lsrs r3,r1','and r3,r3,#15',
+   *latch,'b.w #0xe07d4ba','.ltorg'])
+ # Capture callback before the final token load. A subsequent producer cannot
+ # change the in-flight XY or token until this worker waits again.
+ dispatch=b.code('dispatch',['ldr r3,[r5]','cbz r3,done','ldr r1,=0x2300e04e','ldrb r2,[r1]',
+    'lsrs r1,r2,#2','cmp r1,#1','bne done','and r1,r2,#1','strb r1,[r0]',
+    'ubfx r2,r2,#1,#1','strb r2,[r0,#1]','bx r3','done:','bx lr','.ltorg'])
+ for p,name,ops in [(0xe07f7fc,'block',['movs r3,#128','strb r3,[r2]','ldr.w r3,[r0,#9]']),
+                    (0xe07f87a,'clear',['movs r3,#0','strb r3,[r2]','movs r1,#64','movs r0,#91'])]:
+  a=b.code(name,['ldr r2,=0x2300e04e',*ops,'bx lr','.ltorg'])
+  edit(p,4,[f'bl #{a:#x}'])
+  if name=='block':
+   edit(0xe07f1aa,4,[f'bl #{a:#x}'])
+ # Boot or fresh queue initialization also invalidates any prior handoff.
+ boot=b.code('boot',['movs r6,#0','movs r7,#0','ldr r2,=0x2300e04e','strb r6,[r2]','bx lr','.ltorg'])
+ edit(0xe07f212,4,[f'bl #{boot:#x}'])
+ # Use the original 8 local bytes; leave the callback check and retry intact.
+ edit(0xe07ef0a,30,['lsrs r1,r2,#7','ubfx r2,r2,#3,#1','orr.w r1,r1,r2,lsl #1',
+    'adds r1,#4','str r1,[sp]','ldrh r1,[r4,#2]','ldrh r2,[r4,#4]',
+    'orr.w r1,r1,r2,lsl #16','str r1,[sp,#4]','ldr r3,[pc,#0x38]','ldr r3,[r3]','cbz r3,#0xe07ef3a'])
+
+ edit(0xe07ef2a,2,['nop'])
+ edit(0xe07ef34,4,[f'bl #{put:#x}'])
+ edit(q.THREAD,36,['push {r0,r1,r4,r5,r6,lr}','ldr r6,[pc,#0x20]','ldr r5,[pc,#0x20]','wait:',
+    'mov.w r3,#-1','mov r2,r3','mov r0,r6','add r1,sp,#4',f'bl #{get:#x}',
+    'cmp r0,#0','bne wait','add.w r0,sp,#2',f'bl #{dispatch:#x}','nop','b wait'])
+ return extra
+
+

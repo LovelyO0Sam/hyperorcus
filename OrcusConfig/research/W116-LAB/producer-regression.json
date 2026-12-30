@@ -1,0 +1,6 @@
+{
+  "native_queue_cases": 2304,
+  "control_routes": 8,
+  "lifecycles": 32,
+  "hardware_tested": false
+}

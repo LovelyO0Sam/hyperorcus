@@ -1,0 +1,12 @@
+{
+  "cases": 544,
+  "accepted_edges": 31,
+  "rejected_edges_or_arms": 497,
+  "model_only": true,
+  "mmio_accesses": 0,
+  "spu_grant_proven": false,
+  "exposure_semantics_proven": false,
+  "hardware_route_enabled": false,
+  "candidate_route": "P0.08 -> GPIOTE130.ch -> DPPIC130.3 -> DPPIC132.3 -> GRTC.CC[7/13/14]",
+  "anchor": "SPIM130 EVENTS_END (IRQ 421) + GRTC SYSCOUNTER"
+}

@@ -1,0 +1,544 @@
+{
+  "offline": true,
+  "radio": [
+    {
+      "period": 125,
+      "mode": 1,
+      "startup": [
+        25,
+        0,
+        108,
+        125,
+        0,
+        78,
+        115
+      ],
+      "after_mode2_setup": [
+        84,
+        0,
+        108,
+        125,
+        62,
+        78,
+        115
+      ],
+      "after_dispatch8_setup": [
+        84,
+        0,
+        108,
+        125,
+        0,
+        78,
+        115
+      ]
+    },
+    {
+      "period": 125,
+      "mode": 2,
+      "startup": [
+        25,
+        0,
+        108,
+        125,
+        0,
+        78,
+        115
+      ],
+      "after_mode2_setup": [
+        84,
+        0,
+        108,
+        125,
+        62,
+        78,
+        115
+      ],
+      "after_dispatch8_setup": [
+        84,
+        0,
+        108,
+        125,
+        0,
+        78,
+        115
+      ]
+    },
+    {
+      "period": 250,
+      "mode": 1,
+      "startup": [
+        150,
+        0,
+        233,
+        250,
+        0,
+        203,
+        240
+      ],
+      "after_mode2_setup": [
+        209,
+        0,
+        233,
+        250,
+        187,
+        203,
+        240
+      ],
+      "after_dispatch8_setup": [
+        209,
+        0,
+        233,
+        250,
+        0,
+        203,
+        240
+      ]
+    },
+    {
+      "period": 250,
+      "mode": 2,
+      "startup": [
+        150,
+        0,
+        233,
+        250,
+        0,
+        203,
+        240
+      ],
+      "after_mode2_setup": [
+        209,
+        0,
+        233,
+        250,
+        187,
+        203,
+        240
+      ],
+      "after_dispatch8_setup": [
+        209,
+        0,
+        233,
+        250,
+        0,
+        203,
+        240
+      ]
+    },
+    {
+      "period": 500,
+      "mode": 1,
+      "startup": [
+        400,
+        0,
+        483,
+        500,
+        0,
+        453,
+        490
+      ],
+      "after_mode2_setup": [
+        459,
+        0,
+        483,
+        500,
+        437,
+        453,
+        490
+      ],
+      "after_dispatch8_setup": [
+        459,
+        0,
+        483,
+        500,
+        0,
+        453,
+        490
+      ]
+    },
+    {
+      "period": 500,
+      "mode": 2,
+      "startup": [
+        400,
+        0,
+        483,
+        500,
+        0,
+        453,
+        490
+      ],
+      "after_mode2_setup": [
+        459,
+        0,
+        483,
+        500,
+        437,
+        453,
+        490
+      ],
+      "after_dispatch8_setup": [
+        459,
+        0,
+        483,
+        500,
+        0,
+        453,
+        490
+      ]
+    },
+    {
+      "period": 1000,
+      "mode": 1,
+      "startup": [
+        900,
+        0,
+        983,
+        1000,
+        0,
+        953,
+        990
+      ],
+      "after_mode2_setup": [
+        959,
+        0,
+        983,
+        1000,
+        937,
+        953,
+        990
+      ],
+      "after_dispatch8_setup": [
+        959,
+        0,
+        983,
+        1000,
+        0,
+        953,
+        990
+      ]
+    },
+    {
+      "period": 1000,
+      "mode": 2,
+      "startup": [
+        900,
+        0,
+        983,
+        1000,
+        0,
+        953,
+        990
+      ],
+      "after_mode2_setup": [
+        959,
+        0,
+        983,
+        1000,
+        937,
+        953,
+        990
+      ],
+      "after_dispatch8_setup": [
+        959,
+        0,
+        983,
+        1000,
+        0,
+        953,
+        990
+      ]
+    }
+  ],
+  "wired": [
+    {
+      "first": 0,
+      "distance": 1,
+      "injected": false,
+      "result": [
+        0,
+        1
+      ]
+    },
+    {
+      "first": 0,
+      "distance": 1,
+      "injected": true,
+      "result": [
+        1,
+        1
+      ]
+    },
+    {
+      "first": 0,
+      "distance": 2,
+      "injected": false,
+      "result": [
+        0,
+        2
+      ]
+    },
+    {
+      "first": 0,
+      "distance": 2,
+      "injected": true,
+      "result": [
+        2,
+        2
+      ]
+    },
+    {
+      "first": 0,
+      "distance": 8,
+      "injected": false,
+      "result": [
+        0,
+        8
+      ]
+    },
+    {
+      "first": 0,
+      "distance": 8,
+      "injected": true,
+      "result": [
+        8,
+        8
+      ]
+    },
+    {
+      "first": 0,
+      "distance": 16384,
+      "injected": false,
+      "result": [
+        0,
+        0
+      ]
+    },
+    {
+      "first": 0,
+      "distance": 16384,
+      "injected": true,
+      "result": [
+        0,
+        0
+      ]
+    },
+    {
+      "first": 1,
+      "distance": 1,
+      "injected": false,
+      "result": [
+        1,
+        2
+      ]
+    },
+    {
+      "first": 1,
+      "distance": 1,
+      "injected": true,
+      "result": [
+        2,
+        2
+      ]
+    },
+    {
+      "first": 1,
+      "distance": 2,
+      "injected": false,
+      "result": [
+        1,
+        3
+      ]
+    },
+    {
+      "first": 1,
+      "distance": 2,
+      "injected": true,
+      "result": [
+        3,
+        3
+      ]
+    },
+    {
+      "first": 1,
+      "distance": 8,
+      "injected": false,
+      "result": [
+        1,
+        9
+      ]
+    },
+    {
+      "first": 1,
+      "distance": 8,
+      "injected": true,
+      "result": [
+        9,
+        9
+      ]
+    },
+    {
+      "first": 1,
+      "distance": 16384,
+      "injected": false,
+      "result": [
+        1,
+        1
+      ]
+    },
+    {
+      "first": 1,
+      "distance": 16384,
+      "injected": true,
+      "result": [
+        1,
+        1
+      ]
+    },
+    {
+      "first": 16382,
+      "distance": 1,
+      "injected": false,
+      "result": [
+        16382,
+        16383
+      ]
+    },
+    {
+      "first": 16382,
+      "distance": 1,
+      "injected": true,
+      "result": [
+        16383,
+        16383
+      ]
+    },
+    {
+      "first": 16382,
+      "distance": 2,
+      "injected": false,
+      "result": [
+        16382,
+        0
+      ]
+    },
+    {
+      "first": 16382,
+      "distance": 2,
+      "injected": true,
+      "result": [
+        0,
+        0
+      ]
+    },
+    {
+      "first": 16382,
+      "distance": 8,
+      "injected": false,
+      "result": [
+        16382,
+        6
+      ]
+    },
+    {
+      "first": 16382,
+      "distance": 8,
+      "injected": true,
+      "result": [
+        6,
+        6
+      ]
+    },
+    {
+      "first": 16382,
+      "distance": 16384,
+      "injected": false,
+      "result": [
+        16382,
+        16382
+      ]
+    },
+    {
+      "first": 16382,
+      "distance": 16384,
+      "injected": true,
+      "result": [
+        16382,
+        16382
+      ]
+    },
+    {
+      "first": 16383,
+      "distance": 1,
+      "injected": false,
+      "result": [
+        16383,
+        0
+      ]
+    },
+    {
+      "first": 16383,
+      "distance": 1,
+      "injected": true,
+      "result": [
+        0,
+        0
+      ]
+    },
+    {
+      "first": 16383,
+      "distance": 2,
+      "injected": false,
+      "result": [
+        16383,
+        1
+      ]
+    },
+    {
+      "first": 16383,
+      "distance": 2,
+      "injected": true,
+      "result": [
+        1,
+        1
+      ]
+    },
+    {
+      "first": 16383,
+      "distance": 8,
+      "injected": false,
+      "result": [
+        16383,
+        7
+      ]
+    },
+    {
+      "first": 16383,
+      "distance": 8,
+      "injected": true,
+      "result": [
+        7,
+        7
+      ]
+    },
+    {
+      "first": 16383,
+      "distance": 16384,
+      "injected": false,
+      "result": [
+        16383,
+        16383
+      ]
+    },
+    {
+      "first": 16383,
+      "distance": 16384,
+      "injected": true,
+      "result": [
+        16383,
+        16383
+      ]
+    }
+  ],
+  "physical_reachability": false
+}

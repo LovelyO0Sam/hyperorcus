@@ -1,0 +1,313 @@
+{
+  "static": {
+    "class_data": "0x23006ff4",
+    "documented_api": "0x23007030",
+    "request_callback": "0xe0824ec",
+    "sof_callback": "0xe0824a6",
+    "app_input_report_done": "0x23004ea8",
+    "report_buffer": "0x2300e221",
+    "defined_completion_args": [
+      "device",
+      "report base pointer"
+    ],
+    "native_IN_error_not_forwarded": true,
+    "owner_is_class_context": true
+  },
+  "identity_cases": 24,
+  "rows": [
+    {
+      "image": "W113",
+      "speed": 0,
+      "err": "0x0",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 0,
+      "err": "0x0",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 0,
+      "err": "0xffffff98",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 0,
+      "err": "0xffffff98",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 0,
+      "err": "0xffffff94",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 0,
+      "err": "0xffffff94",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 1,
+      "err": "0x0",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 1,
+      "err": "0x0",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 1,
+      "err": "0xffffff98",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 1,
+      "err": "0xffffff98",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 1,
+      "err": "0xffffff94",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W113",
+      "speed": 1,
+      "err": "0xffffff94",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 0,
+      "err": "0x0",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 0,
+      "err": "0x0",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 0,
+      "err": "0xffffff98",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 0,
+      "err": "0xffffff98",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 0,
+      "err": "0xffffff94",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 0,
+      "err": "0xffffff94",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 1,
+      "err": "0x0",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 1,
+      "err": "0x0",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 1,
+      "err": "0xffffff98",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 1,
+      "err": "0xffffff98",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 1,
+      "err": "0xffffff94",
+      "alternate_descriptor": false,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    },
+    {
+      "image": "W116 offline",
+      "speed": 1,
+      "err": "0xffffff94",
+      "alternate_descriptor": true,
+      "observable_provenance_equal": true,
+      "callback": [
+        "0xe088e98",
+        "0x2300e221"
+      ],
+      "owner_class": "0x23006ff4"
+    }
+  ],
+  "native_completion_pop_cases": 24,
+  "input_callback_identity": "one same report base pointer for every origin and descriptor reuse",
+  "known_metadata": "UDC owner points to USB class; endpoint, transfer state and err are controller metadata; no stock app queue head/epoch identity",
+  "no_new_state": true,
+  "hardware_tested": false,
+  "firmware_generated": false
+}

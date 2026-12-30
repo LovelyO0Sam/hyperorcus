@@ -1,0 +1,324 @@
+{
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "model_only": true,
+  "physical_tested": false,
+  "device_access": false,
+  "normalized_boundary_static": [
+    {
+      "normalized_rate_write": "0x23002d8a",
+      "known_apply_call": "0x23002d8c",
+      "caller_or_payload_unexamined": true
+    },
+    {
+      "normalized_rate_write": "0x23002f3e",
+      "known_apply_call": "0x23002f40",
+      "caller_or_payload_unexamined": true
+    }
+  ],
+  "public_project_ui_record": {
+    "path": "control-studio-v3\\NativeProtocol.cs",
+    "lines": [
+      [
+        21
+      ],
+      [
+        22
+      ],
+      [
+        26
+      ],
+      [
+        145
+      ]
+    ],
+    "wireless_user_choices_hz": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "declared_code_mapping": {
+      "1000": 1,
+      "2000": 32,
+      "4000": 64,
+      "8000": 128
+    },
+    "alias_read_16_hz": 1000,
+    "receiver_ui_to_active_setting_end_to_end_verified": false
+  },
+  "rate_matrix": [
+    {
+      "code": 1,
+      "existing_config_divider": 8,
+      "ordinary_service_divisor": 8,
+      "software_period_pair": [
+        250,
+        500
+      ],
+      "ordinary_alternate_route": true,
+      "known_queue_tick_busy_buffer_unchanged": true,
+      "ram_write_count": 6,
+      "device_io": false
+    },
+    {
+      "code": 16,
+      "existing_config_divider": 8,
+      "ordinary_service_divisor": 8,
+      "software_period_pair": [
+        250,
+        500
+      ],
+      "ordinary_alternate_route": true,
+      "known_queue_tick_busy_buffer_unchanged": true,
+      "ram_write_count": 6,
+      "device_io": false
+    },
+    {
+      "code": 32,
+      "existing_config_divider": 4,
+      "ordinary_service_divisor": 4,
+      "software_period_pair": [
+        250,
+        500
+      ],
+      "ordinary_alternate_route": true,
+      "known_queue_tick_busy_buffer_unchanged": true,
+      "ram_write_count": 6,
+      "device_io": false
+    },
+    {
+      "code": 64,
+      "existing_config_divider": 2,
+      "ordinary_service_divisor": 2,
+      "software_period_pair": [
+        250,
+        500
+      ],
+      "ordinary_alternate_route": true,
+      "known_queue_tick_busy_buffer_unchanged": true,
+      "ram_write_count": 6,
+      "device_io": false
+    },
+    {
+      "code": 128,
+      "existing_config_divider": 1,
+      "ordinary_service_divisor": 0,
+      "software_period_pair": [
+        125,
+        250
+      ],
+      "ordinary_alternate_route": false,
+      "known_queue_tick_busy_buffer_unchanged": true,
+      "ram_write_count": 6,
+      "device_io": false
+    }
+  ],
+  "transitions": [
+    {
+      "case": "accepted_8k_backlog_then_4k",
+      "apply": [
+        {
+          "code": 128,
+          "existing_config_divider": 1,
+          "ordinary_service_divisor": 0,
+          "software_period_pair": [
+            125,
+            250
+          ],
+          "ordinary_alternate_route": false,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        },
+        {
+          "code": 64,
+          "existing_config_divider": 2,
+          "ordinary_service_divisor": 2,
+          "software_period_pair": [
+            250,
+            500
+          ],
+          "ordinary_alternate_route": true,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        }
+      ],
+      "ordinary_routes": [
+        "ring2",
+        "ring2",
+        "alternate"
+      ],
+      "accepted_order": [
+        "A",
+        "B",
+        "C"
+      ],
+      "final_button": 0,
+      "conditional_service_order": true
+    },
+    {
+      "case": "8k_to_4k_with_old_ring2_not_accepted",
+      "apply": [
+        {
+          "code": 128,
+          "existing_config_divider": 1,
+          "ordinary_service_divisor": 0,
+          "software_period_pair": [
+            125,
+            250
+          ],
+          "ordinary_alternate_route": false,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        },
+        {
+          "code": 64,
+          "existing_config_divider": 2,
+          "ordinary_service_divisor": 2,
+          "software_period_pair": [
+            250,
+            500
+          ],
+          "ordinary_alternate_route": true,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        }
+      ],
+      "ordinary_routes": [
+        "ring2",
+        "alternate"
+      ],
+      "accepted_order": [
+        "C",
+        "A"
+      ],
+      "chronological_source_order": [
+        "A",
+        "C"
+      ],
+      "old_A_not_accepted_before_transition": true,
+      "final_button": 1,
+      "expected_final_button": 0,
+      "physical_reachability_proven": false
+    },
+    {
+      "case": "4k_to_8k_before_alternate_service",
+      "apply": [
+        {
+          "code": 64,
+          "existing_config_divider": 2,
+          "ordinary_service_divisor": 2,
+          "software_period_pair": [
+            250,
+            500
+          ],
+          "ordinary_alternate_route": true,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        },
+        {
+          "code": 128,
+          "existing_config_divider": 1,
+          "ordinary_service_divisor": 0,
+          "software_period_pair": [
+            125,
+            250
+          ],
+          "ordinary_alternate_route": false,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        }
+      ],
+      "ordinary_routes": [
+        "alternate",
+        "alternate",
+        "ring2"
+      ],
+      "accepted_order": [
+        "C"
+      ],
+      "older_alternate_reports_still_pending": 2,
+      "cleanup_callback_deliberately_not_repeated": true,
+      "physical_reachability_proven": false
+    },
+    {
+      "case": "software_tick_carry",
+      "old_code": 64,
+      "new_code": 16,
+      "old_partial_ticks": 1,
+      "new_ticks_until_first_accepted": 7,
+      "full_new_divisor": 8,
+      "apply": [
+        {
+          "code": 64,
+          "existing_config_divider": 2,
+          "ordinary_service_divisor": 2,
+          "software_period_pair": [
+            250,
+            500
+          ],
+          "ordinary_alternate_route": true,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        },
+        {
+          "code": 16,
+          "existing_config_divider": 8,
+          "ordinary_service_divisor": 8,
+          "software_period_pair": [
+            250,
+            500
+          ],
+          "ordinary_alternate_route": true,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        }
+      ],
+      "physical_latency_tested": false
+    },
+    {
+      "case": "software_tick_carry",
+      "old_code": 16,
+      "new_code": 64,
+      "old_partial_ticks": 5,
+      "new_ticks_until_first_accepted": 1,
+      "full_new_divisor": 2,
+      "apply": [
+        {
+          "code": 16,
+          "existing_config_divider": 8,
+          "ordinary_service_divisor": 8,
+          "software_period_pair": [
+            250,
+            500
+          ],
+          "ordinary_alternate_route": true,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        },
+        {
+          "code": 64,
+          "existing_config_divider": 2,
+          "ordinary_service_divisor": 2,
+          "software_period_pair": [
+            250,
+            500
+          ],
+          "ordinary_alternate_route": true,
+          "known_queue_tick_busy_buffer_unchanged": true,
+          "ram_write_count": 6,
+          "device_io": false
+        }
+      ],
+      "physical_latency_tested": false
+    }
+  ]
+}

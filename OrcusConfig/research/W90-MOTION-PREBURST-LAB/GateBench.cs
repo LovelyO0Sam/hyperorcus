@@ -1,0 +1,52 @@
+using System;
+using System.Threading;
+using System.IO;
+namespace OrcusConfig {
+ internal partial class Orcus {
+  internal byte[] BenchStatus(int op=-1){
+   if(ViaReceiver)throw new IOException("W90 wired bench only");
+   if(op!=-1 && op!=0 && op!=1 && op!=11 && op!=13)throw new ArgumentException();
+   var p=op==-1?NativeCall(1,0x96,2,0,0x56):NativeCall(1,0x16,3,0,0x56,(byte)op);
+   Check(p.Length==50 && p[0]==0 && p[1]==0x56 && p[18]==90,"W90 gate experiment not confirmed. Do not repeat command.");
+   return p;
+  }
+ }
+ internal static class GateBench {
+  static bool Idle(byte[] p){for(int i=2;i<=8;i++)if(p[i]!=0)return false;return true;}
+  static void Print(byte[] p){
+    Console.WriteLine("W90 dual G37/G35 bench | active={0} request={1} queued={2} fault={3} snapshot={4} compare={5} timebase={6} status={7}",p[2],p[3],p[4],p[5],p[6],p[7],p[8],p[9]);
+    Console.WriteLine("frames={0} mode={1} restored_idle={2}",BitConverter.ToUInt32(p,10),p[19],Idle(p));
+    if(p[41]==1)Console.WriteLine("MOTION before B/before burst LL={0} LH={1} HL={2} HH={3} (data-ready observation, not optical exposure)",BitConverter.ToUInt16(p,42),BitConverter.ToUInt16(p,44),BitConverter.ToUInt16(p,46),BitConverter.ToUInt16(p,48));
+  }
+  static byte[] WaitIdle(Orcus d){
+    byte[] p=d.BenchStatus();
+    for(int i=0;i<20&&!Idle(p);i++){Thread.Sleep(50);p=d.BenchStatus();}
+    return p;
+  }
+  static int Main(string[] a){
+   try{
+    if(a.Length!=1 || Array.IndexOf(new[]{"status","plain","sense37","sense35","stop"},a[0])<0)throw new ArgumentException("GateBench90 status | plain | sense37 | sense35 | stop");
+    using(var d=new Orcus(false)){
+      byte[] p=d.BenchStatus();Print(p);
+      if(a[0]=="status")return 0;
+      if(a[0]=="stop"){
+       if(!Idle(p))d.BenchStatus(0);
+      }else{
+       if(!Idle(p))throw new IOException("Previous experiment not restored; STOP first.");
+       Console.WriteLine("32-frame opt-in experimental gate. No proven optical lock. Confirm by pressing Enter; other input cancels.");
+       if(Console.ReadLine()!="")return 2;
+       // Once only; no repeated start even after a lost reply.
+       Exception armError=null;
+       try{d.BenchStatus(a[0]=="sense37"?11:a[0]=="sense35"?13:1);}catch(Exception ex){armError=ex;}
+       p=WaitIdle(d);
+       if(!Idle(p)){d.BenchStatus(0);p=WaitIdle(d);}
+       Print(p);
+       if(armError!=null)throw new IOException("ARM result uncertain; final state shown above.",armError);
+       return Idle(p)?0:1;
+      }
+      p=WaitIdle(d);Print(p);return Idle(p)?0:1;
+    }
+   }catch(Exception e){Console.Error.WriteLine(e.Message+" If recovery is unconfirmed, do not restart.");return 1;}
+  }
+ }
+}

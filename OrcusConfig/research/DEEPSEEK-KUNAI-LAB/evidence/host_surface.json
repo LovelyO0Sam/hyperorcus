@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "analysis_date": "2026-12-28",
+  "source": {
+    "path": "OrcusConfig/kunai-firmware/kunai-settings-index.html",
+    "bytes": 1345869,
+    "lines": 16752,
+    "sha256": "491940fc9be423881cc1ef16cb51861fe95eefbe468227bbe6aad74be0f78ec7",
+    "matches_expected_snapshot": true,
+    "product_version_meta": {
+      "value": "3.0.0",
+      "line": 7
+    },
+    "build_id_meta": {
+      "value": "0bfa2ee55c28",
+      "line": 8
+    }
+  },
+  "update_route": {
+    "header_comment": {
+      "line": 8161,
+      "text": "// end what it is, takes the route from the answers, and sends stored bytes as they are: the loaders hold the transport key."
+    },
+    "comusb_header_gate": {
+      "line": 8250,
+      "text": "if (new TextDecoder().decode(pkg.subarray(23, 40)) !== \"ComUsbUpgradeFile\" || le32(pkg, 12) !== 0) {"
+    },
+    "nordic_payload_comment": {
+      "line": 8247,
+      "text": "/** A Nordic package as the vendor engine sends it: B0 from the header's template, then 32-byte B1 packets of the stored"
+    },
+    "nordic_payload_send": {
+      "line": 8249,
+      "text": "function nordicFrames(pkg, role) {"
+    },
+    "nordic_b1_copy": {
+      "line": 8264,
+      "text": "f.set(pkg.subarray(0x2000 + off, 0x2000 + off + count), 17);"
+    },
+    "chip_transfer_comment": {
+      "line": 8269,
+      "text": "/** A USB chip transfer file: 49-byte report 6 frames, B0 then B1 in order, the last C1. Ours and CompX's share the form. */"
+    },
+    "chip_frame_send": {
+      "line": 8270,
+      "text": "function cxFrames(file) {"
+    },
+    "signed_manifest_comment": {
+      "line": 8292,
+      "text": "// A signed part: its first 256 bytes are the row's manifest and its length is that manifest's (section 4)."
+    },
+    "signed_manifest_parser": {
+      "line": 9649,
+      "text": "function manifestOf(m) {"
+    },
+    "signed_manifest_verification_owner": {
+      "line": 9648,
+      "text": "*  the loaders check the signature, the keys and the floor. */"
+    },
+    "signed_body_upload": {
+      "line": 9668,
+      "text": "out.push(ksc3(OP.BODY, target, id++, off, file.subarray(256 + off, Math.min(file.length, 256 + off + 40))));"
+    },
+    "signed_public_fields_comment": {
+      "line": 9647,
+      "text": "/** A manifest's public fields (section 4), or null when its form is not format 3's for a known chip. The page reads them;"
+    },
+    "host_decodes_update_body": false,
+    "interpretation": "The page checks lengths and SHA-256, parses plaintext headers/public manifest fields, and sends stored bytes unchanged to the loader. It does not contain a firmware decryption or analysis implementation."
+  },
+  "firmware_news": [
+    {
+      "version": "97.49",
+      "line": 11824,
+      "items": [
+        {
+          "en": "At 8 kHz wireless, we measured just 72 µs from sensor to USB, down from 79.1 µs in our original test.",
+          "zh": "8 kHz 无线模式下，从传感器到 USB 的实测延迟仅为 72 微秒，首次测试时为 79.1 微秒。"
+        },
+        {
+          "en": "Tracking resumes sooner when the mouse wakes up.",
+          "zh": "鼠标唤醒后更快恢复追踪。"
+        },
+        {
+          "en": "Unified Tracking lets you use the high DPI profile at 10,000 DPI and below.",
+          "zh": "新增统一追踪，让你在 10,000 DPI 及以下也能使用高 DPI 追踪参数。"
+        },
+        {
+          "en": "Tracking is fully raw at high DPI, with optional smoothing.",
+          "zh": "高 DPI 下的追踪完全原始，可选择开启平滑。"
+        }
+      ]
+    },
+    {
+      "version": "97.48",
+      "line": 11830,
+      "items": [
+        {
+          "en": "Tracking is steadier when you lift the mouse and set it back down.",
+          "zh": "抬起并放下鼠标时，追踪更加稳定。"
+        }
+      ]
+    },
+    {
+      "version": "97.47",
+      "line": 11831,
+      "items": [
+        {
+          "en": "Major SensorLock improvements.",
+          "zh": "SensorLock 大幅改进。"
+        },
+        {
+          "en": "Tracking is more consistent on cloth pads.",
+          "zh": "在布质鼠标垫上追踪更加一致。"
+        },
+        {
+          "en": "Movement is smoother at 1, 2 and 4 kHz.",
+          "zh": "在 1、2 和 4 kHz 下移动更加顺滑。"
+        }
+      ]
+    },
+    {
+      "version": "97.45",
+      "line": 11833,
+      "items": [
+        {
+          "en": "Smart Click is better at finding the point where each switch snaps.",
+          "zh": "智能点击能更准确地找到每个微动的触发点。"
+        }
+      ]
+    },
+    {
+      "version": "97.43",
+      "line": 11834,
+      "items": [
+        {
+          "en": "Wireless is steadier around busy Wi-Fi.",
+          "zh": "在 Wi-Fi 繁忙的环境中，无线连接更加稳定。"
+        }
+      ]
+    }
+  ],
+  "sensor_view": {
+    "protocol_comment": {
+      "line": 6701,
+      "text": "// ---------- Sensor View: the mouse on its cable, command 0x12, tag 0xEE (raw op 3, packed op 5, KSC3 0x12) ----------"
+    },
+    "open_status_frame_ops": {
+      "line": 6702,
+      "text": "const SensorViewOp = { open: 0, status: 1, frame: 2, chunk: 3, close: 4, packed: 5 };"
+    },
+    "legacy_status_exposure_decode": {
+      "line": 6770,
+      "text": "parsed.figures = { detailLow: reply[6], detail: reply[7], detailHigh: reply[8], exposure: reply[9] | reply[10] << 8,"
+    },
+    "ksc3_status_exposure_decode": {
+      "line": 6803,
+      "text": "exposure: payload[5] | payload[6] << 8, lifted: payload[10], moved: payload[11] };"
+    },
+    "exposure_display_scale_note": [
+      {
+        "line": 6724,
+        "text": "// The shutter: the bar grows with the shutter, as its number does, on a straight scale between the ends written under it"
+      },
+      {
+        "line": 6725,
+        "text": "// (Mark, 2026-11-09: a log scale put 411 at half, which reads wrong under 90 and 1800). Empty at the shortest seen on a pad,"
+      },
+      {
+        "line": 6726,
+        "text": "// under Fast Shutter's brighter light; full where it stops in the air."
+      },
+      {
+        "line": 6727,
+        "text": "const SensorViewShutterEmpty = 90;"
+      },
+      {
+        "line": 6728,
+        "text": "const SensorViewShutterFull = 1800;"
+      }
+    ],
+    "ui_scale_min": {
+      "line": 6727,
+      "text": "const SensorViewShutterEmpty = 90;"
+    },
+    "ui_scale_max": {
+      "line": 6728,
+      "text": "const SensorViewShutterFull = 1800;"
+    },
+    "aggregation_comment": [
+      {
+        "line": 7074,
+        "text": "/**"
+      },
+      {
+        "line": 7075,
+        "text": "* The lowest, mean and highest of the two figures while the mouse moves on the surface. A Status holds the figures since the one"
+      },
+      {
+        "line": 7076,
+        "text": "* before, so the reading starts at the Status after it was asked for. While it runs the page asks for Status after Status and no"
+      },
+      {
+        "line": 7077,
+        "text": "* pictures: the mouse reads about once a millisecond with no capture, so each Status holds a read or a few, and the shutter's"
+      },
+      {
+        "line": 7078,
+        "text": "* lowest and highest come close to single reads'. A Status counts when some read moved, none was lifted, and surface quality was"
+      },
+      {
+        "line": 7079,
+        "text": "* read. Means are weighted by time."
+      }
+    ],
+    "status_add_rules": {
+      "line": 7093,
+      "text": "if (this.done || ms <= 0 || figures.moved === 0 || figures.lifted !== 0 || figures.detail === 0 || figures.exposure === 0) return false;"
+    },
+    "status_update": {
+      "line": 7186,
+      "text": "if (figures.exposure !== 0) { this.shutter = SensorView.shutterShare(figures.exposure); this.shutterValue = figures.exposure; }"
+    },
+    "fast_shutter_hint_en": {
+      "line": 15929,
+      "text": "\"Shorter exposure on each frame reduces motion blur, helping the sensor track fast swipes. Lift-off may feel slightly higher.\","
+    },
+    "fast_shutter_hint_zh": {
+      "line": 15930,
+      "text": "\"缩短每帧的曝光时间，减少运动模糊，让传感器更容易追踪快速甩动。抬升高度可能会感觉略高。\""
+    },
+    "fast_shutter_field": {
+      "line": 3019,
+      "text": "const QuickReadField = 31, FastShutterField = 32, SensorHoldField = 33;"
+    },
+    "observed_public_exposure_fields": [
+      "detailLow",
+      "detail",
+      "detailHigh",
+      "exposure",
+      "lifted",
+      "moved"
+    ],
+    "frame_id_or_timestamp_in_status_fields": false,
+    "is_control_loop_feedback": false,
+    "interpretation": "Sensor View exposes a 16-bit exposure number as one of several status figures. The captured host comment says a Status covers the reads since the previous Status and that, with no picture capture, the mouse reads about once per millisecond. The host tracks low/high/time-weighted means for a diagnostic reading. It does not receive a per-frame timestamp, phase error, control correction, SPI schedule, or stall-recovery event from this interface."
+  },
+  "update_recovery_files": {
+    "comment": [
+      {
+        "line": 9749,
+        "text": "// recovery_files (optional): full signed packages for manifests listed in supported_newer, used only when a part"
+      },
+      {
+        "line": 9750,
+        "text": "// ahead of the row's default file sits in its recovery loader (mixed-sequence release where healthy older units skip"
+      },
+      {
+        "line": 9751,
+        "text": "// unchanged parts while newer factory-burned units can still repair cleanly)."
+      }
+    ],
+    "validator": {
+      "line": 9752,
+      "text": "const recFiles = r.recovery_files === undefined ? {} : r.recovery_files;"
+    },
+    "meaning_confirmed_by_host": "These are full signed firmware images offered for update/repair when a chip sits in a recovery loader with a supported-newer manifest. They are not a runtime SensorLock stop-frame recovery log or algorithm."
+  },
+  "keyword_scan_case_insensitive": {
+    "SensorLock": {
+      "occurrences": 2,
+      "lines": [
+        11831
+      ]
+    },
+    "PAW3955": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "PAW3950": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "PAW NEXT I": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "exposure feedback": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "per-frame": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "phase error": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "phase-error": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "SPI timing": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "SPI read timing": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "stop-frame": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "frame stop": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "sensor stall": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "stall recovery": {
+      "occurrences": 0,
+      "lines": []
+    },
+    "exposure": {
+      "occurrences": 16,
+      "lines": [
+        6770,
+        6803,
+        7044,
+        7047,
+        7093,
+        7097,
+        7102,
+        7186,
+        15929
+      ]
+    },
+    "fast shutter": {
+      "occurrences": 12,
+      "lines": [
+        1752,
+        3073,
+        3074,
+        3877,
+        6726,
+        7128,
+        12512,
+        14308,
+        14343,
+        14356,
+        14388
+      ]
+    }
+  },
+  "derived_observations": {
+    "explicit_sensorlock_mentions_only_in_release_news": true,
+    "sensorlock_mentions_all_lines": [
+      11831
+    ],
+    "host_has_public_sensorlock_setting_or_control": false,
+    "host_has_public_exposure_status_value": true,
+    "host_exposure_status_is_explicitly_per_frame_feedback": false,
+    "host_has_public_sensor_spi_schedule": false,
+    "host_has_public_runtime_stop_frame_recovery": false,
+    "limitations": "The host page is not the MCU firmware. Absence in this page only says that the public host surface does not disclose or control these mechanisms; it does not prove what the protected firmware does internally."
+  }
+}

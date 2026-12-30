@@ -1,0 +1,11 @@
+{
+  "direct_cases": 600,
+  "interleave_cases": 225,
+  "extra_direct_instructions": [
+    0,
+    14
+  ],
+  "host_cases": 10,
+  "motion_acks_no_tags": 255,
+  "model_only": true
+}

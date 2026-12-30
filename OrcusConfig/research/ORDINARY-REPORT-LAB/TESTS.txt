@@ -1,0 +1,11 @@
+test_25_then_release (__main__.T.test_25_then_release) ... ok
+test_definite_non_delivery_only (__main__.T.test_definite_non_delivery_only) ... ok
+test_no_overtake_or_duplicate_ids (__main__.T.test_no_overtake_or_duplicate_ids) ... ok
+test_reset_and_stale_completion (__main__.T.test_reset_and_stale_completion) ... ok
+test_retry_and_order (__main__.T.test_retry_and_order) ... ok
+test_unresolved_completion_quarantine (__main__.T.test_unresolved_completion_quarantine) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

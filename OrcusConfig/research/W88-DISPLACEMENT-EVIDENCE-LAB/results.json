@@ -1,0 +1,103 @@
+{
+  "model_only": true,
+  "phase_offsets": 112,
+  "cases": {
+    "locked_8k": {
+      "sensorlock_verified": false,
+      "source": "controlled external displacement",
+      "count": 800,
+      "candidate_periods": [],
+      "regular_grid": true,
+      "residual_rms_counts": 0.47047001699833624,
+      "alternating_report_window_candidate": false
+    },
+    "free_20k": {
+      "sensorlock_verified": false,
+      "source": "controlled external displacement",
+      "count": 800,
+      "candidate_periods": [
+        {
+          "reports": 2,
+          "spread_counts": 9.000000010302529,
+          "group_medians": [
+            -4.499611133088138,
+            4.500388877214391
+          ]
+        },
+        {
+          "reports": 4,
+          "spread_counts": 9.00000001763874,
+          "group_medians": [
+            -4.499611133088138,
+            4.500388872791291,
+            -4.499611140424349,
+            4.500388877214391
+          ]
+        },
+        {
+          "reports": 6,
+          "spread_counts": 9.001283354209136,
+          "group_medians": [
+            -4.499154236117192,
+            4.500113395587505,
+            -4.500573646053454,
+            4.499244939082018,
+            -4.500022679149424,
+            4.500709708155682
+          ]
+        },
+        {
+          "reports": 8,
+          "spread_counts": 9.000000306846005,
+          "group_medians": [
+            -4.499611200085383,
+            4.500388627695429,
+            -4.499611429631614,
+            4.500388766095966,
+            -4.499611133088138,
+            4.500388872791291,
+            -4.499611140424349,
+            4.500388877214391
+          ]
+        }
+      ],
+      "regular_grid": true,
+      "residual_rms_counts": 4.500121484432076,
+      "alternating_report_window_candidate": true
+    },
+    "free_16k_offset": {
+      "sensorlock_verified": false,
+      "source": "controlled external displacement",
+      "count": 800,
+      "candidate_periods": [],
+      "regular_grid": true,
+      "residual_rms_counts": 0.47047001699833624,
+      "alternating_report_window_candidate": false
+    },
+    "resampled_free_20k": {
+      "sensorlock_verified": false,
+      "source": "controlled external displacement",
+      "count": 800,
+      "candidate_periods": [],
+      "regular_grid": true,
+      "residual_rms_counts": 0.47047001699833624,
+      "alternating_report_window_candidate": false
+    },
+    "low_counts_20k": {
+      "sensorlock_verified": false,
+      "source": "controlled external displacement",
+      "count": 800,
+      "candidate_periods": [],
+      "regular_grid": true,
+      "residual_rms_counts": 0.4352064440887405,
+      "alternating_report_window_candidate": false
+    },
+    "lost_report": {
+      "sensorlock_verified": false,
+      "source": "controlled external displacement",
+      "count": 799,
+      "candidate_periods": [],
+      "regular_grid": false
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "case_count": 9,
+  "cases": [
+    {
+      "case": "advance-only exact ordinary slot; latest tick96, data ready112 forwarded now, nominal115 accounted once, next230 unchanged",
+      "fixture_deadline": 125,
+      "latest_bound": 100,
+      "ordinary_source_ready_handoff": 112,
+      "selected_alarm": 96
+    },
+    {
+      "case": "timely baseline never rescheduled to chase phase"
+    },
+    {
+      "case": "7 normal stale/missing/change/busy/refusal/late alarm contrasts all preserve original due",
+      "contrasts": 7
+    },
+    {
+      "case": "coarse alarm grid or real clock uncertainty eliminates apparent narrow advance opportunity, not fake precision"
+    },
+    {
+      "case": "late accepted advance preserves ordinary input; caller-retained refused data offered intact, never phase-gated"
+    },
+    {
+      "case": "mode conversion cancels optional plan / no supported advance API retains ordinary source"
+    },
+    {
+      "case": "duplicate opportunity invalidates uncommitted optional plan; baseline survives"
+    },
+    {
+      "case": "violated definitive acceptance contract is quarantined to original source recovery, no duplicate capture"
+    },
+    {
+      "case": "ordinary actual data-ready before optional alarm supersedes reservation without any delay or duplicate source start"
+    }
+  ],
+  "firmware_generated": false,
+  "physical_latency_observed": false,
+  "qualified_source_and_service_deadline_fixture_only": true,
+  "real_device_access": false,
+  "same_clock_fixture": true
+}

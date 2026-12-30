@@ -1,0 +1,32 @@
+{
+  "model_only": true,
+  "device_eligible": false,
+  "contract": {
+    "states": 24,
+    "transitions": 312,
+    "coverage": {
+      "fault_release": 3,
+      "late_start_while_owned": 2,
+      "fresh_once": 1,
+      "overwrite_rejected": 1
+    }
+  },
+  "no_oneshot": {
+    "counterexample": [
+      "arm",
+      "compare",
+      "deliver",
+      "compare",
+      "end",
+      "deliver"
+    ]
+  },
+  "no_drain": {
+    "counterexample": [
+      "arm",
+      "compare",
+      "restart",
+      "drained"
+    ]
+  }
+}

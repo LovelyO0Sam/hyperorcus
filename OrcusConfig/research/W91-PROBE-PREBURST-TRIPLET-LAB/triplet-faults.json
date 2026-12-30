@@ -1,0 +1,19 @@
+{
+  "model_only": true,
+  "results": {
+    "11_legacy_sense": true,
+    "13_legacy_sense": true,
+    "15_late_54": true,
+    "15_late_64": true,
+    "15_late_74": true,
+    "15_late_84": true,
+    "15_late_91": true,
+    "17_late_56": true,
+    "17_late_64": true,
+    "17_late_74": true,
+    "17_late_84": true,
+    "17_late_91": true,
+    "plain_no_gpio": true,
+    "rejected_modes": 250
+  }
+}

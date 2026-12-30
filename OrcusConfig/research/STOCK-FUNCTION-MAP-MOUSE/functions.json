@@ -1,0 +1,1778 @@
+{
+  "scope": "partial, ordinary CPURAD mouse only; names are inferred descriptive aliases, not vendor symbols",
+  "no_device_or_physical_mmio": true,
+  "no_firmware_write_or_output": true,
+  "excluded": "all security/boot/authorization/protection, pairing/crypto, protected data, unrelated radio internals",
+  "count_catalogued_function_entries": 80,
+  "count_by_evidence_grade": {
+    "B": 7,
+    "N": 67,
+    "N+": 2,
+    "S": 4
+  },
+  "count_by_ordinary_group": {
+    "lifecycle": 8,
+    "motion": 15,
+    "scheduler": 5,
+    "settings": 4,
+    "source": 8,
+    "spi": 4,
+    "timing": 7,
+    "usb": 25,
+    "wheel": 4
+  },
+  "W134_equal_selected_spans": 76,
+  "W134_different_selected_spans": [
+    "spi_launch",
+    "motion_producer",
+    "motion_worker",
+    "motion_queue_init"
+  ],
+  "checked_direct_edges": [
+    {
+      "callsite": "0xe070522",
+      "target": "0xe06de64"
+    },
+    {
+      "callsite": "0xe0705b8",
+      "target": "0xe06de64"
+    },
+    {
+      "callsite": "0xe070608",
+      "target": "0xe06de64"
+    },
+    {
+      "callsite": "0xe07066c",
+      "target": "0xe06de64"
+    },
+    {
+      "callsite": "0xe06dd02",
+      "target": "0xe072a7c"
+    },
+    {
+      "callsite": "0xe06dd30",
+      "target": "0xe0692dc"
+    },
+    {
+      "callsite": "0xe06dd28",
+      "target": "0xe06c2c8"
+    },
+    {
+      "callsite": "0xe07eff6",
+      "target": "0xe06dc34"
+    },
+    {
+      "callsite": "0xe07ef78",
+      "target": "0xe07d494"
+    },
+    {
+      "callsite": "0xe06b1a2",
+      "target": "0xe07d494"
+    },
+    {
+      "callsite": "0xe072d94",
+      "target": "0xe068c0c"
+    },
+    {
+      "callsite": "0xe072dac",
+      "target": "0xe069228"
+    },
+    {
+      "callsite": "0xe072dc6",
+      "target": "0xe072c60"
+    },
+    {
+      "callsite": "0xe072ca4",
+      "target": "0xe068208"
+    },
+    {
+      "callsite": "0xe072cea",
+      "target": "0xe068208"
+    },
+    {
+      "callsite": "0xe073042",
+      "target": "0xe06df88"
+    },
+    {
+      "callsite": "0xe072f42",
+      "target": "0xe088808"
+    },
+    {
+      "callsite": "0xe072f6e",
+      "target": "0xe088808"
+    },
+    {
+      "callsite": "0xe06e010",
+      "target": "0xe0885fc"
+    },
+    {
+      "callsite": "0xe06d56c",
+      "target": "0xe06de10"
+    },
+    {
+      "callsite": "0xe06d57c",
+      "target": "0xe06d984"
+    },
+    {
+      "callsite": "0xe06d5e0",
+      "target": "0xe06d9e4"
+    },
+    {
+      "callsite": "0xe0721c0",
+      "target": "0xe070b80"
+    }
+  ],
+  "known_mode4_descriptor_data_not_function_counted": true,
+  "source_pin_count": 20,
+  "ordinary_arithmetic_replay_per_image": 10,
+  "ordinary_arithmetic": {
+    "scale": [
+      {
+        "case": "ratio3_2_first",
+        "input_xy": [
+          1,
+          -1
+        ],
+        "output_xy": [
+          1,
+          -1
+        ],
+        "residual": [
+          1,
+          -1
+        ]
+      },
+      {
+        "case": "ratio3_2_second",
+        "input_xy": [
+          1,
+          -1
+        ],
+        "output_xy": [
+          2,
+          -2
+        ],
+        "residual": [
+          0,
+          0
+        ]
+      },
+      {
+        "case": "zero_den_one_axis_pass",
+        "input_xy": [
+          5,
+          -1
+        ],
+        "output_xy": [
+          5,
+          -1
+        ],
+        "residual": [
+          0,
+          -1
+        ]
+      },
+      {
+        "case": "disabled_pass",
+        "input_xy": [
+          5,
+          -3
+        ],
+        "output_xy": [
+          5,
+          -3
+        ],
+        "residual": [
+          0,
+          0
+        ]
+      },
+      {
+        "case": "signed_limits_clamp",
+        "input_xy": [
+          32767,
+          -32768
+        ],
+        "output_xy": [
+          32767,
+          -32768
+        ],
+        "residual": [
+          0,
+          0
+        ]
+      }
+    ],
+    "divide": [
+      {
+        "input": -31,
+        "divisor": 10,
+        "quotient": -3,
+        "remainder": -1
+      },
+      {
+        "input": -9,
+        "divisor": 10,
+        "quotient": 0,
+        "remainder": -9
+      },
+      {
+        "input": 0,
+        "divisor": 10,
+        "quotient": 0,
+        "remainder": 0
+      },
+      {
+        "input": 9,
+        "divisor": 10,
+        "quotient": 0,
+        "remainder": 9
+      },
+      {
+        "input": 31,
+        "divisor": 10,
+        "quotient": 3,
+        "remainder": 1
+      }
+    ]
+  },
+  "functions": [
+    {
+      "group": "timing",
+      "name": "profile_apply",
+      "address": "0x0e0704d8",
+      "grade": "N",
+      "evidence": "W149;W135",
+      "inputs": "selected profile ordinary rate/descriptor",
+      "outputs": "apply ordinary transport-dependent rate and descriptor callback",
+      "related": [
+        "rate_set",
+        "mode4_init",
+        "mode4_reapply"
+      ],
+      "unknown": "other dynamic modes and sensor config callback internals",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 544,
+      "stock_span_sha256": "5b75d4f2f6a35deac4bb24300cf414c2a243e587496c01d95216b0da717d526d",
+      "W134_span_sha256": "5b75d4f2f6a35deac4bb24300cf414c2a243e587496c01d95216b0da717d526d",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "timing",
+      "name": "rate_set",
+      "address": "0x0e06de64",
+      "grade": "N",
+      "evidence": "W149;W159",
+      "inputs": "known factory period request 1000/500/250/125",
+      "outputs": "ordinary compare and maintenance setting; 125 special115",
+      "related": [
+        "timer_irq"
+      ],
+      "unknown": "no independent phase interface; other arguments not legal",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 38,
+      "stock_span_sha256": "bee738edbb2930629ba46d8bb6345933e06ba38ad20ff9479ea8bd2f39ab9ef7",
+      "W134_span_sha256": "bee738edbb2930629ba46d8bb6345933e06ba38ad20ff9479ea8bd2f39ab9ef7",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "cbz"
+    },
+    {
+      "group": "timing",
+      "name": "timer_irq",
+      "address": "0x0e06dce8",
+      "grade": "N",
+      "evidence": "W145;W149;W159",
+      "inputs": "ordinary timer event",
+      "outputs": "dispatch motion then maintenance/wheel; scheduler exit",
+      "related": [
+        "motion_selector",
+        "maintenance",
+        "wheel_scan",
+        "irq_schedule_exit"
+      ],
+      "unknown": "actual physical timing and preemption",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 126,
+      "stock_span_sha256": "7d44f2533a37ad74c17ba089c7d10fd56e20e56740445a428278b5bea97c0da5",
+      "W134_span_sha256": "7d44f2533a37ad74c17ba089c7d10fd56e20e56740445a428278b5bea97c0da5",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "mov"
+    },
+    {
+      "group": "timing",
+      "name": "motion_selector",
+      "address": "0x0e072a7c",
+      "grade": "N",
+      "evidence": "W145",
+      "inputs": "ordinary divider and mode descriptor",
+      "outputs": "dispatch valid mode4 async launch; alternate fallback only if no callback",
+      "related": [
+        "mode4_launch",
+        "source_publish",
+        "radio_dispatch_boundary"
+      ],
+      "unknown": "other modes/transition reachability; fallback not proven steady mode4",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 444,
+      "stock_span_sha256": "168aa39714e7abdd25a4d1d34dfa17a83273e673a164bc601b1a56c78a0169c0",
+      "W134_span_sha256": "168aa39714e7abdd25a4d1d34dfa17a83273e673a164bc601b1a56c78a0169c0",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "timing",
+      "name": "maintenance",
+      "address": "0x0e0692dc",
+      "grade": "S",
+      "evidence": "W159;W145",
+      "inputs": "periodic ordinary state and accumulated counters",
+      "outputs": "ordinary periodic accumulation/control calculation, possible deferred notification",
+      "related": [
+        "ready_list_select"
+      ],
+      "unknown": "precise feature/units/deferred consumer unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 230,
+      "stock_span_sha256": "2b4a58206f45419a833ec576a5180f86aee7d85c9a52d1f097e94e2dd1e7c67a",
+      "W134_span_sha256": "2b4a58206f45419a833ec576a5180f86aee7d85c9a52d1f097e94e2dd1e7c67a",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "timing",
+      "name": "mode4_init",
+      "address": "0x0e0728c4",
+      "grade": "N",
+      "evidence": "W145;W146",
+      "inputs": "mode4 selection and ordinary service results",
+      "outputs": "install native descriptor and zero report divider/count",
+      "related": [
+        "mode4_launch",
+        "motion_producer"
+      ],
+      "unknown": "physical sensor configuration not executed",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 302,
+      "stock_span_sha256": "507b8d699c2b24465b37d710174c04c5affe85c02e25e23fcc505e38b99bd0df",
+      "W134_span_sha256": "507b8d699c2b24465b37d710174c04c5affe85c02e25e23fcc505e38b99bd0df",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "timing",
+      "name": "mode4_reapply",
+      "address": "0x0e072a20",
+      "grade": "N",
+      "evidence": "W145;W146",
+      "inputs": "existing mode4 state",
+      "outputs": "normal descriptor rebind/ordinary reapply",
+      "related": [
+        "mode4_launch",
+        "motion_producer"
+      ],
+      "unknown": "full physical apply not proven",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 44,
+      "stock_span_sha256": "33c99f23f31009cc36d2955b15c3bef60c6e758001ec0ef6d63601d4fcd03b12",
+      "W134_span_sha256": "33c99f23f31009cc36d2955b15c3bef60c6e758001ec0ef6d63601d4fcd03b12",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "spi",
+      "name": "mode4_launch",
+      "address": "0x0e07efbc",
+      "grade": "N",
+      "evidence": "W145;W146;W149",
+      "inputs": "ordinary ready/idle state and sensor status",
+      "outputs": "one async motion read attempt or skip/recovery branch",
+      "related": [
+        "spi_launch"
+      ],
+      "unknown": "hardware sensor status semantics and complete recovery internals",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 152,
+      "stock_span_sha256": "245ffe1e350e01eaa5d371855abb162fb6d9988a0fbb41845473d3e81ac2ac24",
+      "W134_span_sha256": "245ffe1e350e01eaa5d371855abb162fb6d9988a0fbb41845473d3e81ac2ac24",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "spi",
+      "name": "spi_launch",
+      "address": "0x0e06dc34",
+      "grade": "N",
+      "evidence": "W112;W134;W146",
+      "inputs": "ordinary read request and length, known ready state",
+      "outputs": "accept/reject async transfer; no blocking wait",
+      "related": [
+        "spi_completion_irq"
+      ],
+      "unknown": "actual SPI waveform and device ownership outside ordinary established path",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 150,
+      "stock_span_sha256": "46084aab1152309b5bbdb3ccd8144abb98b345e5f271a4d19c4b0c981035d59c",
+      "W134_span_sha256": "15556ee9ff9110c8170337f64ef91a47513db629e474a4d26e21eb49edb6bc1d",
+      "W134_same_checked_span": false,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "spi",
+      "name": "spi_completion_irq",
+      "address": "0x0e06d7a0",
+      "grade": "N",
+      "evidence": "W146;W134",
+      "inputs": "ordinary accepted SPI completion fixture",
+      "outputs": "finish current transfer and call normal descriptor callback if enabled",
+      "related": [
+        "motion_producer",
+        "irq_schedule_exit"
+      ],
+      "unknown": "physical timing and late event order",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 100,
+      "stock_span_sha256": "a159e3871f5ddb9a8d4d563dc39bcb2bbd0469978d8fccc5e7f53777eb1c9a3c",
+      "W134_span_sha256": "a159e3871f5ddb9a8d4d563dc39bcb2bbd0469978d8fccc5e7f53777eb1c9a3c",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "mov"
+    },
+    {
+      "group": "spi",
+      "name": "spi_init",
+      "address": "0x0e06d820",
+      "grade": "B",
+      "evidence": "W146",
+      "inputs": "ordinary init request",
+      "outputs": "ordinary SPI setup boundary",
+      "related": [
+        "mode4_init"
+      ],
+      "unknown": "hardware configuration internals excluded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 32,
+      "stock_span_sha256": "14e7cf2a03986eba9d67f25849a3ad9b5d83a6e071e14b2ce15204fb6cccc6ce",
+      "W134_span_sha256": "14e7cf2a03986eba9d67f25849a3ad9b5d83a6e071e14b2ce15204fb6cccc6ce",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "motion",
+      "name": "motion_producer",
+      "address": "0x0e07eee0",
+      "grade": "N",
+      "evidence": "W113;W134;W145",
+      "inputs": "ordinary raw six-byte motion and nonzero length",
+      "outputs": "stock decode to shared sample; notify worker; full queue policy",
+      "related": [
+        "msgq_put",
+        "motion_worker"
+      ],
+      "unknown": "W134 changes payload ownership, exact physical arrival unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 102,
+      "stock_span_sha256": "076e114866831d107e5ac8e97e01ac4687c0054d09579f0fc54cb4572756eb62",
+      "W134_span_sha256": "da827c82a781e44bf5a9ac0ba4f11f88999a837b54a67e46bc639b47982e572c",
+      "W134_same_checked_span": false,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "motion",
+      "name": "motion_worker",
+      "address": "0x0e07ef64",
+      "grade": "N",
+      "evidence": "W113;W134",
+      "inputs": "queued notification and ordinary callback pointer",
+      "outputs": "stock consumes notice and invokes shared sample; W134 consumes own record",
+      "related": [
+        "msgq_get",
+        "motion_callback"
+      ],
+      "unknown": "physical scheduling/timing and queue full policy unchanged",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 36,
+      "stock_span_sha256": "53e88e941234543060e23af42d76374d544f828cac0404c7039bc14cfa1a4d68",
+      "W134_span_sha256": "cc1e7853722843aaa5aaf772beac156263120527b1b50ef3c6e8411d0507bfd2",
+      "W134_same_checked_span": false,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "motion",
+      "name": "motion_context_init",
+      "address": "0x0e07f190",
+      "grade": "N",
+      "evidence": "W134;W113",
+      "inputs": "ordinary configuration fixture",
+      "outputs": "initialize native motion context/callback path",
+      "related": [
+        "motion_producer",
+        "motion_worker"
+      ],
+      "unknown": "all setup subpaths not decoded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "eda8eb6b6f70074e6c2d373c135b9c765dd5f17c1b4c3f74aab8110af114426f",
+      "W134_span_sha256": "eda8eb6b6f70074e6c2d373c135b9c765dd5f17c1b4c3f74aab8110af114426f",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "motion",
+      "name": "motion_queue_init",
+      "address": "0x0e07f212",
+      "grade": "N",
+      "evidence": "W134",
+      "inputs": "ordinary queue init path",
+      "outputs": "initialize motion notification or W134 payload queue",
+      "related": [
+        "motion_worker"
+      ],
+      "unknown": "actual hardware lifecycle not measured",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "9d60d6b2aa8cc70a6df6eda0611eb4cde3aebb7506f107a89fdd8ded7705bd96",
+      "W134_span_sha256": "b3a153aa3ac573a58208b722b942d39a09a925b7cbf072a118a6208c06917f40",
+      "W134_same_checked_span": false,
+      "first_instruction_class": "movs"
+    },
+    {
+      "group": "motion",
+      "name": "motion_thread_create",
+      "address": "0x0e07f244",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "original initialization",
+      "outputs": "create ordinary motion worker priority6",
+      "related": [
+        "motion_worker"
+      ],
+      "unknown": "actual context scheduling not measured",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "29451cc7a22b147197895de435d6bb74e71548db2a8040019607e8c474625e3c",
+      "W134_span_sha256": "29451cc7a22b147197895de435d6bb74e71548db2a8040019607e8c474625e3c",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "movs"
+    },
+    {
+      "group": "motion",
+      "name": "motion_callback",
+      "address": "0x0e072d64",
+      "grade": "N",
+      "evidence": "W134;W139;W146;W149;W158",
+      "inputs": "decoded motion status and signed X/Y",
+      "outputs": "transform/accumulate and publish ordinary wired or wireless input",
+      "related": [
+        "motion_flag",
+        "history_transform",
+        "axis_scale",
+        "source_publish",
+        "radio_dispatch_boundary",
+        "post_status_a",
+        "post_status_b"
+      ],
+      "unknown": "exact user-facing transform mode names and all auxiliary branches",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 588,
+      "stock_span_sha256": "a887278c935e91e797bb5ac29cb2e09c840bfd047f90210e5c67964018f7355c",
+      "W134_span_sha256": "a887278c935e91e797bb5ac29cb2e09c840bfd047f90210e5c67964018f7355c",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "motion",
+      "name": "motion_flag",
+      "address": "0x0e068c0c",
+      "grade": "S",
+      "evidence": "W134;W158",
+      "inputs": "no explicit input",
+      "outputs": "ordinary byte gate for optional transform",
+      "related": [
+        "history_transform"
+      ],
+      "unknown": "meaning of gate/name not proven",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 6,
+      "stock_span_sha256": "3787d264263fd384c0cca30c1cb635548a949ca3cb52a253b35f174b0a7032d2",
+      "W134_span_sha256": "3787d264263fd384c0cca30c1cb635548a949ca3cb52a253b35f174b0a7032d2",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldr"
+    },
+    {
+      "group": "motion",
+      "name": "history_transform",
+      "address": "0x0e069228",
+      "grade": "S",
+      "evidence": "W159;W134",
+      "inputs": "profile index, signed X/Y, output pointers",
+      "outputs": "pass/cumulate signed32 with clamp and additional helper",
+      "related": [
+        "history_transform_boundary"
+      ],
+      "unknown": "inner algorithm and feature name unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 162,
+      "stock_span_sha256": "4a55b49474c9c7bcfb19a3af47d285df093292836dd44250a34c25956288726f",
+      "W134_span_sha256": "4a55b49474c9c7bcfb19a3af47d285df093292836dd44250a34c25956288726f",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "motion",
+      "name": "history_transform_boundary",
+      "address": "0x0e06886c",
+      "grade": "B",
+      "evidence": "map source static",
+      "inputs": "ordinary accumulated state/output pointers",
+      "outputs": "opaque ordinary arithmetic helper boundary",
+      "related": [],
+      "unknown": "not decoded; no assumptions",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 4,
+      "stock_span_sha256": "f1231a43486723ba9f8f321e7c7721e9cf5fab829d4319788572fe84e4bb067c",
+      "W134_span_sha256": "f1231a43486723ba9f8f321e7c7721e9cf5fab829d4319788572fe84e4bb067c",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "motion",
+      "name": "axis_scale",
+      "address": "0x0e072c60",
+      "grade": "N+",
+      "evidence": "new pure arithmetic;W134",
+      "inputs": "signed X/Y and two output pointers",
+      "outputs": "optional per-axis ratio, signed residual carry, saturating signed16",
+      "related": [
+        "signed_divide64"
+      ],
+      "unknown": "actual setting origin/user-facing name unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 226,
+      "stock_span_sha256": "3e4f27d5810be1861703d7ff001fa5be003a45b490b3aeb581e9539c74a89b1f",
+      "W134_span_sha256": "3e4f27d5810be1861703d7ff001fa5be003a45b490b3aeb581e9539c74a89b1f",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "motion",
+      "name": "signed_divide64",
+      "address": "0x0e068208",
+      "grade": "N+",
+      "evidence": "new pure arithmetic",
+      "inputs": "signed64 numerator and nonzero denominator",
+      "outputs": "signed64 quotient toward zero and signed remainder",
+      "related": [
+        "axis_scale"
+      ],
+      "unknown": "only small positive-divisor normal samples replayed",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 36,
+      "stock_span_sha256": "0c4cecf8415a9ba812e85e6c324ecea274922b1aa4528e0ec0bebddc6c6a91a1",
+      "W134_span_sha256": "0c4cecf8415a9ba812e85e6c324ecea274922b1aa4528e0ec0bebddc6c6a91a1",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "cbnz"
+    },
+    {
+      "group": "motion",
+      "name": "post_status_a",
+      "address": "0x0e06a0a4",
+      "grade": "B",
+      "evidence": "W134;W158",
+      "inputs": "ordinary end-of-motion status path",
+      "outputs": "opaque post-status helper",
+      "related": [],
+      "unknown": "exact meaning not resolved",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 4,
+      "stock_span_sha256": "41d0b29a3748f5c1714e653299693b9a3d3169fce0379b01e73ba330ec0e9c35",
+      "W134_span_sha256": "41d0b29a3748f5c1714e653299693b9a3d3169fce0379b01e73ba330ec0e9c35",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "movs"
+    },
+    {
+      "group": "motion",
+      "name": "post_status_b",
+      "address": "0x0e06a0dc",
+      "grade": "B",
+      "evidence": "W134;W158",
+      "inputs": "alternate end-of-motion status path",
+      "outputs": "opaque post-status helper",
+      "related": [],
+      "unknown": "exact meaning not resolved",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 4,
+      "stock_span_sha256": "2a5cf9bced92716b0746e33f724aa7eeafec4c8280e57696ec2430d690362562",
+      "W134_span_sha256": "2a5cf9bced92716b0746e33f724aa7eeafec4c8280e57696ec2430d690362562",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "motion",
+      "name": "radio_dispatch_boundary",
+      "address": "0x0e088808",
+      "grade": "B",
+      "evidence": "W139;W158",
+      "inputs": "ordinary type8/wheel or type9/X/Y payload",
+      "outputs": "ordinary result accepted/refused observed at boundary",
+      "related": [],
+      "unknown": "radio protocol/security/association internals excluded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 4,
+      "stock_span_sha256": "f4d6b2f0cb39af1d76e4cbf2e294141b8365610edb68746a69f11246b3ba84c4",
+      "W134_span_sha256": "f4d6b2f0cb39af1d76e4cbf2e294141b8365610edb68746a69f11246b3ba84c4",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldr.w"
+    },
+    {
+      "group": "motion",
+      "name": "transport_selector",
+      "address": "0x0e06ffc8",
+      "grade": "S",
+      "evidence": "W145;W158",
+      "inputs": "ordinary current transport state",
+      "outputs": "ordinary wired/wireless choice used by caller",
+      "related": [
+        "motion_callback"
+      ],
+      "unknown": "all returned values and state lifetime unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "e20e535770bcffe5d4ac38381550d90a3b2f4063337a87a10ef7158b11a3827d",
+      "W134_span_sha256": "e20e535770bcffe5d4ac38381550d90a3b2f4063337a87a10ef7158b11a3827d",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldr"
+    },
+    {
+      "group": "wheel",
+      "name": "wheel_scan",
+      "address": "0x0e06c2c8",
+      "grade": "N",
+      "evidence": "W145;W159",
+      "inputs": "ordinary encoder observations and profile",
+      "outputs": "history transition recognition, optional gating, mapped ordinary event",
+      "related": [
+        "button_wheel_map"
+      ],
+      "unknown": "physical wheel timing and names of alternative modes unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 412,
+      "stock_span_sha256": "77c2987bfa73dc6821ad4b3723eaa68fc098a2b4e98b54a52f70c1916301228f",
+      "W134_span_sha256": "77c2987bfa73dc6821ad4b3723eaa68fc098a2b4e98b54a52f70c1916301228f",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "movs"
+    },
+    {
+      "group": "wheel",
+      "name": "button_wheel_map",
+      "address": "0x230027f0",
+      "grade": "N",
+      "evidence": "W139;W154;W155",
+      "inputs": "mapped ordinary button/wheel event and profile data",
+      "outputs": "updates button state or queues ordinary wheel event; direct press may submit",
+      "related": [
+        "wheel_worker",
+        "usb_submit",
+        "source_publish"
+      ],
+      "unknown": "other mapping actions not decoded",
+      "location": "ordinary copied code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "09831796c578ebddfed665e8ce6c2c0b4d3343915817bcd4849a2a1b0294bbc0",
+      "W134_span_sha256": "09831796c578ebddfed665e8ce6c2c0b4d3343915817bcd4849a2a1b0294bbc0",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "wheel",
+      "name": "wheel_worker",
+      "address": "0x0e06b18c",
+      "grade": "N",
+      "evidence": "W139;W145",
+      "inputs": "ordinary wheel/button message",
+      "outputs": "dispatch mapped ordinary event; wheel signed accumulation / ordinary wireless dispatch",
+      "related": [
+        "msgq_get",
+        "radio_dispatch_boundary"
+      ],
+      "unknown": "full mapping table and macros unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 50,
+      "stock_span_sha256": "21c015b046b1ce910e12cf612b6ce1e6cd2c2d1e16f209ecb72a52c8813284a8",
+      "W134_span_sha256": "21c015b046b1ce910e12cf612b6ce1e6cd2c2d1e16f209ecb72a52c8813284a8",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "wheel",
+      "name": "button_wheel_thread_create",
+      "address": "0x0e06c174",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "normal initialization",
+      "outputs": "create ordinary wheel/button worker priority2",
+      "related": [
+        "wheel_worker"
+      ],
+      "unknown": "physical switch debounce/edge producer beyond known input map",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 20,
+      "stock_span_sha256": "2708dee709c9b5f84b8250a7a0467804e2d4fed6757fecb890efb4fdf9e3c06d",
+      "W134_span_sha256": "2708dee709c9b5f84b8250a7a0467804e2d4fed6757fecb890efb4fdf9e3c06d",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "source",
+      "name": "source_publish",
+      "address": "0x0e06df88",
+      "grade": "N",
+      "evidence": "W151;W158",
+      "inputs": "ordinary type, payload pointer,length",
+      "outputs": "allocate/copy source record; return accepted/refused",
+      "related": [
+        "source_alloc",
+        "forward_copy",
+        "source_enqueue"
+      ],
+      "unknown": "all legal source types/length contracts unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 144,
+      "stock_span_sha256": "2a9a2cd9a2562984cd18d9e9f55a3934580b0b315baf8ce0866aff261bb41896",
+      "W134_span_sha256": "2a9a2cd9a2562984cd18d9e9f55a3934580b0b315baf8ce0866aff261bb41896",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "source",
+      "name": "forward_copy",
+      "address": "0x0e0885fc",
+      "grade": "N",
+      "evidence": "W158",
+      "inputs": "destination, source,length",
+      "outputs": "forward bytewise copy exact original semantics",
+      "related": [],
+      "unknown": "not general memmove contract",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 20,
+      "stock_span_sha256": "514ff73617ab62c2b45e7b372b474c01326300f213005c496c4db4d13fbcb182",
+      "W134_span_sha256": "514ff73617ab62c2b45e7b372b474c01326300f213005c496c4db4d13fbcb182",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "add"
+    },
+    {
+      "group": "source",
+      "name": "source_heap_init",
+      "address": "0x0e07d2e8",
+      "grade": "N",
+      "evidence": "W151",
+      "inputs": "normal initializer",
+      "outputs": "native source heap initialized",
+      "related": [
+        "source_alloc"
+      ],
+      "unknown": "unrelated allocators outside scope",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "91ad3a974cc9083ff663b2bd4024a9d77464963a4439642b05c5daf44cd8ecee",
+      "W134_span_sha256": "91ad3a974cc9083ff663b2bd4024a9d77464963a4439642b05c5daf44cd8ecee",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "source",
+      "name": "source_alloc",
+      "address": "0x0e07ea68",
+      "grade": "N",
+      "evidence": "W151",
+      "inputs": "ordinary heap/size request",
+      "outputs": "pointer or failure result",
+      "related": [
+        "source_publish"
+      ],
+      "unknown": "general heap implementation not fully decoded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "9ff5759879206c172a51e81f23959a71e5964ec4e36fd3e0f5b9def8abcbabfd",
+      "W134_span_sha256": "9ff5759879206c172a51e81f23959a71e5964ec4e36fd3e0f5b9def8abcbabfd",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "mov"
+    },
+    {
+      "group": "source",
+      "name": "source_enqueue",
+      "address": "0x0e0857d0",
+      "grade": "N",
+      "evidence": "W151",
+      "inputs": "owned ordinary source node",
+      "outputs": "append native FIFO / waiter wake boundary",
+      "related": [
+        "source_get"
+      ],
+      "unknown": "normal scheduler switch not measured",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "896177dbb3581d3d33f71d95667c5724075ee54c07e03c2e96780c5fdb99e872",
+      "W134_span_sha256": "896177dbb3581d3d33f71d95667c5724075ee54c07e03c2e96780c5fdb99e872",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "movs"
+    },
+    {
+      "group": "source",
+      "name": "source_get",
+      "address": "0x0e07d6ec",
+      "grade": "N",
+      "evidence": "W151;W153",
+      "inputs": "ordinary queue and wait choice",
+      "outputs": "return owned node or block/wait",
+      "related": [
+        "usb_consumer"
+      ],
+      "unknown": "thread scheduling physical behavior unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "d604dc4899304cecd4341066956dee0f27dbd4069ddf8b228b36a25d488b041e",
+      "W134_span_sha256": "d604dc4899304cecd4341066956dee0f27dbd4069ddf8b228b36a25d488b041e",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "source",
+      "name": "source_peek",
+      "address": "0x0e0857fa",
+      "grade": "N",
+      "evidence": "W151",
+      "inputs": "ordinary FIFO",
+      "outputs": "borrow head without dequeue",
+      "related": [
+        "source_get"
+      ],
+      "unknown": "not a reservation/owner guarantee",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "01c9c48a88c69d5696eca6ca32ff72162c57cb5ff9b158e5a20021f643f90daa",
+      "W134_span_sha256": "01c9c48a88c69d5696eca6ca32ff72162c57cb5ff9b158e5a20021f643f90daa",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "movs"
+    },
+    {
+      "group": "source",
+      "name": "source_free",
+      "address": "0x0e085e8c",
+      "grade": "N",
+      "evidence": "W151",
+      "inputs": "owned ordinary source allocation",
+      "outputs": "release ordinary allocation",
+      "related": [
+        "source_alloc"
+      ],
+      "unknown": "general allocator outside scope",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 18,
+      "stock_span_sha256": "7c18d8cd9f3533d3b849736288683810a0c0d7648bcadf6cea1c7321a1ed3495",
+      "W134_span_sha256": "7c18d8cd9f3533d3b849736288683810a0c0d7648bcadf6cea1c7321a1ed3495",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "cbz"
+    },
+    {
+      "group": "usb",
+      "name": "usb_ring_init",
+      "address": "0x0e08048a",
+      "grade": "N",
+      "evidence": "W151",
+      "inputs": "ordinary ring initializer",
+      "outputs": "initialize report ring",
+      "related": [
+        "ring_push",
+        "ring_pop"
+      ],
+      "unknown": "actual hardware startup outside scope",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "b3e50e77528de18b36901faae9c968d25f8e10bef78a0d394b880b4571a5b0da",
+      "W134_span_sha256": "b3e50e77528de18b36901faae9c968d25f8e10bef78a0d394b880b4571a5b0da",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "usb_consumer",
+      "address": "0x23002cbc",
+      "grade": "N",
+      "evidence": "W149;W151;W154",
+      "inputs": "owned source message",
+      "outputs": "calls report conversion then frees source; attempts first pending",
+      "related": [
+        "report_build",
+        "source_free",
+        "first_submit"
+      ],
+      "unknown": "uncertified independent retry",
+      "location": "ordinary copied code",
+      "comparison_span_not_function_size": 58,
+      "stock_span_sha256": "66dba03ce4c9e5781db728ae9c2de6caa8b8845c6d910d2510a28c0d1dee5886",
+      "W134_span_sha256": "66dba03ce4c9e5781db728ae9c2de6caa8b8845c6d910d2510a28c0d1dee5886",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "report_build",
+      "address": "0x23002a18",
+      "grade": "N",
+      "evidence": "W149;W150;W155",
+      "inputs": "ordinary source type2/3 and payload",
+      "outputs": "materialize 8-byte report/queue; full tail merge policy or cached button state",
+      "related": [
+        "ring_push"
+      ],
+      "unknown": "all auxiliary report types and saturation edge semantics outside scoped tests",
+      "location": "ordinary copied code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "4421f37ad452c7c5951b927926ae085cd28633f2e530f016957d44aee58eb41c",
+      "W134_span_sha256": "4421f37ad452c7c5951b927926ae085cd28633f2e530f016957d44aee58eb41c",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "usb",
+      "name": "ring_push",
+      "address": "0x0e06e9a8",
+      "grade": "N",
+      "evidence": "W155;W149",
+      "inputs": "ordinary prepared report record",
+      "outputs": "append ring if available, report admission",
+      "related": [
+        "ring_pop",
+        "first_submit"
+      ],
+      "unknown": "concurrent extra producer not proven safe",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "0abcceeeb53e552a0a72f1c563a8f969914af93305c4e169766e39d530825cb8",
+      "W134_span_sha256": "0abcceeeb53e552a0a72f1c563a8f969914af93305c4e169766e39d530825cb8",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "usb",
+      "name": "ring_pop",
+      "address": "0x23002e08",
+      "grade": "N",
+      "evidence": "W154;W155",
+      "inputs": "ordinary ring state",
+      "outputs": "consume current head on existing call",
+      "related": [
+        "first_submit"
+      ],
+      "unknown": "head owner identity not separately encoded in app completion",
+      "location": "ordinary copied code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "342969d4a45edac77b73dc527554535f9c4d58bbb7446c323c199cd967ffc7a5",
+      "W134_span_sha256": "342969d4a45edac77b73dc527554535f9c4d58bbb7446c323c199cd967ffc7a5",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "first_submit",
+      "address": "0x0e06e0d8",
+      "grade": "N",
+      "evidence": "W151;W152;W154",
+      "inputs": "ordinary BUSY/ring head",
+      "outputs": "try pending submit if eligible; refusal retains head",
+      "related": [
+        "usb_submit"
+      ],
+      "unknown": "no independent readiness guarantee after first failure",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "cdafcca010c861643a8fd9c7934beacf7aac3f702ebd00e9982580616ad1d4fb",
+      "W134_span_sha256": "cdafcca010c861643a8fd9c7934beacf7aac3f702ebd00e9982580616ad1d4fb",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "usb_submit",
+      "address": "0x0e06ea84",
+      "grade": "N",
+      "evidence": "W154;W155",
+      "inputs": "ordinary report pointer,length",
+      "outputs": "copy stable buffer and submit through normal class path",
+      "related": [
+        "hid_submit"
+      ],
+      "unknown": "exact physical host poll/transfer acceptance unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "d04318688fcf96fa8a75785121d5e6828b83da9b49a437aea9b82a0ecb8c0cf4",
+      "W134_span_sha256": "d04318688fcf96fa8a75785121d5e6828b83da9b49a437aea9b82a0ecb8c0cf4",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "hid_submit",
+      "address": "0x0e082718",
+      "grade": "N",
+      "evidence": "W153;W154",
+      "inputs": "ordinary class and payload",
+      "outputs": "normal class submit boundary/descriptor preparation",
+      "related": [
+        "desc_prepare"
+      ],
+      "unknown": "physical controller service is external fixture",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "74fd1ba8b581b7b53b9eb7dbf9dcf3b80f0d7f16ef4bf125df7d779a2622af11",
+      "W134_span_sha256": "74fd1ba8b581b7b53b9eb7dbf9dcf3b80f0d7f16ef4bf125df7d779a2622af11",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldr"
+    },
+    {
+      "group": "usb",
+      "name": "desc_prepare",
+      "address": "0x0e082684",
+      "grade": "N",
+      "evidence": "W154",
+      "inputs": "ordinary class and buffer",
+      "outputs": "normal descriptor construction",
+      "related": [
+        "descriptor_buffer_a",
+        "descriptor_buffer_b"
+      ],
+      "unknown": "general allocator and all auxiliary transfer types unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "f3f30486d42846782d6306a7194977750f3eac0e683aabe821ba75b43a2405a1",
+      "W134_span_sha256": "f3f30486d42846782d6306a7194977750f3eac0e683aabe821ba75b43a2405a1",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "usb",
+      "name": "descriptor_buffer_a",
+      "address": "0x0e081384",
+      "grade": "N",
+      "evidence": "W154",
+      "inputs": "ordinary descriptor and buffer",
+      "outputs": "records ordinary buffer pointer/length",
+      "related": [
+        "descriptor_buffer_b"
+      ],
+      "unknown": "non-HID paths not decoded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "ecf99009e45de0bdecd6f1778a6c9ad41afeb0c62f2d9780b026abcdbda4821e",
+      "W134_span_sha256": "ecf99009e45de0bdecd6f1778a6c9ad41afeb0c62f2d9780b026abcdbda4821e",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "descriptor_buffer_b",
+      "address": "0x0e08140c",
+      "grade": "N",
+      "evidence": "W154",
+      "inputs": "ordinary descriptor and buffer",
+      "outputs": "records ordinary software transfer fields",
+      "related": [],
+      "unknown": "protected/other classes out of scope",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "4d01061e585c38fb80ffcc5eb2d77ad5bc7685ad6c6c8b589459e9f44241eee7",
+      "W134_span_sha256": "4d01061e585c38fb80ffcc5eb2d77ad5bc7685ad6c6c8b589459e9f44241eee7",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "uxth"
+    },
+    {
+      "group": "usb",
+      "name": "class_metadata",
+      "address": "0x0e0823c6",
+      "grade": "N",
+      "evidence": "W154",
+      "inputs": "ordinary descriptor and class",
+      "outputs": "ordinary class association",
+      "related": [],
+      "unknown": "no proved origin/epoch cookie",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "b362d5328c4d8ec3cc1a75c68075ecc51756824bb67bd2780901018956c29376",
+      "W134_span_sha256": "b362d5328c4d8ec3cc1a75c68075ecc51756824bb67bd2780901018956c29376",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "ep_enqueue",
+      "address": "0x0e08326a",
+      "grade": "N",
+      "evidence": "W153;W154",
+      "inputs": "accepted normal descriptor",
+      "outputs": "ordinary software endpoint enqueue",
+      "related": [
+        "ep_dequeue"
+      ],
+      "unknown": "no actual controller transfer or ready event proved",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "773162f9e4f49d0f059442eda89deff58c891aa8a6f4055ec1a3a36f9be65553",
+      "W134_span_sha256": "773162f9e4f49d0f059442eda89deff58c891aa8a6f4055ec1a3a36f9be65553",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "ep_dequeue",
+      "address": "0x0e08289e",
+      "grade": "N",
+      "evidence": "W154",
+      "inputs": "ordinary endpoint state",
+      "outputs": "remove accepted descriptor for external service",
+      "related": [
+        "usb_event_post"
+      ],
+      "unknown": "actual device timing not measured",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "c5425409e70ce2242e4523d0a2c6aa0fa2dc855c09e7704e7e51a3f9d5abc90e",
+      "W134_span_sha256": "c5425409e70ce2242e4523d0a2c6aa0fa2dc855c09e7704e7e51a3f9d5abc90e",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "movs"
+    },
+    {
+      "group": "usb",
+      "name": "usb_event_post",
+      "address": "0x0e077294",
+      "grade": "N",
+      "evidence": "W152;W154",
+      "inputs": "known ordinary type5/type6 software event",
+      "outputs": "post SOF/completion event to driver worker",
+      "related": [
+        "usb_driver_worker"
+      ],
+      "unknown": "hardware IRQ delivery excluded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "3cd003ff28b829bde0286c06fb77ff92b2e8e692702b4674f8dc54ca29288d06",
+      "W134_span_sha256": "3cd003ff28b829bde0286c06fb77ff92b2e8e692702b4674f8dc54ca29288d06",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldrb"
+    },
+    {
+      "group": "usb",
+      "name": "usb_driver_worker",
+      "address": "0x0e0772dc",
+      "grade": "N",
+      "evidence": "W152;W153;W154",
+      "inputs": "ordinary raw software event",
+      "outputs": "service known completion/SOF paths",
+      "related": [
+        "in_complete_dispatch",
+        "sof_dispatch"
+      ],
+      "unknown": "other event types not reconstructed",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 32,
+      "stock_span_sha256": "50e58988783feaceb27a21ad5500ab2ad912b91dbac89be946b80a14dad8a1f2",
+      "W134_span_sha256": "50e58988783feaceb27a21ad5500ab2ad912b91dbac89be946b80a14dad8a1f2",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "usb",
+      "name": "in_complete_dispatch",
+      "address": "0x0e082000",
+      "grade": "N",
+      "evidence": "W154",
+      "inputs": "ordinary descriptor and result",
+      "outputs": "dispatch class IN completion",
+      "related": [
+        "class_complete"
+      ],
+      "unknown": "physical receipt/cancel order unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "c587237a69c822d0b21c4e1247635345de069b81a5b369fe7357418d6e926335",
+      "W134_span_sha256": "c587237a69c822d0b21c4e1247635345de069b81a5b369fe7357418d6e926335",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldr.w"
+    },
+    {
+      "group": "usb",
+      "name": "class_complete",
+      "address": "0x0e0824ec",
+      "grade": "N",
+      "evidence": "W154",
+      "inputs": "ordinary class/descriptor/status",
+      "outputs": "call app callback using known class/payload fields",
+      "related": [
+        "app_complete_outer"
+      ],
+      "unknown": "exact terminal status semantics incomplete",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "2055d0f3756ce7324625bb5731f9b5e5c3aaf5dcd392e437a2d8d70d08335278",
+      "W134_span_sha256": "2055d0f3756ce7324625bb5731f9b5e5c3aaf5dcd392e437a2d8d70d08335278",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "usb",
+      "name": "app_complete_outer",
+      "address": "0x23004ea8",
+      "grade": "N",
+      "evidence": "W154",
+      "inputs": "ordinary HID class and buffer",
+      "outputs": "application IN completion wrapper",
+      "related": [
+        "app_complete"
+      ],
+      "unknown": "underlying physical transaction owner unknown",
+      "location": "ordinary copied code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "ca38318eaebb702e8b3ab10df91968a5581c352d68c82e916945b01888c8bafa",
+      "W134_span_sha256": "ca38318eaebb702e8b3ab10df91968a5581c352d68c82e916945b01888c8bafa",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "b.w"
+    },
+    {
+      "group": "usb",
+      "name": "app_complete",
+      "address": "0x23002c5c",
+      "grade": "N",
+      "evidence": "W154",
+      "inputs": "ordinary callback buffer and BUSY/ring state",
+      "outputs": "original queue pop/next-submit logic",
+      "related": [
+        "ring_pop",
+        "first_submit"
+      ],
+      "unknown": "direct versus queued owner mismatch demonstrated; no patch",
+      "location": "ordinary copied code",
+      "comparison_span_not_function_size": 36,
+      "stock_span_sha256": "1ee612f4ba252a8d949d61bac7056365906338c9426ba68fa7fd0d273257f9b1",
+      "W134_span_sha256": "1ee612f4ba252a8d949d61bac7056365906338c9426ba68fa7fd0d273257f9b1",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "sof_dispatch",
+      "address": "0x0e081a80",
+      "grade": "N",
+      "evidence": "W152",
+      "inputs": "ordinary SOF software message",
+      "outputs": "configured class callback dispatch",
+      "related": [
+        "class_sof_wrapper"
+      ],
+      "unknown": "physical SOF timestamp not measured",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "7ac1bc8710ae4d507657ed6135922ba030cae00eee1f43628fda944bf467635c",
+      "W134_span_sha256": "7ac1bc8710ae4d507657ed6135922ba030cae00eee1f43628fda944bf467635c",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "class_sof_wrapper",
+      "address": "0x0e0824a6",
+      "grade": "N",
+      "evidence": "W152",
+      "inputs": "ordinary class callback table",
+      "outputs": "invoke known class SOF callback if present",
+      "related": [
+        "mouse_sof_noop"
+      ],
+      "unknown": "other classes outside ordinary mouse scope",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 14,
+      "stock_span_sha256": "a6ed1e44ad638dbe999d1afef40b09263d3b3e74a3fa896a1fd87e01b4e7fb69",
+      "W134_span_sha256": "a6ed1e44ad638dbe999d1afef40b09263d3b3e74a3fa896a1fd87e01b4e7fb69",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldr"
+    },
+    {
+      "group": "usb",
+      "name": "mouse_sof_noop",
+      "address": "0x0e080596",
+      "grade": "N",
+      "evidence": "W152;W159",
+      "inputs": "ordinary SOF callback arguments",
+      "outputs": "returns; no ordinary report retry",
+      "related": [],
+      "unknown": "not independent ready notification",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 2,
+      "stock_span_sha256": "c7dfbb7d02759eacb64dbc916c1bb6f21eabaff1c1032ea5c9176abf7fd28df8",
+      "W134_span_sha256": "c7dfbb7d02759eacb64dbc916c1bb6f21eabaff1c1032ea5c9176abf7fd28df8",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "bx"
+    },
+    {
+      "group": "usb",
+      "name": "usb_suspend",
+      "address": "0x0e06dee8",
+      "grade": "N",
+      "evidence": "W151",
+      "inputs": "ordinary suspend request",
+      "outputs": "normal software lifecycle boundary",
+      "related": [
+        "usb_resume"
+      ],
+      "unknown": "full physical cancellation not verified",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "34bf84156a7aa6ecdfdab36cf59bb18d9f5d7c1230d6ed186897cba5926921c0",
+      "W134_span_sha256": "34bf84156a7aa6ecdfdab36cf59bb18d9f5d7c1230d6ed186897cba5926921c0",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "usb",
+      "name": "usb_resume",
+      "address": "0x0e06defc",
+      "grade": "N",
+      "evidence": "W151",
+      "inputs": "ordinary resume request",
+      "outputs": "normal resume boundary",
+      "related": [
+        "first_submit"
+      ],
+      "unknown": "whether stale descriptors complete later unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "bda7b1cd75cdbfd8990feedf5fb2f63fa15a0917d21426a2b3c0a9b72cd8e7c4",
+      "W134_span_sha256": "bda7b1cd75cdbfd8990feedf5fb2f63fa15a0917d21426a2b3c0a9b72cd8e7c4",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "scheduler",
+      "name": "msgq_put",
+      "address": "0x0e07d3e0",
+      "grade": "N",
+      "evidence": "W134;W145",
+      "inputs": "normal RTOS fixed record/queue arg",
+      "outputs": "put/wake or refusal boundary",
+      "related": [
+        "ready_list_select"
+      ],
+      "unknown": "all RTOS operations not decoded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "58d2b97ff4aa8b55ae58d6e15066cd82c57f25335f792b21bee7775a3712b2d2",
+      "W134_span_sha256": "58d2b97ff4aa8b55ae58d6e15066cd82c57f25335f792b21bee7775a3712b2d2",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push.w"
+    },
+    {
+      "group": "scheduler",
+      "name": "msgq_get",
+      "address": "0x0e07d494",
+      "grade": "N",
+      "evidence": "W113;W134;W145",
+      "inputs": "known normal RTOS queue and timeout",
+      "outputs": "dequeue/wait result",
+      "related": [
+        "motion_worker",
+        "wheel_worker"
+      ],
+      "unknown": "scheduler context switch boundaries",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "f315c9eda559c88fce27fa893155094f0080aa55e37e7c6251a226e0b47513ed",
+      "W134_span_sha256": "f315c9eda559c88fce27fa893155094f0080aa55e37e7c6251a226e0b47513ed",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "scheduler",
+      "name": "ready_list_select",
+      "address": "0x0e07dcfc",
+      "grade": "N",
+      "evidence": "W145",
+      "inputs": "ordinary ready/waiter state",
+      "outputs": "choose candidate based on priority",
+      "related": [
+        "irq_schedule_exit"
+      ],
+      "unknown": "no actual context switch measurement",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "3c26f8d56539df6e60d767bc064851aed07357010bc4f5233c3d4e69387a0d01",
+      "W134_span_sha256": "3c26f8d56539df6e60d767bc064851aed07357010bc4f5233c3d4e69387a0d01",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "scheduler",
+      "name": "irq_schedule_exit",
+      "address": "0x0e075398",
+      "grade": "N",
+      "evidence": "W145",
+      "inputs": "ordinary IRQ exit/current/ready state",
+      "outputs": "request scheduling when candidate differs",
+      "related": [],
+      "unknown": "system exception internals excluded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 24,
+      "stock_span_sha256": "a0cb19981d37334e76b3087d6e4f1156f3fd12f9f2ffbd3e11eb0948a03f6436",
+      "W134_span_sha256": "a0cb19981d37334e76b3087d6e4f1156f3fd12f9f2ffbd3e11eb0948a03f6436",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldr"
+    },
+    {
+      "group": "scheduler",
+      "name": "usb_driver_thread_create",
+      "address": "0x0e077470",
+      "grade": "N",
+      "evidence": "W153",
+      "inputs": "normal initialization",
+      "outputs": "create driver worker priority -8",
+      "related": [
+        "usb_driver_worker"
+      ],
+      "unknown": "actual scheduling not measured",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "7e396662843bc6d795e24f98b485eb9551a4192fb2e3f44fd95a681c2c7ae409",
+      "W134_span_sha256": "7e396662843bc6d795e24f98b485eb9551a4192fb2e3f44fd95a681c2c7ae409",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "lifecycle",
+      "name": "shutdown_register",
+      "address": "0x0e06d4dc",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "normal workqueue setup",
+      "outputs": "register ordinary shutdown work priority5",
+      "related": [
+        "shutdown_entry"
+      ],
+      "unknown": "other system power services excluded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 42,
+      "stock_span_sha256": "c8bd6c72953e64e3e529a0fe280190bf7e0cb21a7314f8869ca07d111a820ae9",
+      "W134_span_sha256": "c8bd6c72953e64e3e529a0fe280190bf7e0cb21a7314f8869ca07d111a820ae9",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "lifecycle",
+      "name": "shutdown_handler_registration",
+      "address": "0x0e06d4b4",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "ordinary work item setup",
+      "outputs": "register native callback",
+      "related": [
+        "shutdown_entry"
+      ],
+      "unknown": "actual trigger source not fully mapped",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 16,
+      "stock_span_sha256": "c994c355d726344f93e515aa8694f1df636d18b1cf3fbf582608901f1459efc2",
+      "W134_span_sha256": "c994c355d726344f93e515aa8694f1df636d18b1cf3fbf582608901f1459efc2",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldr"
+    },
+    {
+      "group": "lifecycle",
+      "name": "shutdown_entry",
+      "address": "0x0e06d538",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "ordinary stop lifecycle",
+      "outputs": "stop timer then SPI and clear normal descriptor/state",
+      "related": [
+        "timer_stop",
+        "spi_stop",
+        "spi_teardown"
+      ],
+      "unknown": "whole power-down and real late completion order unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 272,
+      "stock_span_sha256": "d9418cf0a693992a96af278a3c291877dc962f3c331f0d96ef8d88d8e1ebe08b",
+      "W134_span_sha256": "d9418cf0a693992a96af278a3c291877dc962f3c331f0d96ef8d88d8e1ebe08b",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "lifecycle",
+      "name": "timer_stop",
+      "address": "0x0e06de10",
+      "grade": "N",
+      "evidence": "W145;W146",
+      "inputs": "ordinary shutdown",
+      "outputs": "disable normal timer pathway before descriptor clear",
+      "related": [
+        "shutdown_entry"
+      ],
+      "unknown": "hardware power behavior excluded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 70,
+      "stock_span_sha256": "9eacfa2a6e648a11d9750ce9dbf057e3b4df6902859c107fd681aebea586e1df",
+      "W134_span_sha256": "9eacfa2a6e648a11d9750ce9dbf057e3b4df6902859c107fd681aebea586e1df",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "lifecycle",
+      "name": "spi_stop",
+      "address": "0x0e06d984",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "ordinary stop in progress",
+      "outputs": "request stop; busy cleared in final teardown",
+      "related": [
+        "spi_teardown"
+      ],
+      "unknown": "physical stop timing/endpoint cancel order unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 80,
+      "stock_span_sha256": "d3fabdbf863627186148b107272beb39f8d2c6397acef59e44d0ff1e0e25ff2d",
+      "W134_span_sha256": "d3fabdbf863627186148b107272beb39f8d2c6397acef59e44d0ff1e0e25ff2d",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "lifecycle",
+      "name": "spi_teardown",
+      "address": "0x0e06d9e4",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "ordinary final shutdown",
+      "outputs": "clear ordinary ready/busy state",
+      "related": [
+        "mode4_reapply"
+      ],
+      "unknown": "actual late callback after new launch unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 132,
+      "stock_span_sha256": "9e24033cf2529d6d51ecd4ef8b9afa3cf1e55439960d5d37ee07961539254be3",
+      "W134_span_sha256": "9e24033cf2529d6d51ecd4ef8b9afa3cf1e55439960d5d37ee07961539254be3",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "lifecycle",
+      "name": "resume_thread_create",
+      "address": "0x0e06d23c",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "ordinary initialization",
+      "outputs": "create resume worker priority10",
+      "related": [
+        "resume_worker_boundary"
+      ],
+      "unknown": "full platform resume not decoded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 66,
+      "stock_span_sha256": "eb045384e6281484101f0a1657d2673550ee3f3706bdbcfa964ea375bc5e1725",
+      "W134_span_sha256": "eb045384e6281484101f0a1657d2673550ee3f3706bdbcfa964ea375bc5e1725",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "lifecycle",
+      "name": "resume_worker_boundary",
+      "address": "0x0e06d298",
+      "grade": "B",
+      "evidence": "W146",
+      "inputs": "ordinary ready work",
+      "outputs": "resume worker boundary only",
+      "related": [
+        "mode4_reapply"
+      ],
+      "unknown": "platform transition and actually applied configuration unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "a7d50b53d5eb01f7ca5ff025eed38857027f29e7dbcc1ba842cb4286d0a9ec4e",
+      "W134_span_sha256": "a7d50b53d5eb01f7ca5ff025eed38857027f29e7dbcc1ba842cb4286d0a9ec4e",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "settings",
+      "name": "ordinary_control_thread_create",
+      "address": "0x0e070c0c",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "ordinary initialization",
+      "outputs": "create normal control worker priority10",
+      "related": [
+        "ordinary_control_boundary"
+      ],
+      "unknown": "nonordinary control routes excluded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 68,
+      "stock_span_sha256": "b50b9e2d1b26d5b955f6ac785eff36efbf1e63c55ee2189695865708a937c822",
+      "W134_span_sha256": "b50b9e2d1b26d5b955f6ac785eff36efbf1e63c55ee2189695865708a937c822",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "settings",
+      "name": "ordinary_control_boundary",
+      "address": "0x0e07249c",
+      "grade": "B",
+      "evidence": "W146",
+      "inputs": "known ordinary profile work only",
+      "outputs": "control worker boundary",
+      "related": [
+        "profile_apply"
+      ],
+      "unknown": "unknown/other control protocol routes excluded",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 8,
+      "stock_span_sha256": "2299fbd55c9af844cfa9c6f16a624b0cae669aad56f3199bdc7551bc7a8d8f39",
+      "W134_span_sha256": "2299fbd55c9af844cfa9c6f16a624b0cae669aad56f3199bdc7551bc7a8d8f39",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    },
+    {
+      "group": "settings",
+      "name": "profile_select",
+      "address": "0x0e0721a0",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "valid profile selection",
+      "outputs": "update active index then request apply",
+      "related": [
+        "profile_apply_defer"
+      ],
+      "unknown": "actual transform capture/apply generation unknown",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 58,
+      "stock_span_sha256": "05e4ed40a648cc90a07ce010c89cc4e15ec056413698ba4b653bf8d2b0b90e91",
+      "W134_span_sha256": "05e4ed40a648cc90a07ce010c89cc4e15ec056413698ba4b653bf8d2b0b90e91",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "ldrb"
+    },
+    {
+      "group": "settings",
+      "name": "profile_apply_defer",
+      "address": "0x0e070b80",
+      "grade": "N",
+      "evidence": "W146",
+      "inputs": "ordinary pending profile request",
+      "outputs": "schedule deferred apply",
+      "related": [
+        "profile_apply"
+      ],
+      "unknown": "hardware config and persistence not executed",
+      "location": "plain CPURAD code",
+      "comparison_span_not_function_size": 52,
+      "stock_span_sha256": "054efa8385590605f194b37118f576f32b0ed641992c7174141474caee5d1401",
+      "W134_span_sha256": "054efa8385590605f194b37118f576f32b0ed641992c7174141474caee5d1401",
+      "W134_same_checked_span": true,
+      "first_instruction_class": "push"
+    }
+  ],
+  "completeness": "No denominator for entire original binary or full instruction coverage. Not a complete decompilation. Unknown ordinary subpaths retained."
+}

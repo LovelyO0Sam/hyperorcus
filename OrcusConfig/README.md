@@ -1,5 +1,78 @@
 # ORCUS OpenConfig ZERO β10 · MOTION/SOF 相位研究与接收器调度优化
 
+## W233 有线固定脉宽实验 · 配置器 1.18
+
+[实验说明和回退](research/W225-LAB/W233.md) · [驱动](h20-driver/OrcusH20Config-W233.exe)
+
+在 W232 基础上整体平移两笔事务 4 µs，保持间隔 24 µs。新增四档读取点、调相补偿和分组比较。仅离线验证，未刷写，尚未证实逐帧曝光。Crystal 无需更新。
+
+> 需要为外部生成的 ORCUS/Crystal 1.10 候选 HEX 构建本地更新器 EXE 时，使用
+> [`updater-builder`](updater-builder/README.md)。它支持鼠标 CPURAD、接收器 CPURAD 和可选 CPUAPP，
+> 自动生成构建清单与重建脚本。
+
+## W15 / R14 无线相位复查与报告复制实验
+
+[Hyperdrako 移植评估](W15-R14.md) · [手动安装包及 W14/R13 回退](release/LOW-LATENCY-W15-R14.zip) · [固件回放](phase_bridge_w15.py) · [离线模型](phase_direct_shadow.py)
+
+W15 根据本地无线相位误差分档复查，R14 缩短 16 字节报告入队和取出路径。未在设备上启用 USB Direct 或跨设备 PLL，未测量实际延迟。
+
+## W14 / R13 无线队列和 USB 提交实验
+
+[Hyperdrako 对照与验证范围](W14-R13.md) · [手动安装包及 W13/R12 回退](release/LOW-LATENCY-W14-R13.zip) · [回放源码](phase_handoff_w14.py)
+
+W14 缩短按键、滚轮、运动样本的出队路径，其他长度非空记录多执行 4 条指令。R13 内联 USB 提交前第二次原子交换。未改变物理发射时隙和 USB 轮询间隔，未测量端到端延迟。
+
+
+## W13 / R12 无线时隙与接收实验
+
+[实验结果及限制](W13-R12.md) · [手动安装器及 W12/R11 回退](release/LOW-LATENCY-W13-R12.zip) · [回放源码](phase_dispatch_w13.py)
+
+W13 缩短无线倒计时回调和组帧路径，复查相位时增加两条指令。R12 优化接收器解码、8 字节记录复制与 USB 完成后的队列处理。未移动物理发射时隙或改变 USB 轮询率，尚未实机测量延迟。
+
+
+## W12 / R11 无线队列实验
+
+[测试范围与风险](W12-R11.md) · [完整安装包及 W11/R10 回退](release/LOW-LATENCY-W12-R11.zip) · [回放源码](phase_queue_w12.py)
+
+W12 缩短无线组帧前的 4 字节出队路径，R11 缩短 USB 提交前的 16 字节入队路径。四种新旧组合均完成离线回放。未修改空口时隙或主机轮询率，尚未实机测量延迟。
+
+
+## W11 / R10 无线时序实验
+
+[时隙复查与接收器测试](W11-R10.md) · [独立安装器及 W10/R9 回退](release/LOW-LATENCY-W11-R10.zip) · [离线回放](phase_slot_w11.py)
+
+W11 在无线 split LOCK 误差为 4–7 µs 时加快复查。R10 缩短 16 字节队列记录复制路径。空口调度、USB 轮询率与有线控制保持原值。尚未实机验证端到端延迟。
+
+
+## W10 / R9 时序实验
+
+[六组扰动回放与说明](W10-R9.md) · [手动安装包及 W9/R8 回退](release/LOW-LATENCY-W10-R9.zip) · [离线验证](phase_timing_w10.py)
+
+W10 将有线 SOF 修正比例改为 3/4，R9 合并接收器 USB 首次和连续提交时的缓冲区写入。合成回放平均误差略降，最坏峰值未降低。未在硬件上验证延迟。
+
+
+## W9 / R8 时序实验
+
+[实验说明与分档数据](W9-R8.md) · [安装包及 W8/R7 回退](release/LOW-LATENCY-W9-R8.zip) · [回放校验](phase_timing_w9.py)
+
+有线 SOF 采用半误差修正，无线 split LOCK 缩短稳态复查间隔，接收器精简 USB 提交前的忙碌检查。合成回放中 2/4 kHz 峰值相位误差增加 1 µs。尚未实机验收或测得端到端延迟。
+
+
+## W8 / R7 传输路径实验
+
+[实验说明](W8-R7.md) · [手动安装包](release/LOW-LATENCY-W8-R7.zip) · [离线对照](phase_transport_w8.py)
+
+基于 W7 / R6 缩短 SPI 启动、USB 提交后返回及接收器 RF 记录初始化路径。暂缓 SensorLock。未改变轮询率或无线时隙，尚未实机验证。
+
+
+## 2026-12-26 新增离线实验
+
+- [W7 / R6](W7-R6.md) 分别优化有线鼠标和无线接收器固定报告组装。[独立安装包](release/LOW-LATENCY-W7-R6.zip) 内含 W5 / R4 回退。
+- [E8](MOTION-OBS-E8-README.md) 在有线模式联合记录 P0.08 和 SPI 启动计数变化。[观测包](release/ORCUS-H20-8K-MOTION-OBS-E8-MOUSE-ONLY.zip) 内含读取工具和 beta7 回退。E8 与 W7 占用同一鼠标固件位置，不能叠加。
+
+两组均未实机验证，尚无端到端延迟结论。依据 [XBAB 公开说明](https://xbabtech.com/blog/sensorlock/)，完整同步仍需要验证曝光、读取、无线传输和 USB 轮询的相位关系。当前没有启用传感器锁相。
+
+
 ## 来源与致谢
 
 本项目是 LAMZU ORCUS H20 8K（ZERO）的非商业、非官方研究项目，受以下项目与公开资料启发并基于其中相关工作二次开发：
@@ -16,24 +89,52 @@
 
 仅限 LAMZU ORCUS H20 8K（USB 有线 `37B0:0042`）和配套 Crystal 8K 接收器，基于 SuperLamzu 0.0.1.9。**β10 为实验固件，仅完成离线构建、指令仿真与升级包验证，未刷写实机。** 历史硬件记录只覆盖更早的 SuperLamzu RC1 / β3 读取路径，不能当作 β10 的稳定性、延迟或功耗验证。刷写可能导致鼠标无法启动，USB 恢复也可能失败；先准备备用鼠标和匹配的官方升级包，请勿混刷其他型号。
 
+## 2026-12-26 最新实机结果：E7 边沿观测与 R5 接收器
+
+[E7 实机结果与三轮时序对照](E7_LIVE_RESULTS.md) · [E7 实验说明](MOTION-OBS-E7-README.md) · [E7 汇总 JSON](measurements/e7-live-evidence.json) · [时序对照 JSON](measurements/e7-rate-comparison.json)
+
+- E7 鼠标专用只读实验包已**真实刷入并通过更新器 PASS**，实测静置 20 窗、非受控 100 窗无变化；人工运动 70 窗记录 423 个 P0.08 边沿。E7 的入口只检查有线 transport，每个私有诊断 GET 最多忙采 1 ms、记录 14 个边沿；普通输入路径不改，不是 SensorLock。
+- 在同一鼠标上临时切换名义 20k / 8k 传感器时序并自动恢复原 ID 35：平均边沿数/窗为 6.582 / 5.800，20k÷8k 仅 1.135 倍（名义帧率比 2.5）。三组均无 14 条溢出、单窗最大 10 条；该观测不支持 P0.08 是独立逐曝光帧时钟，不能作为帧锁反馈直接使用。没有实测端到端最低延迟。
+- 已把此前 W6/R5 离线候选封装为[独立手动升级包](release/LOW-LATENCY-W6-R5/README-READ-FIRST.md)。**R5 接收器已真实刷入并显示 PASS、重新枚举及配对读取正常**；W6 鼠标安装器已生成并校验，但鼠标当前仍为 E7 实验固件（W6 的桌面启动授权超时，未刷入）。W6 与 R5 各自只在固定报告路径少 3 条执行指令，不是 SensorLock，也未测物理延迟。
+- **SensorLock 外部进展**：用户 2026-12-26 转述 XBAB 回复称，对方目前繁忙、优先已联系的公司，并将在数周后面向其他询问者分享说明文档。尚未收到文档；状态为等待对方资料，不继续猜测寄存器序列或绕过固件封装。见 [SOFTWARE_SYNC_RESEARCH.md](SOFTWARE_SYNC_RESEARCH.md#L9)。
+
+## E5 实机测量与断连排查
+
+[实机结果与复测步骤](E5_LIVE_RESULTS.md) · [有线和无线连接检查](Test-OrcusLink.ps1) · [E6 采样说明](MOTION-OBS-E6-README.md)
+
+E5 已在有线 ORCUS 上读到运动相关电平和已有 SOF、SPI 状态。Crystal 的 8K 配置与前台 Raw Input 已实测。有线运动测试期间 Windows 记录了 USB 设备移除，相关样本已排除。连接不稳定时请勿刷写。E6 只增加 SPI 计数对照，尚未实机验证，未开启逐帧锁相。
+
+## W6 / R5 离线候选与帧相位仿真
+
+[实验说明](W6-R5.md) · [两端报告优化与校验](phase_hid_fused.py) · [8 kHz 锁相仿真](phase_frame_shadow.py)
+
+基于 W5 / R4，鼠标有线与接收器无线的固定 HID 报告路径各减少 3 条执行指令。未测物理延迟。帧相位控制器仅运行在独立仿真中，固件未启用 SensorLock。现有安装器及恢复包保持原样。
+
+## 2026-12-25 后续研究（未发布固件）
+[SENSORLOCK_CONTINUATION_20261225.md](SENSORLOCK_CONTINUATION_20261225.md) 记录本轮证据复核与新增离线审计：原厂 84 个非空启动/配方轨迹均以 Bank `07:40` `0x41→0x40` 包住时序配置，原厂启动组与公开 PAW3950 SDK 一致，但未证明逐曝光帧控制；Hyperdrako 的第三方运行记录与 Nuitfanee 设计稿分别属于其他平台实测证据和未验证设计。**用户已确认 PAW NEXT I 是定制 PAW3955**，因此 PAW3955 的时序模型与 SensorLock 归属成为第一优先参考，但 ORCUS 观测路径、定制差异与安全写入窗仍需实测。**仍未实现 SensorLock；未生成 W5/R5/V4 或更改现有 W4/R4/V3 发布物。** 新审计工具为 `phase_sensor_timing_gate_audit.py`，结果在 `measurements/sensor-timing-gate-audit-20261225.json`；多核/CPUAPP、8 Mbps SPI 和微优化收益边界见 [MULTICORE_FEASIBILITY.md](MULTICORE_FEASIBILITY.md)。
+
 ## β10 · MOTION 反馈与 SOF 启动路径的结论
 
 本轮新增 [SENSORLOCK_GAP.md](SENSORLOCK_GAP.md)（完整证据链）与 `phase_loop.py`（离线可达性模型），`beta10_checks.py` 把关键事实做成回归探针。结论：
 
 - **有逐 SPI burst 软件反馈链**：`0x0E07EEE0` 六字节解码 → `k_msgq_put(0x2300DE70)` → `0x0E07EF64` 消费线程 → `0x0E072D64` 回调。它反馈的是**读取完成**，不是帧捕获边沿。
 - **没有找到 MOTION 引脚输入事件**：`0x23002614` 配的是 GPIOTE `MODE=3(Task)` 输出，`0x0E06C2DA` 是普通输入扫描；没有 `EVENTS_IN → DPPIC → TIMER CAPTURE` 的帧边沿捕获。
-- **SOF 定时器 START 无静态调用者**：init `0x0E0B1B50` 由 `0x0E0B1D96` 调用；start `0x0E0B1B90` 在 CPURAD 全镜像任意对齐常量扫描、分支扫描和 CPUAPP 扫描中都是 0 命中；`STATE+13/14` 只在 SOF 回调自己的字面量表出现，无下游消费者。因此**无线 SOF 相位闭环在当前固件没有可离线接入的运行条件**。
+- **SOF 定时器 START 无静态调用者**：init `0x0E0B1B50` 由 `0x0E0B1D96` 调用；start `0x0E0B1B90` 在 CPURAD 全镜像任意对齐常量扫描、分支扫描和 CPUAPP 扫描中都是 0 命中；`STATE+13/14` 只在 SOF 回调自己的字面量表出现，无下游消费者。因此当前固件尚无已证实的无线 SOF 闭环生产者。后续发现现有原厂 RF 正向伸长执行器，且确认其 ACK 所有权缺陷；详见 [PHASE_SOFTWARE.md](PHASE_SOFTWARE.md)，未启用、未安装新闭环。
 - 接收器已有的是原厂**开环时隙相位累加调度**（`0x23002FD6` 用 `CC5 + 保存的 CC0` 与 P 比较），不是以 USB SOF 为参考的闭环。
 
-`phase_loop.py` 用离散事件模型量化差距：8 kHz 报告 / 20 kfps 下，仅靠读取相位闭环仍是每报告 2/3 帧交替、捕获→USB 62.50 ± 12.50 μs；SensorLock 式帧捕获锁相是每报告恰好 1 帧、37 μs（无线 80 μs）且零抖动。读取闭环的价值在避免错过整个时隙（提前 9 μs 与 110 μs 的模型均值为 62.5 与 187.5 μs），**不能消除帧年龄 aliasing**。模型不是 ORCUS 实测数据。
+`phase_loop.py` 用离散事件模型量化差距：8 kHz 报告 / 20 kfps 下，仅靠读取相位闭环仍是每报告 2/3 帧交替、捕获→USB 62.50 ± 12.50 μs；SensorLock 式帧捕获锁相是每报告恰好 1 帧、37 μs（无线 80 μs）且零抖动。修正模型后，提前 9 μs 与 110 μs 的模型均值分别为 62.5 与 162.5 μs。提前读取旧帧不能等同于错过 USB 时隙；读取相位优化**不能消除帧年龄 aliasing**。模型不是 ORCUS 实测数据。
 
 **β10 实际改动**：接收器 CPURAD 的 STATE 6 相位调度分支等价精简（660 例差分仿真，每条路径少 1–5 条指令，均值 2.667），鼠标只更新版本识别位 `Usb[27]` bit 1。未实现 SensorLock、曝光锁相、逐帧反馈或无线相位闭环。
+
+## β10 后续未发布研究
+
+[PHASE_NEXT.md](PHASE_NEXT.md) 记录修正后的分析模型、真正按样本标识关联有线与无线各延迟阶段的工具、可复现的有线配对 freshness guard 内存候选。仍未实现 SensorLock；没有修改 β10 安装包或实机。
 
 ## β9 逐帧反馈与无线调度
 
 [研究记录和波形分析用法](PHASE_RESEARCH.md) 覆盖 SPI 信号、六字节运动回调、SOF 定时器启动路径、无线比较值与 USB 分流。β9 缩短了有线时间戳和接收器分流路径，未实现传感器曝光锁相或实测端到端提速。鼠标应答 Usb[27] bit 2 用于识别 β9，接收器需独立核对。默认提前量和原厂 RF 时间窗保持不变。
 
-使用构建环境运行 `python compare_timing.py` 对比本地 β8 和 β9。历史数据使用 `python compare_timing.py beta7 beta8`。波形工具无需连接设备，可运行 `python -m unittest test_phase_trace` 检查；`python phase_loop.py` 输出读取相位闭环与帧捕获锁相的可达性对照（纯离线模型）。
+使用构建环境运行 `python compare_timing.py` 对比本地 β8 和 β9。历史数据使用 `python compare_timing.py beta7 beta8`。波形工具无需连接设备，可运行 `python -m unittest test_phase_trace test_phase_trace_coverage test_phase_loop test_phase_observe` 检查；`python phase_loop.py` 输出读取相位闭环与帧捕获锁相的可达性对照（纯离线模型）。
 
 ## β8 时序优化与实测边界
 
@@ -145,3 +246,14 @@ Hyperdrako 的软件帧锁公开设计需要传感器 `MOTION` 引脚边沿作�
 - 离线测试：`verify_release.py` 解包并逐字节比对升级包载荷与构建产物，执行 SLZ1 协议、原厂配方、FPS、手感、保存、快照、消抖、路径、有线 SOF、无线 LOCK、ABS 和接收器回归；`beta6_checks.py` 保持 4 项冷启动/启动重放、7 项精细记录边界；`beta7_checks.py` 新增 7 步接收器 SOF IRQ→回调序列，并与 stock CC0 语义逐项对照。接收器 callback 的 1080 项状态机用例与 7 项 IRQ 用例也已更新，不再把错误顺序写成期望值。仿真使用桩 SPI、参考帧与定时器模型，不能替代真实传感器/无线/PCB。
 - 构建：在本目录运行 `build.ps1`（需要 `D:\SuperLamzu` 及其 `.venv`、`D:\Orcus`/`bin\stock` 官方 0.0.1.9 安装器、7-Zip、.NET Framework 4.8）；可单独运行 `build-gui.ps1` 编译 `release\beta10\OrcusConfig10.exe`。`stage.py` 从 SuperLamzu 源码复制到 `bin/source` 并依次应用 `zero.py`、`wired.py`、`radio8.py`、`fine.py`、`beta6.py`、`beta7.py`、`beta8.py`、`beta9.py`、`beta10.py` 与检查脚本；修改顶层生成器后需重新 stage/build，不要手改生成副本。`package-gui.ps1` 另用 `GuiRegression.cs` 编译并运行 EMULATE 窗体回归，确认主题重建保留草稿、异常后保留最后设备状态并禁用写入，并运行 `phase_loop.py` 与 `test_phase_trace`。输出在 `release\beta10`。
 - β10 离线验证：接收器 1080 项 SOF 回调、7 项 IRQ、7 项 IRQ→回调序列、256 项速率解码、112 项无线比较值、**660 项状态 6 stock/patched 差分**、`phase_chain` 静态证据探针；鼠标 48 组理想 SOF 用例、190 步独立时间线、120 组配方/帧率组合；`verify_release.py` 逐字节比对升级包载荷与构建产物。全部是仿真/静态证据，`hardware_validated=false`。
+
+
+### 后续纯软件 RF/GPIO 研究（未发布）
+[PHASE_SOFTWARE.md](PHASE_SOFTWARE.md) 记录原厂已有的 RF 时隙伸长执行器、其序号与队列所有权危险、与真实 Thumb 路径结合的离线闭环，以及无须刷写的 GPIO 只读诊断入口。27 项离线测试已通过；传感器逐帧状态和曝光控制、运行态 RF/SOF 观测仍未证实。当前 β10 的固件和默认设置保持不变。
+
+## 后续实机证据
+经用户许可，实际有线 ZERO β7 完成四轮共 200 个 GPIO 快照；P0.08 静止 0/100 低电平，移动 17/100 低电平。第一轮移动未达到预设 20% 保守阈值，仍为优先研究线索而非已确认 MOTION/帧时钟。详见 [PHASE_LIVE.md](PHASE_LIVE.md)。该次仅查询已确认版本及原厂 GPIO GET，没有改配置或刷机；β10 实机仍未验证。
+## P0.08 独立实机复测与被动候选证据
+见 [PHASE_REPEAT_RESULTS.md](PHASE_REPEAT_RESULTS.md)：用户确认完整六轮及抬起时光标不动。静止0/183低、移动43/181低、抬起0/182低；两个预注册数值门槛通过，是有效表面追踪相关线索，非逐帧证明。仅内存验证安全recipe池可容纳被动夹取/一致性发布候选，且14B记录不超出现有15B算术尾部；44项离线phase回归及现有构建全套过。RAM独占、GPIO真实方向、观测挂钩、SOF/RF和曝光控制仍未证实，未安装、未刷写或启用新功能。
+## 独立实验观测固件 MOTION-OBS-E1（未刷写）
+[PHASE_OBS_E1.md](PHASE_OBS_E1.md) 记录用户授权准备的鼠标only、手动更新实验包、严格的一次性方向/GRTC观测GET及完整离线验证。已生成独立 release/ORCUS-H20-8K-MOTION-OBS-E1-MOUSE-ONLY.zip；47项phase单测和全套已有/29组新Thumb回归通过。没有运行updater或更改原正式β10、接收器或用户实际β7。不是SensorLock，不宣称实机提速，安装风险与β7恢复步骤见包内README。

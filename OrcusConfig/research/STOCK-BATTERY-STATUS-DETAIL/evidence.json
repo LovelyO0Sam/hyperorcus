@@ -1,0 +1,278 @@
+{
+  "no_device": true,
+  "no_physical_MMIO": true,
+  "no_firmware_output": true,
+  "plain_known_ordinary_scope_only": true,
+  "source_pin_count": 8,
+  "static": {
+    "spans": [
+      {
+        "name": "ordinary_battery_read_route",
+        "start": "0xe072180",
+        "end_exclusive": "0xe0721a0",
+        "comparison_span_not_function_length": 32,
+        "sha256": "7fdccceee4a2fa09c8287a54be1244babc47def0131670530ff8d9de2a0b6ba4",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "ordinary_cached_reply_length",
+        "start": "0xe072094",
+        "end_exclusive": "0xe072098",
+        "comparison_span_not_function_length": 4,
+        "sha256": "cac72e20923f031aae0ae1e98a9c651e87e082998001aa67d4ea6a6a8023e734",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "ordinary_invalid_reply_status",
+        "start": "0xe072086",
+        "end_exclusive": "0xe07208a",
+        "comparison_span_not_function_length": 4,
+        "sha256": "8d5321a3f005ebf7274a5b756cbf1fcb4fc6652843ac7bdb4d7c10f1b4795f26",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "ordinary_return",
+        "start": "0xe0721da",
+        "end_exclusive": "0xe0721dc",
+        "comparison_span_not_function_length": 2,
+        "sha256": "31ad9e712aea2a78b3b24a595ce1f05f6c5e4f7dd901ffe9b3d767d7dcc126e9",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "ordinary_invalid_status_store",
+        "start": "0xe0722c6",
+        "end_exclusive": "0xe0722ca",
+        "comparison_span_not_function_length": 4,
+        "sha256": "317c24588a9437bb309266b3161ddf9f35088313c3b577d4ce567c77d4c216eb",
+        "stock_W134_equal": true
+      }
+    ],
+    "known_ordinary_dispatch_anchor": true,
+    "ordinary_route_only_direct_call_boundary": "opaque existing gate; not executed",
+    "cached_percentage_comparison_upper_bound": 100,
+    "first_byte_semantics_unknown": true
+  },
+  "stock_W134_native_equal": true,
+  "normal_reply_fixture_cases_per_image": 10,
+  "profile_sleep_cross_groups_per_image": 3,
+  "additional_reply_cases_per_image": 6,
+  "feature_source_facts": {
+    "old_v3_battery_result_used_for_ordinary_response_available_check": true,
+    "old_v3_mock_constant_example": [
+      0,
+      80
+    ],
+    "old_v3_snapshot_and_page_do_not_expose_charge_or_battery": true,
+    "W140_factory_panel_no_battery_charge_display_verified": true
+  },
+  "evidence": {
+    "ordinary_reply_examples": [
+      {
+        "gate_return_fixture": 1,
+        "synthetic_first_cache": 0,
+        "synthetic_percent_cache": 0,
+        "successful_inner_reply": true,
+        "returned_pair": [
+          0,
+          0
+        ],
+        "reject_status": null,
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      },
+      {
+        "gate_return_fixture": 1,
+        "synthetic_first_cache": 1,
+        "synthetic_percent_cache": 1,
+        "successful_inner_reply": true,
+        "returned_pair": [
+          1,
+          1
+        ],
+        "reject_status": null,
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      },
+      {
+        "gate_return_fixture": 1,
+        "synthetic_first_cache": 0,
+        "synthetic_percent_cache": 20,
+        "successful_inner_reply": true,
+        "returned_pair": [
+          0,
+          20
+        ],
+        "reject_status": null,
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      },
+      {
+        "gate_return_fixture": 1,
+        "synthetic_first_cache": 1,
+        "synthetic_percent_cache": 50,
+        "successful_inner_reply": true,
+        "returned_pair": [
+          1,
+          50
+        ],
+        "reject_status": null,
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      },
+      {
+        "gate_return_fixture": 1,
+        "synthetic_first_cache": 0,
+        "synthetic_percent_cache": 80,
+        "successful_inner_reply": true,
+        "returned_pair": [
+          0,
+          80
+        ],
+        "reject_status": null,
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      },
+      {
+        "gate_return_fixture": 1,
+        "synthetic_first_cache": 1,
+        "synthetic_percent_cache": 100,
+        "successful_inner_reply": true,
+        "returned_pair": [
+          1,
+          100
+        ],
+        "reject_status": null,
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      },
+      {
+        "gate_return_fixture": 1,
+        "synthetic_first_cache": 0,
+        "synthetic_percent_cache": 100,
+        "successful_inner_reply": true,
+        "returned_pair": [
+          0,
+          100
+        ],
+        "reject_status": null,
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      },
+      {
+        "gate_return_fixture": 1,
+        "synthetic_first_cache": 0,
+        "synthetic_percent_cache": 101,
+        "successful_inner_reply": false,
+        "returned_pair": null,
+        "reject_status": "0xa3",
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      },
+      {
+        "gate_return_fixture": 0,
+        "synthetic_first_cache": 1,
+        "synthetic_percent_cache": 50,
+        "successful_inner_reply": false,
+        "returned_pair": null,
+        "reject_status": "0xa3",
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      },
+      {
+        "gate_return_fixture": 0,
+        "synthetic_first_cache": 0,
+        "synthetic_percent_cache": 0,
+        "successful_inner_reply": false,
+        "returned_pair": null,
+        "reject_status": "0xa3",
+        "ordinary_profile_unchanged": true,
+        "queried_cache_unchanged": true,
+        "ordinary_direct_call_count": 1,
+        "only_call": "opaque gate fixture",
+        "hardware_measured": false
+      }
+    ],
+    "legitimate_profile_cross_checks": [
+      {
+        "selected_profile": 1,
+        "stored_sleep_seconds": 60,
+        "ordinary_battery_reply_examples": [
+          [
+            0,
+            80
+          ],
+          [
+            1,
+            20
+          ]
+        ],
+        "profile_and_sleep_settings_unchanged": true,
+        "physical_sleep_battery_relationship_not_tested": true
+      },
+      {
+        "selected_profile": 2,
+        "stored_sleep_seconds": 900,
+        "ordinary_battery_reply_examples": [
+          [
+            0,
+            80
+          ],
+          [
+            1,
+            20
+          ]
+        ],
+        "profile_and_sleep_settings_unchanged": true,
+        "physical_sleep_battery_relationship_not_tested": true
+      },
+      {
+        "selected_profile": 1,
+        "stored_sleep_seconds": 60,
+        "ordinary_battery_reply_examples": [
+          [
+            0,
+            80
+          ],
+          [
+            1,
+            20
+          ]
+        ],
+        "profile_and_sleep_settings_unchanged": true,
+        "physical_sleep_battery_relationship_not_tested": true
+      }
+    ]
+  },
+  "unknown": [
+    "Physical battery percentage calculation, first byte charge semantics, sample/update period, low-battery action and runtime freshness unknown.",
+    "Existing gate stubbed explicitly; no claim about actual valid/nonvalid condition or absence of side effects inside that service.",
+    "Known profile sleep storage and previous idle callbacks do not establish battery threshold, power state, actual wake, or report latency relationship."
+  ]
+}

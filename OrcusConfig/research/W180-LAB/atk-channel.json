@@ -1,0 +1,20 @@
+{
+  "native_entries": [
+    "0x1ce80",
+    "0x1cedc"
+  ],
+  "cases": 1152,
+  "domain_table": "synthetic",
+  "skip": 31,
+  "shift": [
+    0,
+    10,
+    20
+  ],
+  "domain_shift": 26,
+  "offsets": [
+    "0x504",
+    "0x508"
+  ],
+  "device": false
+}

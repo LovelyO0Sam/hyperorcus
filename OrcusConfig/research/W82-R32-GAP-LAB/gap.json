@@ -1,0 +1,17 @@
+{
+  "W81": {
+    "cases": 120,
+    "spi_to_callback": 13,
+    "cross_version_rejects": 4
+  },
+  "W82": {
+    "cases": 120,
+    "spi_to_callback": 6,
+    "cross_version_rejects": 4
+  },
+  "usb_submit_R31_R32": [
+    43,
+    41
+  ],
+  "model_only": true
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "host-only ordinary rate transition source reference",
+  "model_only": true,
+  "physical_tested": false,
+  "device_access": false,
+  "firmware_included": false,
+  "tests": 5,
+  "owner_source_sha256": "4a1b42315c5915c88ff903d52527f4a74f86ec0662f9423c82d5fe4af100e3bc",
+  "rate_evidence_sha256": "59a3122c437bfe49e3075cf1a664b3624a36082eb984c4da77e01114920bb4c5",
+  "files": {
+    "rate_transition.py": "2d568876317bd51ff05bbba24117fe384cbe934c8c767a340a13ee0f7b1355e2",
+    "README.md": "d15f71648fb80297990fe071354fb26893c8302cd0e92d383f68469c32718869",
+    "test_rate_transition.py": "79e364b0a1a449c974c6dbb2e2291cd1beaaaedbe1b9cacfbfa36c6e8161f835",
+    "VERIFY.txt": "8abb1af87b7021a6ce9921d6988ef77a96be046682b37e181dae78ddb972aa80"
+  }
+}

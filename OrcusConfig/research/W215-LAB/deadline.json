@@ -1,0 +1,52 @@
+{
+  "late_reference_cases": 25,
+  "stop_cases": 30,
+  "model_only": true,
+  "physical_tested": false,
+  "W214": {
+    "cc": [
+      32,
+      384,
+      720,
+      1056,
+      1536
+    ],
+    "available_ticks": [
+      295,
+      279,
+      279,
+      343,
+      430
+    ],
+    "misses": [
+      727,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "W215": {
+    "cc": [
+      32,
+      416,
+      736,
+      1056,
+      1536
+    ],
+    "available_ticks": [
+      327,
+      263,
+      263,
+      343,
+      430
+    ],
+    "misses": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

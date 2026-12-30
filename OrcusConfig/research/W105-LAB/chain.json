@@ -1,0 +1,21 @@
+{
+  "mock_io": true,
+  "physical": false,
+  "results": {
+    "stock": {
+      "restore_requested": 60,
+      "reset_branch": 24,
+      "native_read": 28
+    },
+    "W102-ZERO-STACK-PREP-LAB": {
+      "restore_requested": 60,
+      "reset_branch": 24,
+      "native_read": 28
+    },
+    "W104-LAB": {
+      "restore_requested": 60,
+      "reset_branch": 24,
+      "native_read": 28
+    }
+  }
+}

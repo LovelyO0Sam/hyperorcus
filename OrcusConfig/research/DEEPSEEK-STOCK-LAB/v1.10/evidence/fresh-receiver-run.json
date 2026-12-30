@@ -1,0 +1,10 @@
+{
+  "receiver_cpuapp": {
+    "fresh_summary": "program\treceiver_cpuapp.bin\nfunctions\t442\ninstructions\t11957\ninstruction_bytes\t31442\ninstruction_bytes_outside_functions\t0\nfunction_body_bytes\t31442\nunresolved_code_references\t0\n",
+    "fresh_c_files": 442
+  },
+  "receiver_cpurad": {
+    "fresh_summary": "program\treceiver_cpurad.bin\nfunctions\t1126\ninstructions\t31547\ninstruction_bytes\t81780\ninstruction_bytes_outside_functions\t10\nfunction_body_bytes\t81770\nunresolved_code_references\t0\n",
+    "fresh_c_files": 1126
+  }
+}

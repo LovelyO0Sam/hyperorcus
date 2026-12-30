@@ -1,0 +1,53 @@
+{
+  "model_only": true,
+  "mouse": [
+    {
+      "firmware": "W80",
+      "length": 2,
+      "marker": 0,
+      "instructions": 19
+    },
+    {
+      "firmware": "W80",
+      "length": 5,
+      "marker": 0,
+      "instructions": 25
+    },
+    {
+      "firmware": "W80",
+      "length": 5,
+      "marker": 217,
+      "instructions": 112
+    },
+    {
+      "firmware": "W83",
+      "length": 2,
+      "marker": 0,
+      "instructions": 8
+    },
+    {
+      "firmware": "W83",
+      "length": 5,
+      "marker": 0,
+      "instructions": 25
+    },
+    {
+      "firmware": "W83",
+      "length": 5,
+      "marker": 217,
+      "instructions": 112
+    }
+  ],
+  "receiver": [
+    {
+      "firmware": "R29",
+      "timing_instructions": 29,
+      "observer_cpsid_instructions": 0
+    },
+    {
+      "firmware": "R33",
+      "timing_instructions": 41,
+      "observer_cpsid_instructions": 0
+    }
+  ]
+}

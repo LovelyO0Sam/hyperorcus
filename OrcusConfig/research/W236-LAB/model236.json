@@ -1,0 +1,122 @@
+[
+  {
+    "version": 235,
+    "unit_us": 1.3902173913043478,
+    "base": 90,
+    "noise": 0,
+    "reads": 8000,
+    "empty": 6,
+    "multi": 6,
+    "mean_u": 89.9156,
+    "mean_age_us": 14.82,
+    "p90_us": 20.35
+  },
+  {
+    "version": 235,
+    "unit_us": 1.3902173913043478,
+    "base": 90,
+    "noise": 0.03,
+    "reads": 8000,
+    "empty": 0,
+    "multi": 82,
+    "mean_u": 89.001,
+    "mean_age_us": 61.83,
+    "p90_us": 111.34
+  },
+  {
+    "version": 235,
+    "unit_us": 1.36,
+    "base": 90,
+    "noise": 0,
+    "reads": 8000,
+    "empty": 0,
+    "multi": 137,
+    "mean_u": 90.3662,
+    "mean_age_us": 61.55,
+    "p90_us": 110.64
+  },
+  {
+    "version": 235,
+    "unit_us": 1.36,
+    "base": 92,
+    "noise": 0,
+    "reads": 8000,
+    "empty": 6,
+    "multi": 6,
+    "mean_u": 91.9133,
+    "mean_age_us": 14.48,
+    "p90_us": 20.0
+  },
+  {
+    "version": 235,
+    "unit_us": 1.395,
+    "base": 90,
+    "noise": 0,
+    "reads": 8000,
+    "empty": 6,
+    "multi": 6,
+    "mean_u": 89.6064,
+    "mean_age_us": 12.19,
+    "p90_us": 16.48
+  },
+  {
+    "version": 236,
+    "unit_us": 1.3902173913043478,
+    "base": 90,
+    "noise": 0,
+    "reads": 8000,
+    "empty": 6,
+    "multi": 6,
+    "mean_u": 89.915,
+    "mean_age_us": 15.5,
+    "p90_us": 21.44
+  },
+  {
+    "version": 236,
+    "unit_us": 1.3902173913043478,
+    "base": 90,
+    "noise": 0.03,
+    "reads": 8000,
+    "empty": 10,
+    "multi": 11,
+    "mean_u": 89.8994,
+    "mean_age_us": 67.22,
+    "p90_us": 115.93
+  },
+  {
+    "version": 236,
+    "unit_us": 1.36,
+    "base": 90,
+    "noise": 0,
+    "reads": 8000,
+    "empty": 0,
+    "multi": 137,
+    "mean_u": 90.3661,
+    "mean_age_us": 61.55,
+    "p90_us": 110.64
+  },
+  {
+    "version": 236,
+    "unit_us": 1.36,
+    "base": 92,
+    "noise": 0,
+    "reads": 8000,
+    "empty": 6,
+    "multi": 6,
+    "mean_u": 91.9133,
+    "mean_age_us": 14.68,
+    "p90_us": 19.92
+  },
+  {
+    "version": 236,
+    "unit_us": 1.395,
+    "base": 90,
+    "noise": 0,
+    "reads": 8000,
+    "empty": 6,
+    "multi": 6,
+    "mean_u": 89.6059,
+    "mean_age_us": 12.8,
+    "p90_us": 17.02
+  }
+]

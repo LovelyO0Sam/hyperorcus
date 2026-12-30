@@ -1,0 +1,82 @@
+{
+  "model_only": true,
+  "hardware_tested": false,
+  "source": "https://github.com/Qiye-Theideamaker/ViperV3Pro-OpenConfig/blob/a9a24e48fd6953bcd3ecd6a2b017312a11182c02/OpenV3Pro/openv3_stage3.c#L368-L447",
+  "cases": 625,
+  "stale_lock_indication_cases": 18,
+  "strict_stale_lock": 0,
+  "representative": [
+    {
+      "k": 0,
+      "raw_age": 18,
+      "phase_error": 0,
+      "idle_reports": 1,
+      "fresh_edges": 0,
+      "streak": 1,
+      "locked": false
+    },
+    {
+      "k": 1,
+      "raw_age": 143,
+      "phase_error": -1,
+      "idle_reports": 2,
+      "fresh_edges": 0,
+      "streak": 2,
+      "locked": false
+    },
+    {
+      "k": 2,
+      "raw_age": 268,
+      "phase_error": -2,
+      "idle_reports": 3,
+      "fresh_edges": 0,
+      "streak": 3,
+      "locked": false
+    },
+    {
+      "k": 3,
+      "raw_age": 393,
+      "phase_error": -3,
+      "idle_reports": 4,
+      "fresh_edges": 0,
+      "streak": 4,
+      "locked": true
+    },
+    {
+      "k": 4,
+      "raw_age": 518,
+      "phase_error": -4,
+      "idle_reports": 5,
+      "fresh_edges": 0,
+      "streak": 5,
+      "locked": true
+    },
+    {
+      "k": 5,
+      "raw_age": 643,
+      "phase_error": -5,
+      "idle_reports": 6,
+      "fresh_edges": 0,
+      "streak": 0,
+      "locked": false
+    },
+    {
+      "k": 6,
+      "raw_age": 768,
+      "phase_error": -6,
+      "idle_reports": 7,
+      "fresh_edges": 0,
+      "streak": 0,
+      "locked": false
+    },
+    {
+      "k": 7,
+      "raw_age": 893,
+      "phase_error": -7,
+      "idle_reports": 8,
+      "fresh_edges": 0,
+      "streak": 0,
+      "locked": false
+    }
+  ]
+}

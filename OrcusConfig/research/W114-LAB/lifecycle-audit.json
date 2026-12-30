@@ -1,0 +1,65 @@
+{
+  "static": {
+    "reset_callers": [
+      "0xe06d448",
+      "0xe06e8d2"
+    ],
+    "init_callers": [
+      "0xe06d3e0",
+      "0xe06e8b6"
+    ],
+    "boot_main_dispatch": "0xe07d0ec",
+    "runtime_resume": "0xe06d60c",
+    "priority_order": "signed ascending TCB+0xe",
+    "boot_creates_runtime_before_sensor_probe": true
+  },
+  "priorities": [
+    {
+      "name": "motion",
+      "tcb": "0x2300b808",
+      "entry": "0xe07ef64",
+      "priority": 6
+    },
+    {
+      "name": "runtime reset",
+      "tcb": "0x2300a5b0",
+      "entry": "0xe06d298",
+      "priority": 10
+    },
+    {
+      "name": "boot main",
+      "tcb": "0x2300b618",
+      "entry": "0xe07d0b4",
+      "priority": 0
+    }
+  ],
+  "idempotent_reset": [
+    {
+      "resets": 1,
+      "observable_fields_equal": true,
+      "worker_no_longer_waiter": true,
+      "previous_sample": "01000c00eaff"
+    },
+    {
+      "resets": 2,
+      "observable_fields_equal": true,
+      "worker_no_longer_waiter": true,
+      "previous_sample": "01000c00eaff"
+    },
+    {
+      "resets": 8,
+      "observable_fields_equal": true,
+      "worker_no_longer_waiter": true,
+      "previous_sample": "01000c00eaff"
+    },
+    {
+      "resets": 256,
+      "observable_fields_equal": true,
+      "worker_no_longer_waiter": true,
+      "previous_sample": "01000c00eaff"
+    }
+  ],
+  "model_only": true,
+  "device_access": false,
+  "firmware_built": false
+}

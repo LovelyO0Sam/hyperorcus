@@ -1,0 +1,572 @@
+{
+  "read_only_existing_logs": true,
+  "physical_device_access": false,
+  "firmware_changed": false,
+  "version_separation": true,
+  "no_synthetic_input_or_new_measurements": true,
+  "legacy_device_runs": [
+    {
+      "version": "W66",
+      "run_file": "live-20261227-114201.csv",
+      "utc_start": "2026-12-27T03:42:01.8284520Z",
+      "utc_end": "2026-12-27T03:42:02.3629517Z",
+      "eligible_counter": "all original valid SPI callbacks",
+      "total_callback_count_delta": 4634,
+      "sparse_sample_delta": 72,
+      "sampled_ordinal_distance": 4608,
+      "device_clock_delta_us": 530704,
+      "mean_us_per_sampled_ordinal": 115.170139,
+      "descriptive_eligible_rate_hz": 8682.806,
+      "host_snapshot_interval_s": 0.534499,
+      "raw_host_callback_count_estimate_hz": 8669.801,
+      "producer_window_us": {
+        "baseline_last": 6,
+        "final_last": 6,
+        "baseline_max": 13,
+        "final_cumulative_max": 13,
+        "marker_scope": "All valid IRQ callback window and observation overhead."
+      }
+    },
+    {
+      "version": "W67",
+      "run_file": "live-20261227-115208.csv",
+      "utc_start": "2026-12-27T03:52:09.2200644Z",
+      "utc_end": "2026-12-27T03:52:09.7546271Z",
+      "eligible_counter": "qualified native motion burst callback entries",
+      "total_callback_count_delta": 4633,
+      "sparse_sample_delta": 72,
+      "sampled_ordinal_distance": 4608,
+      "device_clock_delta_us": 530682,
+      "mean_us_per_sampled_ordinal": 115.165365,
+      "descriptive_eligible_rate_hz": 8683.166,
+      "host_snapshot_interval_s": 0.534563,
+      "raw_host_callback_count_estimate_hz": 8666.892,
+      "motion6_delta": 4633,
+      "motion8_delta": 0,
+      "producer_window_us": {
+        "baseline_last": 6,
+        "final_last": 6,
+        "baseline_max": 12,
+        "final_cumulative_max": 12,
+        "marker_scope": "IRQ producer call and observation overhead, not report worker."
+      }
+    },
+    {
+      "version": "W68",
+      "run_file": "live-20261227-120004.csv",
+      "utc_start": "2026-12-27T04:00:05.1034879Z",
+      "utc_end": "2026-12-27T04:00:05.6371699Z",
+      "eligible_counter": "qualified native motion burst callback entries",
+      "total_callback_count_delta": 4631,
+      "sparse_sample_delta": 146,
+      "sampled_ordinal_distance": 4672,
+      "device_clock_delta_us": 538051,
+      "mean_us_per_sampled_ordinal": 115.165026,
+      "descriptive_eligible_rate_hz": 8683.192,
+      "host_snapshot_interval_s": 0.533682,
+      "raw_host_callback_count_estimate_hz": 8677.452,
+      "motion6_delta": 4631,
+      "motion8_delta": 0,
+      "sample_pair_period_us": {
+        "baseline_min": 108,
+        "baseline_max": 126,
+        "final_min": 108,
+        "final_last": 115,
+        "final_max": 126,
+        "valid_pair_delta": 73,
+        "reject_delta": 0,
+        "max_existed_before_first_snapshot": true,
+        "nominal_legacy_read_schedule_us": 115,
+        "nominal_8k_USB_service_us": 125
+      },
+      "producer_window_us": {
+        "baseline_last": 7,
+        "final_last": 6,
+        "baseline_max": 13,
+        "final_cumulative_max": 13,
+        "marker_scope": "IRQ producer call and observation overhead, not report worker."
+      }
+    },
+    {
+      "version": "W70",
+      "run_file": "live-20261227-121109.csv",
+      "utc_start": "2026-12-27T04:11:09.9566549Z",
+      "utc_end": "2026-12-27T04:11:10.4904211Z",
+      "eligible_counter": "qualified native motion burst callback entries",
+      "total_callback_count_delta": 4639,
+      "sparse_sample_delta": 73,
+      "sampled_ordinal_distance": 4672,
+      "device_clock_delta_us": 537976,
+      "mean_us_per_sampled_ordinal": 115.148973,
+      "descriptive_eligible_rate_hz": 8684.402,
+      "host_snapshot_interval_s": 0.533767,
+      "raw_host_callback_count_estimate_hz": 8691.058,
+      "motion6_delta": 4639,
+      "motion8_delta": 0,
+      "timer_to_callback": {
+        "cumulative_min": 19,
+        "final_last": 21,
+        "cumulative_max": 26,
+        "accepted_sample_delta": 73,
+        "rejected_sample_delta": 0,
+        "ready_not_busy_timer_anchor_delta": 4639,
+        "not_total_irq_opportunity_count": true
+      }
+    }
+  ],
+  "bounded_device_runs": {
+    "W99": {
+      "arm_reply_utc": "2026-12-27T12:50:23.4753399Z",
+      "last_reply_utc": "2026-12-27T12:50:25.5583981Z",
+      "independent_final_read_checked": true,
+      "host_status_interval_s": 2.083059,
+      "fixed_opportunity_budget": 16384,
+      "ordinary_motion6_callbacks": 16383,
+      "motion8_callbacks": 0,
+      "sparse_valid": 255,
+      "sparse_reject": 0,
+      "software_post_start_to_callback_entry_us": [
+        10,
+        12,
+        16
+      ],
+      "first_sample_ordinal": 1984,
+      "last_sample_ordinal": 16320,
+      "sampled_ordinal_distance": 14336,
+      "device_clock_interval_us": 1651276,
+      "mean_us_per_sampled_ordinal": 115.183873,
+      "descriptive_eligible_rate_hz": 8681.771,
+      "mean_of_each_saved_interval_bounds_us": [
+        115.157715,
+        115.196573
+      ],
+      "interval_averages": [
+        {
+          "end_host_utc": "2026-12-27T12:50:23.9380753Z",
+          "delta_device_clock_us": 228510,
+          "eligible_ordinal_distance": 1984,
+          "mean_us_per_ordinal": 115.176411
+        },
+        {
+          "end_host_utc": "2026-12-27T12:50:24.1691971Z",
+          "delta_device_clock_us": 235843,
+          "eligible_ordinal_distance": 2048,
+          "mean_us_per_ordinal": 115.157715
+        },
+        {
+          "end_host_utc": "2026-12-27T12:50:24.4005749Z",
+          "delta_device_clock_us": 228503,
+          "eligible_ordinal_distance": 1984,
+          "mean_us_per_ordinal": 115.172883
+        },
+        {
+          "end_host_utc": "2026-12-27T12:50:24.6323090Z",
+          "delta_device_clock_us": 228541,
+          "eligible_ordinal_distance": 1984,
+          "mean_us_per_ordinal": 115.192036
+        },
+        {
+          "end_host_utc": "2026-12-27T12:50:24.8640224Z",
+          "delta_device_clock_us": 235922,
+          "eligible_ordinal_distance": 2048,
+          "mean_us_per_ordinal": 115.196289
+        },
+        {
+          "end_host_utc": "2026-12-27T12:50:25.0952902Z",
+          "delta_device_clock_us": 228550,
+          "eligible_ordinal_distance": 1984,
+          "mean_us_per_ordinal": 115.196573
+        },
+        {
+          "end_host_utc": "2026-12-27T12:50:25.3265191Z",
+          "delta_device_clock_us": 235919,
+          "eligible_ordinal_distance": 2048,
+          "mean_us_per_ordinal": 115.194824
+        },
+        {
+          "end_host_utc": "2026-12-27T12:50:25.5583981Z",
+          "delta_device_clock_us": 29488,
+          "eligible_ordinal_distance": 256,
+          "mean_us_per_ordinal": 115.1875
+        }
+      ],
+      "only_sparse_endpoint_means": true,
+      "misleading_host_budget_division_example_hz": 7865.356,
+      "host_budget_division_is_not_acquisition_rate": true,
+      "live_start_minus_callback_snapshot_hist": {
+        "0": 6,
+        "1": 2
+      },
+      "no_final_callback_counter_after_budget_gate": true
+    },
+    "W102": {
+      "arm_reply_utc": "2026-12-27T13:28:31.6251695Z",
+      "last_reply_utc": "2026-12-27T13:28:33.7144449Z",
+      "independent_final_read_checked": true,
+      "host_status_interval_s": 2.089275,
+      "fixed_opportunity_budget": 16384,
+      "qualified_entries": 256,
+      "valid": 256,
+      "reject": 0,
+      "unpaired": 0,
+      "software_same_invocation_preparation_us": [
+        8,
+        9,
+        10
+      ],
+      "absolute_device_callback_timestamps_not_exported": true,
+      "not_combined_with_W99": true
+    }
+  },
+  "W108_stationary_apertures": {
+    "windows": 32,
+    "complete": 6,
+    "valid_slots": 354,
+    "invalid_slots": 30,
+    "level_changes": 0,
+    "misses_in_last_four_slots": 23,
+    "invalid_slot_rate": 0.078125,
+    "scope": "stationary software GPIO brackets only; no report worker ID, false attribution of aperture misses prohibited"
+  },
+  "R31_W81_sequential_modes": {
+    "modes": {
+      "USB_SUBMIT_OK": {
+        "sequential_trials": 6,
+        "total_diagnostic_samples": 378,
+        "exported_last_values_only": [
+          70,
+          79,
+          93,
+          101,
+          30,
+          33
+        ],
+        "last_value_range_us": [
+          30,
+          101
+        ]
+      },
+      "USB_MOTION_COMPLETION": {
+        "sequential_trials": 6,
+        "total_diagnostic_samples": 378,
+        "exported_last_values_only": [
+          24,
+          21,
+          21,
+          15,
+          18,
+          23
+        ],
+        "last_value_range_us": [
+          15,
+          24
+        ]
+      },
+      "ORDINARY_ACK_BUILD": {
+        "sequential_trials": 6,
+        "total_diagnostic_samples": 378,
+        "exported_last_values_only": [
+          53,
+          70,
+          78,
+          85,
+          94,
+          104
+        ],
+        "last_value_range_us": [
+          53,
+          104
+        ]
+      }
+    },
+    "no_joint_transaction_timestamps": true,
+    "not_worker_timing": true,
+    "note": "Same trial number identifies consecutively armed modes, never a shared transaction. Do not subtract phase values."
+  },
+  "E5_old_software_counter_run": {
+    "stage_results": {
+      "status": {
+        "reads": 240,
+        "host_interval_s": 59.819,
+        "software_sof_increment": 478536,
+        "software_spi_start_increment": 478536,
+        "count_difference": 0,
+        "successive_window_delta_difference_hist": {
+          "0": 163,
+          "-1": 38,
+          "1": 38
+        }
+      },
+      "mixed": {
+        "reads": 120,
+        "host_interval_s": 59.569,
+        "software_sof_increment": 476538,
+        "software_spi_start_increment": 476537,
+        "count_difference": 1,
+        "successive_window_delta_difference_hist": {
+          "1": 12,
+          "0": 96,
+          "-1": 11
+        }
+      }
+    },
+    "stationary_old_E5_software_sync_only": true,
+    "worker_or_wheel_not_observed": true
+  },
+  "earlier_phase_and_probe_scope": {
+    "W72": {
+      "timer_phase_controller_reported_restored": true,
+      "accepted_diagnostic_callbacks": 255,
+      "software_sof_to_callback_entry_us": [
+        79,
+        87,
+        90
+      ],
+      "different_firmware_and_lease_not_combinable": true
+    },
+    "W79": {
+      "phase_votes": 0,
+      "phase_correction_proposals_queued": 0,
+      "phase_correction_proposals_attempted": 0,
+      "not_motion_FIFO": true
+    },
+    "E5_E6_E7": {
+      "E5": {
+        "windows": 40,
+        "software_gpio_only": true,
+        "has_low_spi_counter": false,
+        "no_absolute_common_report_worker_timestamps": true,
+        "first_observation_fields": [
+          "frame_clock_verified",
+          "levels",
+          "long_gaps",
+          "observed_changes",
+          "ticks_before_gpio",
+          "valid"
+        ]
+      },
+      "E6": {
+        "windows": 40,
+        "software_gpio_only": true,
+        "has_low_spi_counter": true,
+        "no_absolute_common_report_worker_timestamps": true,
+        "first_observation_fields": [
+          "ambiguous",
+          "counter_changed",
+          "frame_clock_verified",
+          "levels",
+          "long_gaps",
+          "spi_deltas",
+          "spi_low",
+          "ticks_before_gpio",
+          "valid"
+        ]
+      },
+      "E7": {
+        "windows": 70,
+        "software_gpio_only": true,
+        "has_low_spi_counter": true,
+        "no_absolute_common_report_worker_timestamps": true,
+        "first_observation_fields": [
+          "event_count",
+          "event_overflow",
+          "events",
+          "frame_clock_verified",
+          "time_complete",
+          "valid"
+        ]
+      }
+    }
+  },
+  "legacy_host_batches": [
+    {
+      "capture": "trace-20261226T011027561Z-wired-8000",
+      "status": "invalid: raw input device topology changed",
+      "mode": "wired",
+      "batch_count": 0,
+      "events": 0,
+      "nonzero": 0,
+      "multi_batch": 0,
+      "largest_batch": 0,
+      "signed_wheel_or_per_report_device_time_absent": true
+    },
+    {
+      "capture": "trace-20261226T011047391Z-wired-8000",
+      "status": "complete",
+      "mode": "wired",
+      "batch_count": 1305,
+      "events": 1370,
+      "nonzero": 1370,
+      "multi_batch": 65,
+      "largest_batch": 2,
+      "signed_wheel_or_per_report_device_time_absent": true
+    },
+    {
+      "capture": "trace-20261226T011118785Z-wired-8000",
+      "status": "complete",
+      "mode": "wired",
+      "batch_count": 1311,
+      "events": 1389,
+      "nonzero": 1389,
+      "multi_batch": 78,
+      "largest_batch": 2,
+      "signed_wheel_or_per_report_device_time_absent": true
+    },
+    {
+      "capture": "trace-20261226T011230080Z-wired-8000",
+      "status": "invalid: target mouse removed",
+      "mode": "wired",
+      "batch_count": 50641,
+      "events": 51657,
+      "nonzero": 51657,
+      "multi_batch": 343,
+      "largest_batch": 10,
+      "signed_wheel_or_per_report_device_time_absent": true
+    },
+    {
+      "capture": "trace-20261226T011310978Z-wired-8000",
+      "status": "complete",
+      "mode": "wired",
+      "batch_count": 0,
+      "events": 0,
+      "nonzero": 0,
+      "multi_batch": 0,
+      "largest_batch": 0,
+      "signed_wheel_or_per_report_device_time_absent": true
+    },
+    {
+      "capture": "trace-20261226T011437593Z-wireless-8000",
+      "status": "complete",
+      "mode": "wireless",
+      "batch_count": 47925,
+      "events": 49192,
+      "nonzero": 49192,
+      "multi_batch": 511,
+      "largest_batch": 10,
+      "signed_wheel_or_per_report_device_time_absent": true
+    },
+    {
+      "capture": "trace-20261226T011735960Z-wired-8000",
+      "status": "invalid: target mouse removed",
+      "mode": "wired",
+      "batch_count": 1177,
+      "events": 1211,
+      "nonzero": 1211,
+      "multi_batch": 7,
+      "largest_batch": 12,
+      "signed_wheel_or_per_report_device_time_absent": true
+    },
+    {
+      "capture": "trace-20261226T012406155Z-wired-8000",
+      "status": "invalid: insufficient target events",
+      "mode": "wired",
+      "batch_count": 0,
+      "events": 0,
+      "nonzero": 0,
+      "multi_batch": 0,
+      "largest_batch": 0,
+      "signed_wheel_or_per_report_device_time_absent": true
+    }
+  ],
+  "acceptance_scope": {
+    "versions": {
+      "W112": {
+        "saved_deployment_and_acceptance_summary": true,
+        "worker_timing_not_measured": true,
+        "raw_wheel_sequence_present": false
+      },
+      "W118": {
+        "saved_deployment_and_acceptance_summary": true,
+        "worker_timing_not_measured": true,
+        "raw_wheel_sequence_present": false
+      },
+      "W127": {
+        "saved_deployment_and_acceptance_summary": true,
+        "worker_timing_not_measured": true,
+        "raw_wheel_sequence_present": false
+      },
+      "W131": {
+        "saved_deployment_and_acceptance_summary": true,
+        "worker_timing_not_measured": true,
+        "raw_wheel_sequence_present": false
+      },
+      "W134": {
+        "saved_deployment_and_acceptance_summary": true,
+        "worker_timing_not_measured": true,
+        "raw_wheel_sequence_present": false
+      }
+    },
+    "current_saved_W134_schema": 308,
+    "configured_usb_rate": 8000,
+    "current_snapshot_only": true,
+    "W144_five_keys_does_not_decode_signed_wheel_delta": true,
+    "report_lab_filters_zero_motion_and_exports_host_time_only": true
+  },
+  "W122_scope": "8 physical legacy host batch captures insufficient; W122 synthetic examples excluded from hardware evidence.",
+  "W109_scope": "Reanalysis of same W108 physical run; external HyperDrako board reference and synthetic stock traces excluded from ORCUS measurements.",
+  "W145_late_wheel_discriminator": {
+    "existing_qualified_runs_with_correlated_motion_thread_acceptance_and_late_wheel": 0,
+    "existing_qualified_runs_with_signed_wheel_reference_and_matched_report_sequence": 0,
+    "note": "SPI IRQ callback markers measure producer/queue submission, not the lower-priority motion/report worker lifetime. No saved worker start/end/queue-depth or signed input ledger linked to the relevant later wheel event.",
+    "practical_next_measurement": "Use a dedicated foreground ordinary input wheel test (signed vertical wheel values, separate from middle click), isolated detents vs concurrent continuous motion, independent known detent/turn count; separate runs per device/version and user-confirmed direction, no background capture. This can show host-visible deficits but cannot alone identify the W145 interleaving. To attribute mechanism, require synchronized supported producer enqueue/dequeue, report snapshot/accept/clear, later wheel event and queue depth evidence, not a new unknown register or capture experiment."
+  },
+  "input_file_sha256": {
+    "research/W66-SPI-END-LAB/firmware.py": "80eb2a54c6f1adcf6012687cc3409a4693e26c109c4fb02c943ce3b6b4bcf54c",
+    "research/W66-SPI-END-LAB/live-20261227-114201.csv": "5a04850d008afa0271437a1bf6a8a404ef036e6404590a34f2198fdeb37e79cd",
+    "research/W67-MOTION-BURST-LAB/firmware.py": "53b318a549d909171d1e0e3c270bd201260322cb11315a25f4ff7167b8990bbb",
+    "research/W67-MOTION-BURST-LAB/live-20261227-115208.csv": "f5d04e39fa9b8d44c3da75f0d5517dd93e8c218d117e6d0286a3cefcade892d9",
+    "research/W68-MOTION-PERIOD-LAB/firmware.py": "01a23713868db2a2db6169592ce9fdc72dc1cc10f656eab22f684f75f8eb05bf",
+    "research/W68-MOTION-PERIOD-LAB/live-20261227-120004.csv": "4c2cc44cab1a1e81c12959bc7f8ef5f40569ff3a42a5ae29c356a6235af2b01a",
+    "research/W70-TIMER-SPI-LAB/firmware.py": "84121868652beb90b87d6dd19aca95667cd58c9436b133bf60a828e275fab444",
+    "research/W70-TIMER-SPI-LAB/live-20261227-121109.csv": "2b96d8ae93203063cdb980655dd3c0d81ea4e03f5b9ed4a6c9b08832d77ff240",
+    "research/W99-PASSIVE-REARM-LAB/bounded_observer.py": "def596210ed169440fd1aba2ffa7671a22b00bc7e4b68a198b7566d858dd5de8",
+    "research/W99-PASSIVE-REARM-LAB/start_observer.py": "bf56d82d5b50758b284d18a059801632a3ff186ea23f3511180c52984f250ef5",
+    "research/W99-PASSIVE-REARM-LAB/live99.log": "9f4e843a43bafa03ba5201902ab8c2dbe6c3052b2256a695e8492f690b2d8c1a",
+    "research/W99-PASSIVE-REARM-LAB/final99.log": "48233873abadedb8bcc8fd305da4b55788f1dfb95399161bf54fd0205787960d",
+    "research/W102-ZERO-STACK-PREP-LAB/prep102.py": "2b4abd0a1cc3abf6aca7813f723be091aa176c7af8700f1c43bffd2de3446915",
+    "research/W102-ZERO-STACK-PREP-LAB/live102.log": "5c91f7b140257a7f9a2cbf09aab10f3c37f3df36dd03db4e7f50390d805f754e",
+    "research/W102-ZERO-STACK-PREP-LAB/final102.log": "17789890351b4dd6955057795c5d3cabc025e2a613c9ec3cd5943f7ecfc92004",
+    "research/W108-LAB/live.csv": "7b156030fafd11e16358c7c14f5299c5774b88b8f71d370b2b3d442188c8bca7",
+    "research/W109-LAB/evidence.json": "a46ecf95f68ea07902ed8e42ee12040c06c34dbc6a8cd1815d882cdcf7abccd6",
+    "research/W81-R31-FAST-DIAG-LAB/R31.cs": "29032ce076251e2e1e43c693836ccc56b7554978a39806857c4c9e42f5d05810",
+    "research/W81-R31-FAST-DIAG-LAB/wireless-batch.csv": "a9023335a8b43fd506ca26996d9044a805f38b6a82295b64d9b40d086463d86b",
+    "measurements/e5-stability-20261226-091959.jsonl": "f61700bb1c28bf1af984c9490e2384404073675f04cef3bc7f55a37129690c59",
+    "measurements/e5-summary.json": "4f7216e719b245bef12a4b103f126205b6b71ee10ece373248fc7389af4ea2e9",
+    "control-studio-w72-r27/Panel72.cs": "8f71b6f64a974ae52d357444234773dc42015f8331f3988d763fd6ee2c767560",
+    "research/W72-PLL-SPI-VERIFY-LAB/trial-20261227-123321.csv": "a0d2b5528bbd87ac712492d55ba76ad45c7fba90b4c43f48fc5ba1bc83d5e247",
+    "research/W79-QUEUE-DIAGNOSTIC-LAB/Read79Diag.cs": "fcdb1ea6dfa7f5eb9493ad249507f49cbd7c31e60678a6e081490c160a34294d",
+    "research/W79-QUEUE-DIAGNOSTIC-LAB/wireless-pre-diag-20261227-144816.csv": "95e5f3116c1f7c55458659a489a2e5758559797031fcaa0cb23264bc22f820e5",
+    "research/W79-QUEUE-DIAGNOSTIC-LAB/wireless-final-diag-20261227-144833.csv": "95e5f3116c1f7c55458659a489a2e5758559797031fcaa0cb23264bc22f820e5",
+    "research/W79-QUEUE-DIAGNOSTIC-LAB/wireless-final-mouse-20261227-144833.csv": "2145f3dcdc7e9aaed4880fdbb40a958ae5545df73b175ec01b95ec7c4700c07c",
+    "measurements/e5-moving-20261226-090751.jsonl": "af2901ba0631138839cc27acb2e6e3b901e04430a839142dc3a3f2bcaece34a7",
+    "measurements/e6-moving-20261226-093231.jsonl": "14aaaa0b4eab82e7fdf7b2686360ec4e3e454f4e4b8fa95aef70098bbc0c4d34",
+    "measurements/e7-moving-20261226-095641.jsonl": "9839b9e215c1b6f9fb6f0a10140868484d1ee7d50486ca5aa5a0a237b01da871",
+    "research/W122-LAB/legacy-audit.json": "d619f29be61b36f67a17cd008444a44b5c62e6e1a6d69d0797dd0bfe09460231",
+    "measurements/trace-20261226T011027561Z-wired-8000/meta.txt": "943297da2ceb4d451f2b5a1f1bcc0bb0e2b669839adf181c6fec641cb811281e",
+    "measurements/trace-20261226T011027561Z-wired-8000/host-batches.csv": "2f00152ea534ccb9c0b43a9242b6c9e309292570c20912b3b1318805f8f9386f",
+    "measurements/trace-20261226T011047391Z-wired-8000/meta.txt": "2e2110e10596108d0f2c7ebd2945c76599f65bd8d62cc269382a087f4a803cdd",
+    "measurements/trace-20261226T011047391Z-wired-8000/host-batches.csv": "11e88fd548d39a40a2189dafc71814e9eca6ccf907796f4c9b2e4f7e0567a737",
+    "measurements/trace-20261226T011118785Z-wired-8000/meta.txt": "3e633a846432b07bf45a49ba66b8db0fc346d9852c8412c0724653bb8fba4601",
+    "measurements/trace-20261226T011118785Z-wired-8000/host-batches.csv": "c503747b14bb215b8bf8e3398eec7d7efde9e99d6e41f1d3759da33705aa5623",
+    "measurements/trace-20261226T011230080Z-wired-8000/meta.txt": "4c287d90b85036e21369314e054b7d05a10cc701f7337a223528c82bdbd929ea",
+    "measurements/trace-20261226T011230080Z-wired-8000/host-batches.csv": "e3e4340129c6cd918db6028f87b34c107b5552e31b4146aa0576d3218e3dfb92",
+    "measurements/trace-20261226T011310978Z-wired-8000/meta.txt": "c8586355f0089b3abd72d5dbace0f123d7ff2e938f0f28c20f13096b071f624c",
+    "measurements/trace-20261226T011310978Z-wired-8000/host-batches.csv": "2f00152ea534ccb9c0b43a9242b6c9e309292570c20912b3b1318805f8f9386f",
+    "measurements/trace-20261226T011437593Z-wireless-8000/meta.txt": "c04168e7ed60c76fb48297bc4978282c973105726bf72b2f0b5c6c5bbfb9431e",
+    "measurements/trace-20261226T011437593Z-wireless-8000/host-batches.csv": "0d944d78dda1537da3fc203f3cb9f57dde21a75a29ef6619baa95c947099e9b1",
+    "measurements/trace-20261226T011735960Z-wired-8000/meta.txt": "de5da46b32fdce808d609e83f8568d89d6f641e2b690611e94d0942ffdb6e506",
+    "measurements/trace-20261226T011735960Z-wired-8000/host-batches.csv": "06d1ad3d7e3f4742048ed2bff91650872d1d14ea281502d6d72a9a9e64c075bd",
+    "measurements/trace-20261226T012406155Z-wired-8000/meta.txt": "7f53e969573ff4b256d52e9536f31bc0b1c0f5f0a87a8d705246b164a73f3493",
+    "measurements/trace-20261226T012406155Z-wired-8000/host-batches.csv": "2f00152ea534ccb9c0b43a9242b6c9e309292570c20912b3b1318805f8f9386f",
+    "research/W112-LAB/HARDWARE-RESULT.md": "dd012b72d5df820b5094bcedb145fb411af29cd07dd1441b5de537100ae4c827",
+    "research/W118-LAB/HARDWARE-RESULT.md": "d19dc6f37ab4f61be6815a7e245e37039af3e6b592f43125917756245b485392",
+    "research/W127-LAB/HARDWARE-RESULT.md": "9b8bc523ff644cddde285d1b96c9e7022b641eabd9ed495977ed184c8c4faa8e",
+    "research/W131-LAB/HARDWARE-RESULT.md": "b5b21dcb1f670c5259fe1a17b998c4f74f722817119036cd7f8e81e17bf335ba",
+    "research/W134-LAB/HARDWARE-RESULT.md": "9e8c018f001527135dac1fc3f7bcac40c61b362072735c7d06cc9a5f2df07e9c",
+    "research/W134-LAB/installed.log": "8b9686419daff64ccfb1b957abdfbc20d76dc3b6ea1ca5841553834ff72ff5a7",
+    "research/W144-LAB/Check144.cs": "2b5a138c7b1989c7420dfa8e3189ee733d9a6195dd94d93e2401701fed900355",
+    "PhaseHostTrace.cs": "530d6ea30c236fa10e07e24ec4ce004dee67358caa6b240ea66ced1d0b7d7d11",
+    "report-lab/Session.cs": "383e2015e2caf1305a4c897f9db5791e1d3449107f3876940b2d2f22f5a52ef5",
+    "research/W122-LAB/example_metadata.json": "4743e2f47e8543979f8827705d3a9dd88bb6ff9aaa7286a4cbd92e5fcc7feada"
+  }
+}

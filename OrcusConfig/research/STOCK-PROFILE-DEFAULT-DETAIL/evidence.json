@@ -1,0 +1,333 @@
+{
+  "no_device": true,
+  "no_MMIO": true,
+  "no_firmware_output": true,
+  "reset_never_executed": true,
+  "full_default_table_not_read_or_copied": true,
+  "source_pin_count": 9,
+  "static": {
+    "spans": [
+      {
+        "name": "older_user_reset_template_copy_prefix_only",
+        "start": "0xe0721e4",
+        "end_exclusive": "0xe072202",
+        "comparison_span_not_full_function_length": 30,
+        "sha256": "307bdec0f42d511deede9ece6280918d5183022bb34319fa7227e7113e7fcee4",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_ordinary_forward_copy",
+        "start": "0xe0885fc",
+        "end_exclusive": "0xe088610",
+        "comparison_span_not_full_function_length": 20,
+        "sha256": "514ff73617ab62c2b45e7b372b474c01326300f213005c496c4db4d13fbcb182",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_DPI_apply_prefix",
+        "start": "0xe0708e8",
+        "end_exclusive": "0xe07093a",
+        "comparison_span_not_full_function_length": 82,
+        "sha256": "abf04efaf6cb47318a8a26918935bd193c701822c2679d6479c919237194e972",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_ordinary_delay_cache_copy",
+        "start": "0xe06c108",
+        "end_exclusive": "0xe06c12e",
+        "comparison_span_not_full_function_length": 38,
+        "sha256": "7eef2c29b4968b06798c6e9ced30279c9e4ee4d286ff43abc8f90782b4bad82a",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_ordinary_curve_profile_flag_getter",
+        "start": "0xe06899c",
+        "end_exclusive": "0xe0689c4",
+        "comparison_span_not_full_function_length": 40,
+        "sha256": "3366cf2281dc0eee5ebb764111564edea5bf73ea05c6200bf86eb68e4aaf21a6",
+        "stock_W134_equal": true
+      }
+    ],
+    "older_reset_source_pointer_linked_to_normal_profile_destination": true,
+    "reset_route_never_executed": true,
+    "full_profile_copy_never_executed": true,
+    "stopped_static_before_subsequent_reset_behavior": true,
+    "ordinary_curve_table_and_cached_flag_are_outside_first_profile_copy": true,
+    "curve_default_not_established": true
+  },
+  "ordinary_template_field_records": [
+    {
+      "profile_template": 1,
+      "only_known_fields_hash": "7b1c082e9bd3b4fbe6f9e3ed2f2599be9b9dcb55ce3ff9e7c5c6c5f57173a211",
+      "sleep_seconds": 60,
+      "button_delay_bytes_prepress_prerelease_postpress_postrelease": [
+        0,
+        2,
+        20,
+        20
+      ],
+      "derived_delay_ticks": [
+        0,
+        63,
+        625,
+        625
+      ],
+      "rapid_slots": [
+        0,
+        0
+      ],
+      "stored_effective_DPI_pair": [
+        800,
+        800
+      ],
+      "stage_count": 5,
+      "stage_UI_index": 2,
+      "DPI_stage_pairs": [
+        [
+          400,
+          400
+        ],
+        [
+          800,
+          800
+        ],
+        [
+          1600,
+          1600
+        ],
+        [
+          3200,
+          3200
+        ],
+        [
+          6400,
+          6400
+        ]
+      ],
+      "rate_code": 1,
+      "rate_UI_Hz": 1000,
+      "ordinary_flags": {
+        "motion_sync": 1,
+        "angle_snap": 0,
+        "ripple": 0,
+        "hyper": 0,
+        "separate_XY": 0,
+        "tracking": 0
+      },
+      "LOD_code": 1,
+      "LOD_UI_label_mm": "1.0",
+      "angle_signed": 0,
+      "known_extra_X_correction": 0,
+      "curve_table_default_unknown": true,
+      "physical_factory_reset_not_run": true
+    },
+    {
+      "profile_template": 2,
+      "only_known_fields_hash": "7b1c082e9bd3b4fbe6f9e3ed2f2599be9b9dcb55ce3ff9e7c5c6c5f57173a211",
+      "sleep_seconds": 60,
+      "button_delay_bytes_prepress_prerelease_postpress_postrelease": [
+        0,
+        2,
+        20,
+        20
+      ],
+      "derived_delay_ticks": [
+        0,
+        63,
+        625,
+        625
+      ],
+      "rapid_slots": [
+        0,
+        0
+      ],
+      "stored_effective_DPI_pair": [
+        800,
+        800
+      ],
+      "stage_count": 5,
+      "stage_UI_index": 2,
+      "DPI_stage_pairs": [
+        [
+          400,
+          400
+        ],
+        [
+          800,
+          800
+        ],
+        [
+          1600,
+          1600
+        ],
+        [
+          3200,
+          3200
+        ],
+        [
+          6400,
+          6400
+        ]
+      ],
+      "rate_code": 1,
+      "rate_UI_Hz": 1000,
+      "ordinary_flags": {
+        "motion_sync": 1,
+        "angle_snap": 0,
+        "ripple": 0,
+        "hyper": 0,
+        "separate_XY": 0,
+        "tracking": 0
+      },
+      "LOD_code": 1,
+      "LOD_UI_label_mm": "1.0",
+      "angle_signed": 0,
+      "known_extra_X_correction": 0,
+      "curve_table_default_unknown": true,
+      "physical_factory_reset_not_run": true
+    },
+    {
+      "profile_template": 3,
+      "only_known_fields_hash": "7b1c082e9bd3b4fbe6f9e3ed2f2599be9b9dcb55ce3ff9e7c5c6c5f57173a211",
+      "sleep_seconds": 60,
+      "button_delay_bytes_prepress_prerelease_postpress_postrelease": [
+        0,
+        2,
+        20,
+        20
+      ],
+      "derived_delay_ticks": [
+        0,
+        63,
+        625,
+        625
+      ],
+      "rapid_slots": [
+        0,
+        0
+      ],
+      "stored_effective_DPI_pair": [
+        800,
+        800
+      ],
+      "stage_count": 5,
+      "stage_UI_index": 2,
+      "DPI_stage_pairs": [
+        [
+          400,
+          400
+        ],
+        [
+          800,
+          800
+        ],
+        [
+          1600,
+          1600
+        ],
+        [
+          3200,
+          3200
+        ],
+        [
+          6400,
+          6400
+        ]
+      ],
+      "rate_code": 1,
+      "rate_UI_Hz": 1000,
+      "ordinary_flags": {
+        "motion_sync": 1,
+        "angle_snap": 0,
+        "ripple": 0,
+        "hyper": 0,
+        "separate_XY": 0,
+        "tracking": 0
+      },
+      "LOD_code": 1,
+      "LOD_UI_label_mm": "1.0",
+      "angle_signed": 0,
+      "known_extra_X_correction": 0,
+      "curve_table_default_unknown": true,
+      "physical_factory_reset_not_run": true
+    }
+  ],
+  "stock_W134_equal_for_named_template_fields_and_replay": true,
+  "old_UI_mock_defaults_are_NOT_original_template": true,
+  "old_studio_mock_sleep_seconds": 600,
+  "old_studio_mock_stage_count": 3,
+  "old_studio_mock_motion_sync_flag": 0,
+  "current_W140_factory_reset_refused": true,
+  "ordinary_apply_cases_per_image": 2,
+  "ordinary_getters_per_image": 13,
+  "evidence": {
+    "ordinary_selected_template_apply": {
+      "known_template_fields_fixture_only": true,
+      "validated_lawful_getters": 13,
+      "ordinary_high_CPI_ratio_carry_before": [
+        1,
+        9,
+        8,
+        9,
+        8,
+        1,
+        -1
+      ],
+      "after_index_change_same_ratio_carry": true,
+      "ordinary_apply_prefix_DPI": [
+        800,
+        800
+      ],
+      "after_ordinary_apply_prefix_ratio_carry": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "old_button_delay_cache_retained_until_explicit_cache_copy": true,
+      "selected_profile_Rapid_and_rate_GET_show_template_values_before_full_hardware_apply": true,
+      "button_delay_cache_after_known_explicit_copy": [
+        0,
+        2,
+        20,
+        20
+      ],
+      "no_physical_rate_sleep_button_state_reset": true,
+      "full_profile_apply_not_run": true
+    },
+    "ordinary_temporary_override_control": {
+      "known_template_fields_fixture_only": true,
+      "existing_temporary_DPI_override_held_through_selected_template_apply": true,
+      "override_effective_pair": [
+        45000,
+        20000
+      ],
+      "override_ordinary_sensor_callback": [
+        40000,
+        20000
+      ],
+      "override_ratio_carry_after_apply": [
+        1,
+        9,
+        8,
+        1,
+        1,
+        0,
+        0
+      ],
+      "known_ordinary_override_clear_restores_template_pair": [
+        800,
+        800
+      ],
+      "actual_reset_and_physical_button_release_not_executed": true
+    }
+  },
+  "unknown": [
+    "No full factory reset executed; later reset service, actual save, boot/reboot values and initial global active profile unknown.",
+    "Separate ordinary curve table and cached flag outside first profile copy; its default/reset behavior and actual input smoothing unknown.",
+    "Template labels not physical CPI or LOD; rate/idle/button delayed state hardware apply, old pending inputs, actual latency and user current configuration unverified."
+  ]
+}

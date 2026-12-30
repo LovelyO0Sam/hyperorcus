@@ -1,0 +1,339 @@
+{
+  "schema": 1,
+  "scope": "existing and newly linked ordinary local software functions, receiver CPURAD only",
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "reference_sdk_commit": "1612683d4010b571be79f21d86edf683aac37679",
+  "receiver_self_report_exact_commit_independently_verified": false,
+  "physical_tested": false,
+  "exact_R38_clear_verified": false,
+  "source_names_semantic_not_ELF": true,
+  "rows": [
+    {
+      "entry": "0x0e0bb67c",
+      "start": "0x0e0bb67c",
+      "end_exclusive": "0x0e0bb6dc",
+      "public_api": "z_impl_k_queue_get",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/queue.c#L313-L346",
+      "grade": "strong",
+      "why": "Nonempty FIFO unlink and unwrap; no-wait null; indefinite wait boundary.",
+      "comparison_span_bytes": 96,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0c2144",
+      "start": "0x0e0c2144",
+      "end_exclusive": "0x0e0c2154",
+      "public_api": "z_impl_k_queue_init",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/queue.c#L53-L65",
+      "grade": "strong",
+      "why": "Native empty list and wait sentinel. Exact kernel configuration unknown.",
+      "comparison_span_bytes": 16,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0c2154",
+      "start": "0x0e0c2154",
+      "end_exclusive": "0x0e0c216a",
+      "public_api": "k_queue_append",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/queue.c#L184-L191",
+      "grade": "strong",
+      "why": "Native wrapper calling generic put with append and non-alloc flags.",
+      "comparison_span_bytes": 22,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0c205c",
+      "start": "0x0e0c205c",
+      "end_exclusive": "0x0e0c212c",
+      "public_api": "queue_insert",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/queue.c#L123-L174",
+      "grade": "strong",
+      "why": "Pending waiter branch, native direct/wrapped append; scheduler and actual app source publisher unknown.",
+      "comparison_span_bytes": 208,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0c212c",
+      "start": "0x0e0c212c",
+      "end_exclusive": "0x0e0c2144",
+      "public_api": "z_queue_node_peek",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/queue.c#L28-L52",
+      "grade": "strong",
+      "why": "Direct or wrapped node; wrapper freed separately in existing native fixture.",
+      "comparison_span_bytes": 24,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0c27ba",
+      "start": "0x0e0c27ba",
+      "end_exclusive": "0x0e0c27ea",
+      "public_api": "z_alloc_helper",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/mempool.c#L28-L52",
+      "grade": "strong",
+      "why": "Allocation provenance header and aligned extra word; lower heap not traced.",
+      "comparison_span_bytes": 48,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0c27ea",
+      "start": "0x0e0c27ea",
+      "end_exclusive": "0x0e0c27f8",
+      "public_api": "k_free",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/mempool.c#L53-L68",
+      "grade": "strong",
+      "why": "Native release shim uses preceding provenance word and base; release internals opaque.",
+      "comparison_span_bytes": 14,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0be668",
+      "start": "0x0e0be668",
+      "end_exclusive": "0x0e0be68e",
+      "public_api": "net_buf_alloc_with_data",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/lib/net_buf/buf.c#L347-L366",
+      "grade": "strong",
+      "why": "Actual native ordinary HID external-data allocation, lower allocator stub.",
+      "comparison_span_bytes": 38,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0be6f0",
+      "start": "0x0e0be6f0",
+      "end_exclusive": "0x0e0be6fc",
+      "public_api": "net_buf_simple_init_with_data",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/lib/net_buf/buf_simple.c#L29-L36",
+      "grade": "strong",
+      "why": "New independent complete 6-instruction/12-byte standard helper; stores pointer twice and size/length.",
+      "comparison_span_bytes": 12,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bf842",
+      "start": "0x0e0bf842",
+      "end_exclusive": "0x0e0bf8d6",
+      "public_api": "hid_dev_submit_report",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L547-L579",
+      "grade": "strong",
+      "why": "Ordinary class enabled, external allocation and enqueue; existing normal callback path.",
+      "comparison_span_bytes": 148,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bf6aa",
+      "start": "0x0e0bf6fa",
+      "end_exclusive": "0x0e0bf740",
+      "public_api": "usbd_hid_request (IN branch only)",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L124-L133",
+      "grade": "strong",
+      "why": "Only IN branch and final release, skips OUT or any other path.",
+      "comparison_span_bytes": 70,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bf740",
+      "start": "0x0e0bf740",
+      "end_exclusive": "0x0e0bf762",
+      "public_api": "usbd_hid_disable",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L427-L439",
+      "grade": "strong",
+      "why": "Clear ready state and invoke existing ordinary readiness callback.",
+      "comparison_span_bytes": 34,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bf762",
+      "start": "0x0e0bf762",
+      "end_exclusive": "0x0e0bf78e",
+      "public_api": "usbd_hid_enable prefix",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L407-L419",
+      "grade": "prefix",
+      "why": "Set ready, reset protocol, callback; excludes later OUT-work branch.",
+      "comparison_span_bytes": 44,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bf7a6",
+      "start": "0x0e0bf7a6",
+      "end_exclusive": "0x0e0bf7ee",
+      "public_api": "hid_dev_register",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L580-L618",
+      "grade": "strong",
+      "why": "Existing ordinary registration callback validation and length storage, no control payload.",
+      "comparison_span_bytes": 72,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bf584",
+      "start": "0x0e0bf584",
+      "end_exclusive": "0x0e0bf5b4",
+      "public_api": "usbd_ep_enqueue",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_endpoint.c#L125-L139",
+      "grade": "strong",
+      "why": "Software suspend/IN gate, class owner store, tail-call existing driver boundary; no physical endpoint.",
+      "comparison_span_bytes": 48,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bf61c",
+      "start": "0x0e0bf61c",
+      "end_exclusive": "0x0e0bf648",
+      "public_api": "usbd_msg_register_cb",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_msg.c#L84-L102",
+      "grade": "strong",
+      "why": "Ordinary event callback registration; actual lock boundary not entered.",
+      "comparison_span_bytes": 44,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bf648",
+      "start": "0x0e0bf648",
+      "end_exclusive": "0x0e0bf664",
+      "public_api": "usbd_msg_pub_simple",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_msg.c#L103-L118",
+      "grade": "strong",
+      "why": "Build ordinary software status/value and dispatch if callback set, deferred route.",
+      "comparison_span_bytes": 28,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0b6f8c",
+      "start": "0x0e0b6f8c",
+      "end_exclusive": "0x0e0b6fee",
+      "public_api": "usbd_msg_pub",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_msg.c#L29-L49",
+      "grade": "strong",
+      "why": "Actual ordinary slab allocation boundary, list append and schedule; prior native evidence.",
+      "comparison_span_bytes": 98,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0b6efc",
+      "start": "0x0e0b6efc",
+      "end_exclusive": "0x0e0b6f84",
+      "public_api": "msg_work_handler",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_msg.c#L51-L82",
+      "grade": "strong",
+      "why": "Check initialized, dispatch one ordinary callback, free node, request next service.",
+      "comparison_span_bytes": 136,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bbaf8",
+      "start": "0x0e0bbaf8",
+      "end_exclusive": "0x0e0bbb4e",
+      "public_api": "k_work_reschedule_for_queue",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/work.c#L1005-L1026",
+      "grade": "strong",
+      "why": "Prior generic post boundary now identified as reschedule; calls unschedule then supplies new delay.",
+      "comparison_span_bytes": 86,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bbb54",
+      "start": "0x0e0bbb54",
+      "end_exclusive": "0x0e0bbb5c",
+      "public_api": "k_work_reschedule",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/work.c#L1028-L1036",
+      "grade": "strong",
+      "why": "New independent ordinary system-work queue wrapper, actual ordinary initial-not-ready event caller.",
+      "comparison_span_bytes": 8,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bbaec",
+      "start": "0x0e0bbaec",
+      "end_exclusive": "0x0e0bbaf4",
+      "public_api": "k_work_schedule",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/work.c#L995-L1003",
+      "grade": "strong",
+      "why": "New ordinary wrapper, tail branches into schedule-for-queue body.",
+      "comparison_span_bytes": 8,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0bba98",
+      "start": "0x0e0bba98",
+      "end_exclusive": "0x0e0bbae6",
+      "public_api": "k_work_schedule_for_queue",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/work.c#L972-L994",
+      "grade": "strong",
+      "why": "Actual ordinary schedule tail target and logical busy mask. Ghidra merges wrapper + body; separate span, no claim two recovered source symbols.",
+      "comparison_span_bytes": 78,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0c21b4",
+      "start": "0x0e0c21b4",
+      "end_exclusive": "0x0e0c21d2",
+      "public_api": "unschedule_locked",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/kernel/work.c#L940-L954",
+      "grade": "strong",
+      "why": "Test/clear delayed flag and existing abort-timeout boundary; no actual timeout list or work execution.",
+      "comparison_span_bytes": 30,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0b270c",
+      "start": "0x0e0b270c",
+      "end_exclusive": "0x0e0b2730",
+      "public_api": "app ordinary gated notification (not public symbol)",
+      "source": null,
+      "grade": "application-only",
+      "why": "Actual native atomics, gate and coalescence; no verified source consumer wake.",
+      "comparison_span_bytes": 36,
+      "complete_function": false
+    },
+    {
+      "entry": "0x0e0b26f4",
+      "start": "0x0e0b26f4",
+      "end_exclusive": "0x0e0b2708",
+      "public_api": "app ordinary notification adapter (not public symbol)",
+      "source": null,
+      "grade": "application-only",
+      "why": "Normal existing helper routes to specific delayable work and schedule delay; not independent source FIFO wake.",
+      "comparison_span_bytes": 20,
+      "complete_function": false
+    }
+  ],
+  "new_entry_coverage": [
+    {
+      "entry": "0x0e0be6f0",
+      "span_bytes": 12,
+      "complete_function": true,
+      "why": "Native six instructions return; actual ordinary HID path now reaches it."
+    },
+    {
+      "entry": "0x0e0bbb54",
+      "span_bytes": 8,
+      "complete_function": true,
+      "why": "Three ordinary instructions tail-call known reschedule."
+    },
+    {
+      "entry": "0x0e0bbaec",
+      "span_bytes": 8,
+      "complete_function": true,
+      "why": "Three ordinary instructions tail-call known schedule-for-queue."
+    },
+    {
+      "entry": "0x0e0c21b4",
+      "span_bytes": 30,
+      "complete_function": true,
+      "why": "Ordinary delayed-work helper directly called by verified reschedule."
+    },
+    {
+      "entry": "0x0e0bba98",
+      "span_bytes": 78,
+      "complete_function": false,
+      "why": "Known ordinary schedule body; Ghidra combined with 0xe0bbaec as discontiguous function, count separate non-overlapping spans not extra recovered source function."
+    }
+  ],
+  "ordinary_event_enum_source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/usb/usbd_msg.h#L31-L43",
+  "ordinary_events": [
+    "USBD_MSG_VBUS_READY",
+    "USBD_MSG_VBUS_REMOVED",
+    "USBD_MSG_RESUME",
+    "USBD_MSG_SUSPEND",
+    "USBD_MSG_RESET",
+    "USBD_MSG_CONFIGURATION"
+  ]
+}

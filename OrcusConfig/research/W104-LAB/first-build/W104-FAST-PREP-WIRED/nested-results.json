@@ -1,0 +1,8 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "nested_native_entry_and_exit": true,
+  "outer_stale_anchor_rejected": true,
+  "extra_stack": 0,
+  "normal_mmio_replayed": true
+}

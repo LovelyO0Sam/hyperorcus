@@ -1,0 +1,71 @@
+{
+  "release_sha256": "aed6ff05a38aa90441ea62708ed9e7b726d0ec97e3c713b7c01f79cbe04195e7",
+  "base_sha256": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137",
+  "schema": "0x0118",
+  "schema_byte_only_vs_offline": true,
+  "changed_bytes_vs_original_W113": 21,
+  "patch": {
+    "changed_bytes": 20,
+    "sites": {
+      "0x23002a58": {
+        "flash": "0xe08b370",
+        "before": "0f2200210df1010003f08aff",
+        "after": "002300930193029303939b42"
+      },
+      "0x23002ac6": {
+        "flash": "0xe08b3de",
+        "before": "0f2200210df1010003f053ff",
+        "after": "002300930193029303939b42"
+      }
+    },
+    "direct_callers": [
+      "0x23002cec"
+    ],
+    "native_stack_frame_bytes": 56,
+    "local_record_bytes": 16,
+    "tail_reserved_bytes": 4
+  },
+  "comparison": {
+    "cases": 1475,
+    "types": {
+      "2": 42,
+      "3": 42,
+      "4": 42,
+      "5": 42,
+      "6": 253,
+      "7": 253,
+      "8": 253,
+      "9": 253,
+      "10": 253,
+      "11": 42
+    },
+    "initializations": {
+      "0x23002ac6": 24,
+      "0x23002a58": 2255
+    },
+    "saved_thumb_histogram": {
+      "64": 704,
+      "0": 186,
+      "128": 423,
+      "192": 63,
+      "256": 54,
+      "512": 27,
+      "384": 18
+    },
+    "exact_after_initialization_and_all_queue_outputs": true
+  },
+  "type3_cases": 2304,
+  "control_routes": 8,
+  "normal_USB_life": 32,
+  "button_USB_life": 64,
+  "aux_life": 320,
+  "nested": 72,
+  "motion_queue_cases": 512,
+  "cancellation": {
+    "cases": 48,
+    "stale_callbacks": 0,
+    "reacquired_after_valid": 48
+  },
+  "device_access": false,
+  "physical_latency_measured": false
+}

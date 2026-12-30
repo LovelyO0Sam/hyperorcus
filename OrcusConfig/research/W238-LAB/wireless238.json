@@ -1,0 +1,9 @@
+{
+  "sha256": "0914de0d8ea0253dbbec1a0df3d258aff90587294fa83c8e44ef629014ab1012",
+  "compiled_payloads": 12,
+  "frames": 524,
+  "delivered": 130,
+  "accepted": 129,
+  "retransmissions": 130,
+  "cadence_rejects": 0
+}

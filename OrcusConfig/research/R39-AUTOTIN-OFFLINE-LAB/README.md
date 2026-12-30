@@ -1,0 +1,3 @@
+# Auto T_IN independent evidence
+PureSync public description: https://github.com/shaiuxx/WLMouse-Beast-X-V2-PureSync
+The 19 synthetic 3-second trials (24,000 motion reports each) test actual host-token identity, known intended-token identity, ready time and decoded data ACK. The offline linear-time collection rejects gaps, missing/duplicate token IDs, incorrect ACK correlation, late-ready and uncovered targets. The tightest margin may be selected only among observed passing tests, not inferred from SOF or completion timestamps. The 95% upper bound is only a statistical independent-trial estimate, not proof of zero future slips. No actual hardware timing or phase actuator.

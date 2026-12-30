@@ -1,0 +1,10 @@
+test_4k_1k_and_1k_4k_reset_partial_tick (__main__.RateTransitionTests.test_4k_1k_and_1k_4k_reset_partial_tick) ... ok
+test_4k_to_8k_keep_old_inflight_and_pending_order (__main__.RateTransitionTests.test_4k_to_8k_keep_old_inflight_and_pending_order) ... ok
+test_8k_to_4k_failed_old_press_then_release (__main__.RateTransitionTests.test_8k_to_4k_failed_old_press_then_release) ... ok
+test_empty_queue_no_phantom_and_no_banked_credit (__main__.RateTransitionTests.test_empty_queue_no_phantom_and_no_banked_credit) ... ok
+test_transition_during_submission_and_ambiguous_completion (__main__.RateTransitionTests.test_transition_during_submission_and_ambiguous_completion) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

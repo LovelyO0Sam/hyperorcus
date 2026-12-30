@@ -12,9 +12,9 @@ function Invoke-Checked($Program, [string[]]$Arguments) {
 Push-Location $PSScriptRoot
 try {
     $fw = Join-Path $Source '.venv\Scripts\python.exe'
-    Invoke-Checked $fw @('-m','unittest','test_phase_trace')
+    Invoke-Checked $fw @('-m','unittest','test_phase_trace','test_phase_trace_coverage','test_phase_loop','test_phase_observe')
     Invoke-Checked $fw @('phase_loop.py')
-    Copy-Item PHASE_RESEARCH.md,SENSORLOCK_GAP.md,phase_trace.py,test_phase_trace.py,phase_loop.py,beta10_checks.py release\beta10
+    Copy-Item PHASE_RESEARCH.md,SENSORLOCK_GAP.md,PHASE_NEXT.md,phase_trace.py,test_phase_trace.py,test_phase_trace_coverage.py,phase_loop.py,test_phase_loop.py,phase_observe.py,test_phase_observe.py,phase_observe_example.csv,beta10_checks.py release\beta10
     Copy-Item README.md release\beta10\刷写说明.md
     Copy-Item CHANGELOG.md release\beta10\CHANGELOG.md
     Copy-Item FRAMESYNC_RESEARCH.md release\beta10\FRAMESYNC_RESEARCH.md
@@ -29,6 +29,6 @@ try {
     if ($gui.ExitCode -ne 0) { throw 'GUI preview failed' }
     Copy-Item "$Source\LICENSE" release\beta10\SuperLamzu-LICENSE.txt
     Copy-Item "$Source\NOTICE.md" release\beta10\SuperLamzu-NOTICE.md
-    $files = Get-ChildItem release\beta10 -File | Where-Object { $_.Name -like '*-ZERO-beta10.exe' -or $_.Name -in @('OrcusConfig10.exe','PHASE_RESEARCH.md','SENSORLOCK_GAP.md','phase_trace.py','test_phase_trace.py','phase_loop.py','beta10_checks.py','Orcus-registers.csv','Orcus-startup.csv','installers.json','刷写说明.md','CHANGELOG.md','FRAMESYNC_RESEARCH.md','SOFTWARE_SYNC_RESEARCH.md','SuperLamzu-LICENSE.txt','SuperLamzu-NOTICE.md') }
+    $files = Get-ChildItem release\beta10 -File | Where-Object { $_.Name -like '*-ZERO-beta10.exe' -or $_.Name -in @('OrcusConfig10.exe','PHASE_RESEARCH.md','SENSORLOCK_GAP.md','PHASE_NEXT.md','phase_trace.py','test_phase_trace.py','test_phase_trace_coverage.py','phase_loop.py','test_phase_loop.py','phase_observe.py','test_phase_observe.py','phase_observe_example.csv','beta10_checks.py','Orcus-registers.csv','Orcus-startup.csv','installers.json','刷写说明.md','CHANGELOG.md','FRAMESYNC_RESEARCH.md','SOFTWARE_SYNC_RESEARCH.md','SuperLamzu-LICENSE.txt','SuperLamzu-NOTICE.md') }
     Compress-Archive -LiteralPath $files.FullName -DestinationPath release\beta10\OrcusConfig10-beta10.zip -Force
 } finally { Pop-Location }

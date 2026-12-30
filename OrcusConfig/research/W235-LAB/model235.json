@@ -1,0 +1,38 @@
+[
+  {
+    "unit_us": 1.3902173913043478,
+    "base": 90,
+    "reads": 8000,
+    "empty": 6,
+    "multi": 6,
+    "mean_age_us": 14.82,
+    "p90_us": 20.35
+  },
+  {
+    "unit_us": 1.36,
+    "base": 90,
+    "reads": 8000,
+    "empty": 0,
+    "multi": 137,
+    "mean_age_us": 61.55,
+    "p90_us": 110.64
+  },
+  {
+    "unit_us": 1.36,
+    "base": 92,
+    "reads": 8000,
+    "empty": 6,
+    "multi": 6,
+    "mean_age_us": 14.48,
+    "p90_us": 20.0
+  },
+  {
+    "unit_us": 1.395,
+    "base": 90,
+    "reads": 8000,
+    "empty": 6,
+    "multi": 6,
+    "mean_age_us": 12.19,
+    "p90_us": 16.48
+  }
+]

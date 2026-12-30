@@ -1,0 +1,30 @@
+{
+  "hex": "c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b",
+  "exe": "bca69703343a73b655daab8c1aec8d0f2a8c072143d17e34f493bddff1b7a4f9",
+  "exe_w240b": "95ce4f445950da2fc5ae4a002e1b64bce48f431701d2ae9f691633a49b197434",
+  "hex_buggy": "f5b091cdb1752f7abe7b45cf0581b319c2ee770cdf191272871e53831b638cc6",
+  "exe_buggy": "b497c69d80bbb3b254ce9b64a54565d577cfb49a1aa4b89fe143ba8f0aecdb89",
+  "driver": "90d79a81273223966489f2d5dd004ca566edc6b2db4b5f01fb42af8d1511a0f9",
+  "driver_1_23": "c2dcf9b52be0a5d9925c16e05e77b7f01dec6342c0acf8afea2caf7cfcfbf447",
+  "packed_sha256": "c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b",
+  "stock_layout_equal": true,
+  "factory_equal": 192,
+  "hardware_validation": "not performed in this build",
+  "automatic_flash": false,
+  "nvm_slot": "0x1A72E0",
+  "schema": "0x0235",
+  "test240": {
+    "legacy": 4,
+    "boot_init": 2,
+    "hw_pages": 9,
+    "diagnostics": 2,
+    "ordinary": 768
+  },
+  "wireless240": {
+    "compiled_payloads": 12,
+    "frames": 524,
+    "delivered": 130,
+    "accepted": 129,
+    "legacy_word": 0
+  }
+}

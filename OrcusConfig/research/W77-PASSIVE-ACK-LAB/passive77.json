@@ -1,0 +1,325 @@
+{
+  "cases": 22,
+  "model_only": true,
+  "mmio_writes": 0,
+  "readback_fields": [
+    "tagged_crc",
+    "sequence_match",
+    "link_ready",
+    "phase_range",
+    "native_owner",
+    "native_compares",
+    "events_clear",
+    "dynamic_zero"
+  ],
+  "rows": [
+    {
+      "sequence": 0,
+      "case": "normal",
+      "result": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "marker",
+      "result": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "length",
+      "result": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "ordinary",
+      "result": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "phase",
+      "result": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "link",
+      "result": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "owner",
+      "result": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "compares",
+      "result": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "events",
+      "result": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "dynamic",
+      "result": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "sequence": 0,
+      "case": "saturation",
+      "result": [
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "normal",
+      "result": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "marker",
+      "result": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "length",
+      "result": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "ordinary",
+      "result": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "phase",
+      "result": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "link",
+      "result": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "owner",
+      "result": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "compares",
+      "result": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "events",
+      "result": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "dynamic",
+      "result": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "sequence": 1,
+      "case": "saturation",
+      "result": [
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ]
+    }
+  ]
+}

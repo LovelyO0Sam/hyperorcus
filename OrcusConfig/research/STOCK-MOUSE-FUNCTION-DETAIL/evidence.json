@@ -1,0 +1,563 @@
+{
+  "no_device": true,
+  "no_physical_MMIO": true,
+  "no_firmware_output": true,
+  "plain_ordinary_scoped_only": true,
+  "source_pin_count": 8,
+  "static": {
+    "entries": [
+      {
+        "name": "effective_DPI_resolver",
+        "address": "0xe06893c",
+        "comparison_span_not_function_length": 78,
+        "grade": "N",
+        "inputs": "profile index, output X/Y pointers",
+        "outputs": "temporary ordinary override else cached selected profile pair; both zero -> default1600",
+        "unknown": "alternate profile pair flag name unknown",
+        "stock_W134_equal": true,
+        "span_sha256": "72aae2e551f534351e2b29e74e3a05c4dea67ec9e9f2379e37d1c4ce9b60ee0d",
+        "independent_entry": true
+      },
+      {
+        "name": "ordinary_DPI_preparation",
+        "address": "0xe0689c8",
+        "comparison_span_not_function_length": 142,
+        "grade": "N",
+        "inputs": "profile index and four output pointers",
+        "outputs": "resolve effective DPI and optional preparation scale",
+        "unknown": "only ordinary default optional flag path replayed; alternate condition semantics unknown",
+        "stock_W134_equal": true,
+        "span_sha256": "0e70d93ef05ff1a8644f5234013a3490eb8aa6712f7b2afce8b525dca3744d69",
+        "independent_entry": true
+      },
+      {
+        "name": "ordinary_profile_optional_flag",
+        "address": "0xe06899c",
+        "comparison_span_not_function_length": 40,
+        "grade": "S",
+        "inputs": "profile index",
+        "outputs": "ordinary per-profile flag read",
+        "unknown": "meaning/source not assigned",
+        "stock_W134_equal": true,
+        "span_sha256": "3366cf2281dc0eee5ebb764111564edea5bf73ea05c6200bf86eb68e4aaf21a6",
+        "independent_entry": true
+      },
+      {
+        "name": "ordinary_DPI_apply",
+        "address": "0xe068c18",
+        "comparison_span_not_function_length": 114,
+        "grade": "N",
+        "inputs": "active ordinary profile and known mode descriptor",
+        "outputs": "compute effective pair; set software coefficient then ordinary sensor callback",
+        "unknown": "physical callback outcome/generation not proved",
+        "stock_W134_equal": true,
+        "span_sha256": "61cb45c610bec693708978e8c5744df539a98891730cfecebd395a7050850dac",
+        "independent_entry": true
+      },
+      {
+        "name": "axis_coefficient_configure",
+        "address": "0xe0730bc",
+        "comparison_span_not_function_length": 202,
+        "grade": "N",
+        "inputs": "ordinary requested X/Y and output pair pointers",
+        "outputs": "mode4 clamp40000 per axis; GCD reduced ratios; residual reset",
+        "unknown": "mode2 static cap not tested as supported current path",
+        "stock_W134_equal": true,
+        "span_sha256": "432622f581039c1b86f98c8e69159bbb717ea8afda50f8b014f38c9d1e64e1ec",
+        "independent_entry": true
+      },
+      {
+        "name": "temporary_DPI_override_set",
+        "address": "0xe068c98",
+        "comparison_span_not_function_length": 18,
+        "grade": "N",
+        "inputs": "ordinary temporary X/Y pair",
+        "outputs": "store temporary pair and enable then DPI apply",
+        "unknown": "exact user UI mapping name not independently confirmed",
+        "stock_W134_equal": true,
+        "span_sha256": "9024b7dd0dd60ac9f1ddf768198d78da4703f13c7ca8fd45fc3614b3b3e3c477",
+        "independent_entry": true
+      },
+      {
+        "name": "temporary_DPI_override_clear",
+        "address": "0xe068cb8",
+        "comparison_span_not_function_length": 10,
+        "grade": "N",
+        "inputs": "ordinary mapped release boundary",
+        "outputs": "disable temporary pair then DPI apply",
+        "unknown": "physical release delivery not observed",
+        "stock_W134_equal": true,
+        "span_sha256": "b9755e42d9f7a0c6110be36c6a9c22bf0cc438c0aaebe88e42180fc88bdf8e60",
+        "independent_entry": true
+      },
+      {
+        "name": "ordinary_full_profile_apply_prefix",
+        "address": "0xe0708e8",
+        "comparison_span_not_function_length": 82,
+        "grade": "N",
+        "inputs": "selected profile with stored stage table",
+        "outputs": "refresh selected stage effective pair and apply",
+        "unknown": "test stops after ordinary DPI callback; other apply routes not run",
+        "stock_W134_equal": true,
+        "span_sha256": "abf04efaf6cb47318a8a26918935bd193c701822c2679d6479c919237194e972",
+        "independent_entry": true
+      },
+      {
+        "name": "ordinary_button_edge_state",
+        "address": "0x23001e20",
+        "comparison_span_not_function_length": 416,
+        "grade": "S",
+        "inputs": "ordinary button index/edge-related state",
+        "outputs": "uses native per-button record, profile gates, maps ordinary press/release, schedules continuation",
+        "unknown": "exact physical level/pin and debounce time units unknown",
+        "stock_W134_equal": true,
+        "span_sha256": "6cd90c9587015c5d2d0f09799d3a750902f498ea3c26652f77306e987bd0427d",
+        "independent_entry": true
+      },
+      {
+        "name": "ordinary_button_continuation_state",
+        "address": "0x23001fe0",
+        "comparison_span_not_function_length": 370,
+        "grade": "S",
+        "inputs": "ordinary indexed button state and event input",
+        "outputs": "deferred transition handling, mapped press/release/rearm",
+        "unknown": "callback delivery/scheduler and physical time unknown",
+        "stock_W134_equal": true,
+        "span_sha256": "b4d46f4bc7750dd5153cc66180f7dfba8505bf24937e77fc2389dad260dc23f2",
+        "independent_entry": true
+      },
+      {
+        "name": "ordinary_button_continuation_schedule",
+        "address": "0x23001c60",
+        "comparison_span_not_function_length": 34,
+        "grade": "B",
+        "inputs": "ordinary button identifier and native timing result",
+        "outputs": "selects continuation callback or ordinary scheduling branch",
+        "unknown": "opaque helper details and exact user time semantics unknown",
+        "stock_W134_equal": true,
+        "span_sha256": "fd70cb01757252fe9e6f2813500c06cf223570a56a6cdf0933ec8c9bba6806b4",
+        "independent_entry": true
+      },
+      {
+        "name": "ordinary_button_signal_wrapper_a",
+        "address": "0x230021c2",
+        "comparison_span_not_function_length": 10,
+        "grade": "S",
+        "inputs": "ordinary descriptor-derived button id / edge state",
+        "outputs": "known direct button-edge state call boundary",
+        "unknown": "mid-function anchor only; not counted as independent function",
+        "stock_W134_equal": true,
+        "span_sha256": "8dffbb9aa92522c26ffd2b5eea3165306be8ccc922e104d29c8e0dd4c470e612",
+        "independent_entry": false
+      },
+      {
+        "name": "ordinary_button_signal_wrapper_b",
+        "address": "0x23002292",
+        "comparison_span_not_function_length": 6,
+        "grade": "S",
+        "inputs": "ordinary button edge state",
+        "outputs": "known direct button-edge state call boundary",
+        "unknown": "mid-function anchor only; not counted as independent function",
+        "stock_W134_equal": true,
+        "span_sha256": "dd25043e97d00a11e3c1a2608708903febeaed62b8d1087d2a2c941b26d45f5c",
+        "independent_entry": false
+      }
+    ],
+    "independent_new_entries": 11,
+    "mid_function_anchors": 2,
+    "ordinary_direct_branch_anchors_verified": 26,
+    "shared_coefficient_literal_pairs": 7,
+    "ordinary_callback_pointer_pairs": 8,
+    "ordinary_mode4_cap_descriptor_and_coefficient_writer": 40000,
+    "mode2_static_conditional_cap": 30000,
+    "mode2_not_tested_as_legal_current_mode": true,
+    "coefficient_writer_no_encompassing_mask_in_body": true,
+    "caller_real_sched_interleavings_unknown": true,
+    "button_dispatch_constant_press_sites": 2,
+    "constant_release_sites": 2,
+    "dynamic_state_site": 1,
+    "physical_debounce_not_measured": true
+  },
+  "ordinary_native_cases_per_image": 14,
+  "native_equal_stock_W134": true,
+  "cases": [
+    {
+      "case": "separate_XY_preference_only",
+      "active_profile_index": 0,
+      "effective_software_pair": [
+        1600,
+        1600
+      ],
+      "ordinary_sensor_callback_arguments": [],
+      "scale_enable": 0,
+      "x_ratio": [
+        1,
+        1
+      ],
+      "y_ratio": [
+        1,
+        1
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "active_table_initial_stage",
+      "active_profile_index": 0,
+      "effective_software_pair": [
+        3200,
+        1600
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          3200,
+          1600
+        ]
+      ],
+      "scale_enable": 0,
+      "x_ratio": [
+        1,
+        1
+      ],
+      "y_ratio": [
+        1,
+        1
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "active_both_above_cap",
+      "active_profile_index": 0,
+      "effective_software_pair": [
+        45000,
+        50000
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          40000,
+          40000
+        ]
+      ],
+      "scale_enable": 1,
+      "x_ratio": [
+        9,
+        8
+      ],
+      "y_ratio": [
+        5,
+        4
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "same_stage_explicit_reapply_resets_carry",
+      "active_profile_index": 0,
+      "effective_software_pair": [
+        45000,
+        50000
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          40000,
+          40000
+        ]
+      ],
+      "scale_enable": 1,
+      "x_ratio": [
+        9,
+        8
+      ],
+      "y_ratio": [
+        5,
+        4
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "active_exact_cap_and_other_axis_above",
+      "active_profile_index": 0,
+      "effective_software_pair": [
+        40000,
+        41000
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          40000,
+          40000
+        ]
+      ],
+      "scale_enable": 1,
+      "x_ratio": [
+        1,
+        1
+      ],
+      "y_ratio": [
+        41,
+        40
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "inactive_profile_edits_do_not_apply_or_clear_current_carry",
+      "active_profile_index": 0,
+      "effective_software_pair": [
+        40000,
+        41000
+      ],
+      "ordinary_sensor_callback_arguments": [],
+      "scale_enable": 1,
+      "x_ratio": [
+        1,
+        1
+      ],
+      "y_ratio": [
+        41,
+        40
+      ],
+      "carry_xy": [
+        0,
+        -1
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "selected_index_before_deferred_apply_cache_still_initial_fixture",
+      "active_profile_index": 1,
+      "effective_software_pair": [
+        1600,
+        1600
+      ],
+      "ordinary_sensor_callback_arguments": [],
+      "scale_enable": 1,
+      "x_ratio": [
+        1,
+        1
+      ],
+      "y_ratio": [
+        41,
+        40
+      ],
+      "carry_xy": [
+        0,
+        -1
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "ordinary_profile_apply_prefix_refreshes_selected_pair",
+      "active_profile_index": 1,
+      "effective_software_pair": [
+        2000,
+        45000
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          2000,
+          40000
+        ]
+      ],
+      "scale_enable": 1,
+      "x_ratio": [
+        1,
+        1
+      ],
+      "y_ratio": [
+        9,
+        8
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "known_temporary_DPI_override_helper",
+      "active_profile_index": 1,
+      "effective_software_pair": [
+        45000,
+        20000
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          40000,
+          20000
+        ]
+      ],
+      "scale_enable": 1,
+      "x_ratio": [
+        9,
+        8
+      ],
+      "y_ratio": [
+        1,
+        1
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "mode4_rebind_prefix_no_DPI_apply_in_tested_stub",
+      "active_profile_index": 1,
+      "effective_software_pair": [
+        45000,
+        20000
+      ],
+      "ordinary_sensor_callback_arguments": [],
+      "scale_enable": 1,
+      "x_ratio": [
+        9,
+        8
+      ],
+      "y_ratio": [
+        1,
+        1
+      ],
+      "carry_xy": [
+        1,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "ordinary_mode4_init_reapplies_existing_override",
+      "active_profile_index": 1,
+      "effective_software_pair": [
+        45000,
+        20000
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          40000,
+          20000
+        ]
+      ],
+      "scale_enable": 1,
+      "x_ratio": [
+        9,
+        8
+      ],
+      "y_ratio": [
+        1,
+        1
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "known_temporary_DPI_clear_restores_selected_profile",
+      "active_profile_index": 1,
+      "effective_software_pair": [
+        2000,
+        45000
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          2000,
+          40000
+        ]
+      ],
+      "scale_enable": 1,
+      "x_ratio": [
+        1,
+        1
+      ],
+      "y_ratio": [
+        9,
+        8
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "ordinary_profile1_return_retains_its_selected_stage",
+      "active_profile_index": 0,
+      "effective_software_pair": [
+        40000,
+        41000
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          40000,
+          40000
+        ]
+      ],
+      "scale_enable": 1,
+      "x_ratio": [
+        1,
+        1
+      ],
+      "y_ratio": [
+        41,
+        40
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    },
+    {
+      "case": "ordinary_callback_return0_fixture_no_confirmation_of_physical_apply",
+      "active_profile_index": 0,
+      "effective_software_pair": [
+        45000,
+        50000
+      ],
+      "ordinary_sensor_callback_arguments": [
+        [
+          40000,
+          40000
+        ]
+      ],
+      "scale_enable": 1,
+      "x_ratio": [
+        9,
+        8
+      ],
+      "y_ratio": [
+        5,
+        4
+      ],
+      "carry_xy": [
+        0,
+        0
+      ],
+      "actual_sensor_cpi_or_apply_success_measured": false
+    }
+  ],
+  "legal_setting_fixture": "Prior W135 ordinary DPI/table/stage/profile choices only; native same-mode apply uses ordinary descriptor callback stubs.",
+  "unknown": [
+    "Actual CPI accuracy, physical sensor applied timing/return semantics; ordinary optional scale preparation flag semantics.",
+    "Other mode descriptor validity (mode2 cap static only); full resume callback/physical release not executed.",
+    "Ordinary button physical source, exact debounce duration/profile field meaning and actual scheduling interleavings; static new boundary map only."
+  ]
+}

@@ -1,0 +1,721 @@
+{
+  "changed_bytes": 32,
+  "span": [
+    "0xe07f0f2",
+    "0xe07f11e"
+  ],
+  "success_branch": "0xe07f182",
+  "patched_branch_target": "0x0e07f11a",
+  "native_callers": [
+    "0xe07f278",
+    "0xe07f312"
+  ],
+  "native_read_helper": "0xe06db2c",
+  "same_wait_loop": true,
+  "native_read_contract_cases": 16,
+  "single_poll_cases": 48,
+  "unchanged_single_poll_cases": 47,
+  "boot_caller_cases": 48,
+  "terminal_status_cases": 256,
+  "failed_read_cases": 60,
+  "dirty_fail_guard": true,
+  "recovery_plans": 125,
+  "normal_trigger_cases": 16,
+  "recovery_outcomes": {
+    "restore->restore": 117,
+    "original_reset_branch->restore": 7,
+    "original_reset_branch->original_reset_branch": 1
+  },
+  "changed_recovery_plans": [
+    {
+      "plan": [
+        46,
+        1,
+        1
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 47,
+        "attempts": 2,
+        "waits": 47
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        1,
+        24
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 47,
+        "attempts": 2,
+        "waits": 47
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        1,
+        45
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 47,
+        "attempts": 2,
+        "waits": 47
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        1,
+        46
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 47,
+        "attempts": 2,
+        "waits": 47
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        1,
+        47
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 47,
+        "attempts": 2,
+        "waits": 47
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        24,
+        1
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 70,
+        "attempts": 2,
+        "waits": 70
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        24,
+        24
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 70,
+        "attempts": 2,
+        "waits": 70
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        24,
+        45
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 70,
+        "attempts": 2,
+        "waits": 70
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        24,
+        46
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 70,
+        "attempts": 2,
+        "waits": 70
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        24,
+        47
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 70,
+        "attempts": 2,
+        "waits": 70
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        45,
+        1
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 91,
+        "attempts": 2,
+        "waits": 91
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        45,
+        24
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 91,
+        "attempts": 2,
+        "waits": 91
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        45,
+        45
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 91,
+        "attempts": 2,
+        "waits": 91
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        45,
+        46
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 91,
+        "attempts": 2,
+        "waits": 91
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        45,
+        47
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 91,
+        "attempts": 2,
+        "waits": 91
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        46,
+        1
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 93,
+        "attempts": 3,
+        "waits": 93
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        46,
+        24
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 116,
+        "attempts": 3,
+        "waits": 116
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        46,
+        45
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 137,
+        "attempts": 3,
+        "waits": 137
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        46,
+        46
+      ],
+      "old": {
+        "result": "original_reset_branch",
+        "polls": 138,
+        "attempts": 3,
+        "waits": 138
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        46,
+        47
+      ],
+      "old": {
+        "result": "original_reset_branch",
+        "polls": 138,
+        "attempts": 3,
+        "waits": 138
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        47,
+        1
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 93,
+        "attempts": 3,
+        "waits": 93
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        47,
+        24
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 116,
+        "attempts": 3,
+        "waits": 116
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        47,
+        45
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 137,
+        "attempts": 3,
+        "waits": 137
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        47,
+        46
+      ],
+      "old": {
+        "result": "original_reset_branch",
+        "polls": 138,
+        "attempts": 3,
+        "waits": 138
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        46,
+        47,
+        47
+      ],
+      "old": {
+        "result": "original_reset_branch",
+        "polls": 138,
+        "attempts": 3,
+        "waits": 138
+      },
+      "new": {
+        "result": "restore",
+        "polls": 46,
+        "attempts": 1,
+        "waits": 46
+      }
+    },
+    {
+      "plan": [
+        47,
+        46,
+        1
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 93,
+        "attempts": 3,
+        "waits": 93
+      },
+      "new": {
+        "result": "restore",
+        "polls": 92,
+        "attempts": 2,
+        "waits": 92
+      }
+    },
+    {
+      "plan": [
+        47,
+        46,
+        24
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 116,
+        "attempts": 3,
+        "waits": 116
+      },
+      "new": {
+        "result": "restore",
+        "polls": 92,
+        "attempts": 2,
+        "waits": 92
+      }
+    },
+    {
+      "plan": [
+        47,
+        46,
+        45
+      ],
+      "old": {
+        "result": "restore",
+        "polls": 137,
+        "attempts": 3,
+        "waits": 137
+      },
+      "new": {
+        "result": "restore",
+        "polls": 92,
+        "attempts": 2,
+        "waits": 92
+      }
+    },
+    {
+      "plan": [
+        47,
+        46,
+        46
+      ],
+      "old": {
+        "result": "original_reset_branch",
+        "polls": 138,
+        "attempts": 3,
+        "waits": 138
+      },
+      "new": {
+        "result": "restore",
+        "polls": 92,
+        "attempts": 2,
+        "waits": 92
+      }
+    },
+    {
+      "plan": [
+        47,
+        46,
+        47
+      ],
+      "old": {
+        "result": "original_reset_branch",
+        "polls": 138,
+        "attempts": 3,
+        "waits": 138
+      },
+      "new": {
+        "result": "restore",
+        "polls": 92,
+        "attempts": 2,
+        "waits": 92
+      }
+    },
+    {
+      "plan": [
+        47,
+        47,
+        46
+      ],
+      "old": {
+        "result": "original_reset_branch",
+        "polls": 138,
+        "attempts": 3,
+        "waits": 138
+      },
+      "new": {
+        "result": "restore",
+        "polls": 138,
+        "attempts": 3,
+        "waits": 138
+      }
+    }
+  ],
+  "final_poll": {
+    "old_state": 0,
+    "new_state": 1,
+    "polls": 46,
+    "nominal_wait_calls": 46,
+    "original_failure_cleanup": [
+      [
+        "w",
+        127,
+        20,
+        1
+      ],
+      [
+        "w",
+        108,
+        0,
+        1
+      ],
+      [
+        "w",
+        127,
+        0,
+        1
+      ]
+    ],
+    "stock_success_cleanup": [
+      [
+        "w",
+        34,
+        0,
+        1
+      ],
+      [
+        "w",
+        85,
+        0,
+        1
+      ],
+      [
+        "w",
+        64,
+        0,
+        1
+      ],
+      [
+        "w",
+        104,
+        1,
+        1
+      ],
+      [
+        "r",
+        2,
+        0,
+        1
+      ],
+      [
+        "r",
+        3,
+        0,
+        1
+      ],
+      [
+        "r",
+        4,
+        0,
+        1
+      ],
+      [
+        "r",
+        5,
+        0,
+        1
+      ],
+      [
+        "r",
+        6,
+        0,
+        1
+      ],
+      [
+        "w",
+        91,
+        64,
+        1
+      ],
+      [
+        "r",
+        21,
+        183,
+        1
+      ]
+    ]
+  },
+  "physical_latency_measured": false,
+  "physical_deadline_verified": false,
+  "model_only": true,
+  "flash": false,
+  "device_access": false,
+  "candidate_sha256": "874d0e897aeb072bdf15da62380b01b323cd73f0aabb51d89f602746ba16192d",
+  "parent_sha256": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137"
+}

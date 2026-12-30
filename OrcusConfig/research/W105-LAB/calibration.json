@@ -1,0 +1,246 @@
+{
+  "model_only": true,
+  "hardware_timing": false,
+  "images": [
+    "stock",
+    "W102-ZERO-STACK-PREP-LAB",
+    "W104-LAB"
+  ],
+  "cases": [
+    {
+      "first_ready": 1,
+      "success": 1,
+      "waits": 1
+    },
+    {
+      "first_ready": 2,
+      "success": 1,
+      "waits": 2
+    },
+    {
+      "first_ready": 3,
+      "success": 1,
+      "waits": 3
+    },
+    {
+      "first_ready": 4,
+      "success": 1,
+      "waits": 4
+    },
+    {
+      "first_ready": 5,
+      "success": 1,
+      "waits": 5
+    },
+    {
+      "first_ready": 6,
+      "success": 1,
+      "waits": 6
+    },
+    {
+      "first_ready": 7,
+      "success": 1,
+      "waits": 7
+    },
+    {
+      "first_ready": 8,
+      "success": 1,
+      "waits": 8
+    },
+    {
+      "first_ready": 9,
+      "success": 1,
+      "waits": 9
+    },
+    {
+      "first_ready": 10,
+      "success": 1,
+      "waits": 10
+    },
+    {
+      "first_ready": 11,
+      "success": 1,
+      "waits": 11
+    },
+    {
+      "first_ready": 12,
+      "success": 1,
+      "waits": 12
+    },
+    {
+      "first_ready": 13,
+      "success": 1,
+      "waits": 13
+    },
+    {
+      "first_ready": 14,
+      "success": 1,
+      "waits": 14
+    },
+    {
+      "first_ready": 15,
+      "success": 1,
+      "waits": 15
+    },
+    {
+      "first_ready": 16,
+      "success": 1,
+      "waits": 16
+    },
+    {
+      "first_ready": 17,
+      "success": 1,
+      "waits": 17
+    },
+    {
+      "first_ready": 18,
+      "success": 1,
+      "waits": 18
+    },
+    {
+      "first_ready": 19,
+      "success": 1,
+      "waits": 19
+    },
+    {
+      "first_ready": 20,
+      "success": 1,
+      "waits": 20
+    },
+    {
+      "first_ready": 21,
+      "success": 1,
+      "waits": 21
+    },
+    {
+      "first_ready": 22,
+      "success": 1,
+      "waits": 22
+    },
+    {
+      "first_ready": 23,
+      "success": 1,
+      "waits": 23
+    },
+    {
+      "first_ready": 24,
+      "success": 1,
+      "waits": 24
+    },
+    {
+      "first_ready": 25,
+      "success": 1,
+      "waits": 25
+    },
+    {
+      "first_ready": 26,
+      "success": 1,
+      "waits": 26
+    },
+    {
+      "first_ready": 27,
+      "success": 1,
+      "waits": 27
+    },
+    {
+      "first_ready": 28,
+      "success": 1,
+      "waits": 28
+    },
+    {
+      "first_ready": 29,
+      "success": 1,
+      "waits": 29
+    },
+    {
+      "first_ready": 30,
+      "success": 1,
+      "waits": 30
+    },
+    {
+      "first_ready": 31,
+      "success": 1,
+      "waits": 31
+    },
+    {
+      "first_ready": 32,
+      "success": 1,
+      "waits": 32
+    },
+    {
+      "first_ready": 33,
+      "success": 1,
+      "waits": 33
+    },
+    {
+      "first_ready": 34,
+      "success": 1,
+      "waits": 34
+    },
+    {
+      "first_ready": 35,
+      "success": 1,
+      "waits": 35
+    },
+    {
+      "first_ready": 36,
+      "success": 1,
+      "waits": 36
+    },
+    {
+      "first_ready": 37,
+      "success": 1,
+      "waits": 37
+    },
+    {
+      "first_ready": 38,
+      "success": 1,
+      "waits": 38
+    },
+    {
+      "first_ready": 39,
+      "success": 1,
+      "waits": 39
+    },
+    {
+      "first_ready": 40,
+      "success": 1,
+      "waits": 40
+    },
+    {
+      "first_ready": 41,
+      "success": 1,
+      "waits": 41
+    },
+    {
+      "first_ready": 42,
+      "success": 1,
+      "waits": 42
+    },
+    {
+      "first_ready": 43,
+      "success": 1,
+      "waits": 43
+    },
+    {
+      "first_ready": 44,
+      "success": 1,
+      "waits": 44
+    },
+    {
+      "first_ready": 45,
+      "success": 1,
+      "waits": 45
+    },
+    {
+      "first_ready": 46,
+      "success": 0,
+      "waits": 46
+    },
+    {
+      "first_ready": 47,
+      "success": 0,
+      "waits": 46
+    }
+  ]
+}

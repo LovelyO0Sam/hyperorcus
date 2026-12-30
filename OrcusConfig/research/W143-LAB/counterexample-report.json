@@ -1,0 +1,77 @@
+{
+  "evidence_kind": "synthetic_models_only, never ORCUS sensor data",
+  "pinned_W121_source": {
+    "analyze.py": "4ead037d90b6f9c8e093e99c1c6bbf3d39cd7ad10f1e3eb0cd3b4a3f75a80cba",
+    "test_analysis.py": "b6fb7f98bdd4af04aa412b85a211176fa1c38cae9057998369297141b6b54988"
+  },
+  "identical_visible_event_digest": "ee18e2c0727ad8a189e51c3239217b84e84604f85291214d9004171ede8bdbf0",
+  "unchanged_W121_reports_identical": true,
+  "unchanged_W121_optical_criteria_met": true,
+  "unchanged_W121_exposure_candidate": false,
+  "W121_scored_microframes": 10080,
+  "W121_optical_histogram": {
+    "1": 10080
+  },
+  "W121_USB_data_histogram_by_segment": [
+    {
+      "1": 3360
+    },
+    {
+      "1": 3360
+    },
+    {
+      "1": 3360
+    }
+  ],
+  "W121_circular_phase": {
+    "n": 10080,
+    "concentration": 0.9999873669529149,
+    "mean_cycle": 0.16,
+    "absolute_residual_us": {
+      "n": 10080,
+      "min_us": 0.0,
+      "median_us": 0.10000000000000286,
+      "p95_us": 0.14999999999999736,
+      "p99_us": 0.14999999999999736,
+      "max_us": 0.14999999999999736
+    }
+  },
+  "W143_hidden_world_results": {
+    "tracking_only": {
+      "model_roles": {
+        "tracking": 10080
+      },
+      "model_payload_links": {
+        "independent_payload_candidate": 10080
+      },
+      "unique_same_bin_candidates": 10080,
+      "scope_statuses": [
+        "MODEL_ONLY_SCOPE_CANDIDATE",
+        "MODEL_ONLY_SCOPE_CANDIDATE",
+        "MODEL_ONLY_SCOPE_CANDIDATE"
+      ]
+    },
+    "mixed_roles": {
+      "model_roles": {
+        "tracking": 7560,
+        "nontracking": 2520
+      },
+      "model_payload_links": {
+        "independent_payload_candidate": 7560,
+        "reused_frame_reference": 2520
+      },
+      "unique_same_bin_candidates": 5040,
+      "scope_statuses": [
+        "BLOCKED_OR_NOT_ONE_TO_ONE_IN_SUPPLIED_SCOPE",
+        "BLOCKED_OR_NOT_ONE_TO_ONE_IN_SUPPLIED_SCOPE",
+        "BLOCKED_OR_NOT_ONE_TO_ONE_IN_SUPPLIED_SCOPE"
+      ]
+    }
+  },
+  "note": "The periodic nontracking pattern and repeated payload links are invented adversarial statistical fixtures, not descriptions or measurements of any PixArt/ORCUS mechanism. W121 appropriately cannot see frame role or USB payload identity; it does not claim it can.",
+  "hardware_verified": false,
+  "SensorLock_verified": false,
+  "frame_sync_verified": false,
+  "physical_latency_measured": false,
+  "actuator_allowed": false
+}

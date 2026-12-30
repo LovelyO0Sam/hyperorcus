@@ -1,0 +1,19 @@
+ORCUS/Crystal 1.10 official-stock verification
+source installers verified by extraction: 2
+embedded firmware HEX verified in installer payloads: 3/3
+embedded mouse firmware members: 1 (CPURAD only)
+extracted HEX images verified: 3/3
+raw BIN matches HEX payloads: 3/3
+decompiled Ghidra functions: 3231
+decompiled C files: 3231 (3,072,850 bytes)
+instructions: 111046; instruction bytes: 286194
+instruction bytes outside functions: 10 (five data-like instructions in receiver CPURAD)
+unresolved code references: 0
+Ghidra warning files: 617; warning lines: 1329
+receiver CPUAPP binary identical to 0.0.1.9: yes
+receiver CPURAD differing bytes vs 0.0.1.9: 1 at 0xe0b3101 (09 -> 0a)
+mouse CPURAD raw growth vs 0.0.1.9: 175780 -> 176020 bytes (+240)
+mouse high-confidence monotonic function anchors: 1266; equal normalized instruction sequences: 1255; differing: 11
+mouse CPUAPP independent readable image present: no
+new mouse CPURAD code reads/validates CPUAPP area 0x0e030000..0x0e037f00
+manifest verification: checked if present

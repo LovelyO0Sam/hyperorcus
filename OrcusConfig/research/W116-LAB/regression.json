@@ -1,0 +1,135 @@
+{
+  "patch": {
+    "local_snapshot": {
+      "changed_bytes": 42,
+      "flash_ranges": [
+        [
+          "0xe06e0ee",
+          "0xe06e100"
+        ],
+        [
+          "0xe08b59c",
+          "0xe08b5b6"
+        ]
+      ],
+      "no_direct_interior_entry": true,
+      "scratch_literal_sites": [
+        "0xe06e10c",
+        "0xe08b5d0"
+      ],
+      "class_callback_and_submit_pinned": true
+    },
+    "claim_changed_bytes": 69,
+    "submit_callers": [
+      "0xe06e0fc",
+      "0x23002902",
+      "0x23002c9a"
+    ],
+    "native_descriptor_unchanged": true,
+    "exclusive_monitor_cleared_on_busy_refusal": true,
+    "queue_layout_unchanged": true
+  },
+  "serialized_fixture": [
+    {
+      "group": 0,
+      "cases": 1536,
+      "differences": []
+    },
+    {
+      "group": 1,
+      "cases": 8,
+      "differences": []
+    },
+    {
+      "group": 2,
+      "cases": 20,
+      "differences": []
+    }
+  ],
+  "third_caller_cases": 48,
+  "conditional_double_entry": {
+    "stock": {
+      "final_return": 0,
+      "submissions": [
+        "6162636465666768",
+        "4142434445464748"
+      ],
+      "stable_after": "4142434445464748",
+      "previous_descriptor_bytes_preserved": false
+    },
+    "new": {
+      "final_return": 255,
+      "submissions": [
+        "6162636465666768"
+      ],
+      "stable_after": "6162636465666768",
+      "previous_descriptor_bytes_preserved": true
+    }
+  },
+  "scratch_contender": [
+    {
+      "old": {
+        "order": "before",
+        "delivered": "4142434445464748",
+        "winner_expected": "6162636465666768",
+        "matches": false
+      },
+      "new": {
+        "order": "before",
+        "delivered": "6162636465666768",
+        "winner_expected": "6162636465666768",
+        "matches": true
+      }
+    },
+    {
+      "old": {
+        "order": "after",
+        "delivered": "4142434445464748",
+        "winner_expected": "6162636465666768",
+        "matches": false
+      },
+      "new": {
+        "order": "after",
+        "delivered": "6162636465666768",
+        "winner_expected": "6162636465666768",
+        "matches": true
+      }
+    }
+  ],
+  "exclusive_retry": [
+    {
+      "exclusive_statuses": [
+        1,
+        0
+      ],
+      "other_claim": false,
+      "release_retry": false,
+      "submissions": 1,
+      "final_busy": 1
+    },
+    {
+      "exclusive_statuses": [
+        1
+      ],
+      "other_claim": true,
+      "release_retry": false,
+      "submissions": 0,
+      "final_busy": 1
+    },
+    {
+      "exclusive_statuses": [
+        1,
+        0
+      ],
+      "other_claim": false,
+      "release_retry": true,
+      "submissions": 1,
+      "final_busy": 0
+    }
+  ],
+  "hardware_tested": false,
+  "actual_irq_reachability": false,
+  "physical_latency": false,
+  "queue_epoch_not_proven": true,
+  "candidate_sha256": "7161332ca4a1c1cc310efa0c18cabd105ce4d69275a0ee028cbc2d462230ed09"
+}

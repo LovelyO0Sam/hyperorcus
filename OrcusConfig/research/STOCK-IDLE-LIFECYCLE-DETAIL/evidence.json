@@ -1,0 +1,678 @@
+{
+  "actual_normal_motion_or_button_physical_wake_source_proven": false,
+  "actual_sleep_timeout_or_physical_wake_latency_measured": false,
+  "native_per_image": {
+    "native_rearm_marker": {
+      "actual_linked_timeout_list_and_shutdown_delivery_not_executed": true,
+      "native_ordinary_cancel_clears_marker": true,
+      "native_same_work_rearm_seconds": [
+        60,
+        300
+      ],
+      "prior_pending_marker_rearmed_on_same_object": true,
+      "timeout_insert_requests": [
+        [
+          587245328,
+          1875000,
+          0
+        ],
+        [
+          587245328,
+          9375000,
+          0
+        ]
+      ]
+    },
+    "ordinary_activity_refresh_requests": [
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": null,
+        "ordinary_RF_kind_attempts": [],
+        "ordinary_refresh_request_count": 0,
+        "ordinary_wired_source_count": 0,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 0,
+        "transport_fixture": "wired",
+        "valid_decoded_xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": null,
+        "ordinary_RF_kind_attempts": [],
+        "ordinary_refresh_request_count": 0,
+        "ordinary_wired_source_count": 1,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 0,
+        "transport_fixture": "wired",
+        "valid_decoded_xy": [
+          5,
+          -3
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": null,
+        "ordinary_RF_kind_attempts": [],
+        "ordinary_refresh_request_count": 0,
+        "ordinary_wired_source_count": 1,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 1,
+        "transport_fixture": "wired",
+        "valid_decoded_xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": null,
+        "ordinary_RF_kind_attempts": [],
+        "ordinary_refresh_request_count": 0,
+        "ordinary_wired_source_count": 1,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 1,
+        "transport_fixture": "wired",
+        "valid_decoded_xy": [
+          5,
+          -3
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": 0,
+        "ordinary_RF_kind_attempts": [],
+        "ordinary_refresh_request_count": 0,
+        "ordinary_wired_source_count": 0,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 0,
+        "transport_fixture": "wireless",
+        "valid_decoded_xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": 1,
+        "ordinary_RF_kind_attempts": [],
+        "ordinary_refresh_request_count": 0,
+        "ordinary_wired_source_count": 0,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 0,
+        "transport_fixture": "wireless",
+        "valid_decoded_xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": 0,
+        "ordinary_RF_kind_attempts": [
+          9
+        ],
+        "ordinary_refresh_request_count": 1,
+        "ordinary_wired_source_count": 0,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 0,
+        "transport_fixture": "wireless",
+        "valid_decoded_xy": [
+          5,
+          -3
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": 1,
+        "ordinary_RF_kind_attempts": [
+          9
+        ],
+        "ordinary_refresh_request_count": 1,
+        "ordinary_wired_source_count": 0,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 0,
+        "transport_fixture": "wireless",
+        "valid_decoded_xy": [
+          5,
+          -3
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": 0,
+        "ordinary_RF_kind_attempts": [
+          8
+        ],
+        "ordinary_refresh_request_count": 0,
+        "ordinary_wired_source_count": 0,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 1,
+        "transport_fixture": "wireless",
+        "valid_decoded_xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": 1,
+        "ordinary_RF_kind_attempts": [
+          8
+        ],
+        "ordinary_refresh_request_count": 1,
+        "ordinary_wired_source_count": 0,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 1,
+        "transport_fixture": "wireless",
+        "valid_decoded_xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": 0,
+        "ordinary_RF_kind_attempts": [
+          9,
+          8
+        ],
+        "ordinary_refresh_request_count": 1,
+        "ordinary_wired_source_count": 0,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 1,
+        "transport_fixture": "wireless",
+        "valid_decoded_xy": [
+          5,
+          -3
+        ]
+      },
+      {
+        "actual_decoded_motion_callback_count": 1,
+        "ordinary_RF_accept_fixture": 1,
+        "ordinary_RF_kind_attempts": [
+          9,
+          8
+        ],
+        "ordinary_refresh_request_count": 1,
+        "ordinary_wired_source_count": 0,
+        "refresh_hardware_guard_and_full_work_scheduling_not_executed_here": true,
+        "synthetic_ordinary_pending_wheel": 1,
+        "transport_fixture": "wireless",
+        "valid_decoded_xy": [
+          5,
+          -3
+        ]
+      }
+    ],
+    "ordinary_resume_software_state": {
+      "actual_thread_switch_or_physical_button_motion_wake_not_proven": true,
+      "ordinary_resume_tcb_state": [
+        128,
+        16,
+        0
+      ],
+      "repeated_request_unsuspended_no_new_scheduler_select": true,
+      "same_registered_resume_thread": true
+    },
+    "ordinary_sleep_scheduler": {
+      "internal_helper_trigger_unknown": true,
+      "internal_single_request_guard_blocks_duplicate_and_refresh": true,
+      "legal_preset_timeout_routes": [
+        {
+          "legal_ui_preset": true,
+          "same_shutdown_work": true,
+          "seconds_argument": 60,
+          "timeout_ticks": 1875000
+        },
+        {
+          "legal_ui_preset": true,
+          "same_shutdown_work": true,
+          "seconds_argument": 300,
+          "timeout_ticks": 9375000
+        },
+        {
+          "legal_ui_preset": true,
+          "same_shutdown_work": true,
+          "seconds_argument": 600,
+          "timeout_ticks": 18750000
+        },
+        {
+          "legal_ui_preset": true,
+          "same_shutdown_work": true,
+          "seconds_argument": 900,
+          "timeout_ticks": 28125000
+        },
+        {
+          "legal_ui_preset": true,
+          "same_shutdown_work": true,
+          "seconds_argument": 1200,
+          "timeout_ticks": 37500000
+        },
+        {
+          "legal_ui_preset": true,
+          "same_shutdown_work": true,
+          "seconds_argument": 1500,
+          "timeout_ticks": 46875000
+        },
+        {
+          "legal_ui_preset": false,
+          "same_shutdown_work": true,
+          "seconds_argument": 1,
+          "timeout_ticks": 31250
+        },
+        {
+          "legal_ui_preset": false,
+          "same_shutdown_work": true,
+          "seconds_argument": 30,
+          "timeout_ticks": 937500
+        }
+      ],
+      "open_guard_stopped_before_unknown_hardware": true,
+      "registered_shutdown_callback": true
+    },
+    "settings": {
+      "legal_rate_selector0_echo_not_storage_proof": true,
+      "legal_sleep_write_readbacks": [
+        {
+          "active_profile": 1,
+          "legal_seconds": 60,
+          "native_readback": 60,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 1,
+          "save_request_seen": true,
+          "transport_selector_fixture": 0
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 60,
+          "native_readback": 60,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 0
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 300,
+          "native_readback": 300,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 0
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 600,
+          "native_readback": 600,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 0
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 900,
+          "native_readback": 900,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 0
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 1200,
+          "native_readback": 1200,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 0
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 1500,
+          "native_readback": 1500,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 0
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 60,
+          "native_readback": 60,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [
+            [
+              0,
+              60
+            ]
+          ],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 1
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 300,
+          "native_readback": 300,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [
+            [
+              0,
+              60
+            ]
+          ],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 1
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 600,
+          "native_readback": 600,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [
+            [
+              0,
+              60
+            ]
+          ],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 1
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 900,
+          "native_readback": 900,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [
+            [
+              0,
+              60
+            ]
+          ],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 1
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 1200,
+          "native_readback": 1200,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [
+            [
+              0,
+              60
+            ]
+          ],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 1
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 1500,
+          "native_readback": 1500,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [
+            [
+              0,
+              60
+            ]
+          ],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 1
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 600,
+          "native_readback": 600,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [
+            [
+              0,
+              600
+            ]
+          ],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 1,
+          "save_request_seen": true,
+          "transport_selector_fixture": 1
+        },
+        {
+          "active_profile": 2,
+          "legal_seconds": 900,
+          "native_readback": 900,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [
+            [
+              1,
+              1500
+            ]
+          ],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 1,
+          "save_request_seen": true,
+          "transport_selector_fixture": 1
+        },
+        {
+          "active_profile": 1,
+          "legal_seconds": 300,
+          "native_readback": 300,
+          "only_sleep_halfword_changed": true,
+          "ordinary_refresh_boundary": [
+            [
+              0,
+              900
+            ]
+          ],
+          "ordinary_report_divider_fixture_retained": true,
+          "profile": 2,
+          "save_request_seen": true,
+          "transport_selector_fixture": 1
+        }
+      ],
+      "physical_applied_rate_and_sleep_timer_not_measured": true,
+      "profile_select_defers_full_apply": true,
+      "rate_before": 128,
+      "rate_change_preserved_sleep_halfword": true,
+      "selector0_actual_readback": "0280",
+      "selector0_echo": "0201",
+      "selector1_actual_rate_code": 1,
+      "sleep_change_preserved_rate_byte": true
+    }
+  },
+  "pins": {
+    "STOCK-BUTTON-RECOVERY-DETAIL/verify_button_recovery.py": "d05f695cbc887aaea86c9e5038b92a00881d57ed2fe76ae9197beb80f93a638d",
+    "STOCK-MOUSE-FUNCTION-DETAIL/verify_detail.py": "2fe6625fd0eda39dd26e4bbabf54500ad022a4270d643475b6903e41e6c3a314",
+    "STOCK-WHEEL-IDLE-DETAIL/evidence.json": "6c7be6126201ce37dd3414493e819d2476e18f83658698622599dd1797fd0221",
+    "W135-LAB/FactoryProtocol.cs": "e380dba461da0b531c571d0827b1d6cdad7d15eca69287ed7c4350d0c52b0d15",
+    "W135-LAB/native_differential.py": "16aea710cf61a9f43581bb5c361a0f2fc38665c60f7748137721e0ac5a752ca5",
+    "W146-LAB/check146.py": "0e123bb2b67525dc47d0a3ef1a1e11012a434e4a20c331fa73ff73de4d1be691",
+    "W158-LAB/audit158.py": "704e5f71aef7a468eb87b1b8ace896f7585b71f05468d369c00bf8d977180907",
+    "W159-LAB/audit159.py": "3ae84a8110a7df074ac1224f3b6e932da6ac0449488b6ac98f1ba2735f8d8a9f"
+  },
+  "scope": "known ordinary profile/lifecycle/native CPU only; no physical device/MMIO or firmware write",
+  "static": {
+    "entries": [
+      {
+        "address": "0xe0722d0",
+        "comparison_span_not_function_length": 66,
+        "grade": "N+",
+        "meaning": "legal ordinary sleep profile value storage and known refresh request",
+        "name": "ordinary_sleep_setter_branch",
+        "sha256": "78ce02933803733596ffe88b75d589246030f5876011d22f152687beb932eb91"
+      },
+      {
+        "address": "0xe072312",
+        "comparison_span_not_function_length": 28,
+        "grade": "N+",
+        "meaning": "specified ordinary profile seconds readback",
+        "name": "ordinary_sleep_readback_branch",
+        "sha256": "d3d76c07b7e5fa58f280be5296a39784cf314d453935934743a257bac9b6ee6c"
+      },
+      {
+        "address": "0xe070d7a",
+        "comparison_span_not_function_length": 52,
+        "grade": "N+",
+        "meaning": "selector1 stores ordinary profile rate code; selector0 bypasses store",
+        "name": "ordinary_rate_setter_selector_branch",
+        "sha256": "6b6adea95ab18d5ae9dd4a06985c88ec4776a985555a22ede19733f45a3bed75"
+      },
+      {
+        "address": "0xe06ffc8",
+        "comparison_span_not_function_length": 8,
+        "grade": "N",
+        "meaning": "ordinary software selector byte, physical route not observed",
+        "name": "ordinary_transport_selector_getter",
+        "sha256": "e20e535770bcffe5d4ac38381550d90a3b2f4063337a87a10ef7158b11a3827d"
+      },
+      {
+        "address": "0xe06d4b4",
+        "comparison_span_not_function_length": 16,
+        "grade": "N+",
+        "meaning": "ordinary registered shutdown work object",
+        "name": "ordinary_sleep_work_init",
+        "sha256": "c994c355d726344f93e515aa8694f1df636d18b1cf3fbf582608901f1459efc2"
+      },
+      {
+        "address": "0xe06d4c4",
+        "comparison_span_not_function_length": 24,
+        "grade": "N+",
+        "meaning": "ordinary zero versus positive seconds timeout request",
+        "name": "ordinary_sleep_schedule_dispatch",
+        "sha256": "b949e8625dfd764cf0be9afa18ee1fb71c7c7a06b1edf338cb8e8e0ce766fa2e"
+      },
+      {
+        "address": "0xe06d1a0",
+        "comparison_span_not_function_length": 56,
+        "grade": "N+",
+        "meaning": "normal timeout seconds times31250 into same original work object",
+        "name": "ordinary_sleep_seconds_to_ticks",
+        "sha256": "6c0c96afba71bfb467dced54432d8ca4a8f1e789466468bc483eaa0a047f12d1"
+      },
+      {
+        "address": "0xe06d678",
+        "comparison_span_not_function_length": 10,
+        "grade": "N+",
+        "meaning": "ordinary software flag suppresses refresh; stop before unknown hardware-state check",
+        "name": "ordinary_sleep_refresh_software_guard",
+        "sha256": "aa88a7df38407f517c415ef2ece47eee0f4f0e54b920fa6f1e6d2b05bc7571ed"
+      },
+      {
+        "address": "0xe06d698",
+        "comparison_span_not_function_length": 42,
+        "grade": "S",
+        "meaning": "ordinary status8 selects active profile timeout, otherwise30; actual guard/transport state not established",
+        "name": "ordinary_sleep_refresh_after_guard_static_fragment",
+        "sha256": "6b8a0119fee9fff363f0bd2a96d3d982d68fd5350eb96b0804994ae869669f9b"
+      },
+      {
+        "address": "0xe06d6d4",
+        "comparison_span_not_function_length": 32,
+        "grade": "N+",
+        "meaning": "only first software request sets ordinary gate and schedules1; caller unknown",
+        "name": "ordinary_single_request_guarded_helper",
+        "sha256": "5b0290e7f3a75238079a626466e9dc6a48d0f4efe95c43cce8039654914dce84"
+      },
+      {
+        "address": "0xe06d6f8",
+        "comparison_span_not_function_length": 44,
+        "grade": "S",
+        "meaning": "another guarded ordinary one-unit scheduler request; trigger unknown, not executed",
+        "name": "ordinary_alternate_1unit_request_prefix",
+        "sha256": "43d30759bea53475bd16e278e97a7c1d8707aeb9ce58612fac700856b0c4133d"
+      },
+      {
+        "address": "0xe06d4a8",
+        "comparison_span_not_function_length": 12,
+        "grade": "N+",
+        "meaning": "normal resume TCB passed to ordinary scheduler request",
+        "name": "ordinary_resume_request_wrapper",
+        "sha256": "418d3809e6f157255e248ee30bd676d757ea07303f77b3d5aef9f71259a8a5b0"
+      },
+      {
+        "address": "0xe06d28c",
+        "comparison_span_not_function_length": 12,
+        "grade": "N+",
+        "meaning": "same TCB passed to normal scheduler suspend routine",
+        "name": "ordinary_resume_self_suspend_wrapper",
+        "sha256": "a2b745ace92e3e2b895201756862787cd8a5471b3f2a954563dbd70484d2b14b"
+      },
+      {
+        "address": "0xe07e0bc",
+        "comparison_span_not_function_length": 42,
+        "grade": "N+",
+        "meaning": "normal RTOS suspended bit cleared before scheduler selection",
+        "name": "ordinary_thread_resume_marker_prefix",
+        "sha256": "9a5ae86cf01a783aa5bcb78723d12d06a95ff0df95b7848cd8292d5d177568a0"
+      },
+      {
+        "address": "0xe07de80",
+        "comparison_span_not_function_length": 44,
+        "grade": "N+",
+        "meaning": "normal self-suspend state bit set before real scheduler operation",
+        "name": "ordinary_thread_self_suspend_marker_prefix",
+        "sha256": "d4a769790c027b81bc68074fa4fea927c50a4ec273749350ac252dd4d6ffe0fa"
+      },
+      {
+        "address": "0xe06d60c",
+        "comparison_span_not_function_length": 4,
+        "grade": "S",
+        "meaning": "normal shutdown path later requests same resume TCB; actual wake antecedent unknown",
+        "name": "ordinary_resume_shutdown_call_anchor",
+        "sha256": "13e3b1fd0898e7ac7b60cc62180734e180425e53364a3908f55508bc7c79b034"
+      },
+      {
+        "address": "0xe072f90",
+        "comparison_span_not_function_length": 4,
+        "grade": "N+",
+        "meaning": "ordinary native input report path requests timer refresh under actual branch conditions",
+        "name": "ordinary_wireless_motion_refresh_call_anchor",
+        "sha256": "bfb014b2228f8eb6abe3d1f143f21207ab58dfc6c70dc7bf6b4296639add6540"
+      },
+      {
+        "address": "0xe06be90",
+        "comparison_span_not_function_length": 4,
+        "grade": "S",
+        "meaning": "alternate ordinary button release branch, no active usage proof",
+        "name": "ordinary_alternate_button_release_refresh_anchor",
+        "sha256": "305540692fee6f2c9924177b6e3e72f8bb4c253cb8e4c485d0ff14c266078bdc"
+      }
+    ],
+    "legal_sleep_work_callback_is_original_shutdown": true,
+    "ordinary_one_unit_request_caller_unknown": true,
+    "ordinary_rate_profile_byte_offset": 85,
+    "ordinary_refresh_unknown_hardware_guard_not_executed": true,
+    "ordinary_sleep_profile_halfword_offset": 16,
+    "physical_motion_or_button_wake_source_not_proven": true
+  },
+  "stock_W134_identical": true
+}
+

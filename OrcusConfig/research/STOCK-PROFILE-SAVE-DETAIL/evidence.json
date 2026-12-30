@@ -1,0 +1,335 @@
+{
+  "no_device": true,
+  "no_MMIO": true,
+  "no_firmware_output": true,
+  "no_persistence_backend_execution_or_analysis": true,
+  "source_pin_count": 8,
+  "static": {
+    "spans": [
+      {
+        "name": "known_save_common_software_selector_prefix",
+        "start": "0xe0737f4",
+        "end_exclusive": "0xe073808",
+        "comparison_span_not_full_function_size": 20,
+        "sha256": "0b0497789894744257c65b40dd557cba490e769d0908b7fe94ec9cde2f4e8e15",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_type8_global_dirty_and_tail",
+        "start": "0xe07381c",
+        "end_exclusive": "0xe07383a",
+        "comparison_span_not_full_function_size": 30,
+        "sha256": "c98bbdaf36f4fc4741c54f00c8d6b4701772157b902eb3957273b2d1918e8818",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_type8_work_request_wrapper",
+        "start": "0xe073588",
+        "end_exclusive": "0xe073598",
+        "comparison_span_not_full_function_size": 16,
+        "sha256": "45d235b458a9390ce2a6fb9295e34629a5adff17d2252780ef5b5a0bc57342bc",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_inactive_DPI_table_no_save_branch",
+        "start": "0xe070df4",
+        "end_exclusive": "0xe070dfa",
+        "comparison_span_not_full_function_size": 6,
+        "sha256": "15327fd22e751d8a54f6ac6c60597c6116894f09b7bde8863c8422ffd88405fb",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_active_DPI_table_save_call",
+        "start": "0xe070e52",
+        "end_exclusive": "0xe070e5a",
+        "comparison_span_not_full_function_size": 8,
+        "sha256": "1df1f1efb346ac3f5a19ce8145824d19c39996fcaa8aa91100b44dfac832aa0e",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_stage_save_call",
+        "start": "0xe070fc4",
+        "end_exclusive": "0xe070fcc",
+        "comparison_span_not_full_function_size": 8,
+        "sha256": "9d3dd16cf1b71d5504324edc2d089ee2d05832f86fa0a480fc50d8fda6e54b70",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "known_profile_change_save_call",
+        "start": "0xe0721b6",
+        "end_exclusive": "0xe0721c4",
+        "comparison_span_not_full_function_size": 14,
+        "sha256": "32306c198a490e7d3fa43e128821bf8d2f3717f5740303179f810759330e9566",
+        "stock_W134_equal": true
+      }
+    ],
+    "ordinary_type8_global_dirty_OR": 4,
+    "ordinary_deferred_request_ticks": 18750,
+    "persist_payload_not_associated_with_profile_in_request_arguments": true,
+    "previously_scoped_shutdown_prefix": {
+      "native_not_executed": true,
+      "comparison_span": [
+        "0xe06d538",
+        "0xe06d5e4"
+      ],
+      "sha256": "feb221cb61b9164bf6e674ad5a20b748fe305e75377d263242d393244b614fde",
+      "known_direct_save_or_schedule_call_targets_found": [],
+      "other_calls_and_later_shutdown_unexamined": true
+    },
+    "physical_persistence_backend_not_examined": true
+  },
+  "stock_W134_native_equal": true,
+  "independent_followup_sequences_per_image": 5,
+  "active_DPI_table_control_per_image": 1,
+  "existing_pending_request_control_per_image": 1,
+  "evidence": {
+    "sequences": [
+      {
+        "case": "select_new_profile",
+        "initial_inactive_table": {
+          "profile2_table_readback": [
+            [
+              1600,
+              1600
+            ],
+            [
+              3200,
+              3200
+            ]
+          ],
+          "active_profile": 1,
+          "global_dirty_mask": 0,
+          "software_events": [],
+          "work_request_count": 0
+        },
+        "followup_software_events": [
+          "idle_refresh_request",
+          "same_global_save_work_request",
+          "profile_apply_defer"
+        ],
+        "dirty_after_followup": 4,
+        "work_requests": [
+          {
+            "work_identity": "same_known_ordinary_global_work",
+            "timeout_ticks": 18750,
+            "dirty_mask": 4,
+            "selected_profile": 2,
+            "observed_profile2_stage_table": [
+              [
+                1600,
+                1600
+              ],
+              [
+                3200,
+                3200
+              ]
+            ],
+            "observation_is_fixture_not_serialization": true
+          }
+        ],
+        "profile2_table_still_in_ordinary_RAM": true,
+        "actual_save_inclusion_unknown": true
+      },
+      {
+        "case": "select_same_profile",
+        "initial_inactive_table": {
+          "profile2_table_readback": [
+            [
+              1600,
+              1600
+            ],
+            [
+              3200,
+              3200
+            ]
+          ],
+          "active_profile": 1,
+          "global_dirty_mask": 0,
+          "software_events": [],
+          "work_request_count": 0
+        },
+        "followup_software_events": [],
+        "dirty_after_followup": 0,
+        "work_requests": [],
+        "profile2_table_still_in_ordinary_RAM": true,
+        "actual_save_inclusion_unknown": true
+      },
+      {
+        "case": "active_profile_LOD",
+        "initial_inactive_table": {
+          "profile2_table_readback": [
+            [
+              1600,
+              1600
+            ],
+            [
+              3200,
+              3200
+            ]
+          ],
+          "active_profile": 1,
+          "global_dirty_mask": 0,
+          "software_events": [],
+          "work_request_count": 0
+        },
+        "followup_software_events": [
+          "idle_refresh_request",
+          "same_global_save_work_request"
+        ],
+        "dirty_after_followup": 4,
+        "work_requests": [
+          {
+            "work_identity": "same_known_ordinary_global_work",
+            "timeout_ticks": 18750,
+            "dirty_mask": 4,
+            "selected_profile": 1,
+            "observed_profile2_stage_table": [
+              [
+                1600,
+                1600
+              ],
+              [
+                3200,
+                3200
+              ]
+            ],
+            "observation_is_fixture_not_serialization": true
+          }
+        ],
+        "profile2_table_still_in_ordinary_RAM": true,
+        "actual_save_inclusion_unknown": true
+      },
+      {
+        "case": "inactive_profile_stage",
+        "initial_inactive_table": {
+          "profile2_table_readback": [
+            [
+              1600,
+              1600
+            ],
+            [
+              3200,
+              3200
+            ]
+          ],
+          "active_profile": 1,
+          "global_dirty_mask": 0,
+          "software_events": [],
+          "work_request_count": 0
+        },
+        "followup_software_events": [
+          "idle_refresh_request",
+          "same_global_save_work_request"
+        ],
+        "dirty_after_followup": 4,
+        "work_requests": [
+          {
+            "work_identity": "same_known_ordinary_global_work",
+            "timeout_ticks": 18750,
+            "dirty_mask": 4,
+            "selected_profile": 1,
+            "observed_profile2_stage_table": [
+              [
+                1600,
+                1600
+              ],
+              [
+                3200,
+                3200
+              ]
+            ],
+            "observation_is_fixture_not_serialization": true
+          }
+        ],
+        "profile2_table_still_in_ordinary_RAM": true,
+        "actual_save_inclusion_unknown": true
+      },
+      {
+        "case": "active_motion_sync_selector0",
+        "initial_inactive_table": {
+          "profile2_table_readback": [
+            [
+              1600,
+              1600
+            ],
+            [
+              3200,
+              3200
+            ]
+          ],
+          "active_profile": 1,
+          "global_dirty_mask": 0,
+          "software_events": [],
+          "work_request_count": 0
+        },
+        "followup_software_events": [
+          "same_global_save_work_request"
+        ],
+        "dirty_after_followup": 4,
+        "work_requests": [
+          {
+            "work_identity": "same_known_ordinary_global_work",
+            "timeout_ticks": 18750,
+            "dirty_mask": 4,
+            "selected_profile": 1,
+            "observed_profile2_stage_table": [
+              [
+                1600,
+                1600
+              ],
+              [
+                3200,
+                3200
+              ]
+            ],
+            "observation_is_fixture_not_serialization": true
+          }
+        ],
+        "profile2_table_still_in_ordinary_RAM": true,
+        "actual_save_inclusion_unknown": true
+      }
+    ],
+    "active_control": {
+      "case": "ordinary_active_DPI_table_control",
+      "active_table_readback": true,
+      "software_events": [
+        "idle_refresh_request",
+        "same_global_save_work_request"
+      ],
+      "global_dirty_mask": 4,
+      "work_requests": 1,
+      "actual_persistence_unknown": true
+    },
+    "pending_control": {
+      "case": "earlier_normal_save_request_then_inactive_table_then_stage",
+      "dirty_after_existing_request": 4,
+      "no_new_request_on_inactive_table": true,
+      "second_normal_work_request_same_existing_identity": true,
+      "second_request_fixture_observations": {
+        "work_identity": "same_known_ordinary_global_work",
+        "timeout_ticks": 18750,
+        "dirty_mask": 4,
+        "selected_profile": 1,
+        "observed_profile2_stage_table": [
+          [
+            1600,
+            1600
+          ],
+          [
+            4000,
+            4000
+          ]
+        ],
+        "observation_is_fixture_not_serialization": true
+      },
+      "scheduler_reschedule_or_coalesce_unknown": true,
+      "actual_save_inclusion_unknown": true
+    }
+  },
+  "limitations": [
+    "Global type8 dirty bit and 18750 tick request confirmed; derived 600 ms at 31250 tick/s is nominal request only, not actual commit delay or completion.",
+    "An inactive table remains in known ordinary RAM at later global save request; observer snapshot is not firmware serialization. Actual dirty granularity/worker snapshot and media persistence unverified.",
+    "Prior bounded shutdown prefix has no direct known save call; other callbacks, later shutdown, drain and reboot values unknown; no shutdown execution or unknown hardware/flash analysis.",
+    "W140 edits selected profile and explicitly labels readback versus persistence; no current ordinary UI bug established."
+  ]
+}

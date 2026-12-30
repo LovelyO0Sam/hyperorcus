@@ -1,0 +1,47 @@
+{
+  "model_only": true,
+  "flashable": false,
+  "hardware_tested": false,
+  "results": {
+    "54": {
+      "gate_b": 54,
+      "b_to_spi_start": 37,
+      "max_frames": 32,
+      "rejected_non_plain_modes": 253,
+      "motion_samples": 32,
+      "restore_verified": true,
+      "sense_gpio_histogram": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "post_restore_histogram": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "56": {
+      "gate_b": 56,
+      "b_to_spi_start": 35,
+      "max_frames": 32,
+      "rejected_non_plain_modes": 253,
+      "motion_samples": 32,
+      "restore_verified": true,
+      "sense_gpio_histogram": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "post_restore_histogram": [
+        8,
+        8,
+        8,
+        8
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "scope": "virtual ordinary configuration storage and response, physical profile apply stubbed",
+  "results": {
+    "stock": {
+      "sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+      "transactions": 284,
+      "matches_stock": true,
+      "stub_call_totals": [
+        15,
+        33,
+        3
+      ],
+      "data_sha256": "8766d503d555c0f0980a262d0107c5b8536872cf0bd466572db944899ede6c9a"
+    },
+    "W204": {
+      "sha256": "03edcd25a99049ac61510f4616bd2a188cd4904c77efbfb680a4b4ab858dd5cc",
+      "transactions": 284,
+      "matches_stock": true,
+      "stub_call_totals": [
+        15,
+        33,
+        3
+      ],
+      "data_sha256": "8766d503d555c0f0980a262d0107c5b8536872cf0bd466572db944899ede6c9a"
+    },
+    "W205": {
+      "sha256": "4078088d367d292f6c19dcf5c0dfa555a413025304f0a014da5b978bf04d641c",
+      "transactions": 284,
+      "matches_stock": true,
+      "stub_call_totals": [
+        15,
+        33,
+        3
+      ],
+      "data_sha256": "8766d503d555c0f0980a262d0107c5b8536872cf0bd466572db944899ede6c9a"
+    },
+    "W206": {
+      "sha256": "3f819708bb9536512ec3d7f83664e2e8cfac09100e1c9e1b65bd5023d2705a49",
+      "transactions": 284,
+      "matches_stock": true,
+      "stub_call_totals": [
+        15,
+        33,
+        3
+      ],
+      "data_sha256": "8766d503d555c0f0980a262d0107c5b8536872cf0bd466572db944899ede6c9a"
+    }
+  }
+}

@@ -27,7 +27,7 @@ def radio(image):
         return len(trace)
 
 
-def wired(image, ticks):
+def wired(image, ticks, *, seed=None):
     period = 1000 // ticks
     stock = 115 if ticks == 8 else period
     timer = M.TIMER
@@ -46,7 +46,7 @@ def wired(image, ticks):
         def capture(uc, access, address, size, value, data):
             cpu.put32(address+0x500, counter)
         cpu.add_hook(UC_HOOK_MEM_WRITE, capture, begin=timer+0x48, end=timer+0x4c)
-        rng = random.Random(5400+ticks)
+        rng = random.Random(5400+ticks if seed is None else seed)
         now, host, frame = 0, period//2, 0
         errors, trims = [], []
         for step in range(1100):

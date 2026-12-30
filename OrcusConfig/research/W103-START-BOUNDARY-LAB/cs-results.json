@@ -1,0 +1,32 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "stock_software_cs": [
+    {
+      "action": "assert",
+      "gpio_port": 0,
+      "pin": 7,
+      "stock_function": "0xe08042a",
+      "synthetic_writes": [
+        [
+          "0x5f938008",
+          4,
+          "0x80"
+        ]
+      ]
+    },
+    {
+      "action": "release",
+      "gpio_port": 0,
+      "pin": 7,
+      "stock_function": "0xe080412",
+      "synthetic_writes": [
+        [
+          "0x5f938004",
+          4,
+          "0x80"
+        ]
+      ]
+    }
+  ]
+}

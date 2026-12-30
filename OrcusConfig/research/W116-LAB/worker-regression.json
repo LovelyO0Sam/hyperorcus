@@ -1,0 +1,9 @@
+{
+  "normal": 512,
+  "canceled_get": {
+    "cases": 48,
+    "stale_callbacks": 0,
+    "reacquired_after_valid": 48
+  },
+  "hardware_tested": false
+}

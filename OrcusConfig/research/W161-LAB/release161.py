@@ -1,0 +1,48 @@
+from firmware import *
+import firmware87
+from receiver37 import build37
+from pair import hid
+import shutil,hashlib
+release=ROOT/'release'
+def digest(data):return hashlib.sha256(data).hexdigest()
+def load(n):return json.loads((LAB/n).read_text())
+def main():
+ assert __debug__
+ tests=load('tests.json')
+ assert len(tests['passed'])==16 and all(sha(LAB/(key+'.log'))==value for key,value in tests['passed'].items())
+ assert tests['mouse']==sha(LAB/'W161.hex')==load('regression.json')['sha']==load('spi-regression.json')['candidate_hex_sha256']
+ assert load('motion.json')['ordinary']==768 and load('verify111.json')['recovery']==112 and load('window.json')['blocked_then_recovered']==32
+ assert load('usb.json')['usb']==[1536,8,20] and load('paired88.json')['sweep']==750 and load('boundary87.json')['cases']==180
+ assert load('wired.json')['changed_recipe_abi_cases']==42 and load('factory_check.json')['total_transactions']==576
+ for f in ('safety-tests.txt','wired-tests.txt','receiver-tests.txt','Factory/selftest.log'):
+  assert (LAB/f).read_text('utf-8-sig').startswith('PASS')
+ b,mouse=build()
+ _,rx,layout=build37()
+ old=json.loads((release/'W88-R38-DIAGNOSTIC/manifest.json').read_text())
+ files={}
+ for role,img,name in [('mouse',mouse,'Mouse/W161-CPURAD.hex'),('receiver_cpurad',rx,'Receiver/R38-CPURAD.hex'),('receiver_cpuapp',None,'Receiver/R38-CPUAPP-stock.hex')]:
+  fact=T.IMAGES[role]
+  assert sha(fact.path)==fact.sha256
+  data=(LAB/'W161.hex').read_bytes() if role=='mouse' else hid.render_image(img,fact) if img else fact.path.read_bytes()
+  if role!='mouse':assert digest(data)==old['artifacts'][role]['sha256']
+  with tempfile.TemporaryDirectory(dir=LAB) as td:
+   p=Path(td)/fact.filename;p.write_bytes(data);parsed=Image(p);stock=Image(fact.path)
+   assert parsed.mem==(img.mem if img else stock.mem) and parsed.entry==stock.entry and parsed.mem.keys()==stock.mem.keys()
+  files[name]=data
+ for f,h in [('W134-FIFO-WIRED/ORCUS-H20-W134-FIFO-MOUSE.exe','351544a2c213d2b4c9c719a487008cd76f7058fc6d5c37f4e5b39008b3fac745'),('W134-FIFO-WIRED/W134-RELEASE.hex','345e7f4c8359bb689df257109a282a0c5b4edbb2323d905c3e79ef5aeb606620'),('W88-R38-RECOVERY/STOCK-mouse.exe','bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c'),('W88-R38-RECOVERY/STOCK-receiver.exe','7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93')]:
+  p=release/f;assert sha(p)==h;files['Recovery/'+p.name]=p.read_bytes()
+ for f in ['OrcusW161Diagnostics.exe','CrystalR38Bounded.exe','ReadR38Bounded.exe','ReadW161.exe','Factory/OrcusFactory161.exe','Factory/OrcusFactory161.exe.config','Factory/ReadOnly.exe',*[str(p.relative_to(LAB)) for p in (LAB/'Factory').glob('*-mock.bin')]]:
+  files['Panel/'+Path(f).name]=(LAB/f).read_bytes()
+ for f in ['tests.json','wired.json','gap.json','motion.json','spi-regression.json','usb.json','usb38.json','paired88.json','factory_check.json','verify111.json','integration71.json','boundary87.json','window.json','native-expiry.json','regression.json','sensor.json','disassembly.txt','combined.log','Factory/selftest.log','safety-tests.txt','receiver-tests.txt','wired-tests.txt']:
+  files['Evidence/'+Path(f).name]=(LAB/f).read_bytes()
+ files['README.md']=(LAB/'README.md').read_bytes()
+ files['Recovery/README.md']=(LAB/'Recovery.md').read_bytes()
+ files['manifest.json']=json.dumps(dict(mouse='W161',receiver='R38',baseline='W134',hardware_tested=False,exposure_lock=False,sync_default=False,receiver_layout=layout,sha256={k:digest(v) for k,v in files.items()}),indent=2).encode()
+ dst=release/'W161-R38-OFFLINE'
+ assert not dst.exists()
+ files['SHA256SUMS.txt']=''.join(digest(v)+'  '+k+'\n' for k,v in sorted(files.items())).encode()
+ for f,data in files.items():
+  p=dst/f;p.parent.mkdir(exist_ok=True,parents=True);p.write_bytes(data)
+ assert all(sha(dst/f)==digest(data) for f,data in files.items()) and not list(dst.rglob('*.zip'))
+ print('PASS',dst,len(files))
+if __name__=='__main__':main()

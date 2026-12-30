@@ -1,0 +1,43 @@
+{
+  "cases": 100,
+  "model": {
+    "75": {
+      "model_only": true,
+      "phase_cases": 625,
+      "fault_cases": 256,
+      "max_error_after_40_us": 3.200000000000557,
+      "target": 75,
+      "lease_ticks": 16384,
+      "physical_tested": false
+    },
+    "81": {
+      "model_only": true,
+      "phase_cases": 625,
+      "fault_cases": 256,
+      "max_error_after_40_us": 3.200000000000557,
+      "target": 81,
+      "lease_ticks": 16384,
+      "physical_tested": false
+    },
+    "87": {
+      "model_only": true,
+      "phase_cases": 625,
+      "fault_cases": 256,
+      "max_error_after_40_us": 3.200000000000557,
+      "target": 87,
+      "lease_ticks": 16384,
+      "physical_tested": false
+    },
+    "90": {
+      "model_only": true,
+      "phase_cases": 625,
+      "fault_cases": 256,
+      "max_error_after_40_us": 3.200000000000557,
+      "target": 90,
+      "lease_ticks": 16384,
+      "physical_tested": false
+    }
+  },
+  "physical_tested": false,
+  "model_only": true
+}

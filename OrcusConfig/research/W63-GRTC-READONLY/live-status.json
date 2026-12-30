@@ -1,0 +1,11 @@
+{
+  "observed": "2026-12-27T10:43:02.5264633+08:00",
+  "pid": "0042",
+  "cli_sha256": "B4E0DFD6A9A247448C748063933E4422B7AA2D64A2A275A1BCA27DDE93A78273",
+  "command": "usb status",
+  "exit_code": 0,
+  "result": [
+    "active=0 request=0 queued=0 fault=0 snapshot=0 compare=0 timebase=0 status=0",
+    "cycles=0 exits=0 mode=0 phase_us=0 fresh=0 observations=0 longer=0 shorter=0 error_sum=0 target_us=0 source=0 slot_error_us=0 outliers=0 lead_us=0"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "frames": 192,
+  "modes": {
+    "1": {
+      "total_delta": [
+        -1,
+        -1
+      ],
+      "spi_delta": -1,
+      "changed_sequences": 0
+    },
+    "2": {
+      "total_delta": [
+        -1,
+        -1
+      ],
+      "spi_delta": -1,
+      "changed_sequences": 0
+    },
+    "11": {
+      "total_delta": [
+        -1,
+        -1
+      ],
+      "spi_delta": -1,
+      "changed_sequences": 0
+    },
+    "12": {
+      "total_delta": [
+        -1,
+        -1
+      ],
+      "spi_delta": -1,
+      "changed_sequences": 0
+    },
+    "13": {
+      "total_delta": [
+        -1,
+        -1
+      ],
+      "spi_delta": -1,
+      "changed_sequences": 0
+    },
+    "14": {
+      "total_delta": [
+        -1,
+        -1
+      ],
+      "spi_delta": -1,
+      "changed_sequences": 0
+    },
+    "15": {
+      "total_delta": [
+        -271,
+        4
+      ],
+      "spi_delta": -1,
+      "changed_sequences": 2
+    },
+    "16": {
+      "total_delta": [
+        -1,
+        -1
+      ],
+      "spi_delta": -1,
+      "changed_sequences": 0
+    }
+  },
+  "hardware_tested": false
+}

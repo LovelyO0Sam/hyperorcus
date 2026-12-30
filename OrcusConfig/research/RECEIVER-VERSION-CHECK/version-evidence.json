@@ -1,0 +1,203 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "package_integrity_not_source_authenticity": true,
+  "releases": [
+    {
+      "folder": "W17-R15-RADIO-LAB",
+      "receiver_package_sha256": "c9d3e90f5e712c2e91d3fe38858a7028881501b6beb57ba1b39c67ff0023d61e",
+      "recorded_clear_cpurad_sha256": "e71f0c96b97bb56dec048f649628bf3a8cee3b5eb1a9ca984d653f1f607c96a7",
+      "package_matches_record": true
+    },
+    {
+      "folder": "W34-R27-PHASE-LAB",
+      "receiver_package_sha256": "553f1ca93e7150c80b0ca642cab43d299a51b6b59f3bc84259f372fcb55f387b",
+      "recorded_clear_cpurad_sha256": "9e172007318fbc07b661c695469d67a087bc419bba25307a5cc30d3317afe564",
+      "package_matches_record": true
+    },
+    {
+      "folder": "W74-R27-DIAGNOSTIC",
+      "receiver_package_sha256": "e46d9baf588d9a58c61b562a347dd09416508fa006f85a18b2558793b5fa483a",
+      "recorded_clear_cpurad_sha256": "9e172007318fbc07b661c695469d67a087bc419bba25307a5cc30d3317afe564",
+      "package_matches_record": true
+    },
+    {
+      "folder": "W75-R27-DIAGNOSTIC",
+      "receiver_package_sha256": "e46d9baf588d9a58c61b562a347dd09416508fa006f85a18b2558793b5fa483a",
+      "recorded_clear_cpurad_sha256": "9e172007318fbc07b661c695469d67a087bc419bba25307a5cc30d3317afe564",
+      "package_matches_record": true
+    },
+    {
+      "folder": "W88-R38-DIAGNOSTIC",
+      "receiver_package_sha256": "a8d59e2754f4683492038bd2ac345ab80227dcd8521f3629e890074126940e15",
+      "recorded_clear_cpurad_sha256": "690af5fe7b4812fe3aa968928e4fabe2682634888c2d5b73ae7699927cbc5f01",
+      "package_matches_record": true
+    }
+  ],
+  "r15_recorded_queue_cases": 5400,
+  "r15_recorded_pipeline_cases": 192,
+  "r27_head_guard_record": {
+    "direct_cases": 600,
+    "ordinary_endpoint_cases": 150,
+    "interleave_cases": 225,
+    "old_duplicate_final_head_cases": 75,
+    "new_duplicate_final_head_cases": 0,
+    "busy_nonempty_instructions_saved": [
+      38
+    ],
+    "empty_free_extra_instructions": [
+      3
+    ],
+    "physical_usb_timing": false,
+    "preemption_order_synthetic": true
+  },
+  "r38_ordinary_test_record_matches_release": {
+    "direct_cases": 600,
+    "interleave_cases": 225,
+    "extra_direct_instructions": [
+      -12,
+      0
+    ],
+    "stock_reads": 6,
+    "bad_clock_rearm_required": true,
+    "usb_submit_R33_R37": [
+      41,
+      29
+    ],
+    "default_no_tag": 255,
+    "ordinary": 208,
+    "submit": 144,
+    "endpoints": 150,
+    "physical_tested": false
+  },
+  "source_anchors": [
+    {
+      "file": "phase_queue_w12.py",
+      "lines": [
+        36
+      ],
+      "meaning": "R11 full queue refuses input before copy"
+    },
+    {
+      "file": "phase_queue_w12.py",
+      "lines": [
+        102
+      ],
+      "meaning": "R11 ordinary full-case expectation"
+    },
+    {
+      "file": "phase_rapid_w17.py",
+      "lines": [
+        15
+      ],
+      "meaning": "R15 changes copy/publish after the full-queue test"
+    },
+    {
+      "file": "phase_rapid_w17.py",
+      "lines": [
+        37
+      ],
+      "meaning": "R15 recorded queue equivalence check"
+    },
+    {
+      "file": "research/W34-R27/pair.py",
+      "lines": [
+        31
+      ],
+      "meaning": "R27 source pins R15 clear hash"
+    },
+    {
+      "file": "research/W34-R27/pair.py",
+      "lines": [
+        140,
+        213
+      ],
+      "meaning": "ordinary relative reports still forward an 8-byte report"
+    },
+    {
+      "file": "research/W34-R27/pair.py",
+      "lines": [
+        216
+      ],
+      "meaning": "ordinary busy/peek sequencing patch"
+    },
+    {
+      "file": "research/W75-R27-WIRELESS-AUDIT/audit.py",
+      "lines": [
+        15
+      ],
+      "meaning": "R28/R29 baseline loader refers to W74 R27 release"
+    },
+    {
+      "file": "research/R28-LOCAL-PHASE-LAB/r28_v2.py",
+      "lines": [
+        62
+      ],
+      "meaning": "R28 uses recorded R27 baseline"
+    },
+    {
+      "file": "research/W76-R29-WIRELESS-PLL-LAB/receiver29.py",
+      "lines": [
+        24
+      ],
+      "meaning": "R29 uses that source build"
+    },
+    {
+      "file": "research/R30-USB-SERVICE-PHASE-LAB/receiver30.py",
+      "lines": [
+        34
+      ],
+      "meaning": "R30 ordinary source lineage"
+    },
+    {
+      "file": "research/W88-R38-LEASE-LAB/receiver37.py",
+      "lines": [
+        58
+      ],
+      "meaning": "R38 uses R29 underlying source with explicit edits"
+    },
+    {
+      "file": "research/W88-R38-LEASE-LAB/release88.py",
+      "lines": [
+        4
+      ],
+      "meaning": "R38 release source aliases its receiver builder"
+    },
+    {
+      "file": "research/W88-R38-LEASE-LAB/release88.py",
+      "lines": [
+        34
+      ],
+      "meaning": "recorded packaging source reparses HEX and compares memory"
+    },
+    {
+      "file": "research/W88-R38-LEASE-LAB/release88.py",
+      "lines": [
+        40
+      ],
+      "meaning": "recorded package hash binding check"
+    },
+    {
+      "file": "research/W83-R33-EPOCH-LAB/regression33.py",
+      "lines": [
+        15
+      ],
+      "meaning": "later known direct tests seed ring before normal worker"
+    },
+    {
+      "file": "research/W88-R38-LEASE-LAB/usb38.py",
+      "lines": [
+        38
+      ],
+      "meaning": "R38 invokes existing ordinary direct tests"
+    }
+  ],
+  "clear_hex_search_count": 12,
+  "plain_preview": {
+    "path": "bin\\source\\build\\orcus\\super\\CRYSTAL_8K_CPURAD_PREVIEW_0.0.1.9.hex",
+    "sha256": "f37e9ae0765e561f8b923a41bacce868986a364d5a650fe4eb57eece0b33482a"
+  },
+  "matching_r38_plain_hex_paths": [],
+  "r38_full_source_message_drop_directly_replayed": false,
+  "r38_ordinary_version_status": "strong_recorded_source_lineage; exact plain artifact behavior not directly confirmed"
+}

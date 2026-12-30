@@ -1,0 +1,316 @@
+{
+  "stock_gpio_serializer": {
+    "read_addresses": [
+      "0x5f93800c",
+      "0x5f938040",
+      "0x5f93820c",
+      "0x5f938240",
+      "0x5f93840c",
+      "0x5f938440",
+      "0x5f93920c",
+      "0x5f939240"
+    ],
+    "changed_byte": 24,
+    "peripheral_writes": 0
+  },
+  "offline_only_legacy_headers": {
+    "E2": "a300000801960033",
+    "caps": "a300000201960000",
+    "beta": "a300000201960032"
+  },
+  "rebuilt_release_sha": "da1c6159b7f1708a2bd64cb31c97812b6d340360ecc7a0ce9a9a7d86b0222a02",
+  "live_zero_state_match": true,
+  "isolated_mutations": 384,
+  "session_reads": [
+    0,
+    1,
+    2,
+    12,
+    16,
+    34,
+    40,
+    41,
+    42,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    57,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    86,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "payload_dependencies": {
+    "2": [
+      0
+    ],
+    "6": [
+      1
+    ],
+    "7": [
+      12
+    ],
+    "5": [
+      16
+    ],
+    "8": [
+      34
+    ],
+    "3": [
+      40
+    ],
+    "4": [
+      41
+    ],
+    "9": [
+      42
+    ],
+    "10": [
+      48
+    ],
+    "11": [
+      49
+    ],
+    "12": [
+      50
+    ],
+    "13": [
+      51
+    ],
+    "14": [
+      52
+    ],
+    "15": [
+      53
+    ],
+    "16": [
+      54
+    ],
+    "17": [
+      55
+    ],
+    "19": [
+      57
+    ],
+    "22": [
+      64
+    ],
+    "23": [
+      65
+    ],
+    "24": [
+      66
+    ],
+    "25": [
+      67
+    ],
+    "26": [
+      68
+    ],
+    "27": [
+      69
+    ],
+    "28": [
+      70
+    ],
+    "29": [
+      71
+    ],
+    "30": [
+      72
+    ],
+    "31": [
+      73
+    ],
+    "32": [
+      74
+    ],
+    "33": [
+      75
+    ],
+    "20": [
+      76
+    ],
+    "21": [
+      77
+    ],
+    "34": [
+      78
+    ],
+    "35": [
+      79
+    ],
+    "36": [
+      80
+    ],
+    "37": [
+      81
+    ],
+    "38": [
+      82
+    ],
+    "39": [
+      83
+    ],
+    "40": [
+      84
+    ],
+    "41": [
+      86
+    ],
+    "42": [
+      88
+    ],
+    "43": [
+      89
+    ],
+    "44": [
+      90
+    ],
+    "45": [
+      91
+    ],
+    "46": [
+      92
+    ],
+    "47": [
+      93
+    ],
+    "48": [
+      94
+    ],
+    "49": [
+      95
+    ]
+  },
+  "special_case": "status 4 plus restore ownership maps to fault 2",
+  "peripheral_accesses": 0,
+  "experiment_state_writes": 0,
+  "sensor_calls": 0,
+  "E2_delegates_to_stock": true,
+  "observed_limits": {
+    "74": [
+      4,
+      4,
+      36,
+      36
+    ],
+    "106": [
+      4,
+      4,
+      16,
+      16
+    ]
+  },
+  "mock_setup_0742": [
+    [
+      "read",
+      79
+    ],
+    [
+      "write",
+      25
+    ],
+    [
+      "read",
+      25
+    ]
+  ],
+  "model_only_paired_traces": [
+    {
+      "mode": 15,
+      "pulse": 24,
+      "equal_status_payloads": 16,
+      "levels_us": [
+        56,
+        74,
+        84,
+        91,
+        106
+      ],
+      "actual_sensor_readback": false
+    },
+    {
+      "mode": 15,
+      "pulse": 26,
+      "equal_status_payloads": 16,
+      "levels_us": [
+        56,
+        74,
+        84,
+        91,
+        106
+      ],
+      "actual_sensor_readback": false
+    },
+    {
+      "mode": 16,
+      "pulse": 24,
+      "equal_status_payloads": 16,
+      "levels_us": [
+        56,
+        74,
+        84,
+        91,
+        106
+      ],
+      "actual_sensor_readback": false
+    },
+    {
+      "mode": 16,
+      "pulse": 26,
+      "equal_status_payloads": 16,
+      "levels_us": [
+        56,
+        74,
+        84,
+        91,
+        106
+      ],
+      "actual_sensor_readback": false
+    }
+  ],
+  "launch46_simulated": {
+    "15": [
+      true,
+      true,
+      false
+    ],
+    "16": [
+      true,
+      true,
+      false
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "stock": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "sdk": "8a70d56d41e5ecaa2af9813147fe7997543d44417b78a97dcb95cb192602ed6b",
+  "orders": [
+    {
+      "first": "0xe089dbc",
+      "second": "0xe089dd4",
+      "after_first": [
+        9,
+        5,
+        243
+      ],
+      "second_rejected": true,
+      "restored": true
+    },
+    {
+      "first": "0xe089dd4",
+      "second": "0xe089dbc",
+      "after_first": [
+        1,
+        13,
+        243
+      ],
+      "second_rejected": true,
+      "restored": true
+    }
+  ],
+  "third_apb_fork_supported_by_sdk": false,
+  "hardware_permission_known": false,
+  "physical_tested": false
+}

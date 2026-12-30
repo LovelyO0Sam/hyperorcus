@@ -1,0 +1,54 @@
+{
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "model_only": true,
+  "physical_tested": false,
+  "device_access": false,
+  "scope": "ordinary receiver USB completion and software SOF only",
+  "native_groups": 2,
+  "completion_chain": {
+    "initial_capacity": 256,
+    "initial_uninitialized": 256,
+    "descriptor_stride": 36,
+    "initial_pool_destroy_callback_absent": true,
+    "distinct_ordinary_source_fifo_and_descriptor_pool_free_objects": true,
+    "allocated_distinct_descriptor": true,
+    "actual_allocation_calls": 2,
+    "actual_unref_calls": 2,
+    "immediate_successor_accepted_before_old_unref": true,
+    "ordinary_order_preserved": true,
+    "final_uninitialized": 254,
+    "final_recycled_descriptor_count": 2,
+    "events": [
+      "accept1",
+      "complete_callback",
+      "accept2",
+      "unref1",
+      "complete_callback",
+      "unref2"
+    ],
+    "lower_enqueue_stub": true,
+    "lock_unlock_stubs": true,
+    "no_wait_timepoint_stub": true,
+    "actual_physical_delivery_unknown": true
+  },
+  "sof_credit": {
+    "normal_mode_hz": 4000,
+    "software_class_sof_dispatch": true,
+    "virtual_sof_callbacks": 5,
+    "divider_credit_while_idle": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "late_report_submitted_on_first_subsequent_callback": true,
+    "new_submission_callback_index": 5,
+    "not_fixed_even_slot_grid": true,
+    "post_success_credit": 0,
+    "software_marker_only": true,
+    "physical_token_phase_not_observed": true,
+    "prior_callback_stub": true,
+    "ordinary_app_later_tail_not_executed": true,
+    "endpoint_stub": true
+  }
+}

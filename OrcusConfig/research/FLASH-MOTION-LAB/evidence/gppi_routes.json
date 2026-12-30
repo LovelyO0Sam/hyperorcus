@@ -1,0 +1,134 @@
+{
+  "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "sdk": {
+    "sdk-zephyr": "1612683d4010 (Zephyr v4.1.99-1612683d4010, NCS v3.1.0-6c6e5b32496e)",
+    "sdk-hal_nordic": "2f5d4e5868ab573eac932fa4bc142565073c3c04",
+    "nrfx_gppi_dppi_ppib.c": "sdk/nrfx_gppi_dppi_ppib.c",
+    "nrfx_interconnect_apb.h": "sdk/nrfx_interconnect_apb.h"
+  },
+  "records": {
+    "DPPIC130": {
+      "rom_addr": "0xe089da4",
+      "dppic": "0x5f922000",
+      "alloc_mask_ram": "0x230074e4",
+      "dppi_pub_channels_mask": "0xff",
+      "dppi_sub_channels_mask": "0xff",
+      "ppib": null,
+      "size": "0x20000"
+    },
+    "DPPIC132": {
+      "rom_addr": "0xe089dbc",
+      "dppic": "0x5f991000",
+      "alloc_mask_ram": "0x230074e0",
+      "dppi_pub_channels_mask": "0x5",
+      "dppi_sub_channels_mask": "0x8",
+      "ppib": null,
+      "size": "0x10000"
+    },
+    "DPPIC134": {
+      "rom_addr": "0xe089dd4",
+      "dppic": "0x5f9b1000",
+      "alloc_mask_ram": "0x230074dc",
+      "dppi_pub_channels_mask": "0x5",
+      "dppi_sub_channels_mask": "0x8",
+      "ppib": null,
+      "size": "0x10000"
+    },
+    "DPPIC020": {
+      "rom_addr": "0xe089dec",
+      "dppic": "0x53022000",
+      "alloc_mask_ram": "0x230074d8",
+      "dppi_pub_channels_mask": "0x3f",
+      "dppi_sub_channels_mask": "0x3f",
+      "ppib": "0x53023000",
+      "size": "0x10000"
+    },
+    "IPCT130": {
+      "rom_addr": "0xe089e04",
+      "dppic": "0x5f921000",
+      "alloc_mask_ram": "0x230074ec",
+      "dppi_pub_channels_mask": "0xff",
+      "dppi_sub_channels_mask": "0xff",
+      "ppib": null,
+      "size": null
+    },
+    "IPCT020": {
+      "rom_addr": "0xe089e14",
+      "dppic": "0x53024000",
+      "alloc_mask_ram": "0x230074e8",
+      "dppi_pub_channels_mask": "0xff",
+      "dppi_sub_channels_mask": "0xff",
+      "ppib": null,
+      "size": null
+    }
+  },
+  "dppic133_literal_hits": [],
+  "e2_live_cross_check": {
+    "DPPIC130": 251,
+    "DPPIC132": 13,
+    "DPPIC134": 9,
+    "GRTC_FREE": 24704,
+    "P0_08_PIN_META": 0,
+    "GPIO_DIR": 188,
+    "PIN_CNF8": 12
+  },
+  "derived_routes": {
+    "GPIOTE130_to_GRTC": {
+      "channel_mask": "0x8",
+      "channels": [
+        3
+      ],
+      "derivation": "DPPIC130.pub & DPPIC130.sub & DPPIC132.sub & live_alloc_mask130 & live_alloc_mask132",
+      "same_channel_on_all_dppics": true,
+      "main_apb_dppic130_required": true,
+      "ppib_direction_set_by_secure_domain": true,
+      "grade": "V+D+H"
+    },
+    "GPIOTE130_to_TIMER132": {
+      "channel_mask": "0x8",
+      "channels": [
+        3
+      ],
+      "competes_with_GRTC_route": true,
+      "grade": "V+D+H"
+    },
+    "GPIOTE130_to_RADIOCORE_via_IPCT": {
+      "dppic020_mask": "0x3f",
+      "ipct130_pub": "0xff",
+      "ipct130_sub": "0xff",
+      "uicr_ipcmap_links": "UNKNOWN",
+      "grade": "U",
+      "note": "IPCT130/IPCT020 records exist and pub/sub masks are broad, but the actual UICR.IPCMAP channel links and SPU_FEATURE_IPCT_CH ownership are not readable from the CPURAD image. Do not assume DK channel 0/2 links apply."
+    },
+    "SPIM130_END_to_GRTC_DPPI": {
+      "possible": false,
+      "reason": "no DPPIC133 record and no aligned literal 0x5F9A1000 in stock CPURAD image; SPIM130 is on APB133 while GRTC is on APB132",
+      "grade": "V+D"
+    }
+  },
+  "hyperdrako_comparison": {
+    "source": "D:/code/hyperdrako/out/analysis/chain_sync_static.md section 1",
+    "DPPIC130": {
+      "pub": "0x3F",
+      "sub": "0x05"
+    },
+    "DPPIC132": {
+      "pub": "0x05",
+      "sub": "0x08"
+    },
+    "DPPIC134": {
+      "pub": "0x05",
+      "sub": "0x08"
+    },
+    "DPPIC020": {
+      "pub": "0x3F",
+      "sub": "0x3F"
+    },
+    "note": "ORCUS DPPIC130 pub/sub are 0xFF/0xFF, wider than HyperDrako DK; board masks are not portable between devices."
+  },
+  "limits": [
+    "GPPI record masks are compiled from devicetree, not a read of UICR.PERIPHCONF/SPU.",
+    "E2 live masks are software allocator bitmaps from one earlier read-only probe.",
+    "No SPU grant, PPIB bridge direction, or electrical capture is proven here."
+  ]
+}

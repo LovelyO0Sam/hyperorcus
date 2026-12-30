@@ -1,0 +1,150 @@
+{
+  "W121_preserved_example": {
+    "capture_kind": "synthetic",
+    "optical_phase_criteria_met": false,
+    "exposure_phase_candidate_only": false,
+    "frame_to_USB_payload_latency_not_calculated": true
+  },
+  "W142_preserved_actual_period_observations": 0,
+  "frame_role_and_independent_displacement_records_present": false,
+  "patent_context": "US12498798B2 claim 1: another optical-navigation design can capture shutter-tuning frames during a mode transition that are not used for displacement. This does not identify the PAW NEXT I implementation.",
+  "actual_ORCUS_frame_role_observations": 0,
+  "hardware_verified": false,
+  "SensorLock_verified": false,
+  "frame_sync_verified": false,
+  "physical_latency_measured": false,
+  "actuator_allowed": false,
+  "dataset": {
+    "input_metadata_self_reported_not_authenticated": true,
+    "segments": [
+      {
+        "segment_id": "a",
+        "acquisition_id": "synthetic-acq-a",
+        "epoch_id": "fixture-epoch-a",
+        "raw_trace_sha256": "0820f9f55039cd778a6d8ec35d4d430416fd2fe5fa0736cc85a286a76b6041c1",
+        "source_kind": "synthetic",
+        "scope": {
+          "device_instance": "SYNTHETIC MODEL ONLY",
+          "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+          "mode": "fixture-steady",
+          "mode_state": "stable",
+          "previous_mode": null,
+          "surface": "fixture-surface",
+          "motion_condition": "fixture-motion",
+          "link": "wired",
+          "polling_hz": 8000,
+          "marker_definition": "pulse_centroid",
+          "usb_endpoint": "synthetic ep",
+          "settings_fingerprint": "fixture-context"
+        },
+        "scope_sha256": "af39211464e9e19b91e6cf82dd3142a2a59b14d7c22acdf0300903c0aad744a9",
+        "scored_bins": 12,
+        "observed_optical_count_histogram": {
+          "1": 12
+        },
+        "observed_usb_data_count_histogram": {
+          "1": 12
+        },
+        "observed_roles_with_declared_scoped_evidence": {
+          "tracking": 9,
+          "nontracking": 3
+        },
+        "observed_payload_association_results": {
+          "independent_payload_candidate": 9,
+          "reused_frame_reference": 3
+        },
+        "unique_same_bin_displacement_candidates": 6,
+        "W121_aggregate_matches": true,
+        "blocking_reasons": {
+          "nontracking or unknown-role optical markers": 3,
+          "not one independently evidenced fresh tracking payload per scored bin": 6
+        },
+        "status": "BLOCKED_OR_NOT_ONE_TO_ONE_IN_SUPPLIED_SCOPE",
+        "scope_candidate_only": false,
+        "hardware_verified": false,
+        "SensorLock_verified": false,
+        "frame_sync_verified": false,
+        "physical_latency_measured": false,
+        "actuator_allowed": false
+      }
+    ],
+    "requested_scope_coverage_separated_by_source": [
+      {
+        "scope": {
+          "device_instance": "SYNTHETIC MODEL ONLY",
+          "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+          "mode": "fixture-steady",
+          "mode_state": "stable",
+          "previous_mode": null,
+          "surface": "fixture-surface",
+          "motion_condition": "fixture-motion",
+          "link": "wired",
+          "polling_hz": 8000,
+          "marker_definition": "pulse_centroid",
+          "usb_endpoint": "synthetic ep",
+          "settings_fingerprint": "fixture-context"
+        },
+        "scope_sha256": "af39211464e9e19b91e6cf82dd3142a2a59b14d7c22acdf0300903c0aad744a9",
+        "synthetic": {
+          "segments": 1,
+          "declared_candidate_segments": 0,
+          "distinct_declared_acquisitions": 0,
+          "distinct_raw_trace_identities": 0
+        },
+        "reference_board": {
+          "segments": 0,
+          "declared_candidate_segments": 0,
+          "distinct_declared_acquisitions": 0,
+          "distinct_raw_trace_identities": 0
+        },
+        "orcus_external": {
+          "segments": 0,
+          "declared_candidate_segments": 0,
+          "distinct_declared_acquisitions": 0,
+          "distinct_raw_trace_identities": 0
+        }
+      },
+      {
+        "scope": {
+          "device_instance": "SYNTHETIC MODEL ONLY",
+          "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+          "mode": "fixture-steady",
+          "mode_state": "stable",
+          "previous_mode": null,
+          "surface": "fixture-surface",
+          "motion_condition": "fixture-motion",
+          "link": "wireless",
+          "polling_hz": 8000,
+          "marker_definition": "pulse_centroid",
+          "usb_endpoint": "synthetic ep",
+          "settings_fingerprint": "fixture-context"
+        },
+        "scope_sha256": "cd15d1b6be01eb62f4a1d15c74971dd520396627c97b83c95092a39d51fea18c",
+        "synthetic": {
+          "segments": 0,
+          "declared_candidate_segments": 0,
+          "distinct_declared_acquisitions": 0,
+          "distinct_raw_trace_identities": 0
+        },
+        "reference_board": {
+          "segments": 0,
+          "declared_candidate_segments": 0,
+          "distinct_declared_acquisitions": 0,
+          "distinct_raw_trace_identities": 0
+        },
+        "orcus_external": {
+          "segments": 0,
+          "declared_candidate_segments": 0,
+          "distinct_declared_acquisitions": 0,
+          "distinct_raw_trace_identities": 0
+        }
+      }
+    ],
+    "note": "Only within each exact declared scope; no evidence for unobserved conditions. Missing/ambiguous roles or payload links are unresolved, not sensor faults.",
+    "hardware_verified": false,
+    "SensorLock_verified": false,
+    "frame_sync_verified": false,
+    "physical_latency_measured": false,
+    "actuator_allowed": false
+  }
+}

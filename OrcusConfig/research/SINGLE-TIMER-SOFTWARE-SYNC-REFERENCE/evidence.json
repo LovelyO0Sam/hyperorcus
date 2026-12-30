@@ -1,0 +1,44 @@
+{
+  "case_count": 9,
+  "cases": [
+    {
+      "case": "no alignment: three known branch cadence sequences match W159 native ordinal evidence (24 per branch); exact simultaneous order"
+    },
+    {
+      "case": "advance slot8 only at900; maintenance/wheel920 unchanged; late ready940 handoff; next1035 unchanged",
+      "fixture_arms": [
+        920,
+        900,
+        920,
+        1035,
+        1150
+      ],
+      "fixture_link_latency_not_measured": true
+    },
+    {
+      "case": "optional dispatch bound clips latest start to leave fixed normal lane deadline"
+    },
+    {
+      "case": "five normal cancel/busy/refusal/late cases: duplicate/stale timer wake does not execute twice; all three due lanes preserved"
+    },
+    {
+      "case": "normal motion busy does not suppress co-due maintenance/wheel"
+    },
+    {
+      "case": "coarse 32us or unverified timer ownership refuses mux entirely; original source retains cadence"
+    },
+    {
+      "case": "overrun explicitly counted; only latest actual opportunity per lane, optional disabled, future absolute grid retained"
+    },
+    {
+      "case": "mode transition cancels optional arm, old timer callback cannot establish new sample permission"
+    },
+    {
+      "case": "actual worker event already at eligible optional target; one immediate dispatch, no fake past alarm"
+    }
+  ],
+  "ordinary_source_same_clock_fixture_only": true,
+  "actual_device_access": false,
+  "physical_latency_observed": false,
+  "firmware_generated": false
+}

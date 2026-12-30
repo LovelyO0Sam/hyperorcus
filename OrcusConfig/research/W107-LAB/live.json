@@ -1,0 +1,428 @@
+[
+  {
+    "file": "status.csv",
+    "grants_verified": false,
+    "exposure_verified": false,
+    "accepted": {
+      "0": 1
+    },
+    "rejected": 0,
+    "resources": [
+      [
+        "0xbc",
+        "0xc",
+        "0xfb",
+        "0xd",
+        "0x6080",
+        "0x10000",
+        "0x1f",
+        "0x7fffffff",
+        "0x9"
+      ]
+    ],
+    "hardware": [],
+    "aperture_us": {},
+    "windows": [],
+    "low_samples": 0,
+    "sample_changes": 0
+  },
+  {
+    "file": "route.csv",
+    "grants_verified": false,
+    "exposure_verified": false,
+    "accepted": {
+      "0": 1,
+      "1": 1
+    },
+    "rejected": 0,
+    "resources": [
+      [
+        "0xbc",
+        "0xc",
+        "0xfb",
+        "0xd",
+        "0x6080",
+        "0x10000",
+        "0x1f",
+        "0x7fffffff",
+        "0x9"
+      ]
+    ],
+    "hardware": [
+      {
+        "raw": [
+          "0x4",
+          "0x4",
+          "0x80000002",
+          "0x80000002",
+          "0x10473",
+          "0x20481",
+          "0x20421",
+          "0xe089dd4",
+          "0xe089da4",
+          "0xffff02",
+          "0xa023",
+          "0xbf"
+        ],
+        "enable_bit3": [
+          0,
+          0
+        ],
+        "channel2_both_enabled": true,
+        "endpoints_match": true,
+        "gpiote": [
+          {
+            "channel": 5,
+            "mode": 3,
+            "port": 2,
+            "pin": 7,
+            "polarity": 1
+          },
+          {
+            "channel": 6,
+            "mode": 1,
+            "port": 2,
+            "pin": 8,
+            "polarity": 2
+          },
+          {
+            "channel": 7,
+            "mode": 1,
+            "port": 2,
+            "pin": 2,
+            "polarity": 2
+          }
+        ]
+      }
+    ],
+    "aperture_us": {},
+    "windows": [],
+    "low_samples": 0,
+    "sample_changes": 0
+  },
+  {
+    "file": "before.csv",
+    "grants_verified": false,
+    "exposure_verified": false,
+    "accepted": {
+      "0": 1,
+      "2": 9
+    },
+    "rejected": 23,
+    "resources": [
+      [
+        "0xbc",
+        "0xc",
+        "0xfb",
+        "0xd",
+        "0x6080",
+        "0x10000",
+        "0x1f",
+        "0x7fffffff",
+        "0x9"
+      ]
+    ],
+    "hardware": [],
+    "aperture_us": {
+      "1": 67,
+      "2": 41
+    },
+    "windows": [
+      {
+        "low": 0,
+        "span_us": 82,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 82,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 26,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 54,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 89,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 42,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 83,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 53,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 54,
+        "changes": 0
+      }
+    ],
+    "low_samples": 0,
+    "sample_changes": 0
+  },
+  {
+    "file": "recheck.csv",
+    "grants_verified": false,
+    "exposure_verified": false,
+    "accepted": {
+      "0": 1,
+      "1": 1
+    },
+    "rejected": 0,
+    "resources": [
+      [
+        "0xbc",
+        "0xc",
+        "0xfb",
+        "0xd",
+        "0x6080",
+        "0x10000",
+        "0x1f",
+        "0x7fffffff",
+        "0x9"
+      ]
+    ],
+    "hardware": [
+      {
+        "raw": [
+          "0x4",
+          "0x4",
+          "0x80000002",
+          "0x80000002",
+          "0x10473",
+          "0x20481",
+          "0x20421",
+          "0xe089dd4",
+          "0xe089da4",
+          "0xffff02",
+          "0xa023",
+          "0xbf"
+        ],
+        "enable_bit3": [
+          0,
+          0
+        ],
+        "channel2_both_enabled": true,
+        "endpoints_match": true,
+        "gpiote": [
+          {
+            "channel": 5,
+            "mode": 3,
+            "port": 2,
+            "pin": 7,
+            "polarity": 1
+          },
+          {
+            "channel": 6,
+            "mode": 1,
+            "port": 2,
+            "pin": 8,
+            "polarity": 2
+          },
+          {
+            "channel": 7,
+            "mode": 1,
+            "port": 2,
+            "pin": 2,
+            "polarity": 2
+          }
+        ]
+      }
+    ],
+    "aperture_us": {},
+    "windows": [],
+    "low_samples": 0,
+    "sample_changes": 0
+  },
+  {
+    "file": "moving.csv",
+    "grants_verified": false,
+    "exposure_verified": false,
+    "accepted": {
+      "0": 1,
+      "2": 10
+    },
+    "rejected": 22,
+    "resources": [
+      [
+        "0xbc",
+        "0xc",
+        "0xfb",
+        "0xd",
+        "0x6080",
+        "0x10000",
+        "0x1f",
+        "0x7fffffff",
+        "0x9"
+      ]
+    ],
+    "hardware": [],
+    "aperture_us": {
+      "1": 73,
+      "2": 47
+    },
+    "windows": [
+      {
+        "low": 5,
+        "span_us": 121,
+        "changes": 1
+      },
+      {
+        "low": 0,
+        "span_us": 28,
+        "changes": 0
+      },
+      {
+        "low": 12,
+        "span_us": 119,
+        "changes": 0
+      },
+      {
+        "low": 8,
+        "span_us": 127,
+        "changes": 1
+      },
+      {
+        "low": 12,
+        "span_us": 125,
+        "changes": 0
+      },
+      {
+        "low": 5,
+        "span_us": 117,
+        "changes": 1
+      },
+      {
+        "low": 9,
+        "span_us": 116,
+        "changes": 1
+      },
+      {
+        "low": 5,
+        "span_us": 119,
+        "changes": 1
+      },
+      {
+        "low": 12,
+        "span_us": 26,
+        "changes": 0
+      },
+      {
+        "low": 3,
+        "span_us": 110,
+        "changes": 1
+      }
+    ],
+    "low_samples": 71,
+    "sample_changes": 6
+  },
+  {
+    "file": "after.csv",
+    "grants_verified": false,
+    "exposure_verified": false,
+    "accepted": {
+      "0": 1,
+      "2": 12
+    },
+    "rejected": 20,
+    "resources": [
+      [
+        "0xbc",
+        "0xc",
+        "0xfb",
+        "0xd",
+        "0x6080",
+        "0x10000",
+        "0x1f",
+        "0x7fffffff",
+        "0x9"
+      ]
+    ],
+    "hardware": [],
+    "aperture_us": {
+      "2": 56,
+      "1": 88
+    },
+    "windows": [
+      {
+        "low": 0,
+        "span_us": 66,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 55,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 54,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 54,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 54,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 53,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 82,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 56,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 54,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 27,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 54,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 65,
+        "changes": 0
+      }
+    ],
+    "low_samples": 0,
+    "sample_changes": 0
+  }
+]

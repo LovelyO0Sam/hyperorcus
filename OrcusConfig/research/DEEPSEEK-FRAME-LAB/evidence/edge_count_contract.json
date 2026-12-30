@@ -1,0 +1,49 @@
+{
+  "cases": 781,
+  "accepted_edges": 8,
+  "rejected_events_or_arms": 744,
+  "unrecoverable_timestamps_in_multi_edge_case": 2,
+  "model_only": true,
+  "mmio_accesses": 0,
+  "hardware_verified": false,
+  "channel": 3,
+  "ccs": [
+    7,
+    13,
+    14
+  ],
+  "hardware_plan": {
+    "gpiote130_base": "0x5F934000",
+    "dppic130_base": "0x5F922000",
+    "dppic132_base": "0x5F991000",
+    "dppic134_base": "0x5F9B1000",
+    "grtc_base": "0x5F99C000",
+    "timer133_base": "0x5F9B3000",
+    "dppic_chen_offset": "0x500",
+    "gpiote_config_ch_offset": "0x510",
+    "gpiote_events_in_offset": "0x100",
+    "gpiote_publish_in_offset": "0x180",
+    "grtc_subscribe_capture_offset": "0x80",
+    "grtc_cc_offset": "0x520",
+    "grtc_cc_stride": "0x10",
+    "timer_tasks_count": "0x008",
+    "timer_tasks_clear": "0x00C",
+    "timer_tasks_capture": "0x040",
+    "timer_subscribe_count": "0x088",
+    "timer_cc": "0x540",
+    "timer_mode": "0x504",
+    "timer_bitmode": "0x508",
+    "timer_prescaler": "0x510",
+    "gpiote_config_value": "0x00020081",
+    "dppi_subscribe_publish_value": "0x80000003",
+    "timer_mode_counter": 1,
+    "timer_bitmode_32bit": 3
+  },
+  "key_contract": [
+    "delta_count == 1 required for a phase vote",
+    "delta_count == 0 -> no edge; hold/coast; restore after bounded quiet",
+    "delta_count > 1 -> GRTC kept only last edge; reject vote, flag aliasing",
+    "counter/CC read must be stable before/after; CC high-low-high equal",
+    "DPPIC134 CHEN bit3 + TIMER133 count subscription need board authorization"
+  ]
+}

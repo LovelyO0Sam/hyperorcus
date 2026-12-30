@@ -1,0 +1,18 @@
+{
+  "W112": {
+    "ordinary_motion_worker_cases": 512,
+    "cancellation_cases": {
+      "cases": 48,
+      "stale_callbacks": 48,
+      "reacquired_after_valid": 0
+    }
+  },
+  "W113": {
+    "ordinary_motion_worker_cases": 512,
+    "cancellation_cases": {
+      "cases": 48,
+      "stale_callbacks": 0,
+      "reacquired_after_valid": 48
+    }
+  }
+}

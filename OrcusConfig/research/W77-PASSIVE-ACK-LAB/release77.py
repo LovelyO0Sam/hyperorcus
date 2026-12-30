@@ -1,0 +1,36 @@
+import sys,json,tempfile,hashlib
+from pathlib import Path
+from firmware77 import *
+sys.path.append(str(LAB.parent/'W76-R29-WIRELESS-PLL-LAB'))
+from release76 import digest,js,sums,folder
+from pair import P,SEVEN
+
+def make():
+ rel=ROOT/'release';prev=folder(rel/'W76-R29-DIAGNOSTIC');back0=folder(rel/'W76-R29-RECOVERY');meta=json.loads(prev['manifest.json']);b,mouse=build()
+ passive=json.loads((LAB/'passive77.json').read_text());full=json.loads((LAB/'full77-29.json').read_text());assert passive['cases']==22 and passive['mmio_writes']==0 and full['changed_recipe_abi_cases']==42 and full['core']['native_cases']==645120 and full['receiver_usb']['interleave_cases']==225
+ assert (LAB/'unittest.log').read_text().strip().endswith('OK') and 'PASS 15 parser rejects' in (LAB/'host-tests.txt').read_text(encoding='utf-8-sig')
+ # W76 software RF actuator was removed; keep actual R29 binary unchanged, not a new receiver build.
+ report=dict(artifacts=dict(meta['artifacts']),hardware_tested=False,automatic_flash=False,receiver_unchanged=True,receiver_feedback_default_enabled=False,rf_phase_actuator_enabled_at_boot=False,rf_phase_actuator_present=False,hardware_sof_capture=False,optical_exposure_verified=False,passive_ack_fields=passive['readback_fields'],mouse_allocations=b.allocations,receiver=meta['receiver'])
+ with tempfile.TemporaryDirectory(dir=LAB) as d:
+  tmp=Path(d);fact=T.IMAGES['mouse'];dest=tmp/fact.filename;b.write(dest);stock=Image(fact.path);parsed=Image(dest);assert parsed.mem==mouse.mem and parsed.entry==stock.entry and parsed.mem.keys()==stock.mem.keys()
+  report['artifacts']['mouse']=dict(file=fact.filename,sha256=sha(dest));name='ORCUS-H20-W77-MOUSE-ONLY.exe';spec=dict(P.PACKAGES['mouse'],name=name,title='ORCUS-H20-W77 PASSIVE ACK DIAGNOSTICS');orig,=[p for p in (ROOT/'bin/stock').glob('*.exe') if sha(p)==spec['stock_sha256']]
+  report['mouse']=P._package(orig,P._sfx_prefix(orig.read_bytes()),spec,tmp,report,SEVEN,tmp);package=(tmp/name).read_bytes();assert digest(package)==report['mouse']['sha256']
+ rn=meta['receiver']['file'];assert digest(prev[rn])==meta['receiver']['sha256']
+ panel={'OrcusW76Diagnostics.exe':prev['OrcusW76Diagnostics.exe'],'Passive77Panel.exe':(LAB/'Passive77Panel.exe').read_bytes(),'Read77.exe':(LAB/'Read77.exe').read_bytes(),'README.md':(LAB/'README.md').read_bytes(),'host-tests.txt':(LAB/'host-tests.txt').read_bytes()}
+ pub=dict(panel,**{name:package,rn:prev[rn],'verification.json':js(dict(passive=passive,full=full)),'unittest.log':(LAB/'unittest.log').read_bytes()})
+ report['files']={k:digest(v) for k,v in pub.items()};pub['manifest.json']=js(report)
+ back={'RECOVERY.md':(LAB/'RECOVERY.md').read_bytes()}
+ for role in ('mouse','receiver'):
+  fname=meta[role]['file'];back[fname]=prev[fname];assert digest(back[fname])==meta[role]['sha256'];fname='STOCK-'+role+'.exe';back[fname]=back0[fname];assert digest(back[fname])==meta[role]['original_sha256']
+ groups={'W77-R29-'+suffix:files for suffix,files in [('DIAGNOSTIC',pub),('PANEL',panel),('RECOVERY',back)]};assert all(not (rel/k).exists() for k in groups)
+ summary=rel/'W77-R29-SHA256SUMS.txt';assert not summary.exists();allfiles={}
+ for dirname,files in groups.items():
+  target=rel/dirname;target.mkdir()
+  for k,v in dict(files,**{'SHA256SUMS.txt':sums(files)}).items():
+   assert Path(k).name==k
+   with (target/k).open('xb') as f:f.write(v)
+   assert (target/k).read_bytes()==v;allfiles[dirname+'/'+k]=v
+  assert folder(target)==files
+ with summary.open('xb') as f:f.write(sums(allfiles))
+ print(report['mouse'],report['receiver'],report['artifacts'])
+if __name__=='__main__':make()

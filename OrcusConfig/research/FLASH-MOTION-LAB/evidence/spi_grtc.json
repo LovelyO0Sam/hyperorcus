@@ -1,0 +1,139 @@
+{
+  "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "spim130_init_writes": [
+    [
+      "0x610",
+      "0xffffffff"
+    ],
+    [
+      "0x554",
+      "0x6"
+    ],
+    [
+      "0x5c0",
+      "0xff"
+    ],
+    [
+      "0x608",
+      "0x6"
+    ],
+    [
+      "0x604",
+      "0x5"
+    ],
+    [
+      "0x600",
+      "0x3"
+    ],
+    [
+      "0x52c",
+      "0x2"
+    ],
+    [
+      "0x5ac",
+      "0x1"
+    ],
+    [
+      "0x5b0",
+      "0x2"
+    ],
+    [
+      "0x304",
+      "0x4"
+    ],
+    [
+      "0x500",
+      "0x7"
+    ]
+  ],
+  "spim130_dppi_subscribe_or_publish_writes": [],
+  "spim130_interpretation": {
+    "INTENSET_END": "0x304 <- 0x4 (SPIM_INTENSET_END bit 2)",
+    "irq": 421,
+    "dtd_source": "sdk/nrf54h20.dtsi spi130: spi@9a5000",
+    "conclusion": "SPIM130 END is a CPU interrupt timestamp point (software read of GRTC SYSCOUNTER in IRQ), NOT a DPPI event feeding GRTC on CPURAD."
+  },
+  "timer130_init_writes": [
+    [
+      "0x508",
+      "0x3"
+    ],
+    [
+      "0x200",
+      "0x1"
+    ],
+    [
+      "0x304",
+      "0x10000"
+    ],
+    [
+      "0x510",
+      "0x4"
+    ],
+    [
+      "0x540",
+      "0x3e8"
+    ],
+    [
+      "0x544",
+      "0x0"
+    ],
+    [
+      "0x548",
+      "0x0"
+    ],
+    [
+      "0x54c",
+      "0x0"
+    ],
+    [
+      "0xc",
+      "0x1"
+    ],
+    [
+      "0x4",
+      "0x1"
+    ],
+    [
+      "0x0",
+      "0x1"
+    ]
+  ],
+  "grtc_init": {
+    "status": "0x0BAD0000",
+    "event_clear_ccs": [
+      7,
+      13,
+      14,
+      15
+    ],
+    "event_clear_mask": "0xe080",
+    "grtc_writes": [
+      [
+        "0x11c",
+        "0x0"
+      ],
+      [
+        "0x134",
+        "0x0"
+      ],
+      [
+        "0x138",
+        "0x0"
+      ],
+      [
+        "0x13c",
+        "0x0"
+      ]
+    ]
+  },
+  "grtc_interpretation": {
+    "allowed_cc_bits": "0xE080 -> CC7, CC13, CC14, CC15 initially; E2 live 0x6080 (CC15 taken by stock runtime) leaves CC7/13/14.",
+    "event_clear_base": "GRTC + 0x100 + 4*cc (EVENTS_COMPARE[cc])",
+    "cc_pair_base": "GRTC + 0x520 + 16*cc (CCL/CCH)",
+    "subscribe_capture_base": "GRTC + 0x80 + 4*cc (SUBSCRIBE_CAPTURE[cc])",
+    "grade": "V+D+H"
+  },
+  "synthetic_mmio_only": true,
+  "physical_io": false
+}

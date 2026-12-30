@@ -1,0 +1,653 @@
+{
+  "no_device_access": true,
+  "no_firmware_modified": true,
+  "no_raw_MMIO_replayed": true,
+  "static": {
+    "ordinary_identical_regions": [
+      {
+        "address": "0xe07835c",
+        "size": 52,
+        "identical": true
+      },
+      {
+        "address": "0xe077294",
+        "size": 72,
+        "identical": true
+      },
+      {
+        "address": "0xe0772dc",
+        "size": 398,
+        "identical": true
+      },
+      {
+        "address": "0xe081a80",
+        "size": 68,
+        "identical": true
+      },
+      {
+        "address": "0xe0824a6",
+        "size": 16,
+        "identical": true
+      },
+      {
+        "address": "0xe080596",
+        "size": 2,
+        "identical": true
+      },
+      {
+        "address": "0xe077504",
+        "size": 44,
+        "identical": true
+      },
+      {
+        "address": "0xe082d1c",
+        "size": 78,
+        "identical": true
+      },
+      {
+        "address": "0xe0734d4",
+        "size": 32,
+        "identical": true
+      },
+      {
+        "address": "0xe06df14",
+        "size": 44,
+        "identical": true
+      },
+      {
+        "address": "0xe072a7c",
+        "size": 444,
+        "identical": true
+      },
+      {
+        "address": "0xe0692dc",
+        "size": 232,
+        "identical": true
+      }
+    ],
+    "sof_software_event_type": 5,
+    "native_mouse_sof_callback_is_bx_lr": true,
+    "other_two_class_callbacks_null": true,
+    "raw_driver_worker_drains_actual_pending_completion_list_before_sof_dispatch": true,
+    "independent_sof_case_has_no_prior_driver_descriptor": true,
+    "finite_audit_not_coverage_of_unknown_dynamic_callbacks_or_physical_irq": true
+  },
+  "stock": {
+    "raw_software_sof": [
+      {
+        "speed_fixture": 0,
+        "initial_error": "allocfail",
+        "software_sof_events_dispatched": 8,
+        "registered_classes": [
+          [
+            "0x23006ff4",
+            "0xe0824a7",
+            "0xe088e98",
+            "0xe089754",
+            "0xe080597"
+          ],
+          [
+            "0x23006fb8",
+            "0xe0824a7",
+            "0xe088e70",
+            "0xe089730",
+            "0x0"
+          ],
+          [
+            "0x23006f7c",
+            "0xe0824a7",
+            "0xe088e48",
+            "0xe08970c",
+            "0x0"
+          ]
+        ],
+        "ring_depth": 1,
+        "inflight": 0,
+        "no_ordinary_submit_or_input_wake": true,
+        "physical_sof_or_usb_service_timing_unmeasured": true
+      },
+      {
+        "speed_fixture": 0,
+        "initial_error": "enqueuefail",
+        "software_sof_events_dispatched": 8,
+        "registered_classes": [
+          [
+            "0x23006ff4",
+            "0xe0824a7",
+            "0xe088e98",
+            "0xe089754",
+            "0xe080597"
+          ],
+          [
+            "0x23006fb8",
+            "0xe0824a7",
+            "0xe088e70",
+            "0xe089730",
+            "0x0"
+          ],
+          [
+            "0x23006f7c",
+            "0xe0824a7",
+            "0xe088e48",
+            "0xe08970c",
+            "0x0"
+          ]
+        ],
+        "ring_depth": 1,
+        "inflight": 0,
+        "no_ordinary_submit_or_input_wake": true,
+        "physical_sof_or_usb_service_timing_unmeasured": true
+      },
+      {
+        "speed_fixture": 1,
+        "initial_error": "allocfail",
+        "software_sof_events_dispatched": 8,
+        "registered_classes": [
+          [
+            "0x23006ff4",
+            "0xe0824a7",
+            "0xe088e98",
+            "0xe089754",
+            "0xe080597"
+          ],
+          [
+            "0x23006fb8",
+            "0xe0824a7",
+            "0xe088e70",
+            "0xe089730",
+            "0x0"
+          ],
+          [
+            "0x23006f7c",
+            "0xe0824a7",
+            "0xe088e48",
+            "0xe08970c",
+            "0x0"
+          ]
+        ],
+        "ring_depth": 1,
+        "inflight": 0,
+        "no_ordinary_submit_or_input_wake": true,
+        "physical_sof_or_usb_service_timing_unmeasured": true
+      },
+      {
+        "speed_fixture": 1,
+        "initial_error": "enqueuefail",
+        "software_sof_events_dispatched": 8,
+        "registered_classes": [
+          [
+            "0x23006ff4",
+            "0xe0824a7",
+            "0xe088e98",
+            "0xe089754",
+            "0xe080597"
+          ],
+          [
+            "0x23006fb8",
+            "0xe0824a7",
+            "0xe088e70",
+            "0xe089730",
+            "0x0"
+          ],
+          [
+            "0x23006f7c",
+            "0xe0824a7",
+            "0xe088e48",
+            "0xe08970c",
+            "0x0"
+          ]
+        ],
+        "ring_depth": 1,
+        "inflight": 0,
+        "no_ordinary_submit_or_input_wake": true,
+        "physical_sof_or_usb_service_timing_unmeasured": true
+      }
+    ],
+    "idle_selector_and_callbacks": [
+      {
+        "initial_error": "allocfail",
+        "synthetic_valid_status_byte": "0x0",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "allocfail",
+        "synthetic_valid_status_byte": "0x80",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "allocfail",
+        "synthetic_valid_status_byte": "0xa0",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "synthetic_valid_status_byte": "0x0",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "synthetic_valid_status_byte": "0x80",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "synthetic_valid_status_byte": "0xa0",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      }
+    ],
+    "same_mode_recovery": [
+      {
+        "initial_error": "allocfail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": 0,
+        "native_ordinary_gate_set": true,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "allocfail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": -11,
+        "native_ordinary_gate_set": true,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "allocfail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": -19,
+        "native_ordinary_gate_set": false,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": 0,
+        "native_ordinary_gate_set": true,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": -11,
+        "native_ordinary_gate_set": true,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": -19,
+        "native_ordinary_gate_set": false,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      }
+    ]
+  },
+  "W134": {
+    "raw_software_sof": [
+      {
+        "speed_fixture": 0,
+        "initial_error": "allocfail",
+        "software_sof_events_dispatched": 8,
+        "registered_classes": [
+          [
+            "0x23006ff4",
+            "0xe0824a7",
+            "0xe088e98",
+            "0xe089754",
+            "0xe080597"
+          ],
+          [
+            "0x23006fb8",
+            "0xe0824a7",
+            "0xe088e70",
+            "0xe089730",
+            "0x0"
+          ],
+          [
+            "0x23006f7c",
+            "0xe0824a7",
+            "0xe088e48",
+            "0xe08970c",
+            "0x0"
+          ]
+        ],
+        "ring_depth": 1,
+        "inflight": 0,
+        "no_ordinary_submit_or_input_wake": true,
+        "physical_sof_or_usb_service_timing_unmeasured": true
+      },
+      {
+        "speed_fixture": 0,
+        "initial_error": "enqueuefail",
+        "software_sof_events_dispatched": 8,
+        "registered_classes": [
+          [
+            "0x23006ff4",
+            "0xe0824a7",
+            "0xe088e98",
+            "0xe089754",
+            "0xe080597"
+          ],
+          [
+            "0x23006fb8",
+            "0xe0824a7",
+            "0xe088e70",
+            "0xe089730",
+            "0x0"
+          ],
+          [
+            "0x23006f7c",
+            "0xe0824a7",
+            "0xe088e48",
+            "0xe08970c",
+            "0x0"
+          ]
+        ],
+        "ring_depth": 1,
+        "inflight": 0,
+        "no_ordinary_submit_or_input_wake": true,
+        "physical_sof_or_usb_service_timing_unmeasured": true
+      },
+      {
+        "speed_fixture": 1,
+        "initial_error": "allocfail",
+        "software_sof_events_dispatched": 8,
+        "registered_classes": [
+          [
+            "0x23006ff4",
+            "0xe0824a7",
+            "0xe088e98",
+            "0xe089754",
+            "0xe080597"
+          ],
+          [
+            "0x23006fb8",
+            "0xe0824a7",
+            "0xe088e70",
+            "0xe089730",
+            "0x0"
+          ],
+          [
+            "0x23006f7c",
+            "0xe0824a7",
+            "0xe088e48",
+            "0xe08970c",
+            "0x0"
+          ]
+        ],
+        "ring_depth": 1,
+        "inflight": 0,
+        "no_ordinary_submit_or_input_wake": true,
+        "physical_sof_or_usb_service_timing_unmeasured": true
+      },
+      {
+        "speed_fixture": 1,
+        "initial_error": "enqueuefail",
+        "software_sof_events_dispatched": 8,
+        "registered_classes": [
+          [
+            "0x23006ff4",
+            "0xe0824a7",
+            "0xe088e98",
+            "0xe089754",
+            "0xe080597"
+          ],
+          [
+            "0x23006fb8",
+            "0xe0824a7",
+            "0xe088e70",
+            "0xe089730",
+            "0x0"
+          ],
+          [
+            "0x23006f7c",
+            "0xe0824a7",
+            "0xe088e48",
+            "0xe08970c",
+            "0x0"
+          ]
+        ],
+        "ring_depth": 1,
+        "inflight": 0,
+        "no_ordinary_submit_or_input_wake": true,
+        "physical_sof_or_usb_service_timing_unmeasured": true
+      }
+    ],
+    "idle_selector_and_callbacks": [
+      {
+        "initial_error": "allocfail",
+        "synthetic_valid_status_byte": "0x0",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "allocfail",
+        "synthetic_valid_status_byte": "0x80",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "allocfail",
+        "synthetic_valid_status_byte": "0xa0",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "synthetic_valid_status_byte": "0x0",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "synthetic_valid_status_byte": "0x80",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "synthetic_valid_status_byte": "0xa0",
+        "ordinary_mode4_idle_callbacks": 16,
+        "native_report_selector_launch_attempts": 16,
+        "original_inactive_maintenance_calls": 2,
+        "no_message_or_submit_during_idle": true,
+        "new_nonzero_motion_posted": true,
+        "old_then_new_report_order": [
+          "00010500fdff0000",
+          "00000500fdff0000"
+        ],
+        "wheel_and_button_neutral_fixture": true,
+        "active_optional_maintenance_and_physical_timing_not_tested": true
+      }
+    ],
+    "same_mode_recovery": [
+      {
+        "initial_error": "allocfail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": 0,
+        "native_ordinary_gate_set": true,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "allocfail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": -11,
+        "native_ordinary_gate_set": true,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "allocfail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": -19,
+        "native_ordinary_gate_set": false,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": 0,
+        "native_ordinary_gate_set": true,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": -11,
+        "native_ordinary_gate_set": true,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      },
+      {
+        "initial_error": "enqueuefail",
+        "same_mode_configuration_notification_no_submit": true,
+        "wake_driver_result_fixture": -19,
+        "native_ordinary_gate_set": false,
+        "ring_depth": 1,
+        "driver_pending": 0,
+        "no_report_retry": true,
+        "actual_driver_recovery_and_mode_switch_not_measured": true
+      }
+    ]
+  },
+  "conclusion": [
+    "Known original raw software SOF driver queue is processed, but mouse class SOF hook is a no-op; no independent ordinary report retry when no completed descriptor exists.",
+    "Original timer selector and native mode4 zero-displacement/no-wheel callbacks (inactive optional maintenance) post no new ordinary input event; a later ordinary nonzero motion event positively retries the old head.",
+    "Same-mode configuration notification and the known ordinary recovery wrapper/API-return fixtures do not submit an old head.",
+    "Not exhaustive proof of active optional maintenance, other non-covered class/device events, physical IRQ scheduling, unknown callback targets, host/UAC or endpoint behavior. No newly proven independent service; do not integrate W150 or change firmware."
+  ]
+}

@@ -1,0 +1,5 @@
+# W206 ordinary build linkage audit
+
+Read-only source audit; does not import or execute firmware generators, access devices, or modify existing sources/releases. The former W166 build calls its own install hook directly; W204/W205/W206 omit that direct call. A similarly named watchdog install call in another module does not by itself demonstrate the old wireless feedback consumer is integrated. This checker only establishes a syntactic difference, not actual compiled behavior or physical phase lock. Do not restore the hook blindly: build space, ordinary report ownership, and physical behavior need validation with a supported integration path. Current experimental candidate manifests explicitly mark W206/R39 untested; preserve W204 (user-reported tested), W205, R38, and stock rollback before any test. A stable frame/callback rate alone is not proof of exposure phase lock or wireless feedback closure.
+
+Run with Python 3.13: `python -B check_integration.py` and `python -B test_integration.py`.

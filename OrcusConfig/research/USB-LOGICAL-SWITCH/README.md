@@ -1,0 +1,6 @@
+# ORCUS / Crystal USB logical switch (Windows)
+This tool uses Microsoft PnPUtil only on the exact composite device `USB\VID_37B0&PID_0042\...` (mouse) or `0036` (receiver), never root hubs, PCI controllers, keyboards, bootloader IDs, driver removal, force, or reboot. Status is read-only. Cycle/ProbeWireless/Recover require elevated PowerShell; turn the physical mouse switch on, keep both cables connected, close the updater, and keep an independent keyboard plugged in. Cycle is temporary (2–20 seconds), automatically re-enables in finally with a one-shot watchdog. ProbeWireless checks the existing W78/R29 read-only relay while mouse USB is logically disabled; a successful nonce response does NOT prove the physical VBUS supply was turned off nor that movement data uses radio. A physical switch or verified independently power-switchable USB hub may still be necessary.
+
+From this directory: `powershell -NoProfile -File .\Switch-OrcusUsb.ps1 -Action Status`
+Elevated PowerShell: `powershell -NoProfile -File .\Switch-OrcusUsb.ps1 -Action ProbeWireless -Target Mouse -HoldSeconds 8`
+`-Action Cycle -Target Receiver -HoldSeconds 5` temporarily disconnects the receiver only. `-Action Recover -Target Mouse` enables exactly one matching disabled device, if needed.

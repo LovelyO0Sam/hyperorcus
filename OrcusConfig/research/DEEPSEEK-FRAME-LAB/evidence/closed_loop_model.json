@@ -1,0 +1,39 @@
+{
+  "model_only": true,
+  "mmio_accesses": 0,
+  "hardware_verified": false,
+  "cases": [
+    {
+      "name": "multi_edge_20k_pulse",
+      "reads": 1000,
+      "multi_edge_rejected": 1000,
+      "votes": 0,
+      "writes": 0,
+      "model_only": true
+    },
+    {
+      "name": "stationary_restore",
+      "reads": 200,
+      "frozen": true,
+      "restore_due": true,
+      "writes": 1,
+      "final_u": 100,
+      "model_only": true
+    },
+    {
+      "name": "guard_band_sweep",
+      "phases": 1245,
+      "allowed": 1109,
+      "skipped": 136,
+      "guard_violations": 0,
+      "guard_before_us": 10.0,
+      "guard_after_us": 4.0,
+      "note": "band is a placeholder from another nRF54H20 board; ORCUS band unmeasured",
+      "model_only": true
+    }
+  ],
+  "limits": [
+    "No phase-lock performance or gain is claimed here.",
+    "ORCUS frame period, protection band, edge semantics and clock drift are unmeasured."
+  ]
+}

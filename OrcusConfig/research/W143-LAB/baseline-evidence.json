@@ -1,0 +1,17 @@
+{
+  "W121_preserved_example": {
+    "capture_kind": "synthetic",
+    "optical_phase_criteria_met": false,
+    "exposure_phase_candidate_only": false,
+    "frame_to_USB_payload_latency_not_calculated": true
+  },
+  "W142_preserved_actual_period_observations": 0,
+  "frame_role_and_independent_displacement_records_present": false,
+  "patent_context": "US12498798B2 claim 1: another optical-navigation design can capture shutter-tuning frames during a mode transition that are not used for displacement. This does not identify the PAW NEXT I implementation.",
+  "actual_ORCUS_frame_role_observations": 0,
+  "hardware_verified": false,
+  "SensorLock_verified": false,
+  "frame_sync_verified": false,
+  "physical_latency_measured": false,
+  "actuator_allowed": false
+}

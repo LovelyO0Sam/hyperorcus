@@ -1,0 +1,241 @@
+{
+  "model_only": true,
+  "cases": [
+    {
+      "ppm": -240,
+      "reverse": false,
+      "loss_every_7th": false,
+      "free_final": -4.65,
+      "final": 1.35,
+      "periods": [
+        126,
+        126,
+        126,
+        126,
+        126,
+        126
+      ],
+      "peak_error": 1.84
+    },
+    {
+      "ppm": -240,
+      "reverse": false,
+      "loss_every_7th": true,
+      "free_final": -4.65,
+      "final": 1.35,
+      "periods": [
+        126,
+        126,
+        126,
+        126,
+        126,
+        126
+      ],
+      "peak_error": 2.2
+    },
+    {
+      "ppm": -240,
+      "reverse": true,
+      "loss_every_7th": false,
+      "free_final": 3.03,
+      "final": 4.03,
+      "periods": [
+        126,
+        126,
+        126,
+        124,
+        124
+      ],
+      "peak_error": 1.8600000000000003
+    },
+    {
+      "ppm": -240,
+      "reverse": true,
+      "loss_every_7th": true,
+      "free_final": 3.03,
+      "final": 4.03,
+      "periods": [
+        126,
+        126,
+        126,
+        124,
+        124
+      ],
+      "peak_error": 2.16
+    },
+    {
+      "ppm": -200,
+      "reverse": false,
+      "loss_every_7th": false,
+      "free_final": -3.375,
+      "final": 1.625,
+      "periods": [
+        126,
+        126,
+        126,
+        126,
+        126
+      ],
+      "peak_error": 1.8
+    },
+    {
+      "ppm": -200,
+      "reverse": false,
+      "loss_every_7th": true,
+      "free_final": -3.375,
+      "final": 1.625,
+      "periods": [
+        126,
+        126,
+        126,
+        126,
+        126
+      ],
+      "peak_error": 2.2
+    },
+    {
+      "ppm": -200,
+      "reverse": true,
+      "loss_every_7th": false,
+      "free_final": 3.025,
+      "final": 4.025,
+      "periods": [
+        126,
+        126,
+        124
+      ],
+      "peak_error": 1.8
+    },
+    {
+      "ppm": -200,
+      "reverse": true,
+      "loss_every_7th": true,
+      "free_final": 3.025,
+      "final": 4.025,
+      "periods": [
+        126,
+        126,
+        124
+      ],
+      "peak_error": 2.15
+    },
+    {
+      "ppm": 200,
+      "reverse": false,
+      "loss_every_7th": false,
+      "free_final": 9.375,
+      "final": 4.375,
+      "periods": [
+        124,
+        124,
+        124,
+        124,
+        124
+      ],
+      "peak_error": 1.7000000000000002
+    },
+    {
+      "ppm": 200,
+      "reverse": false,
+      "loss_every_7th": true,
+      "free_final": 9.375,
+      "final": 4.375,
+      "periods": [
+        124,
+        124,
+        124,
+        124,
+        124
+      ],
+      "peak_error": 2.0
+    },
+    {
+      "ppm": 200,
+      "reverse": true,
+      "loss_every_7th": false,
+      "free_final": 2.975,
+      "final": 1.975,
+      "periods": [
+        124,
+        124,
+        126
+      ],
+      "peak_error": 1.75
+    },
+    {
+      "ppm": 200,
+      "reverse": true,
+      "loss_every_7th": true,
+      "free_final": 2.975,
+      "final": 1.975,
+      "periods": [
+        124,
+        124,
+        126
+      ],
+      "peak_error": 1.7999999999999998
+    },
+    {
+      "ppm": 240,
+      "reverse": false,
+      "loss_every_7th": false,
+      "free_final": 10.65,
+      "final": 4.65,
+      "periods": [
+        124,
+        124,
+        124,
+        124,
+        124,
+        124
+      ],
+      "peak_error": 1.8399999999999999
+    },
+    {
+      "ppm": 240,
+      "reverse": false,
+      "loss_every_7th": true,
+      "free_final": 10.65,
+      "final": 4.65,
+      "periods": [
+        124,
+        124,
+        124,
+        124,
+        124,
+        124
+      ],
+      "peak_error": 2.2
+    },
+    {
+      "ppm": 240,
+      "reverse": true,
+      "loss_every_7th": false,
+      "free_final": 2.97,
+      "final": 1.97,
+      "periods": [
+        124,
+        124,
+        124,
+        126,
+        126
+      ],
+      "peak_error": 1.86
+    },
+    {
+      "ppm": 240,
+      "reverse": true,
+      "loss_every_7th": true,
+      "free_final": 2.97,
+      "final": 1.97,
+      "periods": [
+        124,
+        124,
+        124,
+        126,
+        126
+      ],
+      "peak_error": 2.16
+    }
+  ]
+}

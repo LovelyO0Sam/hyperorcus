@@ -1,0 +1,1394 @@
+{
+  "format": "w143-role-audit-v1",
+  "required_scopes": [
+    {
+      "device_instance": "SYNTHETIC MODEL ONLY",
+      "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+      "mode": "fixture-steady",
+      "mode_state": "stable",
+      "previous_mode": null,
+      "surface": "fixture-surface",
+      "motion_condition": "fixture-motion",
+      "link": "wired",
+      "polling_hz": 8000,
+      "marker_definition": "pulse_centroid",
+      "usb_endpoint": "synthetic ep",
+      "settings_fingerprint": "fixture-context"
+    },
+    {
+      "device_instance": "SYNTHETIC MODEL ONLY",
+      "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+      "mode": "fixture-steady",
+      "mode_state": "stable",
+      "previous_mode": null,
+      "surface": "fixture-surface",
+      "motion_condition": "fixture-motion",
+      "link": "wireless",
+      "polling_hz": 8000,
+      "marker_definition": "pulse_centroid",
+      "usb_endpoint": "synthetic ep",
+      "settings_fingerprint": "fixture-context"
+    }
+  ],
+  "segments": [
+    {
+      "source_kind": "synthetic",
+      "segment_id": "a",
+      "acquisition_id": "synthetic-acq-a",
+      "epoch_id": "fixture-epoch-a",
+      "raw_trace_sha256": "0820f9f55039cd778a6d8ec35d4d430416fd2fe5fa0736cc85a286a76b6041c1",
+      "scope": {
+        "device_instance": "SYNTHETIC MODEL ONLY",
+        "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+        "mode": "fixture-steady",
+        "mode_state": "stable",
+        "previous_mode": null,
+        "surface": "fixture-surface",
+        "motion_condition": "fixture-motion",
+        "link": "wired",
+        "polling_hz": 8000,
+        "marker_definition": "pulse_centroid",
+        "usb_endpoint": "synthetic ep",
+        "settings_fingerprint": "fixture-context"
+      },
+      "context_evidence": "context",
+      "marker_evidence": "optical",
+      "evidence": [
+        {
+          "id": "context",
+          "kind": "context",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a"
+        },
+        {
+          "id": "optical",
+          "kind": "optical_exposure_mapping",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a"
+        },
+        {
+          "id": "role-0",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-0"
+        },
+        {
+          "id": "association-0",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-0",
+          "payload_id": "payload-0"
+        },
+        {
+          "id": "reference-0",
+          "kind": "independent_displacement",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-0",
+          "payload_id": "payload-0",
+          "reference_id": "ref-0"
+        },
+        {
+          "id": "role-1",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-1"
+        },
+        {
+          "id": "association-1",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-1",
+          "payload_id": "payload-1"
+        },
+        {
+          "id": "reference-1",
+          "kind": "independent_displacement",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-1",
+          "payload_id": "payload-1",
+          "reference_id": "ref-1"
+        },
+        {
+          "id": "role-2",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-2"
+        },
+        {
+          "id": "association-2",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-2",
+          "payload_id": "payload-2"
+        },
+        {
+          "id": "reference-2",
+          "kind": "independent_displacement",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-2",
+          "payload_id": "payload-2",
+          "reference_id": "ref-2"
+        },
+        {
+          "id": "role-3",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-3"
+        },
+        {
+          "id": "association-3",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-2",
+          "payload_id": "payload-3"
+        },
+        {
+          "id": "role-4",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-4"
+        },
+        {
+          "id": "association-4",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-4",
+          "payload_id": "payload-4"
+        },
+        {
+          "id": "reference-4",
+          "kind": "independent_displacement",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-4",
+          "payload_id": "payload-4",
+          "reference_id": "ref-4"
+        },
+        {
+          "id": "role-5",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-5"
+        },
+        {
+          "id": "association-5",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-5",
+          "payload_id": "payload-5"
+        },
+        {
+          "id": "reference-5",
+          "kind": "independent_displacement",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-5",
+          "payload_id": "payload-5",
+          "reference_id": "ref-5"
+        },
+        {
+          "id": "role-6",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-6"
+        },
+        {
+          "id": "association-6",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-6",
+          "payload_id": "payload-6"
+        },
+        {
+          "id": "reference-6",
+          "kind": "independent_displacement",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-6",
+          "payload_id": "payload-6",
+          "reference_id": "ref-6"
+        },
+        {
+          "id": "role-7",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-7"
+        },
+        {
+          "id": "association-7",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-6",
+          "payload_id": "payload-7"
+        },
+        {
+          "id": "role-8",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-8"
+        },
+        {
+          "id": "association-8",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-8",
+          "payload_id": "payload-8"
+        },
+        {
+          "id": "reference-8",
+          "kind": "independent_displacement",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-8",
+          "payload_id": "payload-8",
+          "reference_id": "ref-8"
+        },
+        {
+          "id": "role-9",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-9"
+        },
+        {
+          "id": "association-9",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-9",
+          "payload_id": "payload-9"
+        },
+        {
+          "id": "reference-9",
+          "kind": "independent_displacement",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-9",
+          "payload_id": "payload-9",
+          "reference_id": "ref-9"
+        },
+        {
+          "id": "role-10",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-10"
+        },
+        {
+          "id": "association-10",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-10",
+          "payload_id": "payload-10"
+        },
+        {
+          "id": "reference-10",
+          "kind": "independent_displacement",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-10",
+          "payload_id": "payload-10",
+          "reference_id": "ref-10"
+        },
+        {
+          "id": "role-11",
+          "kind": "frame_role",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-11"
+        },
+        {
+          "id": "association-11",
+          "kind": "frame_to_payload",
+          "source": "model_truth",
+          "source_kind": "synthetic",
+          "scope": {
+            "device_instance": "SYNTHETIC MODEL ONLY",
+            "firmware_sha256": "9bc365f2514351337f5a124f26bf21920fd03bb21c634fa94756d22a893a7cd5",
+            "mode": "fixture-steady",
+            "mode_state": "stable",
+            "previous_mode": null,
+            "surface": "fixture-surface",
+            "motion_condition": "fixture-motion",
+            "link": "wired",
+            "polling_hz": 8000,
+            "marker_definition": "pulse_centroid",
+            "usb_endpoint": "synthetic ep",
+            "settings_fingerprint": "fixture-context"
+          },
+          "source_evidence": "synthetic hidden-role truth only",
+          "segment_id": "a",
+          "acquisition_id": "synthetic-acq-a",
+          "epoch_id": "fixture-epoch-a",
+          "frame_id": "frame-10",
+          "payload_id": "payload-11"
+        }
+      ],
+      "bins": [
+        {
+          "index": 0,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-0",
+              "role": "tracking",
+              "role_evidence": "role-0"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-0",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-0"
+              ],
+              "association_evidence": "association-0",
+              "reference": {
+                "id": "ref-0",
+                "frame_id": "frame-0",
+                "delta_counts": [
+                  4,
+                  -3
+                ],
+                "uncertainty_counts": 0.1,
+                "count_scale_evidence": "synthetic scale only",
+                "timebase_evidence": "synthetic common timebase only",
+                "evidence": "reference-0"
+              }
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-1",
+              "role": "tracking",
+              "role_evidence": "role-1"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-1",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-1"
+              ],
+              "association_evidence": "association-1",
+              "reference": {
+                "id": "ref-1",
+                "frame_id": "frame-1",
+                "delta_counts": [
+                  4,
+                  -3
+                ],
+                "uncertainty_counts": 0.1,
+                "count_scale_evidence": "synthetic scale only",
+                "timebase_evidence": "synthetic common timebase only",
+                "evidence": "reference-1"
+              }
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-2",
+              "role": "tracking",
+              "role_evidence": "role-2"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-2",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-2"
+              ],
+              "association_evidence": "association-2",
+              "reference": {
+                "id": "ref-2",
+                "frame_id": "frame-2",
+                "delta_counts": [
+                  4,
+                  -3
+                ],
+                "uncertainty_counts": 0.1,
+                "count_scale_evidence": "synthetic scale only",
+                "timebase_evidence": "synthetic common timebase only",
+                "evidence": "reference-2"
+              }
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-3",
+              "role": "nontracking",
+              "role_evidence": "role-3"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-3",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-2"
+              ],
+              "association_evidence": "association-3",
+              "reference": null
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-4",
+              "role": "tracking",
+              "role_evidence": "role-4"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-4",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-4"
+              ],
+              "association_evidence": "association-4",
+              "reference": {
+                "id": "ref-4",
+                "frame_id": "frame-4",
+                "delta_counts": [
+                  4,
+                  -3
+                ],
+                "uncertainty_counts": 0.1,
+                "count_scale_evidence": "synthetic scale only",
+                "timebase_evidence": "synthetic common timebase only",
+                "evidence": "reference-4"
+              }
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-5",
+              "role": "tracking",
+              "role_evidence": "role-5"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-5",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-5"
+              ],
+              "association_evidence": "association-5",
+              "reference": {
+                "id": "ref-5",
+                "frame_id": "frame-5",
+                "delta_counts": [
+                  4,
+                  -3
+                ],
+                "uncertainty_counts": 0.1,
+                "count_scale_evidence": "synthetic scale only",
+                "timebase_evidence": "synthetic common timebase only",
+                "evidence": "reference-5"
+              }
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-6",
+              "role": "tracking",
+              "role_evidence": "role-6"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-6",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-6"
+              ],
+              "association_evidence": "association-6",
+              "reference": {
+                "id": "ref-6",
+                "frame_id": "frame-6",
+                "delta_counts": [
+                  4,
+                  -3
+                ],
+                "uncertainty_counts": 0.1,
+                "count_scale_evidence": "synthetic scale only",
+                "timebase_evidence": "synthetic common timebase only",
+                "evidence": "reference-6"
+              }
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-7",
+              "role": "nontracking",
+              "role_evidence": "role-7"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-7",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-6"
+              ],
+              "association_evidence": "association-7",
+              "reference": null
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-8",
+              "role": "tracking",
+              "role_evidence": "role-8"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-8",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-8"
+              ],
+              "association_evidence": "association-8",
+              "reference": {
+                "id": "ref-8",
+                "frame_id": "frame-8",
+                "delta_counts": [
+                  4,
+                  -3
+                ],
+                "uncertainty_counts": 0.1,
+                "count_scale_evidence": "synthetic scale only",
+                "timebase_evidence": "synthetic common timebase only",
+                "evidence": "reference-8"
+              }
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-9",
+              "role": "tracking",
+              "role_evidence": "role-9"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-9",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-9"
+              ],
+              "association_evidence": "association-9",
+              "reference": {
+                "id": "ref-9",
+                "frame_id": "frame-9",
+                "delta_counts": [
+                  4,
+                  -3
+                ],
+                "uncertainty_counts": 0.1,
+                "count_scale_evidence": "synthetic scale only",
+                "timebase_evidence": "synthetic common timebase only",
+                "evidence": "reference-9"
+              }
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-10",
+              "role": "tracking",
+              "role_evidence": "role-10"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-10",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-10"
+              ],
+              "association_evidence": "association-10",
+              "reference": {
+                "id": "ref-10",
+                "frame_id": "frame-10",
+                "delta_counts": [
+                  4,
+                  -3
+                ],
+                "uncertainty_counts": 0.1,
+                "count_scale_evidence": "synthetic scale only",
+                "timebase_evidence": "synthetic common timebase only",
+                "evidence": "reference-10"
+              }
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "complete": true,
+          "observed_same_scope": true,
+          "optical": [
+            {
+              "id": "frame-11",
+              "role": "nontracking",
+              "role_evidence": "role-11"
+            }
+          ],
+          "data": [
+            {
+              "id": "payload-11",
+              "delta_counts": [
+                4,
+                -3
+              ],
+              "frame_ids": [
+                "frame-10"
+              ],
+              "association_evidence": "association-11",
+              "reference": null
+            }
+          ]
+        }
+      ],
+      "w121_segment": {
+        "segment_id": "a",
+        "report_sha256": "d53791a1cce459eeb0a936afc76bf73a5aacb57a4934d42e57d9fe55b62d6dfd",
+        "capture_kind": "synthetic",
+        "marker_definition": "pulse_centroid",
+        "usb_endpoint": "synthetic ep",
+        "scored": 12,
+        "optical_hist": {
+          "1": 12
+        },
+        "data_hist": {
+          "1": 12
+        },
+        "continuous": true,
+        "phase_metrics_allowed": true,
+        "target_usb_packets_verified": true,
+        "gap_free_unambiguous": true
+      }
+    }
+  ]
+}

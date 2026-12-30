@@ -1,0 +1,26 @@
+{
+  "roles": {
+    "receiver_cpuapp": {
+      "comparison": "byte-identical image",
+      "old_raw_sha256": "aa20483da7eb8559fc92601a7ad05407e05e36c405ea5b1ea04d243f487c98d6",
+      "new_raw_sha256": "aa20483da7eb8559fc92601a7ad05407e05e36c405ea5b1ea04d243f487c98d6",
+      "seed_source": "DEEPSEEK-STOCK-LAB/whole-firmware/seeds/receiver_cpuapp.seeds.csv",
+      "seed_source_sha256": "44de03299cf88519b7a84ae29293822c549451f72848a01d1924b34455f8df82",
+      "new_seed_sha256": "44de03299cf88519b7a84ae29293822c549451f72848a01d1924b34455f8df82",
+      "seed_count": 121
+    },
+    "receiver_cpurad": {
+      "comparison": "one data byte changed outside all function bodies; all function-body bytes identical",
+      "old_raw_sha256": "67be7786631c3a5cbc19ac12c6cc7df9593825f7a1099b4955b577af384a0457",
+      "new_raw_sha256": "008a39fc321a51cf1c42bab6c496074d435456bbc4153124571969af7dfe7117",
+      "seed_source": "DEEPSEEK-STOCK-LAB/whole-firmware/seeds/receiver_cpurad.seeds.csv",
+      "seed_source_sha256": "125eaac295cdfab2aa24612f2916048a53418236df01b1cc3b3ee666926cee46",
+      "new_seed_sha256": "125eaac295cdfab2aa24612f2916048a53418236df01b1cc3b3ee666926cee46",
+      "seed_count": 524
+    }
+  },
+  "source_lab": "DEEPSEEK-STOCK-LAB/whole-firmware",
+  "mouse_reuse": false,
+  "reason_mouse": "1.10 mouse code and layout changed materially",
+  "receiver_cpurad_changed_address": "0xe0b3101"
+}

@@ -1,0 +1,3 @@
+# W75 / R27 live result
+2026-12-27 13:00–13:01 UTC+8. W75 updater PASS 100%, two nonce-validated wired snapshots and two RF snapshots: schema 0x014b, lease=owner=0, RF disabled and budget=0.
+2-second target 87 us wired: 16384 valid timer phases, last 89 us; 255 valid SPI samples, min 91 last 99 max 103 us; 0 rejected device phase samples; 2190 compare updates; restored native 115us, state=3, owner=lease=0. Four host snapshot attempts rejected, consistent with coherent read gate, no retry of ARM. R27 not flashed; computer currently lists only mouse 37B0:0042, no receiver 37B0:0036. Need confirm R27 before starting RF diagnostic. No RF requests sent on real device yet.

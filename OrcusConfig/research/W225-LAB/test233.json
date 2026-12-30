@@ -1,0 +1,23 @@
+{
+  "factory": 192,
+  "ordinary": 768,
+  "phase_profiles": 28,
+  "recipes": 7,
+  "hard_recovery": 16,
+  "repeated_stop": 50,
+  "takeover": 18,
+  "real_pipeline": 4,
+  "deferred_test": 9,
+  "register_guards": 27,
+  "wrap_stats": 5,
+  "route_order": 10,
+  "realign": 21,
+  "bench_guard": 1,
+  "hw_pages": 3,
+  "reinit_cmd": 2,
+  "bench": 6,
+  "random_state_fallback": 2,
+  "hw_feed": 3,
+  "sync_fail": 1,
+  "hex_sha256": "e577e3fbefe07aeaa4279ec1fb44db266ac5c73a2b26d2050de5d4690b3c373f"
+}

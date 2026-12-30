@@ -1,0 +1,16 @@
+[
+  {
+    "file": "live.csv",
+    "windows": {
+      "partial": 26,
+      "complete": 6
+    },
+    "valid_slots": 354,
+    "invalid_slots": {
+      "aperture": 30
+    },
+    "level_transition_intervals": [],
+    "hardware_timestamp": false,
+    "exposure_verified": false
+  }
+]

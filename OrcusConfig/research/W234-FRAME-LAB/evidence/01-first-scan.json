@@ -1,0 +1,69 @@
+{
+  "op": "scan",
+  "bank": 0,
+  "reg": "0x07",
+  "samples": 48,
+  "gap_us": 0,
+  "runs": [
+    {
+      "status": 1,
+      "status_name": "ok",
+      "changes": 14,
+      "done": 48,
+      "st17_pre": 103,
+      "first": 194,
+      "last": 195,
+      "min": 194,
+      "max": 199,
+      "total_us": 1081,
+      "st17_post": 103,
+      "op": 0,
+      "t_pulse": 0,
+      "t_release": 0,
+      "timestamps": [
+        94,
+        135,
+        175,
+        229,
+        343,
+        384,
+        497,
+        538,
+        608,
+        657,
+        708,
+        811,
+        861,
+        1079
+      ],
+      "edge_gaps_us": [
+        41,
+        40,
+        54,
+        114,
+        41,
+        113,
+        41,
+        70,
+        49,
+        51,
+        103,
+        50,
+        218
+      ],
+      "period_median_us": 51,
+      "period_fit_us": 70.66,
+      "set_status": "0xa1"
+    }
+  ],
+  "device": {
+    "op": "info",
+    "status": "0xa1",
+    "schema": "0x022e",
+    "firmware": "W234",
+    "is_w234": true,
+    "hw_status": 106,
+    "hw_op": 16,
+    "hw_mode": 0
+  }
+}

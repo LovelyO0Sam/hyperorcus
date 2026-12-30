@@ -1,0 +1,76 @@
+{
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "physical_tested": false,
+  "model_only": true,
+  "device_access": false,
+  "native_groups": 5,
+  "lifecycle": {
+    "actual_registration": true,
+    "active_registration_refused": true,
+    "ordinary_readiness_flag_follows_enable_disable": true,
+    "class_readiness_callbacks_preserve_pending_ring_and_busy": true,
+    "explicit_startup_ring_reset_clears_six_ring_metadata": true,
+    "physical_disconnect_or_sleep_tested": false
+  },
+  "completion": [
+    {
+      "injected_class_completion_status": 0,
+      "ordinary_callback_args": [
+        "0xe0c2e50",
+        "0x23006b10"
+      ],
+      "ordinary_callback_called": true,
+      "retired_head": true,
+      "next_report_offered": true,
+      "physical_delivery_known": false
+    },
+    {
+      "injected_class_completion_status": -5,
+      "ordinary_callback_args": [
+        "0xe0c2e50",
+        "0x23006b10"
+      ],
+      "ordinary_callback_called": true,
+      "retired_head": true,
+      "next_report_offered": true,
+      "physical_delivery_known": false
+    },
+    {
+      "injected_class_completion_status": -1,
+      "ordinary_callback_args": [
+        "0xe0c2e50",
+        "0x23006b10"
+      ],
+      "ordinary_callback_called": true,
+      "retired_head": true,
+      "next_report_offered": true,
+      "physical_delivery_known": false
+    }
+  ],
+  "alternate": {
+    "native_rate_code_divisors": {
+      "0": 0,
+      "1": 8,
+      "2": 16,
+      "3": 0,
+      "4": 32,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 64,
+      "16": 8,
+      "32": 4,
+      "64": 2,
+      "128": 0
+    },
+    "alternate_queue_capacity": 16,
+    "overflow_oldest_retired": 1,
+    "ordinary_drop_counter_increment": 1,
+    "divider2_sof_first_no_send_second_one": true,
+    "first_direct_payload_is_second_oldest": true,
+    "direct_completion_did_not_pop_ring2": true,
+    "rate128_callback_dropped_remaining_alternate_count": 15,
+    "ring2_preserved_during_alternate_callback": true,
+    "physical_rate_transition_tested": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "changed": 625,
+  "boot": 256,
+  "random_gets_purges": [
+    4213,
+    196
+  ],
+  "native": 256,
+  "callback_preemption": true,
+  "queued_path_instruction_delta": [
+    -17
+  ],
+  "offline": true
+}

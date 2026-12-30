@@ -1,0 +1,119 @@
+{
+  "stock_spi_traces": 96,
+  "changed_recipe_abi_cases": 42,
+  "stock_0742_values_sorted": [
+    20,
+    37,
+    40
+  ],
+  "integration": {
+    "timer_cases": 90,
+    "hardware_gates": 9,
+    "physical_tested": false,
+    "model_only": true
+  },
+  "sof": 288,
+  "joint": [
+    432,
+    14
+  ],
+  "ring": [
+    208,
+    208
+  ],
+  "targets": {
+    "cases": 100,
+    "model": {
+      "75": {
+        "model_only": true,
+        "phase_cases": 625,
+        "fault_cases": 256,
+        "max_error_after_40_us": 3.200000000000557,
+        "target": 75,
+        "lease_ticks": 16384,
+        "physical_tested": false
+      },
+      "81": {
+        "model_only": true,
+        "phase_cases": 625,
+        "fault_cases": 256,
+        "max_error_after_40_us": 3.200000000000557,
+        "target": 81,
+        "lease_ticks": 16384,
+        "physical_tested": false
+      },
+      "87": {
+        "model_only": true,
+        "phase_cases": 625,
+        "fault_cases": 256,
+        "max_error_after_40_us": 3.200000000000557,
+        "target": 87,
+        "lease_ticks": 16384,
+        "physical_tested": false
+      },
+      "90": {
+        "model_only": true,
+        "phase_cases": 625,
+        "fault_cases": 256,
+        "max_error_after_40_us": 3.200000000000557,
+        "target": 90,
+        "lease_ticks": 16384,
+        "physical_tested": false
+      }
+    },
+    "physical_tested": false,
+    "model_only": true
+  },
+  "leases": 12,
+  "native_rate": [
+    {
+      "request_us": 0,
+      "compare": 43947,
+      "ticks": 154
+    },
+    {
+      "request_us": 125,
+      "compare": 115,
+      "ticks": 8
+    },
+    {
+      "request_us": 250,
+      "compare": 250,
+      "ticks": 4
+    },
+    {
+      "request_us": 500,
+      "compare": 500,
+      "ticks": 2
+    },
+    {
+      "request_us": 1000,
+      "compare": 1000,
+      "ticks": 1
+    }
+  ],
+  "actual_callback_cases": 128,
+  "max_normal_stack": 32,
+  "core": {
+    "native_cases": 645120,
+    "bytes": 176,
+    "model_only": true,
+    "peripheral_accesses": 0,
+    "hardware_tested": false
+  },
+  "receiver_usb": {
+    "direct_cases": 600,
+    "ordinary_endpoint_cases": 150,
+    "interleave_cases": 225,
+    "old_duplicate_final_head_cases": 75,
+    "new_duplicate_final_head_cases": 0,
+    "busy_nonempty_instructions_saved": [
+      38
+    ],
+    "empty_free_extra_instructions": [
+      3
+    ],
+    "physical_usb_timing": false,
+    "preemption_order_synthetic": true
+  }
+}

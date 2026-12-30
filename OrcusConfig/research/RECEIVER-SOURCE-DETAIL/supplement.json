@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "scope": "ordinary already-decoded input source plus generic software interfaces",
+  "hardware_tested": false,
+  "firmware_generated": false,
+  "exact_R38_clear_image_verified": false,
+  "entries": [
+    {
+      "entry": "0x230019BC",
+      "name": "normal source consumer entry",
+      "grade": "N",
+      "behavior": "Existing known worker; uses established FIFO object, payload copy before free.",
+      "unknown": "Mixed dispatch omitted."
+    },
+    {
+      "entry": "0x23003960 -> 0x0E0BB67C",
+      "name": "generic FIFO get",
+      "grade": "N",
+      "behavior": "Head/tail unlink, null no-wait, indefinite wait prefix.",
+      "unknown": "Scheduler wait internals excluded."
+    },
+    {
+      "entry": "0x0E0C2144",
+      "name": "generic FIFO init",
+      "grade": "N",
+      "behavior": "Initialize head/tail empty and sentinel wait list.",
+      "unknown": "Actual receiver source-init caller unknown."
+    },
+    {
+      "entry": "0x0E0C2154 -> 0x0E0C205C",
+      "name": "generic FIFO append/internal put",
+      "grade": "N",
+      "behavior": "Native tail append of legitimate local data in independent fixture.",
+      "unknown": "App source publisher not identified."
+    },
+    {
+      "entry": "0x0E0C205C pending-waiter branch",
+      "name": "generic direct waiter handoff",
+      "grade": "S",
+      "behavior": "Transfers pointer via waiter completion and scheduling boundary.",
+      "unknown": "Actual waiter reachability/scheduling not proven."
+    },
+    {
+      "entry": "0x0E0C205C wrapper mode",
+      "name": "generic allocated wrapper node",
+      "grade": "N",
+      "behavior": "Isolated genuine normal allocated-node append and unwrap control.",
+      "unknown": "App source wrapper use unproven; allocator stub."
+    },
+    {
+      "entry": "0x0E0C212C",
+      "name": "generic unwrap returned source",
+      "grade": "N",
+      "behavior": "Wrapper released separately; payload returned unchanged.",
+      "unknown": "No unsupported node types."
+    },
+    {
+      "entry": "0x0E0C27BA",
+      "name": "generic provenance-preserving allocation shim",
+      "grade": "N",
+      "behavior": "Native successful allocation adapts size/header and stores allocator.",
+      "unknown": "Actual ordinary source creator and lower allocator unknown."
+    },
+    {
+      "entry": "0x23003970 -> 0x0E0C27EA",
+      "name": "ordinary source release shim",
+      "grade": "N",
+      "behavior": "Recover allocator and base; lower release boundary.",
+      "unknown": "Underlying allocator capacity/reuse and epoch unknown."
+    },
+    {
+      "entry": "0x0E0C1F18",
+      "name": "generic lower release boundary",
+      "grade": "B",
+      "behavior": "Exact allocator/base arguments observed.",
+      "unknown": "Lower heap implementation not emulated."
+    },
+    {
+      "entry": "0x0E0BBF00",
+      "name": "generic scheduler wait boundary",
+      "grade": "B",
+      "behavior": "Empty source indefinite timeout prefix, wait-list object observed.",
+      "unknown": "Scheduler internals untested."
+    },
+    {
+      "entry": "0x0E0B270C -> 0x0E0B26F4",
+      "name": "ordinary gated coalesced notification",
+      "grade": "N",
+      "behavior": "Actual gate/latch behavior, one generic scheduler post.",
+      "unknown": "Source FIFO wake and rearm unknown."
+    },
+    {
+      "entry": "0x0E0BBAF8",
+      "name": "generic post boundary",
+      "grade": "B",
+      "behavior": "Explicit stub, different software object than source FIFO.",
+      "unknown": "Delivery, timer/retry and scheduler behavior unresolved."
+    }
+  ]
+}

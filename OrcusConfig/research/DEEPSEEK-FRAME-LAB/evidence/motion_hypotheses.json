@@ -1,0 +1,115 @@
+{
+  "model_only": true,
+  "mmio_accesses": 0,
+  "read_period_us": 125,
+  "recipes": {
+    "stock_20k_fixed (28,01,01)": {
+      "U": 40,
+      "slow": 1,
+      "fast": 1,
+      "fixed": true,
+      "min_period_us": 50.0,
+      "max_period_us": 50.0,
+      "nominal_min_hz": 20000.0,
+      "nominal_max_hz": 20000.0,
+      "frames_per_125us": "5/2 (2..3)"
+    },
+    "stock_21_6k_fixed (25,01,01)": {
+      "U": 37,
+      "slow": 1,
+      "fast": 1,
+      "fixed": true,
+      "min_period_us": 46.25,
+      "max_period_us": 46.25,
+      "nominal_min_hz": 21621.6,
+      "nominal_max_hz": 21621.6,
+      "frames_per_125us": "100/37 (2..3)"
+    },
+    "stock_variable_6_67_20k (28,03,01)": {
+      "U": 40,
+      "slow": 3,
+      "fast": 1,
+      "fixed": false,
+      "min_period_us": 50.0,
+      "max_period_us": 150.0,
+      "nominal_min_hz": 6666.7,
+      "nominal_max_hz": 20000.0,
+      "frames_per_125us": "0..3 (variable)"
+    },
+    "stock_variable_13_3_20k (14,03,02)": {
+      "U": 20,
+      "slow": 3,
+      "fast": 2,
+      "fixed": false,
+      "min_period_us": 50.0,
+      "max_period_us": 75.0,
+      "nominal_min_hz": 13333.3,
+      "nominal_max_hz": 20000.0,
+      "frames_per_125us": "1..3 (variable)"
+    },
+    "dot_w60_sync_profile (19,03,03)": {
+      "U": 25,
+      "slow": 3,
+      "fast": 3,
+      "fixed": true,
+      "min_period_us": 93.75,
+      "max_period_us": 93.75,
+      "nominal_min_hz": 10666.7,
+      "nominal_max_hz": 10666.7,
+      "frames_per_125us": "4/3 (1..2)"
+    },
+    "hypothetical_16k_fixed (32,01,01)": {
+      "U": 50,
+      "slow": 1,
+      "fast": 1,
+      "fixed": true,
+      "min_period_us": 62.5,
+      "max_period_us": 62.5,
+      "nominal_min_hz": 16000.0,
+      "nominal_max_hz": 16000.0,
+      "frames_per_125us": "2 (2)"
+    },
+    "hypothetical_8k_fixed (64,01,01)": {
+      "U": 100,
+      "slow": 1,
+      "fast": 1,
+      "fixed": true,
+      "min_period_us": 125.0,
+      "max_period_us": 125.0,
+      "nominal_min_hz": 8000.0,
+      "nominal_max_hz": 8000.0,
+      "frames_per_125us": "1 (1)"
+    }
+  },
+  "hypotheses": {
+    "H1_datasheet_level_data_ready_motion_sync_off": {
+      "description": "MOTION is active-low data-ready; stays low while delta!=0; any SPI motion read clears it; at rest no edge.",
+      "max_falling_edges_per_read_window": 1,
+      "edges_at_rest": 0,
+      "edge_marks": "first frame with motion data after the previous read (not necessarily the last frame)",
+      "single_grtc_capture_sufficient_for_phase": "yes when exactly one edge per read; phase mod T still gives frame phase if T stable",
+      "counter_needed": "only to detect 0 vs 1 vs impossible >1 (e.g. pin not cleared or per-frame pulses)"
+    },
+    "H2_hypothetical_per_frame_exposure_pulse": {
+      "description": "Undocumented behavior: one pulse per frame/exposure under some sync/gate mode. Not supported by PAW3950 datasheet, Hyperdrako, Nuitfanee or XBAB public material.",
+      "max_falling_edges_per_read_window": "unbounded (frame rate / read rate)",
+      "edges_at_rest": "unknown; must be measured (datasheet says no data-ready edge at rest)",
+      "single_grtc_capture_sufficient_for_phase": "no when >1 edge/window: CC holds only the last edge, N-1 timestamps lost",
+      "counter_needed": "yes: TIMER133 count gives exact N; reject vote if N>1 unless frame rate <= control rate (1:1)"
+    },
+    "H3_motion_sync_buffered": {
+      "description": "0D:48=FD Motion Sync: buffers/scales motion across reads; requires fixed-interval polling and double read after MOTION low; does not change sensor frame rate.",
+      "max_falling_edges_per_read_window": "data-ready handshake, not a frame count",
+      "edges_at_rest": "none expected without data",
+      "single_grtc_capture_sufficient_for_phase": "no proof of per-frame phase; adds up to ~1 poll interval latency",
+      "counter_needed": "not sufficient; feedback semantics differ from exposure"
+    }
+  },
+  "key_observation": "The W60 sync profile (07:42=0x19, slow=fast=3) is 93.75 us nominal under the third-party model = 4/3 frames per 125 us read. If true on ORCUS, a per-frame pulse hypothesis gives 1 or 2 edges per read and single-GRTC phase voting would alias; a level-held MOTION pin gives at most one falling edge per read and hides the 2nd frame.",
+  "timing_budget_model": {
+    "spi_8mbps_us_per_2byte_write": 2.0,
+    "dot_per_frame_gate_3_writes_pure_serial_us": 6.0,
+    "five_write_bracket_pure_serial_us": 10.0,
+    "note": "Pure serial bits only; CS/gaps/software/DMA/IRQ not included."
+  }
+}

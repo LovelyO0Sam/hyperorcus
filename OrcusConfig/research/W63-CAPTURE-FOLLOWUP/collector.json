@@ -1,0 +1,52 @@
+{
+  "synthetic": true,
+  "hardware_enabled": false,
+  "ideal_opportunities": {
+    "1": {
+      "points_us": [
+        0
+      ],
+      "max_gap_us": 125
+    },
+    "2": {
+      "points_us": [
+        46,
+        106
+      ],
+      "max_gap_us": 65
+    },
+    "3": {
+      "points_us": [
+        0,
+        46,
+        84
+      ],
+      "max_gap_us": 46
+    },
+    "4": {
+      "points_us": [
+        0,
+        46,
+        50,
+        84
+      ],
+      "max_gap_us": 46
+    }
+  },
+  "nominal_us": [
+    0,
+    46,
+    84
+  ],
+  "trim_extremes_us": [
+    0,
+    46,
+    84,
+    106
+  ],
+  "bracket_halfwidth_ns": 1500,
+  "synthetic_sequences": 7950,
+  "recovered_events": 119680,
+  "fault_cases": 6,
+  "verified_minimum_ns": null
+}

@@ -1,0 +1,249 @@
+{
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "model_only": true,
+  "physical_tested": false,
+  "device_access": false,
+  "ordinary_stack_controller_and_pool_wake_are_stubs": true,
+  "cases": [
+    {
+      "name": "pause_resume_like",
+      "events": [
+        {
+          "event_code": 3,
+          "mode": 3,
+          "saved_mode": 2,
+          "enabled": 1,
+          "gate": 1,
+          "motion_busy": 0,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        },
+        {
+          "event_code": 2,
+          "mode": 2,
+          "saved_mode": 2,
+          "enabled": 1,
+          "gate": 0,
+          "motion_busy": 0,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        }
+      ],
+      "event_queue": {
+        "nodes_allocated": 2,
+        "nodes_released": 2,
+        "wake_boundary_calls": 3,
+        "explicit_worker_services": 2,
+        "queued_codes": [
+          3,
+          2
+        ],
+        "actual_consumer_dispatch_order": true
+      },
+      "external_ordinary_boundaries": [
+        "software-message-post-boundary",
+        "software-message-post-boundary"
+      ],
+      "pending_ring_byte_identical": true,
+      "no_new_offers_during_events": true
+    },
+    {
+      "name": "stack_remove_ready_config_like",
+      "events": [
+        {
+          "event_code": 1,
+          "mode": 0,
+          "saved_mode": 0,
+          "enabled": 0,
+          "gate": 0,
+          "motion_busy": 1,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        },
+        {
+          "event_code": 0,
+          "mode": 1,
+          "saved_mode": 0,
+          "enabled": 1,
+          "gate": 0,
+          "motion_busy": 1,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        },
+        {
+          "event_code": 5,
+          "mode": 2,
+          "saved_mode": 0,
+          "enabled": 1,
+          "gate": 0,
+          "motion_busy": 0,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        }
+      ],
+      "event_queue": {
+        "nodes_allocated": 3,
+        "nodes_released": 3,
+        "wake_boundary_calls": 5,
+        "explicit_worker_services": 3,
+        "queued_codes": [
+          1,
+          0,
+          5
+        ],
+        "actual_consumer_dispatch_order": true
+      },
+      "external_ordinary_boundaries": [
+        "stack-disable-boundary",
+        "stack-enable-boundary"
+      ],
+      "pending_ring_byte_identical": true,
+      "no_new_offers_during_events": true
+    },
+    {
+      "name": "reset_config_like",
+      "events": [
+        {
+          "event_code": 4,
+          "mode": 1,
+          "saved_mode": 0,
+          "enabled": 1,
+          "gate": 0,
+          "motion_busy": 1,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        },
+        {
+          "event_code": 5,
+          "mode": 2,
+          "saved_mode": 0,
+          "enabled": 1,
+          "gate": 0,
+          "motion_busy": 0,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        }
+      ],
+      "event_queue": {
+        "nodes_allocated": 2,
+        "nodes_released": 2,
+        "wake_boundary_calls": 3,
+        "explicit_worker_services": 2,
+        "queued_codes": [
+          4,
+          5
+        ],
+        "actual_consumer_dispatch_order": true
+      },
+      "external_ordinary_boundaries": [],
+      "pending_ring_byte_identical": true,
+      "no_new_offers_during_events": true
+    },
+    {
+      "name": "duplicate_pause_then_resume_like",
+      "events": [
+        {
+          "event_code": 3,
+          "mode": 3,
+          "saved_mode": 2,
+          "enabled": 1,
+          "gate": 1,
+          "motion_busy": 0,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        },
+        {
+          "event_code": 3,
+          "mode": 3,
+          "saved_mode": 3,
+          "enabled": 1,
+          "gate": 1,
+          "motion_busy": 0,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        },
+        {
+          "event_code": 2,
+          "mode": 3,
+          "saved_mode": 3,
+          "enabled": 1,
+          "gate": 1,
+          "motion_busy": 0,
+          "ordinary_read_index": 0,
+          "direct_flag": 0
+        }
+      ],
+      "event_queue": {
+        "nodes_allocated": 3,
+        "nodes_released": 3,
+        "wake_boundary_calls": 5,
+        "explicit_worker_services": 3,
+        "queued_codes": [
+          3,
+          3,
+          2
+        ],
+        "actual_consumer_dispatch_order": true
+      },
+      "external_ordinary_boundaries": [
+        "software-message-post-boundary"
+      ],
+      "pending_ring_byte_identical": true,
+      "no_new_offers_during_events": true
+    }
+  ],
+  "no_ready_control": {
+    "name": "no_class_ready_control",
+    "events": [
+      {
+        "event_code": 3,
+        "mode": 3,
+        "saved_mode": 2,
+        "enabled": 1,
+        "gate": 0,
+        "motion_busy": 1,
+        "ordinary_read_index": 0,
+        "direct_flag": 0
+      },
+      {
+        "event_code": 2,
+        "mode": 2,
+        "saved_mode": 2,
+        "enabled": 1,
+        "gate": 0,
+        "motion_busy": 0,
+        "ordinary_read_index": 0,
+        "direct_flag": 0
+      }
+    ],
+    "event_queue": {
+      "nodes_allocated": 2,
+      "nodes_released": 2,
+      "wake_boundary_calls": 3,
+      "explicit_worker_services": 2,
+      "queued_codes": [
+        3,
+        2
+      ],
+      "actual_consumer_dispatch_order": true
+    },
+    "conditional_ready_state_fixture": true
+  },
+  "delayed_completion": {
+    "event_queue": {
+      "nodes_allocated": 2,
+      "nodes_released": 2,
+      "wake_boundary_calls": 3,
+      "explicit_worker_services": 2,
+      "queued_codes": [
+        3,
+        2
+      ],
+      "actual_consumer_dispatch_order": true
+    },
+    "old_completion_supplied_after_paused_resume": true,
+    "ring_head_retained_after_old_completion": true,
+    "explicit_later_worker_offers_same_payload_twice_in_fixture": true,
+    "physical_duplicate_or_old_completion_reachability_proven": false
+  }
+}

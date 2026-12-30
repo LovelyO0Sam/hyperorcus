@@ -1,0 +1,43 @@
+using System;
+namespace OrcusConfig {
+ internal partial class Orcus {
+  public byte[] Session(int op) {
+   if (ViaReceiver) CheckRelay();
+   var p=NativeCall(1,0x96,2,0,0x52);
+   Validate(p);
+   if (op<0) return p;
+   if (op>0) {
+    Check(p[2]==0 && p[3]==0 && p[4]==0 && p[6]==0 && p[7]==0 && p[8]==0,
+       "Disable and verify idle first.");
+    Check((op==1)!=ViaReceiver,"Wrong transport");
+   }
+   p=NativeCall(1,0x16,3,0,0x52,(byte)op);
+   Validate(p);
+   return p;
+  }
+  static void Validate(byte[] p) {
+   Check(p.Length==37 && p[0]==0 && p[1]==0x52 && p[18]==18,"W18 firmware not confirmed.");
+  }
+ }
+ internal class Control {
+  static int Main(string[] a) {
+   int op=a.Length>=2 ? Array.IndexOf(new string[]{"off","wired","observe","pll","status"},a[1]) : -1;
+   int target=64;
+   if(op<0 || (a.Length!=2 && (a.Length!=3 || op!=3 || !int.TryParse(a[2],out target) || target<40 || target>96)) || (a[0]!="usb" && a[0]!="rf") || (op==1 && a[0]!="usb") || ((op==2||op==3)&&a[0]!="rf")) {
+    Console.WriteLine("W18-Control usb status|wired|off  OR  W18-Control rf status|observe|pll [40..96]|off");return 2;
+   }
+   try {
+    using(var dev=new Orcus(a[0]=="rf")){
+     var p=dev.Session(op==4?-1:op==3?target:op);
+     Console.WriteLine("active={0} request={1} queued={2} fault={3} snapshot={4} compare={5} timebase={6} status={7}",
+        p[2],p[3],p[4],p[5],p[6],p[7],p[8],p[9]);
+     Console.WriteLine("cycles={0} exits={1} mode={2} phase_us={3} fresh={4} observations={5} longer={6} shorter={7} error_sum={8} target_us={9}",
+        BitConverter.ToUInt32(p,10),BitConverter.ToUInt32(p,14),p[19],p[20],p[21],BitConverter.ToUInt32(p,22),
+        BitConverter.ToUInt32(p,26),BitConverter.ToUInt32(p,30),BitConverter.ToInt16(p,34),p[36]);
+     if(op!=4) Console.WriteLine("Request accepted. Recheck status after the worker runs.");
+     return 0;
+    }
+   } catch(Exception e){Console.Error.WriteLine(e.Message);return 1;}
+  }
+ }
+}

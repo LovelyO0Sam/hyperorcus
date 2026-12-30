@@ -1,0 +1,25 @@
+{
+  "hex": "c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b",
+  "exe": "95ce4f445950da2fc5ae4a002e1b64bce48f431701d2ae9f691633a49b197434",
+  "driver": "90d79a81273223966489f2d5dd004ca566edc6b2db4b5f01fb42af8d1511a0f9",
+  "packed_sha256": "c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b",
+  "stock_layout_equal": true,
+  "hardware_validation": "not performed in this build",
+  "automatic_flash": false,
+  "nvm_slot": "0x1A72E0",
+  "schema": "0x0235",
+  "test240": {
+    "legacy": 4,
+    "boot_init": 2,
+    "hw_pages": 9,
+    "diagnostics": 2,
+    "ordinary": 768
+  },
+  "wireless240": {
+    "compiled_payloads": 12,
+    "frames": 524,
+    "delivered": 130,
+    "accepted": 129,
+    "legacy_word": 0
+  }
+}

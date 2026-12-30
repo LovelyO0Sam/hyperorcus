@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "analysis_date": "2026-12-28",
+  "grades": {
+    "V": "directly verified from local supplied files, headers, host text or generated deterministic evidence",
+    "D": "public statement/documentation from a product or project party; not independently verified here",
+    "P": "public third-party implementation or design; not the supplied Kunai firmware",
+    "H": "reasoned hypothesis, explicitly not confirmed",
+    "U": "unknown; requires new authorized evidence"
+  },
+  "sources": [
+    {
+      "id": "local-kunai-settings",
+      "grade": "V",
+      "kind": "local public host page snapshot",
+      "path": "OrcusConfig/kunai-firmware/kunai-settings-index.html",
+      "sha256": "491940fc9be423881cc1ef16cb51861fe95eefbe468227bbe6aad74be0f78ec7",
+      "bytes": 1345869,
+      "date_in_meta": "product-version 3.0.0, build 0bfa2ee55c28",
+      "used_for": [
+        "public release rows and firmware-news text",
+        "plaintext update-route comments and format checks",
+        "public Sensor View exposure diagnostics and Fast Shutter help text"
+      ]
+    },
+    {
+      "id": "local-kunai-manifest",
+      "grade": "V",
+      "kind": "local publisher-derived JSON table",
+      "path": "OrcusConfig/kunai-firmware/releases-manifest.json",
+      "sha256": "ec0ae3c061c104884bc274afa840aa145d2ae10e9f43cc5385df90a4383da3c4",
+      "note": "Equal as parsed JSON to the Releases object embedded in the host HTML."
+    },
+    {
+      "id": "local-kunai-readme",
+      "grade": "V",
+      "kind": "local provenance note",
+      "path": "OrcusConfig/kunai-firmware/README.md",
+      "sha256": "763a8fdf79874819003be3277ad67d917e52a9cc6d7de4f6287192e5ea1f219d",
+      "note": "States the files came from kunai.tekkus.ai and records publisher SHA-256 values; this lab rechecked all 35 physical bin files against the host table."
+    },
+    {
+      "id": "xbab-sensorlock",
+      "grade": "D",
+      "kind": "public article by SensorLock co-developer",
+      "url": "https://xbabtech.com/blog/sensorlock/",
+      "published": "2026-11-06",
+      "retrieved": "2026-12-28",
+      "claims_used": [
+        "SensorLock synchronizes USB polls, MCU-MCU communication, MCU-sensor SPI and sensor frame captures, and adjusts their relative phases.",
+        "It works on at least PAW3950 and PAW3955; the article says SensorLock on Kunai uses PAW3955.",
+        "At 8 kHz every USB report carries data from precisely one sensor frame.",
+        "Kunai wireless is reported as 80 microseconds from frame capture to the corresponding USB poll; SPI and radio packets lie inside that interval.",
+        "Early SensorLock versions could completely stall tracking on certain surfaces, and reliability work was needed; it is described as incompatible with sensor behavior when changing modes."
+      ],
+      "limits": [
+        "The article explicitly does not publish the exact operation/mechanism and says more details will be shared later.",
+        "It does not identify the feedback signal, registers, write times, SPI transaction sequence, watchdog or recovery state machine.",
+        "It is not a measurement on ORCUS/PAW NEXT I, and the 80 us value is not independently measured by this lab."
+      ]
+    },
+    {
+      "id": "xbab-firmware",
+      "grade": "D",
+      "kind": "public article by SensorLock co-developer",
+      "url": "https://xbabtech.com/blog/firmware/",
+      "published": "2026-06-13",
+      "retrieved": "2026-12-28",
+      "claims_used": [
+        "General explanation of SPI read timing, USB polling and sensor frame timing.",
+        "The listed XA25 SPI example uses a 16 MHz clock and roughly 5 us for a motion burst; it is an XA25 example, not a Kunai register map.",
+        "Motion Sync is described as buffering/scaling motion and not changing sensor frame rate."
+      ],
+      "limits": [
+        "Main XA25 implementation is Nuvoton M483, not Kunai nRF54L15 and not ORCUS nRF54H20.",
+        "Not evidence of Kunai's actual SPI transaction timing."
+      ]
+    },
+    {
+      "id": "nuitfanee-design",
+      "grade": "P",
+      "kind": "public third-party design document",
+      "url": "https://github.com/Nuitfanee/PAW3950-PAW3955-Frame-Sync",
+      "readme_url": "https://raw.githubusercontent.com/Nuitfanee/PAW3950-PAW3955-Frame-Sync/main/README.md",
+      "retrieved": "2026-12-28",
+      "claims_used": [
+        "A proposed two-write-one-read sequence using 07:40/07:42 and a separate recovery design.",
+        "The document discusses timing simulation, phase reservation, hardware triggering and recovery states."
+      ],
+      "limits": [
+        "A design/simulation document, not the supplied Kunai firmware and not a Kunai implementation record.",
+        "Cannot be cited as evidence that Kunai or ORCUS actually uses these sequences."
+      ]
+    },
+    {
+      "id": "tekkusai-share-offer",
+      "grade": "D",
+      "kind": "public X post, access limited",
+      "url": "https://x.com/tekkusai/status/2135788918519837009",
+      "retrieved": "2026-12-28",
+      "note": "The fetch returned only the X page shell, so this lab does not use it for a technical claim. Existing ORCUS project notes record that tekkusai offered to share SensorLock implementation details; obtaining such documentation is a next evidence step, not something present in these packages."
+    },
+    {
+      "id": "orcus-sensorlock-continuation",
+      "grade": "V",
+      "kind": "existing local ORCUS research baseline",
+      "path": "OrcusConfig/SENSORLOCK_CONTINUATION_20261225.md",
+      "sha256": "85b4a5670846918ae3864a357389dc1cad0381831df503220f723a422aa7695c",
+      "used_for": [
+        "ORCUS baseline and prior confirmed gaps",
+        "user-confirmed PAW NEXT I is custom PAW3955",
+        "existing 07:40 configuration-bracket and 07:42 third-party-model findings"
+      ]
+    },
+    {
+      "id": "orcus-motion-sync",
+      "grade": "V",
+      "kind": "existing local ORCUS research baseline",
+      "path": "OrcusConfig/MOTION_SYNC_NATIVE_EVIDENCE.md",
+      "sha256": "0604393deadcc19f8b2b06bccac6151567724eef5555518fdc1353408f2037c4",
+      "used_for": [
+        "ORCUS official Motion Sync runtime path uses 0D:48=FC/FD; it is distinct from SensorLock frame-phase control"
+      ]
+    },
+    {
+      "id": "deepseek-frame-lab",
+      "grade": "V",
+      "kind": "existing local ORCUS offline lab",
+      "paths": [
+        {
+          "path": "OrcusConfig/research/DEEPSEEK-FRAME-LAB/README.md",
+          "sha256": "5ebb6c72db815f7d0cd59b84801268f394bc238496bfecd4cf1ad40eb1db62c5"
+        },
+        {
+          "path": "OrcusConfig/research/DEEPSEEK-FRAME-LAB/SENSOR-FRAME-SYNC-REPORT.md",
+          "sha256": "31d2ad5ef19f3d54e663fbd2e6c74db5ebc10e535423a6439b82f23523fac3a6"
+        }
+      ],
+      "used_for": [
+        "prior ORCUS evidence that MOTION/P0.08 is not proven to be a per-frame exposure signal",
+        "Nuitfanee/Hyperdrako are not Kunai SensorLock evidence"
+      ]
+    }
+  ]
+}

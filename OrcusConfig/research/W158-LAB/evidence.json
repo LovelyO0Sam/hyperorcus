@@ -1,0 +1,64 @@
+{
+  "offline": true,
+  "no_firmware_build_patch_image_or_device_access": true,
+  "scope": "single ordinary source private copy call; original helper untouched elsewhere",
+  "virtual_reference_code_bytes": 56,
+  "helper": {
+    "cases": 440,
+    "data_bytes_and_ordered_byte_accesses_and_abi_final_regs_flags_identical": true,
+    "fixed8_cases": 152,
+    "non8_cases": 288,
+    "virtual_instruction_count_delta_histogram": {
+      "length8=False,saved=-3": 288,
+      "length8=True,saved=15": 152
+    },
+    "overlap_and_unaligned_buffers_tested": true
+  },
+  "W5_not_reintroduced_due_CS_START_margin": true,
+  "non8_dispatch_overhead_disclosed": true,
+  "actual_mode4_wired": {
+    "cases": 24,
+    "actual_copy_dispatch_counts": {
+      "length=8,saved=15": 22
+    },
+    "full_scenario_instruction_boundary_delta_histogram": {
+      "15": 22,
+      "0": 2
+    },
+    "all_observed_ordinary_state_and_copy_registers_equal": true
+  },
+  "failure_retry_and_control": {
+    "cases": 5,
+    "actual_copy_dispatch_counts": {
+      "length=8,saved=15": 6,
+      "length=1,saved=-3": 1
+    },
+    "full_scenario_instruction_boundary_delta_histogram": {
+      "30": 2,
+      "15": 2,
+      "-3": 1
+    },
+    "all_observed_ordinary_state_and_copy_registers_equal": true
+  },
+  "queue_wrap_full_and_heap": {
+    "cases": 4,
+    "actual_copy_dispatch_counts": {
+      "length=8,saved=15": 309
+    },
+    "full_scenario_instruction_boundary_delta_histogram": {
+      "30": 1,
+      "390": 2,
+      "3825": 1
+    },
+    "all_observed_ordinary_state_and_copy_registers_equal": true
+  },
+  "wireless_no_change": {
+    "cases": 10,
+    "actual_copy_dispatch_counts": {},
+    "full_scenario_instruction_boundary_delta_histogram": {
+      "0": 10
+    },
+    "all_observed_ordinary_state_and_copy_registers_equal": true
+  },
+  "conclusion": "Fixed-8 byte-forward local helper reference preserves exact data access order and actual W134 ordinary software source/sink behavior; 15 fewer virtual instruction boundaries per 8-byte copy. Other lengths cost +3 in this guarded reference. No real code placement/space/physical latency proof, no firmware output or deployment; known queue and completion defects not fixed."
+}

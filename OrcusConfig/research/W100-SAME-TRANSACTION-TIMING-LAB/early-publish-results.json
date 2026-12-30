@@ -1,0 +1,9 @@
+{
+  "model_only": true,
+  "hardware_tested": false,
+  "peripheral_accesses": 0,
+  "tests": 25600,
+  "accepted_A": 64,
+  "blocked_A": 25536,
+  "contract": "B prepublication cannot authorize early/late A; missing completion blocks B; retain restore debt or quarantine"
+}

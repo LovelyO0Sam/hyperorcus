@@ -1,0 +1,63 @@
+[
+  {
+    "file": "first.csv",
+    "sha256": "b14ae592a9eceb12919f519d6986be8b129b8e5efe991e7887ecaa080d5f1e4f",
+    "accepted": [
+      1,
+      1
+    ],
+    "reject": 0,
+    "pin_low": 0,
+    "bracket_us": {
+      "1": 1
+    },
+    "resources": {
+      "bc0000000c000000fb0000000d00000080600000000001001f000000ffffff7f09000000": 1
+    },
+    "route": {
+      "d49d080ea49d080e02ffff00": 1
+    },
+    "channels": {
+      "(0, 0, 0, 0, 0, 0, 72, 66)": 1
+    },
+    "cc_indices": {
+      "(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3)": 1
+    },
+    "status": {
+      "bf000000": 1
+    },
+    "grant_confirmed": false,
+    "optical_feedback_verified": false
+  },
+  {
+    "file": "sample.csv",
+    "sha256": "8af41d48ceed16f279c2b0addd8a513095bde2b1993f6ff144641bc5975192e1",
+    "accepted": [
+      16,
+      16
+    ],
+    "reject": 0,
+    "pin_low": 0,
+    "bracket_us": {
+      "2": 7,
+      "1": 9
+    },
+    "resources": {
+      "bc0000000c000000fb0000000d00000080600000000001001f000000ffffff7f09000000": 16
+    },
+    "route": {
+      "d49d080ea49d080e02ffff00": 16
+    },
+    "channels": {
+      "(0, 0, 0, 0, 0, 0, 72, 66)": 16
+    },
+    "cc_indices": {
+      "(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3)": 16
+    },
+    "status": {
+      "bf000000": 16
+    },
+    "grant_confirmed": false,
+    "optical_feedback_verified": false
+  }
+]

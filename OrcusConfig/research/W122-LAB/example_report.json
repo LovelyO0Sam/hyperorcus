@@ -1,0 +1,458 @@
+{
+  "schema": "ORCUS-count-alias-v1",
+  "qualified": true,
+  "sensorlock_verified": false,
+  "optical_phase_verified": false,
+  "physical_latency_measured": false,
+  "frame_rate_measured": false,
+  "mechanism_identified": false,
+  "no_aliasing_proven": false,
+  "reasons": [],
+  "source_kind": "synthetic",
+  "device_identity": "synthetic model, not ORCUS",
+  "firmware_identity": "synthetic only",
+  "scope": "report-count aliasing only",
+  "independence_is_declared_not_proven": true,
+  "threshold_fraction": 0.05,
+  "alpha_familywise": 0.05,
+  "periods_reports": [
+    2,
+    20
+  ],
+  "sweeps": [
+    {
+      "sweep_id": "s00",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": -0.0001562499999999999,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s01",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": -0.00015624999999999992,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s02",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": 4.882812499999967e-05,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s03",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": -0.00015624999999999992,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s04",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": 3.906250000000009e-05,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s05",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": 3.906250000000007e-05,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s06",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": 3.9062500000000096e-05,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s07",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": 3.9062500000000096e-05,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s08",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": -0.0001562500000000003,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s09",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": 3.9062500000000075e-05,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s10",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": 3.906250000000008e-05,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    },
+    {
+      "sweep_id": "s11",
+      "rows": 1024,
+      "reference_counts_median": 100.0,
+      "reference_speed_max_fractional_deviation": 1.4551915228366852e-13,
+      "mean_count_bias_fraction": 3.9062500000000075e-05,
+      "zero_x_reports": 0,
+      "report_y_abs_median": 0.0,
+      "contrast_uncertainty_fraction": 0.022000000000000002
+    }
+  ],
+  "median_interval_order_statistic_rank": 2,
+  "simultaneous_confidence": 0.95,
+  "independent_sweep_count": 12,
+  "total_rows": 12288,
+  "results": [
+    {
+      "period_reports": 2,
+      "period_ms": 0.5,
+      "candidate_beat_hz": 2000.0,
+      "persistent_deficit_lower": -0.022000000000000002,
+      "any_phase_deficit_upper": 0.022000000000000002,
+      "positive_sweeps": 0,
+      "excluding_sweeps": 12,
+      "familywise_positive_p": 1,
+      "familywise_exclusion_p": 0.0009765625,
+      "status": "no_deficit_above_threshold_at_this_fixed_period",
+      "runs": [
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s00"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s01"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s02"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s03"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s04"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s05"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s06"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s07"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s08"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s09"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s10"
+        },
+        {
+          "training_phase": 0,
+          "validation_cycles": 504,
+          "holdout_a_fraction": 0.0,
+          "holdout_b_fraction": 0.0,
+          "persistent_lower": -0.022000000000000002,
+          "any_phase_upper": 0.022000000000000002,
+          "all_phase_max_fraction": 0.0,
+          "ignored_tail_reports": 0,
+          "sweep_id": "s11"
+        }
+      ]
+    },
+    {
+      "period_reports": 20,
+      "period_ms": 5.0,
+      "candidate_beat_hz": 200.0,
+      "persistent_deficit_lower": 0.178,
+      "any_phase_deficit_upper": 0.23252631578947366,
+      "positive_sweeps": 12,
+      "excluding_sweeps": 0,
+      "familywise_positive_p": 0.0009765625,
+      "familywise_exclusion_p": 1,
+      "status": "persistent_periodic_deficit",
+      "runs": [
+        {
+          "training_phase": 0,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s00"
+        },
+        {
+          "training_phase": 3,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s01"
+        },
+        {
+          "training_phase": 9,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.21052631578947367,
+          "holdout_b_fraction": 0.21052631578947367,
+          "persistent_lower": 0.18852631578947368,
+          "any_phase_upper": 0.23252631578947366,
+          "all_phase_max_fraction": 0.21052631578947367,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s02"
+        },
+        {
+          "training_phase": 2,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s03"
+        },
+        {
+          "training_phase": 8,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s04"
+        },
+        {
+          "training_phase": 7,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s05"
+        },
+        {
+          "training_phase": 6,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s06"
+        },
+        {
+          "training_phase": 15,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s07"
+        },
+        {
+          "training_phase": 1,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.21052631578947367,
+          "holdout_b_fraction": 0.21052631578947367,
+          "persistent_lower": 0.18852631578947368,
+          "any_phase_upper": 0.23252631578947366,
+          "all_phase_max_fraction": 0.21052631578947367,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s08"
+        },
+        {
+          "training_phase": 5,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s09"
+        },
+        {
+          "training_phase": 17,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s10"
+        },
+        {
+          "training_phase": 5,
+          "validation_cycles": 43,
+          "holdout_a_fraction": 0.19999999999999998,
+          "holdout_b_fraction": 0.19999999999999998,
+          "persistent_lower": 0.178,
+          "any_phase_upper": 0.22199999999999998,
+          "all_phase_max_fraction": 0.19999999999999998,
+          "ignored_tail_reports": 4,
+          "sweep_id": "s11"
+        }
+      ]
+    }
+  ],
+  "periodic_deficit_candidates": [
+    20
+  ],
+  "bounded_negative_periods": [
+    2
+  ],
+  "count_uniformity_falsified_under_declared_fixture": false,
+  "synthetic_positive_control": true,
+  "conclusion": "persistent period-specific count deficits observed in declared sweeps",
+  "limitations": [
+    "Confidence is conditional on independent, preregistered sweep replicates and correct uncertainty bounds.",
+    "Periodic electrical/optical noise, transport scheduling, firmware buffering, sensor behavior and unobserved fixture error can produce similar counts.",
+    "A fixed rational beat can be detected; noninteger/drifting phase, sparse transient dips, untested periods and startup may escape this test.",
+    "An integer frame/report ratio and resampled noninteger frames can both look clean for arbitrary exposure phase.",
+    "Counts cannot measure exposure phase, frame rate, frame-to-USB latency or establish SensorLock."
+  ]
+}

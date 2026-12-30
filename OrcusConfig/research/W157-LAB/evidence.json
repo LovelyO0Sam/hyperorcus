@@ -1,0 +1,295 @@
+{
+  "offline": true,
+  "no_device_MMIO_or_firmware_output": true,
+  "old_known_contract": {
+    "raw_label_is_stored_not_consumed_by_old_timer_or_callback_predicate": true,
+    "old_seq_coherence_and_age_0_124_model_checked": true,
+    "old_phase_count_increment_precedes_late_counter_gate_and_actual_compare_update": true,
+    "old_global_irq_mask_on_active_timer_hook": true,
+    "none_of_these_are_physical_mask_duration_measurements": true,
+    "known_nonzero_native_rate_hook_clears_lease_and_owner": true,
+    "unavailable_mode_cancels_remaining_but_leaves_restore_debt": true,
+    "old_restore_compares_numeric_value_not_epoch": true,
+    "old_lease_budget_counts_timer_events_not_an_independent_wallclock": true,
+    "old_storage_relied_on_older_bounded_ring_contract_not_present_at_known_W134_sites": true,
+    "no_new_storage_or_permission_proposed": true,
+    "prior_W130_conditional_label_duplicate_coverage_referenced_not_replayed": true,
+    "prior_coverage": {
+      "timer": {
+        "timer_cases": 90,
+        "hardware_gates": 9,
+        "physical_tested": false,
+        "model_only": true
+      },
+      "joint": {
+        "cases": 432,
+        "accepted": 14,
+        "model_only": true,
+        "hardware_tested": false
+      },
+      "lease": {
+        "cases": 12,
+        "physical_tested": false,
+        "model_only": true
+      }
+    }
+  },
+  "host_only_distinct_software_pair_examples": [
+    {
+      "case": "same_software_marker_valid_age_twice",
+      "ages": [
+        0,
+        121
+      ],
+      "old_eligible": 2,
+      "distinct_qualified_pairs": 1
+    },
+    {
+      "case": "fresh_timestamp_not_sufficient",
+      "label_delta": 0,
+      "sequence_delta": 2,
+      "legacy_age_eligible": true,
+      "qualification": "frame_label_not_adjacent_reanchor"
+    },
+    {
+      "case": "fresh_timestamp_not_sufficient",
+      "label_delta": 2,
+      "sequence_delta": 2,
+      "legacy_age_eligible": true,
+      "qualification": "frame_label_not_adjacent_reanchor"
+    },
+    {
+      "case": "fresh_timestamp_not_sufficient",
+      "label_delta": 1,
+      "sequence_delta": 4,
+      "legacy_age_eligible": true,
+      "qualification": "sequence_gap_reanchor"
+    },
+    {
+      "case": "fresh_timestamp_not_sufficient",
+      "label_delta": 1,
+      "sequence_delta": 2,
+      "legacy_age_eligible": true,
+      "qualification": "consecutive_software_marker"
+    },
+    {
+      "case": "legitimate_frame_and_clock_wrap",
+      "qualified": true
+    },
+    {
+      "case": "wrong_epoch",
+      "qualified": false
+    },
+    {
+      "case": "stale_or_incoherent",
+      "qualified": false
+    },
+    {
+      "case": "unknown_or_invalid",
+      "qualified": false
+    },
+    {
+      "case": "unknown_or_invalid",
+      "qualified": false
+    },
+    {
+      "case": "unknown_or_invalid",
+      "qualified": false
+    },
+    {
+      "case": "missing_trace_identity",
+      "qualified": false
+    },
+    {
+      "case": "callback_age_alias",
+      "same_latest_marker_age": 10,
+      "launch_ages": [
+        119,
+        0
+      ],
+      "with_identity": [
+        "same_acquisition_crossed_software_marker",
+        "same_acquisition_same_software_marker"
+      ],
+      "duration_fixture_only": [
+        16,
+        10
+      ],
+      "no_identity": "unknown_acquisition_identity"
+    }
+  ],
+  "actual_W134_normal_pipeline_counterexamples": [
+    {
+      "synthetic_normal_motion_fixture": [
+        5,
+        -3
+      ],
+      "histories": [
+        {
+          "supplied_ordinary_samples": 1,
+          "native_queue_depth_history": [
+            1
+          ],
+          "old_purged_samples": 0,
+          "one_normal_source_message_and_one_USB_software_completion": true,
+          "completed": "00000500fdff0000"
+        },
+        {
+          "supplied_ordinary_samples": 9,
+          "native_queue_depth_history": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            1
+          ],
+          "old_purged_samples": 8,
+          "one_normal_source_message_and_one_USB_software_completion": true,
+          "completed": "00000500fdff0000"
+        },
+        {
+          "supplied_ordinary_samples": 17,
+          "native_queue_depth_history": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            1
+          ],
+          "old_purged_samples": 16,
+          "one_normal_source_message_and_one_USB_software_completion": true,
+          "completed": "00000500fdff0000"
+        }
+      ],
+      "compared_known_FIFO_source_USB_ring_and_stable_and_completion_all_identical": true,
+      "visible_field_sha256": {
+        "motion_header": "fe135d9093cfb3d74d6660f9a5fba9312f2f330f4f6ceb074b3bdf847b9730f5",
+        "motion_data": "5faa169c60d3333237c350117499a273c50831019a2d40605009432a3c6bb4b8",
+        "motion_token": "f631c803d7585a09f5bc76a9de08d6222fc6c380a405ad4860258cdc0770f75e",
+        "usb_report_ring": "53b180288c7930431a06094502faeb325439b244009380f7a54052035aa83e46",
+        "source_fifo": "ef18d5522d5c4ef20e6304ab4e983f555ca5e6d577b9561b251d87542d93e1c5",
+        "stable": "5c561a4e3de7d0e13f6f453ba39a26c95586f188122b151c4edd641be44d6181"
+      },
+      "stock_existing_purge_semantics_not_a_new_FIFO_bug": true,
+      "physical_occurrence_or_latency_not_measured": true
+    },
+    {
+      "synthetic_normal_motion_fixture": [
+        -7,
+        9
+      ],
+      "histories": [
+        {
+          "supplied_ordinary_samples": 1,
+          "native_queue_depth_history": [
+            1
+          ],
+          "old_purged_samples": 0,
+          "one_normal_source_message_and_one_USB_software_completion": true,
+          "completed": "0000f9ff09000000"
+        },
+        {
+          "supplied_ordinary_samples": 9,
+          "native_queue_depth_history": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            1
+          ],
+          "old_purged_samples": 8,
+          "one_normal_source_message_and_one_USB_software_completion": true,
+          "completed": "0000f9ff09000000"
+        },
+        {
+          "supplied_ordinary_samples": 17,
+          "native_queue_depth_history": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            1
+          ],
+          "old_purged_samples": 16,
+          "one_normal_source_message_and_one_USB_software_completion": true,
+          "completed": "0000f9ff09000000"
+        }
+      ],
+      "compared_known_FIFO_source_USB_ring_and_stable_and_completion_all_identical": true,
+      "visible_field_sha256": {
+        "motion_header": "fe135d9093cfb3d74d6660f9a5fba9312f2f330f4f6ceb074b3bdf847b9730f5",
+        "motion_data": "d8e43756cd18f01e6246c1332634be50655344d7b15679f5535e81be4e917fc2",
+        "motion_token": "f631c803d7585a09f5bc76a9de08d6222fc6c380a405ad4860258cdc0770f75e",
+        "usb_report_ring": "052197b00f86eb30b0b63adeb29ae3240315a6101ed1f94820e3b0234421e330",
+        "source_fifo": "ef18d5522d5c4ef20e6304ab4e983f555ca5e6d577b9561b251d87542d93e1c5",
+        "stable": "3bb20f071512e2b836276ddf500cd3ba9fcce5d536ed2d0a7ff43cd98fceb16b"
+      },
+      "stock_existing_purge_semantics_not_a_new_FIFO_bug": true,
+      "physical_occurrence_or_latency_not_measured": true
+    }
+  ],
+  "lifecycle_evidence_contract": [
+    {
+      "case": "mode_unavailable_no_future_timer_tick",
+      "legacy_remaining_canceled_if_guard_runs": true,
+      "legacy_restore_debt_can_remain": true,
+      "no_independent_wall_clock_restore_proven": true,
+      "required_evidence": "explicit normal owner/cancel and verified restore before resume"
+    },
+    {
+      "case": "nonzero_native_rate_request",
+      "legacy_lease_owner_cleared_before_original_rate_path": true,
+      "covered_by_old_native_rate_regression": true,
+      "unavailable_mode_without_rate_path_not_proved": true
+    },
+    {
+      "case": "conditional_numeric_compare_reuse_after_context_change",
+      "same_numeric_compare_is_not_epoch_identity": true,
+      "physical_native_reentry_reusing_value_not_claimed": true,
+      "required_evidence": "same active owner epoch or confirmed normal supersession; otherwise do not claim restore"
+    },
+    {
+      "case": "late_phase_sample",
+      "old_valid_phase_count_can_rise_even_when_late_gate_refuses_correction": true,
+      "required_evidence": "per-event eligibility and actual accepted decision/next launch separately from phase statistics"
+    },
+    {
+      "case": "input_delivery_after_valid_phase",
+      "old_controller_has_no_source_FIFO_report_owner_or_USB_completion_link": true,
+      "required_evidence": "known per-acquisition retained/purged/dequeued outcome, button/wheel source ownership and explicitly matched successful or uncertain completion"
+    }
+  ],
+  "conclusion": "A host-only evidence validator can reject ambiguous marker and input ownership; no known current ordinary source provides complete event IDs/epoch, legal state ownership, cancel/restore and button/wheel/report correctness required to transplant old PLL. No active or executable firmware candidate."
+}

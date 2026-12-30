@@ -1,0 +1,73 @@
+{
+  "fields": [
+    "instructions",
+    "primask_masked"
+  ],
+  "W84_early": {
+    "default_ack": [
+      10,
+      0
+    ],
+    "idle_boundary": [
+      132,
+      0
+    ],
+    "queue_tag": [
+      123,
+      0
+    ],
+    "apply_irq": [
+      252,
+      118
+    ],
+    "restore_irq": [
+      203,
+      69
+    ]
+  },
+  "W85_early": {
+    "default_ack": [
+      10,
+      0
+    ],
+    "idle_boundary": [
+      132,
+      0
+    ],
+    "queue_tag": [
+      124,
+      0
+    ],
+    "apply_irq": [
+      249,
+      115
+    ],
+    "restore_irq": [
+      203,
+      69
+    ]
+  },
+  "W85_late": {
+    "default_ack": [
+      10,
+      0
+    ],
+    "idle_boundary": [
+      132,
+      0
+    ],
+    "queue_tag": [
+      128,
+      0
+    ],
+    "apply_irq": [
+      247,
+      113
+    ],
+    "restore_irq": [
+      201,
+      67
+    ]
+  },
+  "model_only": true
+}

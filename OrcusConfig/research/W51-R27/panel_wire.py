@@ -1,0 +1,24 @@
+from build import *
+from start_deadline import load
+gui=ROOT/'control-studio-w51-r27'
+with tempfile.TemporaryDirectory(dir=HERE) as folder:
+ t=Path(folder);frames=[]
+ for version in (49,50,51):
+  p=HERE.parent/f'W{version}-R27'
+  _,im,fn,_=load('wire_mouse'+str(version),p/'mouse23.py').mouse()
+  r=load('wire_runner'+str(version),p/'replay.py')
+  for mode in (1,11,13,15,2,72,12,14,16):
+   with Arm(im,layout=S.LAYOUT) as m:
+    st,sensor=r.init(m,im,fn,mode)
+    r.stop(m,fn,sensor)
+    def get(op=None):return r.command(m,fn,op,3 if op and op>=2 else None)
+    frames.extend([get(),get(),get(mode)])
+    m.put32(M.TIMER+0x304,0x10000);m.run(fn['worker'])
+    frames.extend([get(),get(),get(0)])
+    m.put32(M.TIMER+0x304,0x10000);m.run(fn['worker'])
+    frames.append(get())
+ (t/'frames.bin').write_bytes(b''.join(frames))
+ sources=[HERE/'WireCheck.cs',gui/'Panel28.cs',gui/'test-output/NativeMockDevice.cs',HERE/'Control.cs',HERE/'NativeProtocol.cs',ROOT/'control-studio-v3/OrcusTransport.cs',ROOT/'Advanced.cs',ROOT/'Timings.cs',ROOT/'WiredProtocol.cs']
+ subprocess.run(['C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe','/nologo','/define:EMULATE','/main:OrcusConfig.WireCheck','/out:WireCheck.exe',*sources],cwd=t,check=True)
+ result=subprocess.check_output([t/'WireCheck.exe'],cwd=t)
+ print(result);(HERE/'panel_wire.log').write_bytes(result)

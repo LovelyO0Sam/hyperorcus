@@ -1,0 +1,253 @@
+{
+  "model_only": true,
+  "hardware_tested": false,
+  "synthetic_captures": true,
+  "stage_cases": [
+    {
+      "close": 54,
+      "preflight": 43,
+      "final_guard": 46,
+      "rearm_capture": 50,
+      "accepted_native_start": true,
+      "abort": false,
+      "software_guard_to_START_instructions": 99,
+      "START_to_rearm_capture_instructions": 17,
+      "events": [
+        {
+          "event": "software_capture",
+          "slot": 1,
+          "t": 43,
+          "insn": 77,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "software_capture",
+          "slot": 2,
+          "t": 46,
+          "insn": 116,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "native_start_store",
+          "insn": 215,
+          "pc": "0xe06dcbc"
+        },
+        {
+          "event": "software_capture",
+          "slot": 3,
+          "t": 50,
+          "insn": 232,
+          "pc": "0xe08675a"
+        },
+        {
+          "event": "compare_store",
+          "value": 54,
+          "insn": 250,
+          "pc": "0xe086b38"
+        }
+      ]
+    },
+    {
+      "close": 54,
+      "preflight": 44,
+      "final_guard": 47,
+      "rearm_capture": 52,
+      "accepted_native_start": true,
+      "abort": false,
+      "software_guard_to_START_instructions": 99,
+      "START_to_rearm_capture_instructions": 17,
+      "events": [
+        {
+          "event": "software_capture",
+          "slot": 1,
+          "t": 44,
+          "insn": 77,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "software_capture",
+          "slot": 2,
+          "t": 47,
+          "insn": 116,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "native_start_store",
+          "insn": 215,
+          "pc": "0xe06dcbc"
+        },
+        {
+          "event": "software_capture",
+          "slot": 3,
+          "t": 52,
+          "insn": 232,
+          "pc": "0xe08675a"
+        },
+        {
+          "event": "compare_store",
+          "value": 54,
+          "insn": 250,
+          "pc": "0xe086b38"
+        }
+      ]
+    },
+    {
+      "close": 54,
+      "preflight": 43,
+      "final_guard": 46,
+      "rearm_capture": 53,
+      "accepted_native_start": true,
+      "abort": true,
+      "software_guard_to_START_instructions": 99,
+      "START_to_rearm_capture_instructions": 17,
+      "events": [
+        {
+          "event": "software_capture",
+          "slot": 1,
+          "t": 43,
+          "insn": 77,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "software_capture",
+          "slot": 2,
+          "t": 46,
+          "insn": 116,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "native_start_store",
+          "insn": 215,
+          "pc": "0xe06dcbc"
+        },
+        {
+          "event": "software_capture",
+          "slot": 3,
+          "t": 53,
+          "insn": 232,
+          "pc": "0xe08675a"
+        },
+        {
+          "event": "compare_store",
+          "value": 0,
+          "insn": 252,
+          "pc": "0xe08667a"
+        }
+      ]
+    },
+    {
+      "close": 56,
+      "preflight": 43,
+      "final_guard": 46,
+      "rearm_capture": 54,
+      "accepted_native_start": true,
+      "abort": false,
+      "software_guard_to_START_instructions": 99,
+      "START_to_rearm_capture_instructions": 17,
+      "events": [
+        {
+          "event": "software_capture",
+          "slot": 1,
+          "t": 43,
+          "insn": 77,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "software_capture",
+          "slot": 2,
+          "t": 46,
+          "insn": 118,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "native_start_store",
+          "insn": 217,
+          "pc": "0xe06dcbc"
+        },
+        {
+          "event": "software_capture",
+          "slot": 3,
+          "t": 54,
+          "insn": 234,
+          "pc": "0xe08675a"
+        },
+        {
+          "event": "compare_store",
+          "value": 56,
+          "insn": 252,
+          "pc": "0xe086b38"
+        }
+      ]
+    },
+    {
+      "close": 56,
+      "preflight": 43,
+      "final_guard": 46,
+      "rearm_capture": 55,
+      "accepted_native_start": true,
+      "abort": true,
+      "software_guard_to_START_instructions": 99,
+      "START_to_rearm_capture_instructions": 17,
+      "events": [
+        {
+          "event": "software_capture",
+          "slot": 1,
+          "t": 43,
+          "insn": 77,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "software_capture",
+          "slot": 2,
+          "t": 46,
+          "insn": 118,
+          "pc": "0xe086b7c"
+        },
+        {
+          "event": "native_start_store",
+          "insn": 217,
+          "pc": "0xe06dcbc"
+        },
+        {
+          "event": "software_capture",
+          "slot": 3,
+          "t": 55,
+          "insn": 234,
+          "pc": "0xe08675a"
+        },
+        {
+          "event": "compare_store",
+          "value": 0,
+          "insn": 254,
+          "pc": "0xe08667a"
+        }
+      ]
+    }
+  ],
+  "native_paths": [
+    {
+      "role": "stock6",
+      "transaction_bytes": 7,
+      "instruction_count_entry_to_START": 89,
+      "tx": "16000000000000"
+    },
+    {
+      "role": "W98-normal6",
+      "transaction_bytes": 7,
+      "instruction_count_entry_to_START": 100,
+      "tx": "16000000000000"
+    },
+    {
+      "role": "W98-A",
+      "transaction_bytes": 2,
+      "instruction_count_entry_to_START": 79,
+      "tx": "c041"
+    },
+    {
+      "role": "W98-B",
+      "transaction_bytes": 2,
+      "instruction_count_entry_to_START": 82,
+      "tx": "c040"
+    }
+  ]
+}

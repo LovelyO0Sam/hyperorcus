@@ -1,0 +1,106 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "scope": "ordinary accepted source and generic software queue only",
+  "direct_source": {
+    "native": [
+      "generic allocation shim",
+      "generic FIFO init/append/get",
+      "ordinary worker receive/route/copy",
+      "allocator release shim",
+      "ordinary completion"
+    ],
+    "stub_boundaries": [
+      "fixture allocator callback",
+      "fixture lower heap release and freed storage reuse",
+      "fixture endpoint"
+    ],
+    "same_order_after_source_reuse": true,
+    "source_fifo_empty": true,
+    "allocations": [
+      [
+        587329536,
+        4,
+        18
+      ],
+      [
+        587329536,
+        4,
+        18
+      ]
+    ],
+    "releases": [
+      [
+        587329536,
+        587341824
+      ],
+      [
+        587329536,
+        587342080
+      ]
+    ],
+    "offers": [
+      [
+        1,
+        0,
+        15,
+        0,
+        249,
+        255,
+        0,
+        0
+      ],
+      [
+        0,
+        255,
+        250,
+        255,
+        11,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "generic_wrapper": {
+    "native": [
+      "generic appended allocation-wrapper node",
+      "generic pop/unwrap",
+      "allocator release shim"
+    ],
+    "stub_boundaries": [
+      "8-byte wrapper allocation",
+      "lower heap release"
+    ],
+    "explicit_app_producer_unknown": true,
+    "wrapper_freed_on_pop": true,
+    "payload_released_separately": true
+  },
+  "empty_wait": {
+    "native": "generic FIFO get, empty/no wait and empty/infinite timeout prefixes",
+    "stopped_at": "scheduler wait boundary",
+    "wait_list": "0x230058ac",
+    "timeout_words": [
+      "0xffffffff",
+      "0xffffffff"
+    ],
+    "thread_scheduling_not_emulated": true
+  },
+  "coalesced_notice": {
+    "native": "actual ordinary notification and helper",
+    "stub_boundary": "generic software post/scheduler",
+    "posts": [
+      [
+        "0x23005b70",
+        "0x23005c50",
+        "0x5e",
+        "0x0"
+      ]
+    ],
+    "ordinary_source_fifo": "0x230058a4",
+    "different_object": true,
+    "repeat_coalesces": true,
+    "consumer_or_latch_rearm_not_proven": true
+  }
+}

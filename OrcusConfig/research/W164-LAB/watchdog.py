@@ -1,0 +1,61 @@
+"""W164. Motion-only watchdog, no polling loops, no change to IRQ enables or priority."""
+def install(b):
+ assert b.image.u32(0xe067000+4*(16+421))==0xe06d7a1
+ assert b.image.get(0xe07f032,4).hex()=='0f4b1070'
+ assert b.image.get(0xe06d7d2,4).hex()=='2bb10e4a'
+ # ISR after CS high. A STOP may raise END even when the packet is partial.
+ # Never dispatch a truncated recovery sample. Use the native release tail.
+ done=b.code('motion_completion',[
+ 'cbz r3,skip',
+ 'ldr r2,=0xe07eee1','cmp r3,r2','bne deliver','ldr r2,=0x5f9a5000',
+ # Validate the native 6/8-byte motion callback on every END. Include the command byte.
+ 'ldrb r0,[r4,#-1]','cmp r0,#6','beq check','cmp r0,#8','bne deliver',
+ 'check:','adds r0,#1','ldr.w r1,[r2,#0x70c]','cmp r1,r0','bne discard',
+ 'ldr.w r1,[r2,#0x744]','cmp r1,r0','bne discard',
+ 'deliver:','ldr r2,=0x2300bb78','b.w #0xe06d7d6',
+ 'discard:','ldr r0,=0x2300df7c','movs r1,#0','bl #0xe087d88',
+ 'skip:','b.w #0xe06d7e0','.ltorg'])
+ b.branch(0xe06d7d2,done,'recovery length check')
+ # r2=failure byte, r3=incremented miss count. Save native callee state.
+ # Success at 0xe07effe resets the counter. Do not touch foreign transactions.
+ guard=b.code('motion_watch',[
+ 'push {r4-r7,r8,lr}','mov r4,r2','mov r5,r3',
+ '.hword 0xf3ef,0x8710','cpsid i',
+ 'ldr r6,=0x2300e1f0','ldrh r0,[r6]','cmp.w r0,#0x106','bne.w stock',
+ 'ldr r0,=0x2300bb78','ldr r1,=0x2fc0e800','ldr r2,[r0,#4]','cmp r1,r2','bne.w stock',
+ 'ldrb r2,[r1]','cmp r2,#0x16','bne.w stock','ldr r2,[r0]','adds r1,#20','cmp r1,r2','bne.w stock',
+ 'ldr r1,[r0,#8]','cmp r1,#1','bne.w stock','ldr r1,[r0,#12]','cbnz r1,foreign',
+ 'ldr r0,=0x2300d390','ldr r0,[r0]','cbz r0,foreign','ldr.w r0,[r0,#71]','ldr r1,=0xe07eee1','cmp r0,r1','bne foreign',
+ 'cmp r5,#32','bhs inspect','strb r5,[r4]','b exit',
+ 'foreign:','b stock',
+ 'inspect:','ldr r0,=0x23006d04','ldr r0,[r0]','ldr r2,=0x5f9a5000','cmp r0,r2','bne stock',
+ 'ldr.w r1,[r2,#0x500]','cmp r1,#7','bne stock','ldr.w r1,[r2,#0x304]','cmp r1,#4','bne stock',
+ 'ldr.w r1,[r2,#0x73c]','ldr r0,=0x2fc0e800','cmp r1,r0','bne stock',
+ 'ldr.w r1,[r2,#0x704]','adds r0,#20','cmp r1,r0','bne stock',
+ 'ldr.w r1,[r2,#0x708]','cmp r1,#7','bne stock','ldr.w r1,[r2,#0x740]','cmp r1,#7','bne stock',
+ 'ldr r0,=0xe000e134','ldr r1,[r0]','tst r1,#32','beq exit',
+ 'ldr.w r1,[r0,#0x200]','tst r1,#32','bne exit',
+ 'ldr.w r1,[r2,#0x108]','cbnz r1,pend',
+ 'cmp r5,#32','bne wait_stopped',
+ 'movs r1,#0','str.w r1,[r2,#0x104]','dsb sy','ldr.w r1,[r2,#0x108]','cbnz r1,pend',
+ 'strb r5,[r4]','movs r1,#1','str r1,[r2,#4]','b exit',
+ # STOP ages 32..64. Never clear a delayed STOPPED at retry.
+ 'wait_stopped:','cmp r5,#65','bhi exit','ldr.w r1,[r2,#0x104]','cbnz r1,stopped',
+ 'cmp r5,#64','bhi exit','strb r5,[r4]','cmp r5,#48','bne exit',
+ 'dsb sy','ldr.w r1,[r2,#0x108]','cbnz r1,pend',
+ 'ldr.w r1,[r2,#0x104]','cbnz r1,stopped','movs r1,#1','str r1,[r2,#4]','b exit',
+ 'stopped:',
+ 'dsb sy','ldr.w r1,[r2,#0x108]','cbnz r1,pend',
+ 'movs r0,#7','bl #0xe080412','movs r1,#0','strb r1,[r6,#1]','strb r1,[r4]',
+ 'ldr r0,=0x2300bb84','movs r1,#1','bl #0xe08046e','b release',
+ # 96..112 hold END. One retry only if NVIC has lost pending state.
+ 'pend:','cmp r5,#96','bls initial','cmp r5,#112','bhi exit',
+ 'strb r5,[r4]','bne exit','b request',
+ 'initial:','movs r1,#96','strb r1,[r4]',
+ 'request:','ldr.w r1,[r0,#0x100]','tst r1,#32','bne exit',
+ 'movs r1,#32','str.w r1,[r0,#0x100]','dsb sy','b exit',
+ 'stock:','.hword 0xf387,0x8810','mov r2,r4','pop.w {r4-r7,r8,lr}',
+ 'movs r0,#0','ldr r3,=0x2300df68','strb r0,[r2]','b.w #0xe07f036',
+ 'release:','.hword 0xf387,0x8810','pop.w {r4-r7,r8,lr}','b.w #0xe07f044',
+ 'exit:','.hword 0xf387,0x8810','pop.w {r4-r7,r8,lr}','b.w #0xe07f030','.ltorg'])
+ b.branch(0xe07f032,guard,'motion watchdog')

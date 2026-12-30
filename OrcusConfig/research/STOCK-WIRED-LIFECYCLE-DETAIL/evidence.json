@@ -1,0 +1,515 @@
+{
+  "scope": "normal wired mouse standard USB class API, scoped app callback, known ordinary virtual state only",
+  "source_pins": {
+    "research/STOCK-FUNCTION-MAP-USB/catalog.json": "16e175fed69ac43abf3736a77dfebdbef8b782be7f4b4436f88a1af80e7c6c37",
+    "research/STOCK-FUNCTION-MAP-USB/audit.py": "4d988c0a18163644fdd9511533bf752a08d429a3934bf3b95d0102a7f34ca1e2",
+    "research/W151-LAB/audit151.py": "780611c2f41019e788235e61c65dcfca2b555df473460d2082af0c4cf9aa12b4",
+    "research/W151-LAB/evidence.json": "ec2e7f2865790c447577815304ef503f7935800c87bfcd8668b2f90439258ec8",
+    "research/W152-LAB/audit152.py": "4bfdbbce8e54f16e1b42847361277a177984a0256c98cc4309d8cec7c9d9d13e",
+    "research/W153-LAB/evidence.json": "6738d073aad8f81d7ee10cf18080d2f7dd471a88ab4f07e97a4379e5d4c6ec51",
+    "research/W154-LAB/evidence.json": "d0c8ea6d54eb942d65b032c15561269a6582c1fd9b492c4c4e407df529abf681",
+    "research/STOCK-IDLE-LIFECYCLE-DETAIL/evidence.json": "f23b017c8d20999db9c69198dd5d8859522d5fd9bf0f85a84f33351f7ac36546",
+    "research/STOCK-FUNCTION-MAP-MASTER-V4/master.json": "b83a4ed7f7a29a64a8a21e0974125e4e5de8c982e25a777316a58eb8d567e008",
+    "phase_usb_submit_lifecycle.py": "a5b959c83bf6f7e8e752ff02fb6c0d4c8ff1fcc6f1364936378f9775e426f554",
+    "phase_usb_submit_copy_candidate.py": "87dfe0c0c33032ab0e1361bb30a0dd48243c7c8b481e0d24135ce3b2db9f2b72"
+  },
+  "static": {
+    "entries": [
+      {
+        "label": "ordinary_mouse_class_ready_record_lookup",
+        "address": "0xe0731a8",
+        "comparison_span_not_function_length": 40,
+        "grade": "N+",
+        "meaning": "ordinary registered mouse class lookup; no unknown device branch exercised",
+        "status": "new_ordinary_entry_or_boundary",
+        "sha256": "b4545326f19ab1194982d47b9d19c68c3fac8c7d6f0fd808bbac000e977c3e69",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": false,
+        "complete_nontrivial_function_claim": false
+      },
+      {
+        "label": "ordinary_registered_iface_ready_callback",
+        "address": "0xe08053c",
+        "comparison_span_not_function_length": 30,
+        "grade": "N+",
+        "meaning": "sets per-class ready byte; transition to true sets an additional existing ordinary marker",
+        "status": "new_ordinary_entry_or_boundary",
+        "sha256": "6990674246fd99772b15b9cb2b3b37d8a618db061dcdfa9b7dd06fd36105cbe9",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": false,
+        "complete_nontrivial_function_claim": false
+      },
+      {
+        "label": "ordinary_generic_class_enable_prefix",
+        "address": "0xe0825a4",
+        "comparison_span_not_function_length": 50,
+        "grade": "N+",
+        "meaning": "normal active bit / callback true; stop before opaque additional service",
+        "status": "new_ordinary_entry_or_boundary",
+        "sha256": "0cab610da223c62adb27a950d1c3f7cc3bf5f53b9e182c2b3df7875bca2a07fd",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": false,
+        "complete_nontrivial_function_claim": false
+      },
+      {
+        "label": "ordinary_generic_class_disable",
+        "address": "0xe082582",
+        "comparison_span_not_function_length": 34,
+        "grade": "N+",
+        "meaning": "normal active bit clear / callback false",
+        "status": "new_ordinary_entry_or_boundary",
+        "sha256": "9ac52eb4f2caaca42be195a43003cfcd65cbf4c8f6c0f4af889bb4e8cd2ed32c",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": false,
+        "complete_nontrivial_function_claim": false
+      },
+      {
+        "label": "ordinary_generic_class_suspended_noop",
+        "address": "0xe0824b4",
+        "comparison_span_not_function_length": 2,
+        "grade": "N+",
+        "meaning": "confirmed one-instruction return; class ready state unchanged",
+        "status": "new_ordinary_entry_or_boundary",
+        "sha256": "c7dfbb7d02759eacb64dbc916c1bb6f21eabaff1c1032ea5c9176abf7fd28df8",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": true,
+        "complete_nontrivial_function_claim": false
+      },
+      {
+        "label": "ordinary_generic_class_resumed_noop",
+        "address": "0xe0825e6",
+        "comparison_span_not_function_length": 2,
+        "grade": "N+",
+        "meaning": "confirmed one-instruction return; class ready state unchanged",
+        "status": "new_ordinary_entry_or_boundary",
+        "sha256": "c7dfbb7d02759eacb64dbc916c1bb6f21eabaff1c1032ea5c9176abf7fd28df8",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": true,
+        "complete_nontrivial_function_claim": false
+      },
+      {
+        "label": "ordinary_lifecycle_clear_source_gate_and_mark",
+        "address": "0xe06df48",
+        "comparison_span_not_function_length": 22,
+        "grade": "N+",
+        "meaning": "normal source gate and mark clear; not source FIFO flush",
+        "status": "new_ordinary_entry_or_boundary",
+        "sha256": "025ebe1626be5913b9324985079a376336d7a09f5454e8929a69c844d1d4eb53",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": false,
+        "complete_nontrivial_function_claim": false
+      },
+      {
+        "label": "ordinary_source_gate_atomic_store",
+        "address": "0xe08047c",
+        "comparison_span_not_function_length": 14,
+        "grade": "N+",
+        "meaning": "existing normal software atomic store invoked by source clear",
+        "status": "new_ordinary_entry_or_boundary",
+        "sha256": "00939bca60cee3521d964af04d8ff5d576ffa8dd3a80a210a46bf8f9572a27e6",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": false,
+        "complete_nontrivial_function_claim": false
+      },
+      {
+        "label": "ordinary_application_lifecycle_consumer",
+        "address": "0xe0733ac",
+        "comparison_span_not_function_length": 268,
+        "grade": "N+",
+        "meaning": "existing recognized app events0..5; ordinary lower services stubbed, real message publisher not located",
+        "status": "existing_entry_evidence_upgrade",
+        "sha256": "07f290479393352bc63b936f4152cdfd41f8c73449ed6887663f706539480619",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": false,
+        "complete_nontrivial_function_claim": false
+      },
+      {
+        "label": "ordinary_1unit_request_existing_boundary",
+        "address": "0xe06d6f8",
+        "comparison_span_not_function_length": 32,
+        "grade": "B",
+        "meaning": "confirmed normal app direct caller; actual request implementation not executed here",
+        "status": "prior_nonentry_anchor_promotion",
+        "sha256": "a4a362216ff4abceb381546ec39208e3561a9784221c86ac0d4c011f8878872f",
+        "stock_W134_equal": true,
+        "complete_one_instruction_return": false,
+        "complete_nontrivial_function_claim": false
+      }
+    ],
+    "ordinary_sdk_references": [
+      "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/usb/usbd_msg.h",
+      "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/usb/class/usbd_hid.h",
+      "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/usb/usbd.h"
+    ],
+    "matched_public_sdk_names_are_reference_not_actual_message_emitter_proof": true,
+    "application_msg_types_reference_only": {
+      "0": "vbus-ready",
+      "1": "vbus-removed",
+      "2": "resume",
+      "3": "suspend",
+      "4": "reset",
+      "5": "configuration"
+    },
+    "registered_HID_iface_ready_pointer": "0xe08053d",
+    "existing_ordinary_class_api_slots": {
+      "enable": "0xe0825a5",
+      "disable": "0xe082583",
+      "suspended": "0xe0824b5",
+      "resumed": "0xe0825e7"
+    },
+    "newly_identified_app_direct_followup_call_anchor": {
+      "address": "0xe073476",
+      "target": "0xe06d6f8"
+    },
+    "initial_USBD_application_callback_field_zero": true,
+    "actual_USBD_app_callback_registration_publisher_known": false
+  },
+  "native_stock_W134_equal": true,
+  "application_cases_per_image": 6,
+  "ordinary_application_event_callbacks_per_image": 13,
+  "cases": [
+    {
+      "case": "class_ready_suspend_resume",
+      "steps": [
+        {
+          "mode": 3,
+          "saved_prior_mode": 2,
+          "connected": 1,
+          "mouse_ready": 1,
+          "mouse_class_software_active": true,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 1,
+          "source_mark_nonzero": true,
+          "event": "suspend",
+          "event_number": 3,
+          "preceding_class_callback": "suspend",
+          "actual_source_clear_calls": 0,
+          "actual_source_gate_atomic_clear_calls": 0,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [
+            "0xe06d6f8"
+          ],
+          "external_stack_enable_disable_calls": []
+        },
+        {
+          "mode": 2,
+          "saved_prior_mode": 2,
+          "connected": 1,
+          "mouse_ready": 1,
+          "mouse_class_software_active": true,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 0,
+          "source_mark_nonzero": false,
+          "event": "resume",
+          "event_number": 2,
+          "preceding_class_callback": "resume",
+          "actual_source_clear_calls": 1,
+          "actual_source_gate_atomic_clear_calls": 1,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [
+            "0xe06d734"
+          ],
+          "external_stack_enable_disable_calls": []
+        }
+      ],
+      "ring_and_source_entire_selected_state_retained": true,
+      "actual_hardware_cancel_delivery_or_full_followup_not_executed": true
+    },
+    {
+      "case": "conditional_duplicate_suspend",
+      "steps": [
+        {
+          "mode": 3,
+          "saved_prior_mode": 2,
+          "connected": 1,
+          "mouse_ready": 1,
+          "mouse_class_software_active": true,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 1,
+          "source_mark_nonzero": true,
+          "event": "suspend",
+          "event_number": 3,
+          "preceding_class_callback": "suspend",
+          "actual_source_clear_calls": 0,
+          "actual_source_gate_atomic_clear_calls": 0,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [
+            "0xe06d6f8"
+          ],
+          "external_stack_enable_disable_calls": []
+        },
+        {
+          "mode": 3,
+          "saved_prior_mode": 3,
+          "connected": 1,
+          "mouse_ready": 1,
+          "mouse_class_software_active": true,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 1,
+          "source_mark_nonzero": true,
+          "event": "suspend",
+          "event_number": 3,
+          "preceding_class_callback": "suspend",
+          "actual_source_clear_calls": 0,
+          "actual_source_gate_atomic_clear_calls": 0,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [],
+          "external_stack_enable_disable_calls": []
+        },
+        {
+          "mode": 3,
+          "saved_prior_mode": 3,
+          "connected": 1,
+          "mouse_ready": 1,
+          "mouse_class_software_active": true,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 0,
+          "source_mark_nonzero": false,
+          "event": "resume",
+          "event_number": 2,
+          "preceding_class_callback": "resume",
+          "actual_source_clear_calls": 1,
+          "actual_source_gate_atomic_clear_calls": 1,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [],
+          "external_stack_enable_disable_calls": []
+        }
+      ],
+      "ring_and_source_entire_selected_state_retained": true,
+      "actual_hardware_cancel_delivery_or_full_followup_not_executed": true
+    },
+    {
+      "case": "class_not_ready_suspend_resume",
+      "steps": [
+        {
+          "mode": 3,
+          "saved_prior_mode": 2,
+          "connected": 1,
+          "mouse_ready": 0,
+          "mouse_class_software_active": false,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 1,
+          "source_mark_nonzero": true,
+          "event": "suspend",
+          "event_number": 3,
+          "preceding_class_callback": "suspend",
+          "actual_source_clear_calls": 0,
+          "actual_source_gate_atomic_clear_calls": 0,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [],
+          "external_stack_enable_disable_calls": []
+        },
+        {
+          "mode": 2,
+          "saved_prior_mode": 2,
+          "connected": 1,
+          "mouse_ready": 0,
+          "mouse_class_software_active": false,
+          "busy": 0,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 0,
+          "source_mark_nonzero": false,
+          "event": "resume",
+          "event_number": 2,
+          "preceding_class_callback": "resume",
+          "actual_source_clear_calls": 2,
+          "actual_source_gate_atomic_clear_calls": 2,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [
+            "0xe070084"
+          ],
+          "external_stack_enable_disable_calls": []
+        }
+      ],
+      "ring_and_source_entire_selected_state_retained": true,
+      "actual_hardware_cancel_delivery_or_full_followup_not_executed": true
+    },
+    {
+      "case": "ordinary_reset_configure",
+      "steps": [
+        {
+          "mode": 1,
+          "saved_prior_mode": 0,
+          "connected": 1,
+          "mouse_ready": 0,
+          "mouse_class_software_active": false,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 1,
+          "source_mark_nonzero": true,
+          "event": "reset",
+          "event_number": 4,
+          "preceding_class_callback": "disable",
+          "actual_source_clear_calls": 0,
+          "actual_source_gate_atomic_clear_calls": 0,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [
+            "0xe070018"
+          ],
+          "external_stack_enable_disable_calls": []
+        },
+        {
+          "mode": 2,
+          "saved_prior_mode": 0,
+          "connected": 1,
+          "mouse_ready": 1,
+          "mouse_class_software_active": true,
+          "busy": 0,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 0,
+          "source_mark_nonzero": false,
+          "event": "configuration",
+          "event_number": 5,
+          "preceding_class_callback": "enable",
+          "actual_source_clear_calls": 1,
+          "actual_source_gate_atomic_clear_calls": 1,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [
+            "0xe070084"
+          ],
+          "external_stack_enable_disable_calls": []
+        }
+      ],
+      "ring_and_source_entire_selected_state_retained": true,
+      "actual_hardware_cancel_delivery_or_full_followup_not_executed": true
+    },
+    {
+      "case": "ordinary_remove_attach_configure",
+      "steps": [
+        {
+          "mode": 0,
+          "saved_prior_mode": 0,
+          "connected": 0,
+          "mouse_ready": 0,
+          "mouse_class_software_active": false,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 1,
+          "source_mark_nonzero": true,
+          "event": "vbus-removed",
+          "event_number": 1,
+          "preceding_class_callback": "disable",
+          "actual_source_clear_calls": 0,
+          "actual_source_gate_atomic_clear_calls": 0,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [
+            "0xe0700dc"
+          ],
+          "external_stack_enable_disable_calls": [
+            "0xe0817b6"
+          ]
+        },
+        {
+          "mode": 1,
+          "saved_prior_mode": 0,
+          "connected": 1,
+          "mouse_ready": 0,
+          "mouse_class_software_active": false,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 1,
+          "source_mark_nonzero": true,
+          "event": "vbus-ready",
+          "event_number": 0,
+          "preceding_class_callback": null,
+          "actual_source_clear_calls": 0,
+          "actual_source_gate_atomic_clear_calls": 0,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [
+            "0xe070018"
+          ],
+          "external_stack_enable_disable_calls": [
+            "0xe08175a"
+          ]
+        },
+        {
+          "mode": 2,
+          "saved_prior_mode": 0,
+          "connected": 1,
+          "mouse_ready": 1,
+          "mouse_class_software_active": true,
+          "busy": 0,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 0,
+          "source_mark_nonzero": false,
+          "event": "configuration",
+          "event_number": 5,
+          "preceding_class_callback": "enable",
+          "actual_source_clear_calls": 1,
+          "actual_source_gate_atomic_clear_calls": 1,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [
+            "0xe070084"
+          ],
+          "external_stack_enable_disable_calls": []
+        }
+      ],
+      "ring_and_source_entire_selected_state_retained": true,
+      "actual_hardware_cancel_delivery_or_full_followup_not_executed": true
+    },
+    {
+      "case": "same_mode_reconfigure_notification",
+      "steps": [
+        {
+          "mode": 2,
+          "saved_prior_mode": 0,
+          "connected": 1,
+          "mouse_ready": 1,
+          "mouse_class_software_active": true,
+          "busy": 1,
+          "ring_depth": 1,
+          "source_depth": 1,
+          "source_owner_and_payload_unchanged": true,
+          "source_gate": 1,
+          "source_mark_nonzero": true,
+          "event": "configuration",
+          "event_number": 5,
+          "preceding_class_callback": null,
+          "actual_source_clear_calls": 0,
+          "actual_source_gate_atomic_clear_calls": 0,
+          "ordinary_ring_reset_or_owner_suspend_resume_calls": 0,
+          "existing_opaque_followup_calls": [],
+          "external_stack_enable_disable_calls": []
+        }
+      ],
+      "ring_and_source_entire_selected_state_retained": true,
+      "actual_hardware_cancel_delivery_or_full_followup_not_executed": true
+    }
+  ],
+  "actual_USBD_application_message_publish_and_registration_proven": false,
+  "conditional_duplicate_suspend_physical_reachability_proven": false,
+  "actual_enable_tail_followups_and_hardware_cancel_proven": false,
+  "hardware_tested": false,
+  "device_access": false,
+  "firmware_generated": false
+}

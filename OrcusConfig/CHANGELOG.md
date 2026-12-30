@@ -1,6 +1,396 @@
 # ORCUS ZERO 变更记录
 
+## W240B 热修复：SET 后 PRIMASK 被 NVM_WRITE 改写（2026-12-30，修复版未刷写）
+
+- 用户实机 W240 + 驱动 1.24 报“应用失败：应用后传感器配置或接管状态不符”。实机复现（有线 W240，legacy 0x0164，高 DPI 1→2）显示 SET 后驱动报“诊断读取失败”，随后鼠标短时无响应；恢复后设备显示新 legacy 0x0264，说明 NVM 实际写入成功。仿真用真实 stock NVM（不 stub）确认旧构建 SET 后 `PRIMASK=1`。
+- 根因：`cfg_set8` 用 r3 保存 PRIMASK，随后调用 `legacy_save`；原厂 `NVM_WRITE` 在拷贝后把 r3 改成奇数 MRAM 地址（约 `0xE1A72EF`），返回后 `msr primask, r3` 把 PRIMASK 设为 1，USB/HID 中断被禁用。设备过一段时间才恢复，驱动读回超时或读到旧状态。
+- 修复（W240B，协议仍 0x0235）：`legacy_save` 的 push/pop 包含 r3；`cfg_set8` 用 `push {r3,lr}`/`pop {r3,pc}` 保持 8 字节栈对齐；NVM 写失败改为 `cbnz r0,locked`，也恢复 PRIMASK。`test240.py` 增加真实 stock NVM 路径断言 SET/arm 后 PRIMASK=0、NVM 记录正确（legacy=4）。修复版只通过离线仿真，尚未刷机验证。
+- 产物：修复后 W240.hex / W240B.hex SHA-256 `c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b`；**推荐 W240B 更新器** `release/W240B-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240B-R1-NVM-LAB-MOUSE-ONLY.exe` SHA-256 `95ce4f445950da2fc5ae4a002e1b64bce48f431701d2ae9f691633a49b197434`；重建的 W240 更新器 `release/W240-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240-R1-NVM-LAB-MOUSE-ONLY.exe` SHA-256 `bca69703343a73b655daab8c1aec8d0f2a8c072143d17e34f493bddff1b7a4f9`。驱动 1.24 不变（`90d79a81…`）。**旧 W240 HEX `f5b091cd…` 与旧更新器 `b497c69d…` 是问题版本，请勿使用。**
+
+## W240 旧调节字固件 MRAM 持久化与驱动 1.24（2026-12-30，未刷写）
+
+- 用户要求把 W239 的 CPI Downshift、Set-down 平滑、死区、高 DPI 滤波真正保存到固件、断电后由固件自己保留。W239 旧调节字只存 RAM `0x230240A0/A1`，boot 清零；驱动 1.23 的主机侧重放不满足该目标。
+- W240（协议 0x0235，仅鼠标）把 flags/highDpi 写入原厂 MRAM 槽 `0x1A72E0`。修正后的证据：stock 1.10 的原厂 profile 块为 `[0x1A7000,0x1A72D0)`（0x2D0 字节；`0x1A72C0` 仍在原厂块内），ORCUS 0.0.1.9 源码用 `0x1A72D0` 作 PERSIST，W240 使用其后的 16 字节槽 `0x1A72E0`（下一已知 owner `0x1A8000`）。使用的 stock 1.10 原厂函数是 `NVM_READ=0x0E0735C4` / `NVM_WRITE=0x0E0735E0`（`r0=offset,r1=buf,r2=len`，返回 0 成功；分发到内存映射 NVM 后端 `0x0E0847E4/0x0E08480A`，写要求 16 字节对齐）；ORCUS 0.0.1.9 源码的 `0x0E07359C/0x0E0735B8` 在 stock 1.10 是不同代码，已弃用。记录无 magic，实际写入 `[2]=flags`、`[3]=highDpi`、`[4]=flags^0xA5`、`[5]=highDpi^0x5A`；load 校验 NVM 读成功、两组互补和 highDpi<=4，失败保留 RAM（启动为零即默认）。
+- 5 字节页 8 SET 把旧调节字存入 RAM 后调用 `legacy_save`；NVM_WRITE 返回非零时 SET 拒绝（注意 RAM 已先更新）。`hw_init` 在原厂启动钩子 `0xE080656` 清零后调用 `legacy_load`，所以开机后页 8 w11 立即显示持久化旧调节字；`legacy_load` 保存/恢复 r0/r3，不改变启动钩子返回值。arm 时 `legacy_apply` 再读 NVM 并写传感器寄存器（仅 word 非零时写，序列同 W239）。**W240 为代码空间不再检查旧调节逐项写寄存器的 WR 返回值**；只检查 NVM 读/记录校验与 SET 时 NVM 写返回值。
+- 为代码池，W240 去掉页 6/7（连同此前 W239 去掉的页 2/3/4/5），只保留页 8、arm 10、stop 9 与无线 SET 15；页 8 把 accepted 移到 w3（HW+0x60）、旧调节字移到 w11（HW+0xA0），w2/w4..w10 保持 W239 硬件布局。W238 重传锚点修复在 W240 恢复但不带 W238 诊断计数；W236 控制器与 W237 参考保留。仍不等于 SensorLock。
+- 产物（PRIMASK 热修复后）：W240.hex SHA-256 `c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b`；W240 更新器 `release/W240-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240-R1-NVM-LAB-MOUSE-ONLY.exe` SHA-256 `bca69703343a73b655daab8c1aec8d0f2a8c072143d17e34f493bddff1b7a4f9`（`packed_sha256` 一致、`stock_layout_equal=true`、`hardware_validation=not performed`、`automatic_flash=false`，未运行）；另有 W240B 独立更新器 `95ce4f44…`。最初的 f5b091cd/b497c69d 为问题版本，见顶部热修复。
+- 驱动 1.24：`IsR1` 扩到 0x0235；对 0x0235 `R1Reference()` 读页 8 并规范化为旧页 7 数组（`r[1]=w[2]`、`r[3]=w[2]`、`r[5]=w[9]`、`r[8]=w[3]`），`R1LegacyWord()` 读页 8 w11；`MeasureR1` 把 w3 显示为“接受参考”而非“错误”，旧调节从 w11 读取且不调用页 7 诊断；SensorLock 页头/说明/状态适配 W240。驱动 1.23 的 `w239-preset.txt` 主机侧自动保存/重放保持为 W239（schema 0x0234）专用，W240 不自动覆盖固件 NVM，避免旧主机预设夺走权威。文件 `h20-driver/OrcusH20Config-W240-1.24.exe`（`OrcusH20Config-W240.exe`、`OrcusH20Config.exe` 与 `release/H20-DRIVER-ENDGAME-UI/` 同步）SHA-256 `90d79a81273223966489f2d5dd004ca566edc6b2db4b5f01fb42af8d1511a0f9`；1.23 保留为 `release/.../OrcusH20Config-Previous-C2DCF9B5.exe` 与 `OrcusH20Config-W239-1.23.exe`。
+- 测试：`test240.py` 通过（legacy=4：写入记录/断电新 RAM 启动 hw_init 载入 HW+0xA0/A1 后 arm 写寄存器/零记录跳过/真实 stock NVM 写路径后 PRIMASK=0；boot_init=2；hw_pages=9 页 2/3/4/5/6/7/11 拒绝、页 8=0x0235；factory_equal=192、ordinary=768、hard_recovery=16 等）；`test_wireless240.py` 通过（12 组 schema 560–565 载荷、5 字节 `14 5A 01 A4 03` 经中继、524 拍/送达 130/接受 129、页 8 w11 回读）；`test_driver.py --w240`、`test_r1.ps1` 12 组通过；W236–W239 重建摘要未变。修复版 W240/W240B 未刷写、未实机验证；MRAM 槽物理保持、hw_init 时 NVM 可用性、寄存器实际效果均待上机确认。
+
+## 驱动 1.23：W239 设置跨启动自动恢复（2026-12-30）
+
+- 用户报告 W239 开机后 CPI Downshift、Set-down 平滑、死区、高 DPI 滤波恢复默认。根因：W239 旧调节字只存 RAM `0x230240A0/0xA1`，boot 清零；与 R1 相位/U 参数一样是易失的，原厂非易失存储布局/保存 worker 尚未确认，因此本轮不改固件 NVM。
+- 驱动 1.23 在 W239 APPLY 成功后把相位、U、增益、门槛、旧调节字、高 DPI 保存到 `%APPDATA%\OrcusH20Config\w239-preset.txt`；下次连接/开机读到 W239 且设备设置与保存值不同时，自动 `SensorStop → WriteR1(5字节) → SensorArm` 并回读，状态栏提示“已自动恢复上次 W239 设置”。应用全默认旧调节（flags=0、highDpi=0）会删除保存文件，不再自动恢复。W239 固件/更新器不变，无需重刷。
+- 驱动 1.23：`OrcusH20Config-W239-1.23.exe`（同步 `h20-driver/OrcusH20Config.exe`、`OrcusH20Config-W239.exe` 与 `release/H20-DRIVER-ENDGAME-UI/`）SHA-256 `c2dcf9b52be0a5d9925c16e05e77b7f01dec6342c0acf8afea2caf7cfcfbf447`；1.22 保留为 `release/.../OrcusH20Config-Previous-8FC255B5.exe` 与 `OrcusH20Config-W239-1.22.exe`。`test_driver.py --w239fix` 与 `test_r1.ps1` 10 组 UI 通过。
+- **限制**：这是驱动侧持久化，需要驱动连接鼠标时才能重放；未运行驱动直接开机时，固件仍使用默认值。真正做到脱离驱动断电保存需要后续确认安全 NVM 区与保存函数后再做固件版本。
+
+## 驱动 1.22 修复 W239 应用后传感器配置误报（2026-12-30）
+
+- 用户反馈驱动 1.21 在 W239 上提示“应用失败：应用后传感器配置或接管状态不符”。根因：W239 APPLY 后 `ApplyAll` 重新调用 `ReadSensorCfg()` 只读页 8，不带回页 7 w9 的旧调节字，而 `MatchesR1(afterCfg)` 对 schema>=0x234 会比较 `LegacyFlags/LegacyHighDpi`，于是把非零旧调节误判为不符。写入本身已由 `WriteR1` 校验成功。
+- 修复：APPLY 后读回阶段对 W239 再读页 7 w9，回填 `afterCfg.LegacyFlags/LegacyHighDpi` 后再做 `MatchesR1` 与状态校验；W239 固件/更新器未改动，无需重新刷写。
+- 驱动 1.22：`h20-driver/OrcusH20Config-W239-1.22.exe`（以及发布目录 `OrcusH20Config-W239.exe`、`OrcusH20Config.exe`）SHA-256 `8fc255b500b9de4212bfbe87e1c4856a3fa380134c244d3878f3e505255725ad`。1.21 保留为 `release/.../OrcusH20Config-Previous-764D4F6B.exe`；`h20-driver/OrcusH20Config-W239.exe` 因运行中的 1.21 进程锁文件未覆盖，请使用 `-1.22.exe` 或发布目录。`test_driver.py --w239fix` 与 `test_r1.ps1`（10 组 UI）通过。
+
+## W239 R1 恢复高级传感器调节与驱动 1.21（2026-12-30，未刷写）
+
+- 用户反馈 Advanced Sensor 的 CPI Downshift、平滑、死区、高 DPI 滤波不可调。原因是 W235–W238 的 R1 页 8 SET 只有 3 字节，固件不再存储/执行旧配置，驱动因此在 R1 下禁用这些控件；只点亮界面不会生效。
+- W239（协议 0x0234，仅鼠标，未刷写）在 R1 页 8 SET 的 3 字节后追加 2 字节旧调节字：byte3 bits2–3 CPI downshift、bit5 Set-down 平滑、bits6–7 死区；byte4 highDpi 0–4。存于 0x230240A0/0xA1，页 7 w9 回读。arm 时由 `legacy_apply` 写传感器寄存器：downshift 修复 00:4E/4F/51/52 或禁用 05:44=45；平滑 0C:4D=02、18:54=02；死区 06:6B=00/3F；高 DPI 0D:4F=00/80/81/82 加 00:47=01；仅检查 WR 返回，不逐项读回，旧调节字为 0 时完全不写。固定传感器 FPS 不恢复（会与 R1 动态 U 冲突）。
+- 为代码池，W239 去掉本地 GET 页 2/3/4/5（保留本地 6/7/8 与页 8 SET/9/10/15；无线 GET 6/7/8），且不包含 W238 的页 7 参考/空读诊断计数；W238 重传锚点修复与 W236/W237 控制/参考保留。W239 页 7 恢复 W237 布局，w9 为旧调节字。
+- 产物：W239.hex SHA-256 `d74e89c79fb44b89a6c27b0a46c79eea6f91c3a632d064f528aae9a58f1e4241`；更新器 `release/W239-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W239-R1-LAB-MOUSE-ONLY.exe` SHA-256 `ee536dc02da6dde0472d32c1d50ccd9127c07c3ec07a78e6c1b1c924beb1dfed`（packed_sha256 一致、stock_layout_equal=true，未运行）。
+- 驱动 1.21：`OrcusH20Config-W239.exe` SHA-256 `764d4f6b4f8ed271279bc31dd1b10f910d0a89e424028a2bcfd7ac6b185efc5d`；`OrcusH20Config-W238.exe`/1.20 保留，1.19/1.20 备份 `OrcusH20Config-W237.exe`、`OrcusH20Config-Previous-21831334.exe`、`OrcusH20Config-Previous-54CECF78.exe`。W239 下 LoadR1 读页 7 w9 回填并启用四项旧控件，APPLY 经 `PackR1Ex` 发 5 字节并读回验证；ForceFPS/chkSham/btnTiming/btnStudy 在 R1 下仍禁用。发布目录 `release/H20-DRIVER-ENDGAME-UI/OrcusH20Config.exe` 已更新为 1.21；`h20-driver/OrcusH20Config.exe` 因被运行中的 1.20 占用仍为 1.20，请用 `OrcusH20Config-W239.exe`。
+- 测试：`test239.py` 通过（legacy=2：旧调节寄存器写与默认零跳过；hw_pages=7 验证页 2/3/4/5 拒绝）；`test_wireless239.py` 通过（12 组 schema 564 载荷 + 5 字节旧调节载荷经中继，页 7 w9 回读 0x03A4；524 拍/送达 130/接受 129）；`test_driver.py --w239`、`test_r1.ps1` 10 组 R1 UI 用例通过；W238/W237/W236 重建 SHA 不变。见 [W239 RESULTS](research/W239-LAB/RESULTS.md)。
+
+## W238 参考重传锚点修复、诊断计数与驱动 1.20（2026-12-30，未刷写）
+
+- 基于 W237 无线实机结果（命中 95.03%、参考覆盖 87.04%、连续空读段多）继续修复。W238 协议 0x0233，仅鼠标；控制器算法与既有已证伪路线不变。**未刷写、未实机验证。**
+- 修复 `phase210.ref208` corrected 模式：ACK 同序号/同来源参考无论原始到达间隔长短都在更新锚点前忽略并计数，避免长重传先移动 HW+0x20/0x24/0x36 再被拒绝、连带损失后续参考。W237 短重传忽略行为保留。
+- 在 stock RAM 结束地址 0x230239A8 之上的自由 RAM 0x23024080 增加诊断：RD+0 重传忽略、RD+4 节奏拒绝、RD+0x18 mode 3 全空读（含 4 拍活动窗口之后）、RD+0x1c 最近节奏拒绝残差（s32 µs）；启动清零 0x23024000–0x2302409F。页 7（W238）w0/w2/w6/w7 暴露这些计数；页 6 与 W237 相同；无线 GET 仅页 6/7/8（去掉 target 2 GET 页 4 以适配代码池，本地 GET 4/5 保留）。
+- W238.hex SHA-256 `0914de0d8ea0253dbbec1a0df3d258aff90587294fa83c8e44ef629014ab1012`；`test238.py` 通过（含新增 `ref_diag=6`：长重传不移动锚点、残差 −200 µs、页 7 映射、6 次空读全计数）；`test_wireless238.py` 通过（12 组驱动 1.20 载荷经中继进入真实 Thumb，524 拍、送达 130、接受 129、重传忽略 130、节奏拒绝 0）。
+- 驱动 1.20：`OrcusH20Config-W238.exe` 与 `OrcusH20Config.exe` 同 SHA-256 `54cecf780691746a1d782914beef94753466d01dd409667591c8f67f095885d1`（1.19 保留为 `OrcusH20Config-W237.exe` 与 `OrcusH20Config-Previous-21831334.exe`）；新增 W238 支持与 SensorLock 页诊断显示；`test_driver.py --w238`、`test_r1.ps1` 8 组 R1 UI 用例通过。已同步 `release/H20-DRIVER-ENDGAME-UI/`。
+- 鼠标更新器 `release/W238-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W238-R1-LAB-MOUSE-ONLY.exe` SHA-256 `43d708e5c9a013bd45f338106b27133f8ff276aa9be89c730965a45940445a26`；`packed_sha256` 等于 HEX SHA-256、`stock_layout_equal=true`。未运行更新器。
+- 回归：W237/W236 重建 SHA 不变；test237、test_wireless237、W236 regression236、W235 test235、R45 test45 通过。`rf237.py`/`analyze_rf.py` 已支持 0x0233 与 W238 诊断字段。见 [W238 RESULTS](research/W238-LAB/RESULTS.md)。
+
+## W237 无线实测与驱动 1.19 无线读写（2026-12-30）
+
+- 用户报告已手动刷 W237 并切回无线。首次只读仍有 wired 1：有线接口返回 W237 0x0232、mode 3、参考来源 USB，接收器 target=2 页 7/8 回 A4；拔掉鼠标线后 wired 0/receiver 1，接收器中继返回 0x0232/mode 3/src=RF，4 s 内 accepted 3920→9727、seq 递增，参数 20 µs/U=90/增益 1/N=40。接收器频表、配对未动。
+- 43 s 运动触发窗口（evidence/rf-20261230-121408.json）：344,621 读全部解码、错误 0；hit 320,711 / miss 16,766，命中 95.03%，活动覆盖 97.93%；页 7 读 344,623、refs 74,987，参考覆盖 87.04%；END 相位中位 22 µs（2 s 采样 18–32）。5 s 分段命中 86.98–99.33%，U 始终 90、积分 0–407（快照）、异常跨拍 0、watchdog/溢出 0。未达到 ≥99.9% 等 SensorLock 判据；早段低命中伴随连续空读段多/参考覆盖低，不能把与 W236 基线 99.689% 的差异归因于固件。本轮不生成 W238，建议先补稳态运动对照（N=40/64）、运动中驱动采样、Raw Input 与独立帧龄。
+- 驱动 1.19 无线：live_read237.ps1 显示接收器/W237/Crystal 8K/8000 Hz；OrcusDevice 只读 Receiver=true、0x0232、mode 3、20/90/1/40。可逆写入实机通过：stop→mode 0→只改 N=64（SET 14 5A 41）→GET 逐项一致→arm mode 3→stop→恢复 20/90/1/40→arm mode 3，读回一致；未改 DPI/消抖/配对/接收器频表。新增 wireless_r1_test.ps1 与 wireless_sample.ps1；运动中 2 s 驱动采样因鼠标静止尚未取得。
+- 离线：build237 重建 SHA 仍 dc79f934…；test237、test_wireless237（含 parse6/7/8 往返）、新增 test_analyze237（坏样本标无效）、test_driver --w237、test_r1.ps1、regression236、test45 全部通过。驱动源码未改，未覆盖发布 EXE（21831334…）；临时目录重编摘要 fb239984…（PE 时间戳差异）。证据见 research/W237-LAB/evidence/ 与 RESULTS.md。
+
+## W237 无线参考与配置器 1.19（2026-12-30）
+
+- W236 无线实机 43 s，RF 参考增量 80578，命中 99.689%，344418 读全部解码。静止时参考可能停更，未证明帧锁。R45 固定 2480 MHz 未改动。
+- W237 0x0232 按 ACK 相位重建参考节拍，修复无线页 8 长度，支持页 6。首次上机结果见上节。驱动新增 SensorLock 页及参考增量采样，实机无线只读 W236 通过。见 [结果](research/W237-LAB/RESULTS.md)。
+- W237.hex SHA-256 dc79f934067659b7eba7b0d9daef2e36053fa304ae462798fa091f3833a13f91。鼠标更新器 591b1b5856836b26768cb3428ada004f6af602cf41b0713f3a894e7e250ba7dc。packed_sha256 一致，stock_layout_equal=true。OrcusH20Config.exe 21831334ef12565938d41b8aa366bc20aa87c0e4ef2e634f590f33010b5dc094。原版备份在 h20-driver/OrcusH20Config-Previous-AC5D78931520.exe。
+
+## W236 有线实测（2026-12-30，未达到 SensorLock 判据）
+
+- 用户刷后协议 0x0231，自动接管成功。加入后台运动触发，低活动窗口单独保留。20 µs、U=90、增益 1，40/64 拍各 40 s，640,673 读全解码，错误、跨拍、溢出和看门狗均为 0。命中率 97.34% / 97.38%，端点忙 36.97% / 4.54%。16 个段末均未见积分触底，实际运动序列不一致，无法确定门槛因果。未测帧龄或同步 Raw Input。
+- 已恢复原厂传感器配置和默认参数 20/90/1/40，mode 0。后续建议固定 64 拍交替比较增益 0/1。见 [实机结果](research/W236-LAB/RESULTS.md)。未修改 HEX。
+
+## W236 R1 单拍空读确认与运动门控（2026-12-30，未实机验证）
+
+- 仅鼠标 0x0231，默认自动接管、END 20 µs、U=90、增益 1、强位移门槛 40 拍。弱运动不调节，空读等待下一拍确认。页 8 可调 8–248 拍，页 6 新增非零位移、合格空读和长空读段计数。
+- 离线通过 W225 22 项、W235 固件与往返、W236 24 组和主机往返。3% 随机空读模型下多帧从 82 降至 11，平均帧龄从 61.83 增至 67.22 µs，尚未证明锁相。见 [W236 实验](research/W236-LAB/README.md) 和 [离线结果](research/W236-LAB/RESULTS.md)。
+- W236.hex SHA-256 c9200cb328b1a10e84666bb42091442f0516950797ab65f531f9d17d747db5fa。release/W236-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W236-R1-LAB-MOUSE-ONLY.exe SHA-256 4c45efcabf0a26a31427a26513da28bbc048630fdb289680322ae0204e099c86。已核对 packed_sha256 和 stock_layout_equal=true。未运行更新器，待手动刷写。
+
+## W235 有线实测（2026-12-30，未达 SensorLock 判据）
+
+用户手动刷写后协议 0x0230，自动接管成功。六点共 1,922,018 读，20/40 µs 端点忙 3.56%/74.82%，不能据此确定 IN 时刻。20 µs 命中 96.59%，控制器偏置近下限。加测增益 2/3 未见改善。60/40 µs 主机非零事件约 5824/5888 Hz，20 µs 前台误点击中断已排除。用户主观正常。arm、stop 各一次拒绝后 reinit 恢复。结束已回放原厂并确认 mode 0、默认 32/90/1，未改 HEX。见 [实测和原始证据说明](research/W235-LAB/RESULTS.md)。
+
+## W235 R1 鼠标实验固件（2026-12-30，未实机验证）
+
+- 协议 0x0230。W225 框架内单次 Bank 7 读 7 B，运动门控 Q15 σ-Δ 条件写 07:42。默认 END 32 µs、U=90、步长 1，自动接管。页 8 可扫参，另记 USB busy、活动空读、命中及有效参考。
+- 离线通过 W225 regression.py 22 项、W235 固件 23 组和主机往返。条件模型默认后 8,000 拍有 6 次空读和 6 次多帧，平均帧龄 14.82 µs。未证明零丢帧。刷前 GET 8 仍为 W234b。用户手动刷写后先扫 END 相位。见 [实验记录](research/W235-LAB/RESULTS.md) 和 [操作说明](research/W235-LAB/README.md)。
+- W235.hex SHA-256 5fd07a553e4cecc13c8f4c4490ac444cdfced00f94f2cebf0f36a07c2fecda50。release/W235-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W235-R1-LAB-MOUSE-ONLY.exe SHA-256 94afd93dc6ab0d058b8e702df021521e34cf6b168c9848f877456ac8afd6e8f8。packed_sha256 一致，stock_layout_equal=true。未运行更新器。
+
+## W234b 探测读鉴相与 07:42 写窗口诊断固件（续 W234，未实机验证）
+
+[实验说明](research/W234-FRAME-LAB/README.md) · [更新器](release/W234B-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-LAMZU-ORCUS-H20-8K-Mouse-W234b-PHASE-DETECTOR-LAB-UPDATER-MOUSE-ONLY.exe) · [主机工具](research/W234-FRAME-LAB/probe234.py)
+
+- **目的**：验证 R1（`07:42` σ-Δ 锁相 + 探测读鉴相）的三项前提——3 字节部分突发读是否暴露且清除 MOTION bit7、随后的 7 字节正式读是否仍保留该帧 ΔX/ΔY、Bank 7 与 Bank 0 突发输出是否一致，以及帧完成边沿后写入 `07:42` 的安全时间窗口。
+- **固件（`W234b.hex` rev2，SHA-256 `3219a52056dcfb2eaee427c5a2d6b1ee8d8f7f30fac2bc880d546b3fdc6d8694`，协议 `0x022F`）**：基于首轮 W234b `op 5` 实机数据（[`15-burst-pair-moving.json`](research/W234-FRAME-LAB/evidence/15-burst-pair-moving.json)）发现**真正的 MOTION 位是 `RX[1]` bit7（`0x24↔0xA4`），而非 `RX[2]`（固定 `0xBF`）**，且 **3 字节部分突发读会同时清掉 MOTION 锁存和随后 7 字节的 ΔX/ΔY**（38/38 Bank0 + 49/49 Bank7，若无新帧到来则 7B 读回 `0x24` 且 Δ=0）。rev2 已将 `op 6` / `op 7` 与 `probe234.py` 的 bit7 判读修正为 `RX[1] bit7`，待刷写复测 `op 6 / op 7` 并验证 **CS 保持低电平内连续读**（3B 不拉高 CS → 补读 4B 拿 Δ）。
+- **离线验证**：`test234.py` 与 `test_host234.py` 全部通过；rev2 更新包 SHA-256 `3d408cc41115b6d1309c550f3cdfa0ac6e6fd244f6e10d48d702763f2e2070ef`，`packed_sha256 == W234b.hex SHA-256`、`stock_layout_equal=true`。**rev2 未刷写、未实机验证。**
+
+## W234 仅固件帧寄存器观测与 07:40/07:42 时序实验
+
+[实验说明与判读](research/W234-FRAME-LAB/README.md) · [更新器](release/W234-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W234-MOUSE-ONLY.exe) · [主机工具](research/W234-FRAME-LAB/probe234.py)
+
+- **目的**：不用示波器，在定制 PAW3955 上寻找"每帧变化一次"的可读寄存器作为帧相位观测源，并直接检验 `07:40=41→40` 是否停/启帧引擎。这是 W228–W233 位移节拍对照的前置问题，决定后续仅固件逐帧曝光走"固定相位触发"还是"`07:42` 相位锁"。
+- **固件**：协议 `0x022E`，原厂运动热路径 100% 不变；只在有线 HID 命令期间（最长约 70 ms）接管 SPI 做轮询读，记录值变化的 GRTC 时间戳。五个操作：扫描、保持 `07:40=41`、边沿同步脉冲、写 `07:42`/`06:53`/`06:62` 测周期、寄存器扫描。SPI 接管/恢复逐条复制实机验证过的 W193+ 序列；写过传感器配置的操作退出时强制回放原厂配方。
+- **离线审计修掉上个草稿的五个实机缺陷**：Bank 0 跳过 bank 选择导致 op 1/3 扫描落在 Bank 7；`xfer` 超时路径 `bl reset` 覆盖 LR 造成 HID 线程死循环；Bank 0 重试计数器被 `wr` 覆盖造成无限重试；`claim` 不中止在途原厂 burst、STOP 后不重新 ENABLE；Bank 0 写失败仍回放。另修正 `probe234.py` 请求/响应偏移一字节、A3 拒绝帧的长度检查。
+- **离线验证**：`test234.py` 16 组（192 原厂事务一致、11 项拒绝、未就绪、在途 burst 中止、op 0–4、SPI 超时清理、Bank 0 失败不回放、回放失败状态 6、reinit），`test_host234.py` 主机工具 HID 帧 → 真实 Thumb 固件 → 主机解析往返。模拟判据：若 `07:40` 脉冲重触发帧引擎，四个相位下释放到首边沿恒定（97 µs），否则随相位变化（53→108 µs）。
+- **实机结果（W234 已刷入，有线）**：[RESULTS.md](research/W234-FRAME-LAB/RESULTS.md)。原厂 `07:42=25h、06:53=06:62=1`；实测步长 **1.36 µs**（非公开模型 1.25），原厂帧率已在 **~20 kfps 物理下限**（每 8K 报告 2.27 帧）。Bank 0 `0x07`/`0x17` 逐帧变化可作帧边界标记；`0x02` 不是标准 Motion 寄存器。**`07:40` bit0 是帧引擎停/启控制**：保持 `41` 期间 16/16 次零更新；`41→40` 释放后首个边沿恒在 ~100 µs 且与相位无关（20/20）→ **释放重置帧相位**。锁存到首帧完成 **L_latch ≈ 105 µs ≈ 2 帧**；停顿只发生在 `0x17`≈31–42 的未收敛态（原厂回放后偶发），正常态 0/25。Bank 7 镜像 Bank 0 数据寄存器，突发读可在 Bank 7 进行。
+- **可行性结论**：8 kHz 每拍整帧重启在当前 SPI/ISR 架构下差 7–10 µs，不可行；4 kHz 可行但劣于原厂。W202–W233 硬件路径读到的是上一拍帧（重启后 44 µs 即读）、运行窗口 101 µs ≈ L，这解释了跨周期。剩余路线首选 `07:42` σ-Δ 锁相 + 探测读鉴相（R1），需先用 W234b 实测部分突发读的锁存语义。
+
+## W233 有线固定脉宽实验 · 配置器 1.18
+
+[实验说明和回退](research/W225-LAB/W233.md) · [驱动](h20-driver/OrcusH20Config-W233.exe)
+
+在 W232 基础上整体平移两笔事务 4 µs，保持间隔 24 µs。新增四档读取点、调相补偿和分组比较。仅离线验证，未刷写，尚未证实逐帧曝光。Crystal 无需更新。
+
 仅针对 LAMZU ORCUS H20 8K 鼠标（USB `37B0:0042`）与配套 Crystal 8K 接收器的独立实验项目。升级包沿用 SuperLamzu 0.0.1.9 基线；硬件验证状态以每次说明为准。
+
+## [2026-12-29 · W230 纯固件触发不写对照与 W230 驱动 1.15]
+
+- **W230 对照设计**：A 组继续每拍写 `07:40=0x41→0x40`；原 B 槽改为 C 组，把两次 `07:40` 写替换为 `40 00` 只读事务，其余 Bank 切换、运动读取和回 Bank7 不变。协议 `0x022A`，W229 的无线页 8 16 字节修复保留。这样可与 W228/W229 的 B 组（写 `40→40`）一起区分“bit0 上升沿”与“写动作本身”。详见 [W230.md](research/W225-LAB/W230.md)。
+- **驱动 1.15**：识别 `W230`，W230 的对照复选框显示为「C 组 · 不写 07:40」；PulseStudy 每次 12 秒采集追加一行机器可读的 `pulse-summary.csv`（含 A/B/C 组、条件、p3/p4、固件计数与 valid）；新增 `research/W230-LAB/pulse_compare.py` 做离线中位数比较。新 EXE 为 `OrcusH20Config-W230.exe`，同时更新 `release/H20-DRIVER-ENDGAME-UI`。
+- **离线验证**：`test230.py` 通过 15 组 A 路径与 W229 逐项相同、C 组只替换两个 07:40 事务、W229/W228 镜像不变及 195/98/39/192/768 等既有回归；`test_wireless_cfg.py` 覆盖 W230 中继 SET/GET；`test_driver.py --w230` 与 `W229-LAB/verify_driver_wireless.py` 验证编译后 EXE 的请求字节进入真实 W230 Thumb 固件。W230 的 A/C 实机判读仍需用户在有线 8K 下采集；未刷写，不宣称固件曝光已成立。
+
+## [2026-12-29 · W229 无线页 8 配置修复与 07:40/曝光验证边界]
+
+- **修复“无线模式应用传感器配置失败：传感器配置读回不符”**：根因是 Crystal 原厂 target 2 中继按 `q[4]` 扫描并裁掉尾零，旧页 8 SET 只声明 8 字节，位于 `q[15..16]` 的 flags/fpsId 没有转发；W222–W228 鼠标入口还把长度 8 编入 target 校验。W229 接受远程页 8 SET 长度 16，驱动 1.14 只在无线带载荷 SET 时声明 16 字节（GET/停止/接管/有线维持 8）。旧固件经无线修改会得到明确的“需要 W229”错误；无线写入平滑、固定帧率、抗抖/死区、高 DPI 滤波与 B 组开关需要新鼠标固件。
+- **保留并复核无示波器 A/B 研究**：W229 的 A/B DMA 时序与 W228 一致；仍只有“A 41→40 / B 40→40”可测上升沿差异，不能分离写动作本身，更不能凭主机位移或固件读回证明每次 USB 上报对应一帧新曝光。报告 [W229.md](research/W225-LAB/W229.md) 记录固件中继裁剪证据、07:40 已知边界、主机/固件计数能验证的层级与需要独立光学参考的剩余路径。
+- **离线验证**：`test_wireless_cfg.py` 回放真实 W228/W229 Thumb 入口与接收器裁剪，`test229.py` 通过 15 组 A/B 600 次 DMA 启动、W228/W227 镜像不变、195 组配置、98 个 ACK 时序、39 个读回故障及全部既有回归；`h20-driver/test_driver.py --w229` 与 `research/W229-LAB/verify_driver_wireless.py` 验证编译后 EXE 的请求字节可经中继模型进入真实 W229 固件并正确回读。生成 `release/W229-MOUSE-1.10-CUSTOM-UPDATER` 与 `release/W229-R45-1.10-CUSTOM-UPDATER`，未刷写、未实机验证无线配置。
+
+## [2026-12-29 · W212/R41 实机修复服务延迟门限 + 无线到达率实测提升]
+
+- **实机发现 W211 回归**：W211 合并 EARLY-PUBLISH 后，有线 30 s 只读实测服务差从 W210C 的 32–49 ticks 后移至 151–174 ticks（约 9.4–10.9 µs），超过 `slew208` 原 96 ticks（6 µs）门限，相位校正被全部拒绝（short/long=0，阶段跨周期 2）。离线模拟此前只提示该风险，实机确认了失效。
+- **W212 修复**：仅把服务差门限 `cmp r0,#96` 改为 `cmp r0,#192`（12 µs，1 字节 0x60→0xC0），覆盖实测 151–174 ticks 并保留余量；超过 192 ticks 仍拒绝，不改外设写序与保护。离线全套（鼠标 11 组、主机 11 项、接收器 3 组）通过；`test_copy8` 证明相对 compact 基线仅此 1 字节差异。
+- **实机验证**：通过原厂封装升级器刷入 W211、再刷入 W212（保留 W210C/STOCK 回退包）。W212 有线 30 s：7999.9 Hz、阶段跨周期 0、错误/恢复 0、CC5=89、服务差 151–170 ticks、校正 short=15113 / long=1815，相位闭环恢复。无线 15 s 主机到达率（持续移动，同一工具）：6605.562 Hz → **7389.345 Hz**（+11.9%），>250 µs 间隙 19105 → 5826，最大间隙 68133.1 → 2659.8 µs。均为真实主机 Raw Input 到达率，不是 USB 总线速率或物理曝光到 USB 延迟。
+- **仍未解决的真实无线问题**：无线 30 s 中继遥测逻辑帧率 7648–7669 Hz，但阶段跨周期 9902–10368（约 11–12%）、服务拒绝 105589–107230、鼠标端 `ref/seq/source/age` 恒 0（无线双向相位闭环未生效）。已把全部现场证据写入 `release/W212-R41-EXPERIMENTAL/LIVE-W212-EVIDENCE.md`；下一步需在 `ack208`/`ref208` 拒绝分支加只读诊断位掩码定位具体门限，不能宣称无线 8K 稳定或完成光学 SensorLock。
+- 生成 `release/W212-R41-EXPERIMENTAL`（含单文件 `Panel/Orcus212.exe`、鼠标/接收器固件升级器、Recovery/Previous，不打 ZIP），不自动刷写、不绕过固件保护。
+
+## [2026-12-29 · W211/R41 关键路径合并、控制面板修复与单文件面板]
+
+- 基于 W210C/R41 合并三项已独立离线验证的鼠标关键路径优化（`research/W211-R41-LAB`，源自 `DOT-W210C-FAST0-COPY8-COMPACT-LAB`）：FAST0 phase0 跨周期快路径（48 例差分、phase0 少 4–5 条虚拟指令）、42 字节 compact COPY8（152 个 8 字节用例少 15 条虚拟指令，原生普通堆容量/复用不变）、EARLY-PUBLISH（144 例差分，phase1 发布前少 15 条虚拟指令、总计 -1 条）。外设写序、阶段计数、诊断分类与所有保护门限不变；接收器 R41 逐字节不变。
+- 控制面板 `Panel/Orcus211.exe`（PyInstaller 单文件）修复：无线中继无响应不再误报协议版本错误、接管/停止后时序快照竞态不再吞掉成功状态、控制结果不确定时锁定控制按钮直至只读刷新、把反馈参考龄与阶段跨周期计数如实标注（不冒充光学曝光或 USB 总线速率）、新增 3 秒有线帧计数自检与主机时间上下界。集成 `w167_diag.py` 的回绕/重叠读窗防护（11 项单测通过），并同步更新 `test_compare.py` 断言。
+- 曾试验 R42 接收器 1 kHz 扩展 ACK 与放宽鼠标参考窗口，因 `test_loop` 检出会误接受丢一拍 ACK 的序列而拒绝合并；无线反馈占空比的收益仍无同钟实测依据。无线 6606 Hz / 有线 7663 Hz、阶段跨周期与真实曝光到 USB 延迟仍待实机同钟验证。
+- 离线回归：鼠标 10 组、主机监视器 11 项、接收器 3 组、单文件面板冒烟与升级包载荷逐字节校验全部通过。生成 `release/W211-R41-EXPERIMENTAL`（无 ZIP），保留 `Recovery/` 与 `Previous/` 回退包。`manifest.json` 保持 `physical_tested=false`、`exposure_lock_verified=false`；本次发布前未刷写设备。
+
+## [2026-12-29 · W206 鼠标无线模式启用硬件 SensorLock + R39 接收器 CRCOK 硬件 RF 捕获实验]
+
+- W206 鼠标（基于 W205）：移除 `hw_auto_worker`/`hw_arm_a` 对无线传输标志 `0x2300E70C`（TRANSPORT）的屏蔽，无线模式也自动启用硬件 SensorLock（TIMER131/DPPIC133/SPIM130 硬件触发读）；保留 mode 2 中断保护、0x10 重试、自动开启与诊断。离线回归 `test206.py` 通过：auto_start 8（含 wireless 接管成功）、register_guards 25、realign 21、factory_equal 192、`768/16/1/3/2/6/2/2/3/4/1`。发布 `release/W206-R38-EXPERIMENTAL`：`W206-CPURAD.hex` SHA-256 `3f819708bb9536512ec3d7f83664e2e8cfac09100e1c9e1b65bd5023d2705a49`，`ORCUS-H20-W206-MOUSE-ONLY.exe` `ea5a76e467772234ac9ab6f417dd112a9d495426284d8c2bea17fe4e50c1b69a`。**未实机验证无线模式。**
+- R39 接收器（基于 R38 软件 SOF/RF 反馈）：新增 R17C 的 CRCOK 硬件 RF 捕获——在 0xE0B1B50 放置守卫式 setup（检查位图/CHEN/PUBLISH/SUBSCRIBE/分频，申请 DPPIC020 ch3，RADIO PUBLISH_CRCOK → TIMER020 SUBSCRIBE_CAPTURE[7]），R38 tail 的软件 TASKS_CAPTURE[5]/CC5 替换为 CC7 硬件捕获（读后清 CC7），其余相位/租约/ACK 反馈逻辑不变；setup 失败时 CC7=0，tail 范围检查拒绝样本（无 RF 反馈，原厂链路不变）。离线 `test39.py` 通过（setup 成功/10 种冲突不申请、tail 读 CC7 非 CC5）。发布 `release/R39-CRCOK-RECEIVER-EXPERIMENTAL`：`R39-CPURAD.hex` SHA-256 `a919ee91888254f4af8a09bff34a77cc94bcd3ae82d595add9010e37d1aaff8b`，`CRYSTAL-8K-R39-RECEIVER-ONLY.exe` `60c2be1da725814355126d71953d3fa2ed574c90e8422c4502ab8817f8f1ee02`。**model_only，未实机验证；Recovery 含 R38 与 STOCK-receiver.exe。**
+
+## [2026-12-29 · W205 边界修复：mode 2 失步恢复失败防中断风暴、自动启动重试 0x10]
+
+- 基于 W204（实机已验证自动开启正常：auto_remaining 1→0、mode=3、60 秒 479046 帧、decoded==frames==callbacks、errors=0、7981.9 Hz）。
+- 修复 1：`hw_realign` 再次失步进入 mode 2 时，清 SPIM EVENTS_END/STOPPED/STARTED 并写 INTENCLR `0x308=0xFFFFFFFF` 禁用 SPIM 中断，避免 END 事件挂起导致中断风暴、stop 命令无响应；stop 时 `stop_b2` 重新写 INTENSET=4 恢复。
+- 修复 2：自动启动把 status `0x10`（`hw_arm_a2` 接管前发现 E1F1 被原厂线程抢占）纳入重试，不再直接放弃；`w167_diag.py` 的 `arm()` 同步对 0x10 重试。重试窗口仍为 255 次 × 250 次分发（约 8 秒）。
+- 离线回归 `test205.py` 通过：auto_start 8（新增 busy10 抢占重试用例）、realign 21（新增 mode 2 中断禁用断言）、factory_equal 192、`768/16/1/3/2/6/2/2/3/4/1`。
+- 发布 `release/W205-R38-EXPERIMENTAL`：`W205-CPURAD.hex` SHA-256 `4078088d367d292f6c19dcf5c0dfa555a413025304f0a014da5b978bf04d641c`，`ORCUS-H20-W205-MOUSE-ONLY.exe` `e30b0cbf5d980d970c0bd16389d103e356dbe7b5979c43529112f4b59067bfde`。**待用户按需刷入验证。**
+
+## [2026-12-29 · W204 修复 W203 更新后无法启动：移除启动早期 GRTC 读取]
+
+- W203 更新失败原因：`hw_init` 在启动早期（`0xE0805EA` selector==2 初始化阶段）读取 GRTC `0x5F99C770`，此时该外设尚未就绪/存在总线故障风险，导致刷入后无法启动、升级器校验/重启失败、鼠标不可用。
+- W204 基于 W202：`hw_init` 恢复为只写内存（`HW+0x30` magic、`HW+0x70=0xFF01`），不访问任何外设；启动路径与 W202 完全一致。
+- 默认自动开启保留：首次运动任务分发后等待约 3 秒，再完成 1 次分发即接管（无需 32 次连续分发）；重试预算 255、间隔 250 次分发（约 31 ms，窗口约 8 秒），status `0x12/0x13/0x17` 自动重试。
+- `w167_diag.py` 保留 `wait_active()`（monitor/compare 等待自动启动最多 20 秒）与 `0x12/0x13/0x17` 重试；README/Recovery 说明恢复步骤。
+- 离线回归 `test204.py` 通过：auto_start 7、recipe_equal 7、deferred 9、register_guards 26、repeated_stop 50、takeover 18、wrap_stats 5、route_order 10、realign 21、diagnostics 5、factory_equal 192、`768/16/1/3/2/6/2/2/3/4/1`。
+- 发布 `release/W204-R38-EXPERIMENTAL`：`W204-CPURAD.hex` SHA-256 `03edcd25a99049ac61510f4616bd2a188cd4904c77efbfb680a4b4ab858dd5cc`，`ORCUS-H20-W204-MOUSE-ONLY.exe` `27232b2e0f52a5e4f22316af02824cdaa3377dc89d13b9a5ed3bb2d544c69e22`。**待用户恢复后实机验证。**
+
+## [2026-12-29 · W203 优化默认自动开启：上电 GRTC 计时、加长重试窗口、诊断等待自动接管]
+
+- 基于 W202（GPT 完成：默认自动接管、抬起暂停、IRQ418 延迟解码、5 相时序 32/352/672/992/1536/2000、原厂 DMA 缓冲、GPIO 软件片选、DF78 抑制）。
+- `hw_init` 在 boot 记录 GRTC（`0x5F99C770`）到 `HW+0x74`：上电 3 秒后首次移动完成 32 次原厂运动分发（8 kHz 下约 4 ms）即自动接管，无需再等“首次移动后 3 秒”；若 boot 时 GRTC 为 0 则退回首次样本计时。
+- 自动启动初值 `0x70=0xFF20`：重试预算 5→255、重试间隔 17→250 次分发（约 31 ms，窗口约 8 秒）；status `0x12`（首笔同步写失败）也加入自动重试（原仅 0x13/0x17）。
+- `w167_diag.py`：新增 `wait_active()`，`monitor`/`compare` 在自动启动等待中最多等 20 秒（需移动鼠标）；`arm()` 对 `0x12/0x13/0x17` 重试；README 补充接管期间主机写传感器配置可能不生效的说明。
+- 离线回归 `test203.py` 通过：auto_start 7、recipe_equal 7、deferred 9、register_guards 26、repeated_stop 50、takeover 18、wrap_stats 5、route_order 10、realign 21、diagnostics 5、factory_equal 192、`768/16/1/3/2/6/2/2/3/4/1`。
+- 发布 `release/W203-R38-EXPERIMENTAL`：`W203-CPURAD.hex` SHA-256 `eda49bfeb73caf95a6e9c028ddd223b78acc6c5bc20e23221c13952647c5df50`，`ORCUS-H20-W203-MOUSE-ONLY.exe` `a71c5a92c34475fb1ae4ffbaae978888b26dae23a00788627d46c1f6943e9e3c`。**待用户实机验证自动接管/光标/stop。**
+
+## [2026-12-29 · W195 逐帧 C0 41→C0 40 + Bank 切换，保留原厂 DMA 缓冲与诊断]
+
+- 基于 W194：同步配置写入结束时保持 Bank07（首帧 FF07→C0 40 后不回 Bank0）。
+- 逐帧 5 相全部使用原厂 DMA 缓冲 TX 0x2FC0E800 / RX 0x2FC0E814（TX 指针均 4 字节对齐）：
+  CC0=32 C0 41(+0x00,2B) → CC1=96 C0 40(+0x04,2B) → CC4=752 FF 00(+0x08,2B 切 Bank0) → CC3=900 16 00×6(+0x0C,7B 读, RX+0x00) → CC5=1400 FF 07(RX+8=0x2FC0E81C,2B 回 Bank07)。
+- TIMER131 CC0/1/3/4/5 全部路由 SPIM START CH0，CC2=2000 清计数保持 125µs；每个 END GPIO P0.07 拉高、延时约 0.5µs 后拉低；门禁 RX[2]&0xF7==0xB7，解码 0xE07EEE0(RX+1,6)。
+- stop/reinit 先切 Bank0 再用原厂 0xE07F311 重放恢复；诊断页 4/5/6、snapshot/compare、stats 保留。
+- 离线回归 test195 通过：diagnostics 5、factory_equal 192、768/16/1/3/2/6/2/2/3/4/1。发布 `release/W195-R38-EXPERIMENTAL`：`W195-CPURAD.hex` SHA-256 `0a677f6cdce83eaf798cc6121a284f67f13287d0fc618d7a3f990c40fda31f8f`，`ORCUS-H20-W195-MOUSE-ONLY.exe` `f10c0b50b5572c36bbf60103b21ec453208d480d1613dd69a7beffeab38f22b1`。**待用户验证 feed/decoded/光标/stop。**
+
+## [2026-12-29 · W194 逐步恢复 SensorLock：写回同步配置，保留原厂 DMA 与 Bank0 7 字节读]
+
+- 基于 W193（原厂 DMA 缓冲 TX 0x2FC0E800 / RX 0x2FC0E814、硬件触发、GPIO 软件片选、DF78 抑制、诊断页 4/5/6 与 snapshot/compare）。
+- W194 第 1 步：arm_a 在接管前用原厂 WR 0xE06DABC 写同步配置：FF0D→0D:48=FC、FF06→06:53=03/06:62=03/06:6D=8F/06:6E=70、FF07→07:42=19、FF00→FF07→C0 40 首帧、FF00 回 Bank0；任一笔失败则 feed 返回 a3/0x12 不接管。逐帧暂不发 C0 41/C0 40、不切 Bank；读仍为 Bank0 7 字节 TX 16 00×6（原厂 DMA 缓冲），门禁 RX[2]&0xF7==0xB7，解码 0xE07EEE0(RX+1,6)。
+- stop/reinit 通过原厂 0xE07F311 配置重放恢复原厂传感器配置，TIMER130 在重放后重启。
+- 离线回归 test194 通过：diagnostics 5、factory_equal 192、768/16/1/3/2/6/2/2/3/4/1。发布 `release/W194-R38-EXPERIMENTAL`：`W194-CPURAD.hex` SHA-256 `3c5a9134cd5bd15ad12d1c904ea6dd53ad8f9f11613013d1ae9969edc5dcdef3`，`ORCUS-H20-W194-MOUSE-ONLY.exe` `798f63af84ba2ecdfebcdb15252c5eadc84a1a4bf13252ad9891daa98c1d3a6c`。**待用户验证 feed/decoded/光标/stop。**
+
+## [2026-12-29 · W193 使用原厂 DMA 缓冲 0x2FC0E800/0x2FC0E814，硬件读 RX 合法]
+
+- GPT 在 W192 基础上完成 W193：根因是原厂 SPIM EasyDMA 使用固定 DMA 可见 RAM 缓冲——TX `0x2FC0E800`、RX `0x2FC0E814`；此前 W185-W192 用 `0x23024000+` 普通 RAM 作 DMA 缓冲，SPIM 读回的 RX 是无效/残留数据（因此 RX[2] 始终非 B7/BF）。
+- W193：arm_a 校验 `[0x2300BB7C]/[0x2300BB78]` 指向上述原厂缓冲；arm_b 把 TX 0x16+6×00 写到 0x2FC0E800、SPIM TXD.PTR/RXD.PTR 指向原厂缓冲；ISR 从 0x2FC0E814 读 RX，门禁 `RX[2]&0xF7==0xB7` 后调用 0xE07EEE0(RX+1,6)；保留 GPIO 软件片选、TIMER131/DPPIC133 触发、DF78 抑制、stop/reinit 恢复。
+- 实机：`feed a0`，`feed_rx` 例 `FF A4 BF FF FF 00 00` / `FF 24 BF 00 00 00 00`，`RX[2]=BF`；`decoded` 与 `frames` 同步增长（648→99230），`stop` 正常返回。W193 目前不写同步配置、不切 Bank，仅完成硬件触发原厂运动读闭环；曝光锁定尚未启用。
+- 回归通过：diagnostics 5、factory_equal 192、768/16/1/3/2/6/2/2/3/4/1。发布 `release/W193-R38-EXPERIMENTAL`：`W193-CPURAD.hex` SHA-256 `ca2906405aff81f8377861afd0994b5b5cfe7570d5aa17011627563ab4866bd2`，`ORCUS-H20-W193-MOUSE-ONLY.exe` `f4847266e8a1fb96fd5768089c3e9723f69fce8c5afed6da56c5691a6dbeb294`。
+
+## [2026-12-28 · W192 改用 GPIO 软件片选 + 硬件定时触发原厂 Bank0 7 字节运动读]
+
+- W191 实机（不写传感器配置、纯硬件触发、硬件片选 PSEL.CSN=7）：feed a0、stats 稳定（frames 650→67271、errors=0、last=0x00100707）、stop 正常；但 RX=`10 EC D9 C9 D9 75 6D`，RX[2]=0xD9 仍非 B7/BF。结论：传感器配置写入不是根因，问题在 SPIM 硬件片选 PSEL.CSN=7 路径；原厂使用 PSEL.CSN=0xFFFFFFFF + GPIO P0.07 软件片选。
+- W192：arm_a2 保持 PSEL.CSN=0xFFFFFFFF；arm_b 启动 TIMER131 前 GPIO OUTCLR P0.07 拉低片选；SPIM END 中断入口 GPIO OUTSET P0.07 拉高；解码/重置后延时约 0.5µs 再拉低准备下一帧；stop 恢复高电平。其余保持 W191 隔离设置（不写传感器配置、Bank0 单相 TX 16 00×6 / RX HW+0x54、CC0=32、CC2=2000、amounts 0x0707、门禁 RX[2]&0xF7==0xB7、解码(RX+1,6)、DF78 抑制、TIMER130 暂停/重放后重启、每帧一次 USB 尾部）。
+- 回归通过 768/16/1/3/2/6/2/2/3/4/1，192 项原厂事务一致。发布 `release/W192-R38-EXPERIMENTAL`：`W192-CPURAD.hex` SHA-256 `e2eb89f2677a525438d3e6a320f2e13b9e507b1230e3404fd362bf82b81628e0`，`ORCUS-H20-W192-MOUSE-ONLY.exe` `9947b886b7f12688db569844790c256acb2f1654ecb664331d07d8c4b3182898`。**待用户刷入验证。**
+
+## [2026-12-28 · W191 隔离测试：不写传感器同步配置，仅硬件触发 Bank0 7 字节原厂运动读]
+
+- W190 实机：第一次 feed 被拒 a3 status 0x12，第二次 feed a0；stats 稳定（frames 605→71754、errors=0、last=0x00000707），stop 正常返回；但 RX=`00 EC D3 C9 5B 75 6D`，RX[2]=0xD3 仍非 B7/BF，光标不动。说明 Bank0 读已执行，但写入 Nuitfanee 同步配置后 Bank0 0x16 返回仍非原厂运动格式。
+- W191：arm_a 跳过 hw_sync_enter（不写 0D:48/06:53/06:62/06:6D/06:6E/07:42/07:40，不切 Bank07）；arm_b 单相 TX `16 00×6`(HW+0x40) / RX HW+0x54 7 字节，仅 CC0=32 发布 SPIM START，CC2=2000；END 校验 0x0707、门禁 RX[2]&0xF7==0xB7、解码 0xE07EEE0(RX+1,6)、每帧一次 USB 尾部；保留 DF78 抑制、TIMER130 暂停与重放后重启、stop/reinit 恢复。
+- 回归通过 768/16/1/3/2/6/2/2/3/4/1，192 项原厂事务一致。发布 `release/W191-R38-EXPERIMENTAL`：`W191-CPURAD.hex` SHA-256 `4711da4b702b6a4395d813532b74fd6b5f93389b3d4600ba76abc891bce53f59`，`ORCUS-H20-W191-MOUSE-ONLY.exe` `442d1f09bed2f7b3426d06e925bc198ef0592450e874e263f1c195341de32509`。**待用户刷入隔离验证。**
+
+## [2026-12-28 · W190 修复 TX 指针 4 字节对齐 + Bank0 运动读 + stop 顺序]
+
+- W189 实机：feed 返回 a0、stats 稳定（frames 640→61851、errors=0、last=0x00F00909），但光标不动；stop 响应超时；RX=`F0 04 00 35 55 FC DB C9 19`，RX[2]=0x00 不满足 Observation=B7/BF，解码门禁从未通过。
+- 根因：① phase0 TXD.PTR=HW+0x42 仅 2 字节对齐，SPIM EasyDMA 要求字对齐，C0 40 未正确发出；② ORCUS 传感器在 Bank07 读 0x16 返回非运动格式（RX[2]=0），原厂运动突发读在 Bank0（7 字节 16 00×6）；③ W188 把 TIMER130 重启放在 stop_b2，早于 stop_c 清 DF78 与 0xE07F311 传感器重放，导致 stop 卡住。
+- W190：5 相逐帧事务（全部 TX 指针 4 字节对齐）：C0 41(+0x40,2B) → C0 40(+0x44,2B) → FF 00(+0x48,2B 切 Bank0) → 16 00×6(+0x4C,7B 读) → FF 07(+0x5C,2B 回 Bank07)；RX 移至 +0x54；CC0/1/4/3/5=32/96/752/900/1400 全路由 SPIM START，CC2=2000；amounts 0x0707、门禁 RX[2]&0xF7==0xB7、解码(RX+1,6)；TIMER130 重启移到 sensor_reinit 末尾。
+- 回归通过 768/16/1/3/2/6/2/2/3/4/1，TX 指针全部 4 字节对齐断言；192 项原厂事务一致。发布 `release/W190-R38-EXPERIMENTAL`：`W190-CPURAD.hex` SHA-256 `b692c9c8891e2eed6fbf1690cef7d4ff23a1822469c764b96b4e8c4391f03028`，`ORCUS-H20-W190-MOUSE-ONLY.exe` `9999d001375466a5ce6c74b913eb9b777cfd5f17286322c08b6c19ce523f6fc7`。**待用户刷入验证 feed/stop。**
+
+## [2026-12-28 · W189 修复逐帧 C0 40 控制写/9字节突发读 + 抑制原厂读线程竞争]
+
+- W188 实机 feed 仍 `HidD_GetFeature 失败`。审计发现四问题：① phase0 TX 指针用 `HW+0x44`（00 00）而非 `HW+0x42`（C0 40），逐帧只发 C0 41 从未清 `07:40.bit0`；② W187 把 Nuitfanee Bank07 的 9 字节 `16 FF×8` 读改成 7 字节 `16 00×6`，W185/186 又用 `16 00×8`；③ 有效数据出现后原厂 poll `0xE07EFBC` 每帧进入 `spiw_xfer`/硬恢复检查与硬件 SPIM 竞争；④ USB 尾部 `0xE075858/0xE075398` 每帧被 phase0/1/2 调用 3 次。
+- W189：逐帧事务改为 `C0 41`(HW+0x40,2B) → `C0 40`(HW+0x42,2B) → `16 FF×8`(HW+0x44,9B)，RX HW+0x50 9B，amounts `0x0909`，门禁 `RX[2]&0xF7==0xB7`，解码 `0xE07EEE0(RX+1,8)`；arm_b 置 `0x2300DF78=1` 抑制原厂 poll，stop/reinit 清零；USB 尾部仅 phase2 每帧调用一次；移除 page4 dbg 腾出代码空间。
+- 回归通过：768/16/1/3/2/6/2/2/3/4/1，新增真实解码+队列+原厂回调+USB 报告投递 4 帧用例；192 项原厂配置事务与 stock 一致。发布 `release/W189-R38-EXPERIMENTAL`：`W189-CPURAD.hex` SHA-256 `840283ef3bd0f7014e64e413863f0b78087f34a138423302afb9381ca95a9c10`，`ORCUS-H20-W189-MOUSE-ONLY.exe` `34d80fee1f66de41906d496754d983a7a9635974240a49beea2f8aae12ef603d`。**待用户刷入验证 feed。**
+
+## [2026-12-28 · W188 feed 期间暂停原厂 TIMER130 读定时器（消除与原厂传感器线程竞争）]
+
+- W187 实机 feed 超时且 dbg/stats 无响应：说明 7 字节读返回了通过 `RX[2]&0xF7==0xB7` 门禁的数据，进入原厂解码后设备卡死；怀疑原厂 TIMER130 读定时器/传感器线程在硬件接管期间仍并发访问共享运动状态。
+- W188：arm_b 启动 TIMER131 前停止原厂 TIMER130（`0x5F9A2000 TASKS_STOP=1`），stop_b2 恢复 SPIM 后重新 `TASKS_START=1`；其余保留 W187 的 7 字节突发读/数据门禁/dbg/USB 通知/reinit。
+- 回归 768/16/1/3/2/6/2/2/3/1 通过，192 项原厂事务一致。发布 `release/W188-R38-EXPERIMENTAL`：`W188-CPURAD.hex` SHA-256 `c90045d2…5097bed`，`ORCUS-H20-W188-MOUSE-ONLY.exe` `ae110530…16c4783`。**待用户刷入验证 feed。**
+
+## [2026-12-28 · W187 改为原厂 7 字节运动突发读 + 解码数据有效性门禁]
+
+- W186 实机：禁用解码后 feed 稳定 a0、frames 持续增长、errors=0；原始 RX 9 字节 `F0 44 C4 31 10 EC D3 C9 D9` → data[1]=0xC4，不满足原厂运动数据 `data[1]&0xF7==0xB7`；说明 9 字节读（16+FF×8）与 ORCUS 原厂运动突发格式不符。
+- W187：按原厂 spiw_xfer(0x16,6) 改为 7 字节突发（TX `16 00×6`，TX/RX MAXCNT=7，amounts 0x0707，解码 r1=6）；hw_isr 在调用 0xE07EEE1 前检查 `RX[2]&0xF7==0xB7`，无效数据只计数不调用（避免 W185 崩溃），有效才送入原厂解码。
+- 回归 768/16/1/3/2/6/2/2/3/1 通过，192 项原厂事务一致。发布 `release/W187-R38-EXPERIMENTAL`：`W187-CPURAD.hex` SHA-256 `98f617ce…0781e8a`，`ORCUS-H20-W187-MOUSE-ONLY.exe` `8475b32e…040eb83`。**待用户刷入验证 feed 光标。**
+
+## [2026-12-28 · W186 原始硬件读隔离（禁用原厂解码，定位 W185 feed 崩溃）]
+
+- W185（TX 0x00）首次实机 feed 出现 `HidD_GetFeature 失败`（设备疑似在样本进入原厂解码/运动处理链后崩溃）；W184（TX 0xFF）可稳定运行但数据非法。
+- W186 基于 W185，在 hw_isr 中跳过 `0xE07EEE1` 解码调用，保留完整硬件触发/SPI 读/计数/USB 通知，用于确认硬件/ISR 是否稳定并读取 00 哑字节下的原始 RX 数据；据此决定安全的样本投递实现。
+- 回归通过（raw 模式）；192 项原厂事务一致。发布 `release/W186-R38-EXPERIMENTAL`：`W186-CPURAD.hex` SHA-256 `a76f9d26…a7e7655`，`ORCUS-H20-W186-MOUSE-ONLY.exe` `54edce68…37e771f`。**待用户运行 feed/dbg/stats 回报。**
+
+## [2026-12-28 · W185 修复硬件读 TX 哑字节 0xFF→0x00（解码数据非法根因）]
+
+- W184 dbg 实机：解码调用计数 17258→28203、df70=0x0E072D65 非零、f382=1、运动队列 head=tail/count=0（消费线程在取）、de38 待发=0；硬件触发/解码调用/队列通路正常，问题是读回数据非法。
+- 根因：原厂 spiw_xfer(0x16,8) 发送缓冲是 `0x16 + 8×0x00`，而硬件 TX 缓冲写成 `0x16 + 8×0xFF`；0xFF 是写 Bank 选择命令(reg 0x7F)，8 个 0xFF 打乱传感器 Bank/状态，返回数据 data[1] 非 0xB7/0xBF，被原厂解码丢弃。
+- W185：硬件读 TX 改为 `16 00×8`（`HW+0x48=0x16, HW+0x4C=0`），其余保留 W184 调试页/计数、W183 USB 通知、W182 SENSOR_READY/reinit/stop 恢复、W181 无 active 门禁/a3 解析。
+- 回归 768/16/1/3/2/6/2/2/3/1 通过，192 项原厂事务一致。发布 `release/W185-R38-EXPERIMENTAL`：`W185-CPURAD.hex` SHA-256 `db9d5c21…ed1810b`，`ORCUS-H20-W185-MOUSE-ONLY.exe` `ea68dfc7…e2e2611`。**待用户刷入验证 feed 光标移动。**
+
+## [2026-12-28 · W184 feed 运行态调试页（decode 计数/队列/门禁/ USB 待发）]
+
+- W183 实机：feed 后 stats mode=3 errors=0 frames 增长、last=0x00B00202/0x00B00909，但光标仍不动；已确认硬件 SPI 读、SENSOR_READY 置位与 0xE075858/0xE075398 调用均已编入。
+- W184 基于 W183 新增 `dbg` 页（GET magic 0x7f54）：读取 0x2300DE70 队列字段、解码调用计数（0x23024034，每次 hw_isr 调用 0xE07EEE1 前递增）、0x2300DF70/DF7C 门禁、0xF382/F377/F378/F380 标志、0x2300DE38 USB 队列待发异或值；用于在 feed 运行期间直接定位样本未发送的原因。
+- 回归 768/16/1/3/2/6/2/2/3/1 通过，192 项原厂事务一致。发布 `release/W184-R38-EXPERIMENTAL`：`W184-CPURAD.hex` SHA-256 `0dcee29d…6500719f`，`ORCUS-H20-W184-MOUSE-ONLY.exe` `c5b3693f…6f4caf6`。**待用户 feed 运行中运行 dbg 两次回报。**
+
+## [2026-12-28 · W183 补齐 hw_isr 的 USB 报告通知（0xE075398/0xE075858）]
+
+- W182 实机：`reinit` 可恢复光标；`feed` 后 stats mode=3 errors=0 frames 125k→209k 正常，但光标仍不动。
+- 根因：原厂 IRQ421 返回前会调用 `0xE075858` 与 `0xE075398`（后者比较运动队列指针并置位 USB IN 事件位 0x10000000 通知端点发送）；W182 的 `hw_isr` 绕过原厂 IRQ421，样本已入队但 USB 从未被通知。
+- W183：`hw_isr_ret` 补上 `bl 0xE075858` 与 `bl 0xE075398`；保留 W182 全部修复（解码前置 SENSOR_READY=1、reinit、stop 自动重放、无 active 门禁、a3 解析）。
+- 回归 768/16/1/3+2+6/2/2/3+1 通过，192 项原厂事务一致。发布 `release/W183-R38-EXPERIMENTAL`：`W183-CPURAD.hex` SHA-256 `612db09b…cd06a6e0`，`ORCUS-H20-W183-MOUSE-ONLY.exe` `da9deba9…b9eada6a`。**待用户刷入 W183 验证 feed 后光标是否移动。**
+
+## [2026-12-28 · W182 修复 feed 光标不动（SENSOR_READY 门禁）+ 传感器 Bank0/配置重放恢复]
+
+- W181 实机：`feed` 返回 a0，stats `mode=3 phase=1 mask=0x07 errors=0 frames=89026` 持续增长、`last=0x00F00909` → 8MHz 硬件触发 SPI 读取已工作；但光标不动，且 stop+断电重启后仍不动。
+- 根因：1) 原厂运动解码 `0xE07EEE0` 开头检查 `SENSOR_READY`（`0x2300f382`），接管 SPI 后原厂传感器线程清 0，解码直接返回，样本未入队；2) stop 的同步快照恢复若遇 SPI 忙失败，传感器停在 Bank07，原厂初始化/电池供电断电不会先切回 Bank0，`WR(0x3A,0x5A)` 复位写错 Bank。
+- W182：`hw_isr` 调用解码前置 `0x2300f382=1`；新增 `reinit` 命令（SET magic 0x7f5f）停硬件→清 SPI 占用→重试 `WR(0x7F,0)` 强制 Bank0→调用原厂 `0xE07F310` 完整重放传感器配置并置 SENSOR_READY；`stop` 也自动执行该恢复；移除 snapshot 页腾出空间。
+- 回归通过：768/16/1/3+2+6/2/2/3+1；192 项原厂事务一致。发布 `release/W182-R38-EXPERIMENTAL`：`W182-CPURAD.hex` SHA-256 `ff75b0a7…e74a6a1`，`ORCUS-H20-W182-MOUSE-ONLY.exe` `2a23ee60…6501f49`。**待用户刷入后先 reinit 恢复光标，再 feed 验证光标移动。**
+
+## [2026-12-28 · W181 硬件 feed 首次接管成功 + 诊断页移除 active 门禁/a3 解析]
+
+- 实机确认：W180 前 tpeek 显示 TIMER131 读取故障=是、TIMER130=否；grant4 状态 0x34 重启后 TIMER131 故障=否（PRESCALER=4），TIMER131 权限修复生效。
+- W178 v2 首次 `feed` 返回 `a0`（同步握手+硬件接管成功），随后 stats 显示“响应超时”：固件 GET 诊断页仍检查原厂 active 标志（`0x2300e1f3/0x2300f382`），接管后原厂传感器线程因 SPI 被占用将其清掉，固件返回 `a3`，旧诊断工具不解析 `a3` 所以超时；第二次 feed 因已 mode=3 被 a3 拒绝同样表现为超时。
+- W181 基于 W178 v2：GET snapshot/probe/stats 移除 active 门禁；诊断工具解析 `a3`，feed/stop 返回 a3 时自动查询 probe 显示状态码（0x12 同步写失败等）；其余硬件逻辑同 W178 v2。
+- 回归通过：768/16/1/5/6/2/2/3 + sync_fail 1；192 项原厂事务一致。发布 `release/W181-R38-EXPERIMENTAL`：`W181-CPURAD.hex` SHA-256 `d12d94b1…6540bf`，`ORCUS-H20-W181-MOUSE-ONLY.exe` `ffc4780e…f3536d`。**待用户刷入 W181 验证 feed 的 stats 与光标行为。**
+
+## [2026-12-28 · W179/W180 定位并修复 TIMER131 未授权访问（feed 崩溃根因）]
+
+- 审计 W178 feed 路径确认根因：TIMER131（`0x5F9A3000`）是 APB133 slot 3，原厂 PERIPHCONF 仅授予 slot 2/4/5（TIMER130/PWM130/SPIM130），未授予 TIMER131；`arm_a` 直接读取 TIMER131 触发 SPU 总线故障，导致固件崩溃与 `HidD_GetFeature 失败`。
+- W179（`release/W179-R38-EXPERIMENTAL`，只读诊断）：新增 `tpeek` 页用 `hw_peek` 容错读取 TIMER131/TIMER130 寄存器并返回故障标志，用于实机确认。
+- W180（`release/W180-R38-EXPERIMENTAL`，基于 W177）：新增 `grant4`（SET magic 0x7f5e）向 PERIPHCONF 条目 161 写入整行 `0x0E1FFD00 = {CH2,0x00030100,0x5F9A050C,0x00030110}`（SPU133 PERIPH[3] TIMER131 -> radio core，值同原厂 TIMER130 PERM），门禁校验条目158..160 与条目161空槽、关中断整行提交+回读+失败回滚（恢复 `{CH2,VAL,FF,FF}`），状态码 0x34；内置 `tpeek`/`read`/`gap`/`probe`。
+- 回归通过：W180 普通运动 768、硬恢复 8、grant 10、启动初始化 2；192 项原厂事务一致。W180 `W180.hex` SHA-256 `3a8dffc6…81e7232`，`ORCUS-H20-W180-MOUSE-ONLY.exe` `9ebedcb7…68ce94b`。**待用户 tpeek 确认 → grant4 → 重启 → tpeek → W178 v2 feed 验证。**
+
+## [2026-12-28 · W178 修复同步握手 RD 调用约定 + 栈对齐 + GPIO 片选极性（feed 实机失败排查）]
+
+- 第二次实机仍报 `HidD_GetFeature 失败`：继续发现两处硬件相关缺陷。1) 调用原厂 WR/RD 时 `arm_a`/`stop_c` 用 `push {r4-r7,lr}`（5 寄存器）使 SP 仅 4 字节对齐，原厂等待函数 `0xE07D7B8` 的 `STRD [sp]` 触发对齐故障；2) GPIO `OUTSET` 在 `+0x004`、`OUTCLR` 在 `+0x008`，原代码把 `+0x008` 当高电平，实际把 P0.07 拉低，接管/断开硬件片选后片选保持低电平。
+- W178 修复：所有 arm/stop 函数 push/pop 改为偶数寄存器 `{r3-r7,lr}` 保证 SP 8 字节对齐（测试 WR/RD 桩加入 `SP%8==0` 断言）；GPIO 片选在接管前与 stop 断开后写 `OUTSET(+0x004)=0x80` 保持高电平（测试改为校验 `GPIO+4`）。
+- 因旧升级器进程仍占用 `release/W178-R38-EXPERIMENTAL`，修复版输出到 `release/W178-R38-EXPERIMENTAL-v2`：`W178-CPURAD.hex` SHA-256 `474fb6a5…19bf62`，`ORCUS-H20-W178-MOUSE-ONLY.exe` `4aad60b6…46cc61`。回归 768/16/1/5/6/2/2/3+1 通过，192 项原厂事务一致。**待用户关闭旧升级器后刷入 v2 再试 feed/stop。**
+
+
+
+- 首次实机 `feed` 报 `HidD_GetFeature 失败`：根因是同步握手把原厂读函数 `0x0E06DB2C` 误当返回值函数，实际签名为 `RD(reg, out_ptr)`（把读到的一字节写入 `r1` 指向内存并返回 1/0），原代码 `r1` 为非法地址触发总线故障导致鼠标掉线/重置；离线测试的桩函数直接返回 `r0` 掩盖了该问题。
+- W178 修正：RD 调用传入快照槽地址 `0x23024000+slot` 作为 `out_ptr`；检查 WR/RD 返回值，任一步失败则 `feed` 返回 `a3`、状态码 `0x12` 且不接管硬件；移除未使用的 `arm` 命令腾出代码空间。测试桩改为真实指针语义并新增同步写失败拒绝用例。
+- 回归通过：768/16/1/5/6/2/2/3 + sync_fail 1；192 项原厂配置事务一致。发布已重建：`W178-CPURAD.hex` SHA-256 `9477f757…6a9264`，`ORCUS-H20-W178-MOUSE-ONLY.exe` `bc542c68…f5895a`。**待用户重新刷入 W178 后再次执行 feed/stop 验证。**
+
+## [2026-12-28 · W178 已授权设备上的硬件 FrameSync feed 实机验证固件]
+
+- W177 实机成功：`grant1` 后 probe 出现 CH0，`grant2` 后 CH0 CH1，`grant3` 后 CH0 CH1 CH2（CHEN 置位后 0x07），旧条目 174..176 已清理。DPPIC133 三通道授权条件满足。
+- W178 基于 W170（固件内容与 W170 相同，离线回归一致），用于实机验证 Nuitfanee 同步配置握手、8MHz TIMER131+DPPIC133+SPIM130 硬件触发读与 feed 样本投递；保留 `stop` 恢复快照/Bank00、SPI 硬恢复与启动状态初始化。诊断工具移除已不存在的 grant 命令并修复退出段错误。
+- 离线回归：普通运动 768、硬恢复 16、bench 忽略 1、硬件页 5、bench 6、启动初始化 2、随机 RAM 回退 2、feed 3。
+- 发布：`release/W178-R38-EXPERIMENTAL`（`ORCUS-H20-W178-MOUSE-ONLY.exe` SHA-256 `64b12ae3…390c14`，`W178-CPURAD.hex` `698d1537…0b2bed`）。**未实机验证 feed；需按 probe → feed → stop 流程测试并回报 stats/光标行为。**
+
+## [2026-12-28 · W177 在真实首个空槽（条目158）写入 DPPIC133 授权]
+
+- W176 实机 `gap` 确认 ORCUS 原厂 PERIPHCONF 表仅 158 项（0..157），首个 FF/FF 空槽在条目 158（`0x0E1FFCF0`）；此前写在 174..176 的授权位于终止空槽之后被 IronSide 忽略。
+- W177 基于 W176：`grant1` 写行 `0x0E1FFCF0` = `{CH0,VAL,FF,FF}`（条目 158 CH0），`grant2` 整行重写为 `{CH0,VAL,CH1,VAL}`（条目 159 CH1），`grant3` 写行 `0x0E1FFD00` = `{CH2,VAL,FF,FF}`（条目 160 CH2）并把旧条目行 `0x0E1FFD70/80` 整行清回 `FF`；状态码 0x31/0x32/0x33；关中断整行提交+回读校验+失败回滚。门禁在条目 158 仍为 FF 时校验原厂 FNV `0xB6C86AD5`，后续阶段用精确槽位顺序保护。`read` 改为显示条目 158..160，新增 `gap` 页，诊断工具保留 read/probe/gap/grant1/2/3 并改用 os._exit 避免退出段错误。
+- 离线回归：普通运动 768、硬恢复 8、grant 11（含旧条目清理、整行覆盖断言）、启动初始化 2；192 项原厂配置事务与 stock 一致。
+- 发布：`release/W177-R38-EXPERIMENTAL`（`ORCUS-H20-W177-MOUSE-ONLY.exe` SHA-256 `51905870…575f1a`，`W177-CPURAD.hex` `432f557b…9cdcc8`）。**未实机验证；需按 grant1→重启→read/probe→grant2→重启→read/probe→grant3 流程执行。**
+
+## [2026-12-28 · W176 PERIPHCONF 首个空槽扫描（验证条目数少于174假设）]
+
+- W175 实机：SPU 寄存器读取均故障（安全域限制）；NS 别名探测 DPPIC132 CH0 可置位、DPPIC133 不可；原厂 SPU132/134 FEATURE.DPPIC 均为 `0x00030100`，SPU130 前 5 条为 `0x5F920600..610/0x00030110`（IPCT 区）。
+- 假设：ORCUS 原厂 PERIPHCONF 表实际条目数可能少于 174，IronSide 遇到首个 FF/FF 空槽即停止，因此写在条目 174..176 的授权被忽略。
+- W176 基于 W175 新增只读 `gap` 页（GET magic 0x7f5b）：扫描条目 0..173，返回首个 FF/FF 空槽索引、最后一个非空条目索引、非空条目数。
+- 离线回归：普通运动 768、硬恢复 8、diag 10、启动初始化 2；192 项原厂配置事务与 stock 一致。
+- 发布：`release/W176-R38-EXPERIMENTAL`（`ORCUS-H20-W176-MOUSE-ONLY.exe` SHA-256 `54cd3c0d…b5479c`，`W176-CPURAD.hex` `45a1355f…eb3b01`）。**未实机验证；需用户运行 `gap` 回报。**
+
+## [2026-12-28 · W175 SPU 寄存器 / 非安全别名 / 原厂 DPPIC FEATURE 值诊断]
+
+- W174 实机：启动报告 `+0x28=0`（IronSide 未拒绝条目）；DPPIC130/132/134 bit0 可置位、DPPIC133 不可；原厂 SPU133 条目为 `0x5F9A0508/0x00030110`、`0x5F9A0510/0x00030130`、`0x5F9A0514/0x00030130`。
+- W175 基于 W174 新增只读页：`spuregs`（page6，经 hw_peek 读 SPU133 PERIPH[2,4,5] 与 SPU133/132/134 FEATURE.DPPIC.CH[0]，带故障标志）、`nsprobe`（page7，非安全别名 `0x4F9A1000/0x4F991000` 容错探测）、`spu132/spu134/spu130`（page8/9/10，扫描原厂前 174 项中对应 SPU 的 FEATURE.DPPIC 条目）。
+- 离线回归：普通运动 768、硬恢复 8、diag 9、启动初始化 2；192 项原厂配置事务与 stock 一致。
+- 发布：`release/W175-R38-EXPERIMENTAL`（`ORCUS-H20-W175-MOUSE-ONLY.exe` SHA-256 `8b15ce8e…1a2693`，`W175-CPURAD.hex` `fced6ba9…948c7b`）。**未实机验证；需用户运行 spuregs/nsprobe/spu132/spu134/spu130 回报。**
+
+## [2026-12-28 · W174 授权未生效只读诊断（启动报告 / SPU133 扫描 / DPPIC 对照探测）]
+
+- W173 实机确认：PERIPHCONF 条目 174/175/176 已持久化为 `0x5F9A0680/0x00030100`、`0x5F9A0684/0x00030100`、`0x5F9A0688/0x00030100`，鼠标正常枚举，但重启后 `probe` 的 DPPIC133 CHEN 仍为 `0x00`、无可置位通道。
+- W174 基于 W173 改为只读诊断（无 grant 命令）：新增 `boot` 页（启动报告 `0x2F88F980` 的 magic/version/extra/recovery/urot 及 `+0x28` UICR error type 与 `+0x2C..` 描述，用于判断条目是否被 IronSide 拒绝）、`spu` 页（扫描原厂前 174 项中 `0x5F9A0000..0x5F9A05FF` 的 SPU133 条目）、`ctrl` 页（DPPIC130/132/133/134 bit0 对照探测，原已置位不触碰）。`read`/`probe` 保留。
+- 诊断工具新增 `boot`/`spu`/`ctrl`，仅保留 `read`/`probe`/`boot`/`spu`/`ctrl`；退出改用刷新后 `os._exit` 避免 Windows 下退出时段错误。
+- 离线回归：普通运动 768、硬恢复 8、diag 6、启动初始化 2；192 项原厂配置事务与 stock 一致。
+- 发布：`release/W174-R38-EXPERIMENTAL`（`ORCUS-H20-W174-MOUSE-ONLY.exe` SHA-256 `08e0cbe0…76fbf`，`W174-CPURAD.hex` `4f1d474d…7ccceb`）。**未实机验证；需用户运行 read/probe/boot/spu/ctrl 回报。**
+
+## [2026-12-28 · W173 PERIPHCONF 读回页 + 关中断整行写入（W172 实机未生效排查）]
+
+- W172 实机：`grant1/grant2/grant3` 均返回成功状态码 0x21/0x22/0x23（写后回读匹配），鼠标正常枚举；但每次断电重启后 `probe` 仍 CHEN 0x00、无可置位通道。W172 无重启后读回页，无法区分“MRAM 未持久化”与“条目已持久化但 IronSide 未授权”。
+- W173 基于 W172：新增 `read` 页（GET magic 0x7f51）返回 UICR enable/地址/max、IronSide 启动报告、前 174 项 FNV、以及 `0x0E1FFD70..0x0E1FFD84` 条目 174..176 六个字，用于重启后确认是否持久化。
+- 写入按 HyperDrako plan/65 实机验证写法改为：4 个字预装 r0..r3 → `cpsid i` → 4 个 `str` 连续写满 16 字节行 → `dsb sy; isb` → `cpsie i`；回滚同样关中断整行写：grant1/grant3 回滚为全 FF，grant2 回滚恢复 `{CH0,VAL,FF,FF}` 保留 CH0。
+- 离线回归：普通运动 768、硬恢复 8、grant 10（含读回页初始/各阶段校验、乱序拒绝、门禁失败、整行覆盖断言）、启动初始化 2；192 项原厂配置事务与 stock 一致。
+- 发布：`release/W173-R38-EXPERIMENTAL`（`ORCUS-H20-W173-MOUSE-ONLY.exe` SHA-256 `3f9027b7…6359a`，`W173-CPURAD.hex` `9b339dbb…0fc68`）。**未实机验证；先运行 `read` 确认 W172 条目是否持久化，再决定是否重写。**
+
+## [2026-12-28 · W172 DPPIC133 三阶段 PERIPHCONF 授权写入器（仅授权，未实机刷写）]
+
+- W171 实机只读确认：ORCUS 实际 PERIPHCONF 表在 `0x0E1FF800`（max `0x100`），IronSide `0x1602000E`，前 174 项 FNV-1a `0xB6C86AD5`，槽位 174..177 全 `0xFFFFFFFF`，`probe` 无可置位 DPPIC133 通道。
+- W172 基于 W171，移除 `arm/feed/stop`、snapshot/stats 页面，仅保留 `probe` 与三阶段授权写入（SET magic `0x7f5b/0x7f5c/0x7f5d`）。精确门禁：活动标志、UICR `0x0FFF8068/6C/70`、启动报告 `0x4D69546F/0x1602000E`、原厂表 FNV `0xB6C86AD5`。
+- `grant1` 写 16 字节整行 `0x0E1FFD70` = `{CH0,0x00030100,FF,FF}`；`grant2` 整行重写 `{CH0,VAL,CH1,VAL}`；`grant3` 写整行 `0x0E1FFD80` = `{CH2,VAL,FF,FF}`；每次 `dsb` 后回读校验，失败整行回滚为 `FF`，状态码写入 `0x23024003` 并由 `probe` word3 返回。遵循 HyperDrako plan/58/65 已验证的 MRAM_11 16 字节行整体提交语义（每次写满 4 字，测试含整行覆盖断言）。
+- 修复 Keystone 条件绝对分支编码（`bne.w #addr` 误编码，改为局部反向条件 + 无条件 `b.w`）、`hw_peek` 破坏 `r1` 导致 FNV 误判（累加器改 `r7`）、门禁经 `r5` 返回被 `pop` 覆盖（改为 `r0` 返回槽位基址）。
+- 离线回归全部通过：普通运动 768、硬恢复 8、grant 10（三阶段、乱序拒绝、UICR/版本/FNV 门禁、整行覆盖）、启动初始化 2；192 项原厂配置事务与 stock 完全一致。
+- 发布：`release/W172-R38-EXPERIMENTAL`（`ORCUS-H20-W172-MOUSE-ONLY.exe` SHA-256 `a84d205e…96b22`，`W172-CPURAD.hex` `2680b8a1…88dcb`）。**未实机验证；每次 grant 后需断电重启再 probe；若条目被 IronSide 拒绝需 SWD（AP0+DEBUGWAIT）整行写回 FF 恢复；本版不运行硬件 SensorLock。**
+
+## [2026-12-28 · W170 逐帧曝光控制握手 + 样本投递 feed（按 Nuitfanee 文档）]
+
+- 用户实机确认 W168 正常。W170 基于 W169，新增 Nuitfanee 同步配置握手：进入时保存 `00:40/07:40/07:42/06:53/06:62/06:6D/06:6E/0D:48`，写 `0D:48=FC`、`06:53=03/06:62=03/06:6D=8F/06:6E=70/07:42=19`，选 Bank07 并首帧 `C0 40` 后保持 Bank07；逐帧 `C0 41/C0 40/16+FF×8`，CC3 改为 `16D+36`（D=46 时 772）；`feed` 模式校验 RXD/TXD AMOUNT=9 后调用 `0xE07EEE1(rx+1,8)` 入运动队列；`stop` 恢复 SPIM130/DPPIC133/TIMER131 与传感器快照并回 Bank00。保留 W168 启动初始化/魔数/SPI 硬恢复。
+- 为腾出代码空间 W170 移除 `grant` 页（page1），`probe`/`snapshot`/`stats` 仍在；`grant` 需先在 W168 上读取。离线回归全部通过（768/16/1/5/6/2/2/3 + 同步配置写入与恢复断言）。
+- 发布：`release/W170-R38-EXPERIMENTAL`（`ORCUS-H20-W170-MOUSE-ONLY.exe` SHA-256 `ff608d3a…933f`，`W170-CPURAD.hex` `698d1537…2bed`）。**未实机验证；仍需 DPPIC133 >=3 通道与光学/波形确认；接收器 R39 未生成刷写包，设计见 RECEIVER-HW-SENSORLOCK.md。**
+
+## [2026-12-28 · W169 硬件触发样本投递 feed + 接收器硬件 SensorLock 路径分析]
+
+- 用户实机确认 W168 鼠标各功能正常。W169 基于 W168，仅新增默认关闭的 `feed` 模式（SET magic 0x7f5a）：与 bench 相同的 TIMER131+DPPIC133+SPIM130 硬件片选序列，在 RXD/TXD AMOUNT 均为 9 时调用原厂运动解码回调 `0xE07EEE1(rx+1,8)` 把 8 字节样本送入运动队列；需至少 3 个 DPPIC133 通道，否则状态码 3 拒绝。`stop` 恢复原厂配置。
+- `w167_diag.py` 新增 `feed` 命令；离线回归新增 feed 3 例（仅 mode=3 且 amounts=9 才投递，bench 不投递），全部通过。W169 发布：`release/W169-R38-EXPERIMENTAL`（`ORCUS-H20-W169-MOUSE-ONLY.exe` SHA-256 `306f55ec…f51b8`，`W169-CPURAD.hex` `fdd5ac65…a6fd5`）。
+- **仍非完整 SensorLock**：未写传感器 07:40/07:42、未验证逐帧曝光反馈；DPPIC133 授权未知；9 字节 C0 41/C0 40 对 PAW NEXT I 语义未实机验证。
+- 接收器：新增 `RECEIVER-HW-SENSORLOCK.md` 分析。R38 的 RF 时间戳仍为软件 TASKS_CAPTURE[5]/CC5，SOF 用 GRTC 软件时间戳；原厂 RADIO PUBLISH_ADDRESS->ch2 不可抢占（实机曾致掉链），候选改用 PUBLISH_CRCOK(0x5302C32C)->DPPIC020 空闲 ch10->TIMER021 硬件捕获，但 R38 代码空间极紧且未实机验证，本轮未生成接收器刷写包。
+
+## [2026-12-28 · W168 修复 W167 未初始化状态区导致鼠标不动]
+
+- **根因**：W167 在 IRQ421 `hw_isr`、`motion_completion`、watchdog 中直接读取 `0x23024000` 的 mode/suppress 字节，但从未初始化；nRF54H20 SRAM 软复位/刷写后可能保留非零旧值，导致正常 SPI END 被 bench ISR 劫持（不投递运动样本）或正常样本被 suppress 丢弃。离线已复现随机非零状态区时 `out=[]`。
+- **修复**：在 `0xE0805EA`（原厂 r0=0..6 初始化循环中的 `bl 0xE0745BC`）挂 `hw_init`，r0==2 时清零 `0x23024000..0x2302402F` 并写魔数 `0x57313637` 到 `0x23024030`；`hw_isr`/`motion_completion`/watchdog/`arm`/`stop` 均增加魔数校验，未初始化时完全走原厂路径。同时修正拆分分发器时条件绝对分支编码错误。
+- **W168 发布**：`release/W168-R38-EXPERIMENTAL`（鼠标 only；`Mouse/ORCUS-H20-W168-MOUSE-ONLY.exe`、`W168-CPURAD.hex` SHA-256 `5c500efa…ff33b`；含 `BUGFIX-W168.md`、W134/W165/STOCK 回退、`w167_diag.py`）。离线回归新增启动初始化 2 例、随机未初始化 RAM 回退 2 例，合计全通过。**未实机刷写/测量；若 W167 刷入失败请先用 `Recovery/STOCK-mouse.exe` 或 W134 恢复。** 硬件 SensorLock 仍未完成，DPPIC133 需先 probe 确认通道。
+
+## [2026-12-28 · W167 硬件 FrameSync 链路原型 + SPI 硬恢复（离线）]
+
+- 新增 `research/W167-LAB` 与 `release/W167-R38-EXPERIMENTAL`（鼠标 only；接收器不改）。基于 W166，移除 W166 可选有线软件 PLL/无线反馈实验腾出代码空间，常规原厂寄存器/运动路径保持，schema 仍 0x0166。
+- **SPI 硬恢复**：连续失败机会 32/48 发 STOP；第 64 次仍无 END/STOPPED 时完整复位 SPIM130（清事件/ENABLE=0/清 NVIC pending/重写原厂配置/清 busy/归还信号量），并抑制迟到 END；新 SPI 启动入口清抑制。离线 16 组模式/速率/掩码 + 迟到 END + 下一帧投递通过。
+- **硬件只读/探测页**（GET op 0x7a，magic 0x7f50+page）：硬件快照（DPPIC133 CHEN/TIMER131/SPIM130/PSEL.CSN/GPIO P0.07）、PERIPHCONF 授权信息（FAULTMASK+BFHFNMIGN 容错读取、表 FNV、槽位）、DPPIC133 CHENSET/CHENCLR 自恢复探测、bench 统计。
+- **8 MHz 硬件触发 bench**（SET magic 0x7f58 arm / 0x7f59 stop，默认关闭）：TIMER131 16MHz + DPPIC133 三条路由（START/SUSPEND/RESUME）+ SPIM130 硬件片选 P0.07（ENABLE=0 时写 PSEL.CSN=7）+ IRQ421 分相切换 TX 指针，执行 `C0 41`/`C0 40`/`16+FF×8` 9 字节读（D=46µs，CC=32/96/2000/764/752/832）。需要至少 3 个可置位 DPPIC133 通道，否则状态码 3 安全拒绝。停止恢复原厂 SPIM130/TIMER131/CS。
+- 新增 `Tools/w167_diag.py`（纯 Python ctypes HID）与 `Tools/W167Panel.cs`（源码；本环境 C# 编译器调用被安全策略阻止，未附 EXE）。离线测试 768 普通运动 + 16 硬恢复 + 1 bench 忽略 + 8 硬件页 + 6 bench 场景通过。**未实机刷写/测量；未写 PERIPHCONF；未实现完整 SensorLock/曝光锁相。**
+
+## [2026-12-26 · E7 实机观测、W6/R5 手动包、R5 已刷入]
+
+- **E7 实机**：E7 鼠标只读实验固件已刷入并通过更新器 PASS。新增 1 ms、最多 14 条边沿的 P0.08+GRTC+SPI 计数日志；静置 20 窗、非受控 100 窗均无变化，人工运动三轮共 180 窗、1104 个边沿。16k-cal/20k/8k 平均 6.043/6.582/5.800 边沿/窗，20k÷8k 仅 1.135 倍、三组全无溢出。证据不支持 P0.08 是独立逐曝光帧时钟，故**未实现 SensorLock，未测最低物理延迟**。详见 `E7_LIVE_RESULTS.md`、`MOTION-OBS-E7-README.md`、`measurements/e7-live-evidence.json` 与 `measurements/e7-rate-comparison.json`。
+- **接收器 R5**：把既有已离线验证的 W6/R5 镜像封装为 `release/LOW-LATENCY-W6-R5` 手动包；R5 已真实刷入，更新器 PASS、重新枚举及配对版本读取正常。W6 鼠标包已生成但未刷入，鼠标当前仍为 E7；详见 `W6-R5-LIVE_RESULTS.md`。两者各仅减少 3 条报告路径执行指令，不宣称实测时延或 SensorLock。
+- 新增回归：`test_phase_burst_e7.py` 7 项解析/拒绝测试；`phase_burst_e7.verify` 18 组真实 Thumb 用例检查内存范围、零外设写、SPI 读数对应、边界/时钟拒绝与栈恢复。新增 `PhaseE7Timing.cs` 临时率对照（自动恢复、不保存），`phase_hid_fused_package.py` 独立封装。
+
+## [2026-12-25 · 后续只读研究，未发布固件]
+
+- 新增 `phase_sensor_timing_gate_audit.py`：离线执行真实原厂 Thumb 启动、7 个配方与 8×4 模式分派，在 3 种读桩值下得到 84 个非空轨迹；全部以 Bank `07:40=0x41` 开始时序配置、以 `07:40=0x40` 结束，`07:42` 等写入均在括号内；原厂启动 Bank 07 组与公开 PAW3950 SDK 逐项一致。仅证明控制写序，不证明 bit0 是曝光/帧触发。输出见 `measurements/sensor-timing-gate-audit-20261225.json`，11 项测试通过。
+- 新发现的风险差异：现有 FPS 自定义写入在原厂配方之后直接改 `06:53/06:62/07:42`，不建立 `07:40` 括号；未证明物理上安全，需实机波形验证，不擅自改现有发布包。
+- 对照最新公开资料：Hyperdrako dev `0.5.2-alpha.10` 给出 PAW3950 + nRF54H20 上的真实帧锁运行记录（仍有罕见停帧）；Nuitfanee 的 `07:40` 两写一读方案只有设计文档且无代码/实测；US12293031B2 是方法级报告帧间隔调整专利。**用户随后确认 PAW NEXT I 是定制 PAW3955**：型号不确定性解除，PAW3955 的 `U/slow/fast` 模型、XBAB 对 3955 的 SensorLock 声明及 Hyperdrako 式 `MOTION→07:42` 方法成为第一优先参考；但定制差异、ORCUS 观测路径、写入安全窗和停帧恢复仍未实测，不能直接套用数值。仍无真实 SensorLock 执行器/观测器，不生成 W5/R5/V4，现有 W4/R4/V3 和回退包不变。详见 `SENSORLOCK_CONTINUATION_20261225.md`。
+- **2026-12-26 · XA25 测试包复查**：从两个公开测试站取得 `xa25v1699.fw`（20,864 B，旧站）与 `xa25v0303.fw`（22,904 B，新站 v3.03），与正式 v2.02 做熵、块重复、压缩入口和跨版本差分；三个包均是设备端解密/签名的近似均匀封装，测试站脚本也无客户端解密或密钥。没有可用于反汇编的明文；详见 `XA25_PACKAGE_RESEARCH_20261226.md` 与 `xa25_public_package_audit.py`。
+
+## [β10 后续 · 未发布的离线研究]
+
+- 核对单寄存器 SPI veneer，排除两处被误称为动态 SPI 读点的 RAM getter；查清原厂 0xAA RF 正向伸长与恢复、证明 ACK 所有权缺陷（重复校正及未发送普通队列误删）。
+- 新增只读 GPIO payload 分析与默认不使能的离线无线相位 servo。结合真实 Thumb 路径、合成时钟和未安装的 Python owner 完成 3×4000 合成时隙，P99 相位绝对误差 1.650–1.675 µs；27 项 phase 单测通过。未改固件或正式发布包，未实测延迟/帧锁。详见 [PHASE_SOFTWARE.md](PHASE_SOFTWARE.md)。
+
+- 修复读取过早/过晚的离线帧龄模型，按真实帧时序选取数据，分离报告交付截止时刻。
+- 相位分析避免稀疏边沿误判锁相，并保留每窗多帧统计；新增有线/无线样本 ID 关联、参考微帧偏差与排除原因分析。
+- 纯内存有线 SOF 计数配对候选：288 组指令级回归，128 组保持原行为，160 组拒绝歧义计数（旧实现 128 组误接受）；原全部候选验证通过。未接入默认构建，无实机、无 SensorLock、无发布 HEX/安装包变更。详见 [PHASE_NEXT.md](PHASE_NEXT.md)。
+
+- 两端 GRTC 原生读取已确认，并验证无等待取样原型；尚未接入 USB/RF IRQ 或实机。
 
 ## [ZERO β10]
 
@@ -86,3 +476,10 @@
 ## [ZERO β5] 及更早
 
 β5 与早期版本的实现及说明保留在 `release/beta5/刷写说明.md` 及 Git 工作树/独立备份中。β5 的主要功能为静止死区、双平滑、CPI 降档 B 位、FPS 跟随 ×1/×2、8K LOCK、有线 SOF、扩展快照与高级设置保存；β6 未删除这些功能。
+
+## 后续实机证据
+经用户许可，实际有线 ZERO β7 完成四轮共 200 个 GPIO 快照；P0.08 静止 0/100 低电平，移动 17/100 低电平。第一轮移动未达到预设 20% 保守阈值，仍为优先研究线索而非已确认 MOTION/帧时钟。详见 [PHASE_LIVE.md](PHASE_LIVE.md)。该次仅查询已确认版本及原厂 GPIO GET，没有改配置或刷机；β10 实机仍未验证。
+## P0.08 独立实机复测与被动候选证据
+见 [PHASE_REPEAT_RESULTS.md](PHASE_REPEAT_RESULTS.md)：用户确认完整六轮及抬起时光标不动。静止0/183低、移动43/181低、抬起0/182低；两个预注册数值门槛通过，是有效表面追踪相关线索，非逐帧证明。仅内存验证安全recipe池可容纳被动夹取/一致性发布候选，且14B记录不超出现有15B算术尾部；44项离线phase回归及现有构建全套过。RAM独占、GPIO真实方向、观测挂钩、SOF/RF和曝光控制仍未证实，未安装、未刷写或启用新功能。
+## 独立实验观测固件 MOTION-OBS-E1（未刷写）
+[PHASE_OBS_E1.md](PHASE_OBS_E1.md) 记录用户授权准备的鼠标only、手动更新实验包、严格的一次性方向/GRTC观测GET及完整离线验证。已生成独立 release/ORCUS-H20-8K-MOTION-OBS-E1-MOUSE-ONLY.zip；47项phase单测和全套已有/29组新Thumb回归通过。没有运行updater或更改原正式β10、接收器或用户实际β7。不是SensorLock，不宣称实机提速，安装风险与β7恢复步骤见包内README。

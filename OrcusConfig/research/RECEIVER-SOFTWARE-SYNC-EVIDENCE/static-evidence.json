@@ -1,0 +1,96 @@
+{
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "static_instruction_anchors": [
+    {
+      "address": "0xe0bf664",
+      "mnemonic": "ldr",
+      "operands": "r0, [r0, #0x10]"
+    },
+    {
+      "address": "0xe0bf66a",
+      "mnemonic": "ldr",
+      "operands": "r3, [r3, #0x20]"
+    },
+    {
+      "address": "0xe0bf66e",
+      "mnemonic": "bx",
+      "operands": "r3"
+    },
+    {
+      "address": "0xe0b5d6a",
+      "mnemonic": "ldrh",
+      "operands": "r3, [r5, #0x12]"
+    },
+    {
+      "address": "0xe0b5d70",
+      "mnemonic": "ldrh",
+      "operands": "r2, [r5, #0x10]"
+    },
+    {
+      "address": "0xe0b5d7c",
+      "mnemonic": "bl",
+      "operands": "#0xe0bb67c"
+    },
+    {
+      "address": "0xe0b5dc6",
+      "mnemonic": "strh",
+      "operands": "r3, [r5, #0x12]"
+    },
+    {
+      "address": "0xe0b5dd0",
+      "mnemonic": "ldrb",
+      "operands": "r3, [r5, #0x14]"
+    },
+    {
+      "address": "0xe0b5dd4",
+      "mnemonic": "ldr",
+      "operands": "r4, [r5, #0x20]"
+    },
+    {
+      "address": "0xe0b5dd6",
+      "mnemonic": "adds",
+      "operands": "r3, #0x1b"
+    },
+    {
+      "address": "0xe0b5cc0",
+      "mnemonic": "ldrb",
+      "operands": "r3, [r0, #9]"
+    },
+    {
+      "address": "0xe0b5ce6",
+      "mnemonic": "b.w",
+      "operands": "#0xe0c216a"
+    },
+    {
+      "address": "0xe0b5e4e",
+      "mnemonic": "subs",
+      "operands": "r3, #1"
+    },
+    {
+      "address": "0xe0b5e6c",
+      "mnemonic": "bl",
+      "operands": "#0xe0b5cb4"
+    },
+    {
+      "address": "0xe0bfe0e",
+      "mnemonic": "bl",
+      "operands": "#0xe0b5e40"
+    }
+  ],
+  "known_class_sof_table_slot_verified": true,
+  "pinned_inputs": {
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0b5d44.c": "fe4b63ee9029d9fd0ca8b064d438a9c9d98d8c003dfbef10dbae09a0098ca3cd",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0b5cb4.c": "781e80bccf0ab4e7052c7054f788e72b555e17447fac1fe024c4d8d07b4dec5b",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bf664.c": "dacb1094402882b5bfa6ead8df48701a3bf9dd7ebad991ead2e792776b88c2b3",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x23001d5c.c": "a0bdb37d1484c6e9ecec62936428e9897c3bafe29c3211e3a00111930bd13ff8",
+    "research/STOCK-FUNCTION-MAP-RECEIVER/rate_lifecycle_native.py": "a5c49ae0f6082625e8ae61debddcadb7e55a3736f077b9a36a774baff4b7568b",
+    "research/STOCK-FUNCTION-MAP-RECEIVER/native-evidence.json": "ccc4d458512b9fc26651fe3610cb70633b0faefd1256c9ece4abe8057ed18777",
+    "research/DOT-POST-DEEPSEEK-RECEIVER/native-evidence.json": "4e58925301e9a2fea5dc552554b87f2fc0440d40748f451afe64189770243658",
+    "research/RECEIVER-BUFFER-LIFETIME-DETAIL/native-evidence.json": "3e82c8217df204979da6c3784f2344f9124f27068493e43af2dea39f14a66ded",
+    "research/RECEIVER-RATE-MAP/native-evidence.json": "59a3122c437bfe49e3075cf1a664b3624a36082eb984c4da77e01114920bb4c5",
+    "research/RECEIVER-SOURCE-DETAIL/native-evidence.json": "718cb0944ef0a9b294ff6796c482b631df0bd2ee8a542d609953db6f04aa9266",
+    "research/ARCH-RF-LAB/README.md": "aaf2c64b08424eb67956f156a9ffde20cf92ce8238189baea08ab31aece8d669",
+    "research/W81-R31-FAST-DIAG-LAB/wireless-batch.csv": "a9023335a8b43fd506ca26996d9044a805f38b6a82295b64d9b40d086463d86b"
+  },
+  "physical_tested": false
+}

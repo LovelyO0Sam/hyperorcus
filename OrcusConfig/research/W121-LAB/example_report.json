@@ -1,0 +1,342 @@
+{
+  "input_valid": true,
+  "capture_kind": "synthetic",
+  "device": "SYNTHETIC FIXTURE - NOT ORCUS",
+  "capture_source": "generated synthetic event stream",
+  "metadata_self_reported_not_authenticated": true,
+  "phase_metrics_allowed": true,
+  "phase_gate_reasons": [],
+  "method": {
+    "nominal_USB_microframe_ns": 125000,
+    "USB_interval_tolerance_ns": 2500,
+    "phase_target_ns": 2000,
+    "phase_excursion_target_ns": 4000,
+    "minimum_active_continuous_segments": 3,
+    "minimum_scored_microframes": 10000,
+    "relative_uncertainty_ns": 100,
+    "optical_delay_correction_ns": 250,
+    "correction_convention": "true relative optical timestamp = raw optical timestamp - calibrated optical_offset_ns",
+    "relock_consecutive_bins": 8,
+    "target_USB_packets_verified": true
+  },
+  "segments": [
+    {
+      "id": "active-demo",
+      "role": "active",
+      "condition": "synthetic active",
+      "continuous": true,
+      "recorded_duration_us": 1506.0,
+      "raw_counts": {
+        "motion_start": 0,
+        "optical_pulse": 12,
+        "pause_end": 0,
+        "usb_data": 12,
+        "usb_in": 12,
+        "usb_sof": 13
+      },
+      "optical_period": {
+        "observed": 12,
+        "intervals": {
+          "n": 11,
+          "min_us": 20.0,
+          "median_us": 125.0,
+          "p95_us": 250.0,
+          "p99_us": 250.0,
+          "max_us": 250.0
+        },
+        "short_intervals": 1,
+        "long_intervals": 1,
+        "interval_flags_relative_to_observed_median": true
+      },
+      "USB_SOF_period": {
+        "observed": 13,
+        "intervals": {
+          "n": 12,
+          "min_us": 125.0,
+          "median_us": 125.0,
+          "p95_us": 125.0,
+          "p99_us": 125.0,
+          "max_us": 125.0
+        },
+        "short_intervals": 0,
+        "long_intervals": 0,
+        "interval_flags_relative_to_observed_median": true
+      },
+      "phase": {
+        "n": 10,
+        "concentration": 1.0,
+        "mean_cycle": 0.16,
+        "absolute_residual_us": {
+          "n": 10,
+          "min_us": 0.0,
+          "median_us": 0.0,
+          "p95_us": 0.0,
+          "p99_us": 0.0,
+          "max_us": 0.0
+        }
+      },
+      "drift": {
+        "continuous_single_runs": 3,
+        "phase_wrap_steps": 0,
+        "ambiguous_half_cycle_steps": 0,
+        "max_excursion_us": 0.0,
+        "max_abs_fitted_drift_us": 0.0,
+        "max_abs_slope_us_per_s": 0.0,
+        "first_runs": [
+          {
+            "bins": 3,
+            "duration_s": 0.00025,
+            "slope_us_per_s": 0.0,
+            "total_fitted_drift_us": 0.0,
+            "excursion_us": 0.0
+          },
+          {
+            "bins": 2,
+            "duration_s": 0.000125,
+            "slope_us_per_s": 0.0,
+            "total_fitted_drift_us": 0.0,
+            "excursion_us": 0.0
+          },
+          {
+            "bins": 5,
+            "duration_s": 0.0005,
+            "slope_us_per_s": 0.0,
+            "total_fitted_drift_us": 0.0,
+            "excursion_us": 0.0
+          }
+        ],
+        "additional_runs_not_listed": 0
+      },
+      "phase_analysis_blocked": false,
+      "empty_optical_runs": {
+        "runs": 1,
+        "longest_bins": 1,
+        "longest_duration_us": 125.0
+      },
+      "multiple_optical_runs": {
+        "runs": 1,
+        "longest_bins": 1,
+        "longest_duration_us": 125.0
+      },
+      "first_20_non_single_intervals": [
+        {
+          "index": 3,
+          "start_us": 376.0,
+          "end_us": 501.0,
+          "classification": "empty"
+        },
+        {
+          "index": 6,
+          "start_us": 751.0,
+          "end_us": 876.0,
+          "classification": "multiple"
+        }
+      ],
+      "bin_counts": {
+        "scored": 12,
+        "optical_pulses_in_scored_bins": 12,
+        "ratio": 1.0,
+        "empty": 1,
+        "single": 10,
+        "multiple": 1,
+        "histogram": {
+          "0": 1,
+          "1": 10,
+          "2": 1
+        },
+        "excluded_USB_intervals": 0,
+        "excluded_record_boundaries": 0,
+        "ambiguous_boundary_bins": 0
+      },
+      "target_USB_packet_counts_in_scored_bins": {
+        "usb_in": 12,
+        "usb_data": 12
+      },
+      "target_USB_packet_bin_histogram": {
+        "usb_in": {
+          "1": 12
+        },
+        "usb_data": {
+          "1": 12
+        }
+      },
+      "USB_packet_payload_association": "not attempted; packet counts are independent observations",
+      "relock": []
+    },
+    {
+      "id": "pause-demo",
+      "role": "pause_mixed",
+      "condition": "synthetic pause_mixed",
+      "continuous": true,
+      "recorded_duration_us": 3006.0,
+      "raw_counts": {
+        "motion_start": 0,
+        "optical_pulse": 24,
+        "pause_end": 1,
+        "usb_data": 24,
+        "usb_in": 24,
+        "usb_sof": 25
+      },
+      "optical_period": {
+        "observed": 24,
+        "intervals": {
+          "n": 23,
+          "min_us": 85.0,
+          "median_us": 125.0,
+          "p95_us": 125.0,
+          "p99_us": 125.0,
+          "max_us": 125.0
+        },
+        "short_intervals": 0,
+        "long_intervals": 0,
+        "interval_flags_relative_to_observed_median": true
+      },
+      "USB_SOF_period": {
+        "observed": 25,
+        "intervals": {
+          "n": 24,
+          "min_us": 125.0,
+          "median_us": 125.0,
+          "p95_us": 125.0,
+          "p99_us": 125.0,
+          "max_us": 125.0
+        },
+        "short_intervals": 0,
+        "long_intervals": 0,
+        "interval_flags_relative_to_observed_median": true
+      },
+      "phase": {
+        "n": 24,
+        "concentration": 0.5539971519584643,
+        "mean_cycle": 0.27912504206132427,
+        "absolute_residual_us": {
+          "n": 24,
+          "min_us": 14.89063025766553,
+          "median_us": 14.89063025766553,
+          "p95_us": 25.109369742334465,
+          "p99_us": 25.109369742334465,
+          "max_us": 25.109369742334465
+        }
+      },
+      "drift": {
+        "continuous_single_runs": 1,
+        "phase_wrap_steps": 0,
+        "ambiguous_half_cycle_steps": 0,
+        "max_excursion_us": 39.99999999999999,
+        "max_abs_fitted_drift_us": 55.99999999999999,
+        "max_abs_slope_us_per_s": 19478.260869565216,
+        "first_runs": [
+          {
+            "bins": 24,
+            "duration_s": 0.002875,
+            "slope_us_per_s": -19478.260869565216,
+            "total_fitted_drift_us": 55.99999999999999,
+            "excursion_us": 39.99999999999999
+          }
+        ],
+        "additional_runs_not_listed": 0
+      },
+      "phase_analysis_blocked": false,
+      "empty_optical_runs": {
+        "runs": 0,
+        "longest_bins": 0,
+        "longest_duration_us": 0
+      },
+      "multiple_optical_runs": {
+        "runs": 0,
+        "longest_bins": 0,
+        "longest_duration_us": 0
+      },
+      "first_20_non_single_intervals": [],
+      "bin_counts": {
+        "scored": 24,
+        "optical_pulses_in_scored_bins": 24,
+        "ratio": 1.0,
+        "empty": 0,
+        "single": 24,
+        "multiple": 0,
+        "histogram": {
+          "1": 24
+        },
+        "excluded_USB_intervals": 0,
+        "excluded_record_boundaries": 0,
+        "ambiguous_boundary_bins": 0
+      },
+      "target_USB_packet_counts_in_scored_bins": {
+        "usb_in": 24,
+        "usb_data": 24
+      },
+      "target_USB_packet_bin_histogram": {
+        "usb_in": {
+          "1": 24
+        },
+        "usb_data": {
+          "1": 24
+        }
+      },
+      "USB_packet_payload_association": "not attempted; packet counts are independent observations",
+      "relock": [
+        {
+          "marker": "pause_end",
+          "time_ns": 1000,
+          "status": "observed_phase_run",
+          "first_qualifying_observation_us": 1270.0,
+          "confirmation_through_last_microframe_us": 2250.0,
+          "consecutive_bins": 8,
+          "conservative_marker_optical_uncertainty_us": 0.2,
+          "prior_ambiguous_bins": 0,
+          "earliest_physical_relock_not_identified": true
+        }
+      ]
+    }
+  ],
+  "active_summary": {
+    "scored_microframes": 12,
+    "used_continuous_segments": 1,
+    "excluded_active_segments": [],
+    "pooled_optical_count_ratio": 1.0,
+    "pooled_optical_count_histogram": {
+      "0": 1,
+      "1": 10,
+      "2": 1
+    },
+    "circular_phase": {
+      "n": 10,
+      "concentration": 1.0,
+      "mean_cycle": 0.16,
+      "absolute_residual_us": {
+        "n": 10,
+        "min_us": 0.0,
+        "median_us": 0.0,
+        "p95_us": 0.0,
+        "p99_us": 0.0,
+        "max_us": 0.0
+      }
+    },
+    "status": "CRITERIA_NOT_MET",
+    "blocking_reasons": [
+      "insufficient active continuous capture: need 3 segments and 10000 scored microframes"
+    ],
+    "contradictory_observations": [
+      "active-demo: optical per-microframe count not one-to-one",
+      "active-demo: optical pulse interval short/long relative to observed median"
+    ]
+  },
+  "reference_phase_fraction": 0.16,
+  "reference_note": "predeclared independent baseline: synthetic predeclared baseline",
+  "optical_phase_criteria_met": false,
+  "exposure_mapping_gate_reasons": [
+    "no documented independently established one-pulse/exposure mapping for this device and optical marker"
+  ],
+  "exposure_phase_candidate_only": false,
+  "SensorLock_verified": false,
+  "ORCUS_hardware_verified": false,
+  "physical_latency_measured": false,
+  "frame_to_USB_payload_latency_not_calculated": true,
+  "limitations": [
+    "Counts concern observed light pulses, not missing exposure frames; detector loss remains an alternative.",
+    "No bridging separate captures, unobserved gaps, or invalid/ambiguous SOF intervals.",
+    "Release or W119 host events are not optical reference.",
+    "Any optical-phase result is conditional on independently calibrated capture metadata; no assertion of underlying feedback loop or actual data association."
+  ]
+}

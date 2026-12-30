@@ -1,0 +1,159 @@
+from pair import *
+# Separate specialization avoids changing the W16B build. All replacements
+# match individual assembled instructions, and fail if the source moves.
+# 56 transport, 57 mode, 58 slot countdown, 59 streak, 60 last stamp,
+# 61 direction, 62 cooldown, 63 age, 64 observations, 68/72 +/- corrections,
+# 76 last phase, 77 reference valid, 78-79 reserved.
+def swap(s,before,after):
+    indices=[i for i in range(len(s)) if s[i:i+len(before)]==before]
+    assert len(indices)==1,(before,indices)
+    i=indices[0];s[i:i+len(before)]=after
+
+class Integrated(Builder):
+ def code(self,name,source):
+    if not name.startswith('w16_'):return super().code(name,source)
+    s=list(source)
+    if name=='w16_lab_init':swap(s,['movs r2,#64'],['movs r2,#84'])
+    if name=='w16_request_mode':
+        swap(s,['cmp r5,#1','bhi no'],[
+          'movs r7,#64','cmp r5,#3','bls known','cmp r5,#40','blo.w no',
+          'cmp r5,#96','bhi.w no','mov r7,r5','movs r5,#3','known:'])
+        swap(s,['ldrb r0,[r0]','cmp r0,#0','bne no'],[
+          'ldrb r0,[r0]','cmp r5,#1','ite eq','moveq r6,#0','movne r6,#1',
+          'cmp r0,r6','bne.w no'])
+        swap(s,['str r0,[r4,#36]'],['str r0,[r4,#36]']+
+             [f'str r0,[r4,#{i}]' for i in range(56,80,4)]+
+             ['strb r7,[r4,#80]','strb r6,[r4,#56]','strb r5,[r4,#57]','strh r0,[r4,#28]'])
+        swap(s,['already:'],['already:','ldrb r0,[r4,#57]','cmp r0,r5','bne no'])
+    if name in ('w16_lab_spi_prepare','w16_capture_worker','w16_apply_worker',
+                'w16_native_worker_request','w16_lab_timer_arm','w16_split_timer_step',
+                'w16_split_data_resume','w16_sof_observe'):
+        reg='r1' if name in ('w16_lab_timer_arm','w16_split_data_resume') else 'r0'
+        p=s.index(f'ldr {reg},={motion.TRANSPORT:#x}')+2
+        if s[p].startswith('cbnz'):
+            dest=s[p].split(',')[1];s[p:p+1]=[f'cmp {reg},#0',f'bne.w {dest}']
+        assert s[p]==f'cmp {reg},#0'
+        # r3 can hold a live SPI address. Keep it intact across the comparison.
+        s[p:p+1]=['push {r3}',f'ldr r3,={FLAG+56:#x}','ldrb r3,[r3]',
+                  f'cmp {reg},r3','pop {r3}']
+    if name=='w16_sof_hook':
+        swap(s,['mov r0,r3'],[f'ldr r0,={FLAG+56:#x}','ldrb r0,[r0]','cmp r0,#0',
+           'bne skip_usb','mov r0,r3'])
+        swap(s,['msr apsr_nzcvq,r4'],['skip_usb:','msr apsr_nzcvq,r4'])
+    if name=='w16_sof_observe':
+        # W17 cadence governs re-evaluation only. Keep freshness on every slot.
+        swap(s,['movs r0,#1','str r0,[r5,#0x4c]'],[
+          'ldrb r0,[r4,#56]','cbz r0,measure','ldrb r0,[r4,#58]','cbz r0,measure',
+          'subs r0,#1','strb r0,[r4,#58]','movs r0,#0','strb r0,[r4,#35]','b out',
+          'measure:','movs r0,#1','str r0,[r5,#0x4c]'])
+        swap(s,['trim:'],['trim:','ldrb r2,[r4,#56]','cbz r2,store_trim',
+          'cmp r1,#0','it lt','rsblt r1,r1,#0','movs r2,#32','lsrs r2,r1',
+          'strb r2,[r4,#58]','store_trim:'])
+    if name=='w16_group1_control':
+        # W18 is distinguished from W16 before attempting a write.
+        swap(s,['cmp r2,#81','bne stock'],['cmp r2,#82','bne.w stock'])
+        swap(s,['movs r0,#18'],['movs r0,#37'])
+        swap(s,['.hword 0xf386,0x8810'],[
+          'movs r0,#18','strb r0,[r4,#24]','ldrb r0,[r5,#57]','strb r0,[r4,#25]',
+          'ldrb r0,[r5,#76]','strb r0,[r4,#26]','ldrb r0,[r5,#77]','strb r0,[r4,#27]',
+          'ldr r0,[r5,#64]','str r0,[r4,#28]','ldr r0,[r5,#68]','str r0,[r4,#32]',
+          'ldr r0,[r5,#72]','str r0,[r4,#36]','ldrh r0,[r5,#78]','strh r0,[r4,#40]','ldrb r0,[r5,#80]','strb r0,[r4,#42]',
+          '.hword 0xf386,0x8810'])
+    return super().code(name,s)
+
+def install_feedback(b):
+ # Only an idle A8 already accepted by the native peer-sequence gate reaches
+ # this discriminator. No pending command, queue pop, or sequence toggle.
+ code=b.code('w18_idle_feedback',[
+  'ldrb.w r2,[r4,#0x148]','cmp r2,#0xaa','beq.w aa',
+  'cmp r2,#0xa8','bne.w ordinary','push.w {r0-r7,ip,lr}',
+  f'ldr r5,={FLAG:#x}','ldrb r0,[r5]','cmp r0,#1','bne.w drop',
+  'ldrb r0,[r5,#57]','cmp r0,#2','blo.w drop','ldrb r0,[r5,#16]','cmp r0,#0','bne.w drop',
+  'ldrb r0,[r5,#34]','cmp r0,#1','bne.w drop','ldrb r0,[r5,#12]','cmp r0,#1','bne.w drop',
+  f'ldr r0,={motion.TRANSPORT:#x}','ldrb r0,[r0]','cmp r0,#1','bne.w drop',
+  f'ldr r0,={M.TICKS:#x}','ldrb r0,[r0]','cmp r0,#8','bne.w drop',
+  f'ldr r0,={M.DIVIDER:#x}','ldrb r0,[r0]','cmp r0,#1','bne.w drop',
+  'ldrb.w r0,[r4,#0x146]','cmp r0,#6','bne.w drop',
+  'ldrb.w r0,[r4,#0x149]','cmp r0,#0xd6','bne.w drop',
+  'ldrb.w r0,[r4,#0x14c]','cmp r0,#0x5b','bne.w drop',
+  'ldrb.w r6,[r4,#0x14a]','cmp r6,#124','bhi.w drop',
+  'ldrb.w r7,[r4,#0x14b]','ldrb r0,[r5,#77]','cmp r0,#0','beq seed',
+  'ldrb r0,[r5,#60]','subs r0,r7,r0','uxtb r0,r0','cmp r0,#6','blo.w drop',
+  'cmp r0,#120','bhi.w drop',
+  'ldrb r1,[r5,#63]','lsls r1,r1,#3','subs r0,r0,r1','adds r0,#10','cmp r0,#20','bhi seed',
+  'b valid','seed:','movs r0,#0','strb r0,[r5,#59]','strh r0,[r5,#78]',
+  'valid:','strb r7,[r5,#60]','strb r6,[r5,#76]','movs r0,#1','strb r0,[r5,#77]',
+  'movs r0,#0','strb r0,[r5,#63]','ldr r0,[r5,#64]','adds r0,#1','str r0,[r5,#64]',
+  # Signed circular error: positive lateness needs one shorter RF period.
+  'ldrb r0,[r5,#80]','subs r6,r6,r0','cmp r6,#62','it gt','subgt r6,#125','cmn r6,#62','it lt','addlt r6,#125',
+  'adds r0,r6,#2','cmp r0,#4','bls.w dead',
+  'cmp r6,#0','ite lt','movlt r7,#1','movge r7,#255',
+  'ldrb r0,[r5,#61]','cmp r0,r7','beq same',
+  'strb r7,[r5,#61]','movs r0,#0','strb r0,[r5,#59]','strh r0,[r5,#78]',
+  'same:','ldrb r0,[r5,#59]','adds r0,#1','cmp r0,#3','it hi','movhi r0,#3','strb r0,[r5,#59]',
+  'ldrsh r1,[r5,#78]','adds r1,r1,r6','ssat r1,#8,r1','strh r1,[r5,#78]',
+  'cmp r0,#3','blo drop','adds r1,#11','cmp r1,#22','bls drop',
+  'ldrb r0,[r5,#62]','cmp r0,#0','bne drop','ldrb r0,[r5,#57]','cmp r0,#3','bne drop',
+  'ldr r0,=0x23007d08','ldrh r0,[r0]','cmp r0,#125','bne drop',
+  f'ldr r0,={R_TIMER:#x}','ldr.w r1,[r0,#0x54c]','cmp r1,#125','bne drop',
+  'ldr r0,=0x23007d00','ldrb r0,[r0]','cmp r0,#1','bne drop',
+  'movs r0,#32','strb r0,[r5,#62]','movs r0,#0','strb r0,[r5,#59]','strh r0,[r5,#78]',
+  'cmp r7,#1','ite eq','addeq r1,r5,#68','addne r1,r5,#72',
+  'ldr r0,[r1]','adds r0,#1','str r0,[r1]',
+  'sxtb r7,r7','adds r7,#125','str r7,[sp,#8]',
+  'pop.w {r0-r7,ip,lr}','ldr.w pc,=0x23003873',
+  'dead:','movs r0,#0','strb r0,[r5,#59]','strh r0,[r5,#78]',
+  'drop:','pop.w {r0-r7,ip,lr}','ldr.w pc,=0x230038af',
+  'aa:','ldr.w pc,=0x23003861','ordinary:','ldr.w pc,=0x23003999','.ltorg'])
+ site=0x23003856
+ assert b.image.get(S.flash_source(site),10)==bytes.fromhex('94f84821aa2a40f09c80')
+ b.edit(site,assemble(['ldr.w pc,[pc,#4]','nop'],site)+struct.pack('<I',code|1),'W18 idle ACK phase detector')
+ return code
+
+def tx_fast(b,im):
+ # Port the W17 queue/packer fast paths, preserving stock's header write.
+ from phase_queue_w12 import candidate,TX,MF
+ from phase_dispatch_w13 import checked
+ tmp=candidate(im,True)
+ pack=assemble(['strb.w r1,[sp,#12]','ldr r2,[sp,#4]','str.w r2,[sp,#13]',
+                'ldr r2,[sp,#8]','str.w r2,[sp,#17]','b #0x230043a8'],0x23004384)
+ hot=assemble(['cmp r2,#4','beq word','cmp r2,#1','b.w #0x23004396',
+               'word:','ldr r3,[r1]','str r3,[r0]'],0x23004ce4)
+ tail=assemble(['bne other','ldrb r3,[r1]','strb r3,[r0]','b.w #0x23004cf2',
+                'other:','bl #0x23006860','b.w #0x23004cf2'],0x23004396)
+ assert (len(pack),len(hot),len(tail))==(18,14,18)
+ tmp=checked(tmp,S.LAYOUT,MF,[(0x23004384,pack+tail),(0x23004ce4,hot)])
+ for a,n in [(TX,80),(0x23004384,36)]:
+    b.edit(a,tmp.get(MF(a),n),'W18 TX fast paths and stock motion header')
+
+def mouse():
+ with patch.object(minimal,'Builder',Integrated):
+    b,im,fn,wrappers=build_lifecycle()
+ tx_fast(b,im)
+ slot=b.code('w18_slot',[
+    'push.w {r0-r4,lr}',f'ldr r4,={FLAG:#x}','ldrb r1,[r4]','cmp r1,#1','bne native',
+    'ldrb r1,[r4,#56]','cmp r1,#1','bne native',
+    f'ldr r2,={M.RADIO_STATE:#x}','ldrb r1,[r2,#2]','cmp r1,#0','beq native',
+    'ldrb r1,[r2,#1]','cmp r1,#0','beq native','ldrb.w r1,[r2,#0x186]',
+    'cmp r1,#8','bne native','ldrb r1,[r4,#62]','cbz r1,age','subs r1,#1','strb r1,[r4,#62]',
+    'age:','ldrb r1,[r4,#63]','cmp r1,#16','bhs stale','adds r1,#1','strb r1,[r4,#63]',
+    'b tick','stale:','movs r1,#0','strb r1,[r4,#59]','strb r1,[r4,#77]',
+    'tick:','ldrh r0,[r4,#28]','adds r0,#1',f"bl #{fn['sof']:#x}",
+    'native:','pop.w {r0-r4,lr}','push.w {r3-r11,lr}',f'ldr r4,={M.RADIO_STATE:#x}',
+    'ldrb r3,[r4,#2]',f'ldr.w pc,={M.SLOT+9:#x}','.ltorg'])
+ M._veneer(b,M.SLOT,slot,'2de9f84faa4ca378','W18 guarded radio reference')
+ idle=b.code('w18_idle_request',[
+    'push {r2,r3}','movs r3,#0xa8','strb r3,[r0,#2]','movs r3,#7','strb r3,[r0]',
+    f'ldr r2,={FLAG:#x}','ldrb r3,[r2]','cmp r3,#1','bne done',
+    'ldrb r3,[r2,#57]','cmp r3,#2','blo done','ldrb r3,[r2,#16]','cbnz r3,done',
+    'ldrb r3,[r2,#34]','cmp r3,#1','bne done',
+    'movs r3,#0x5b','strb r3,[r0,#3]','movs r3,#0xd6','strb r3,[r0,#4]',
+    'movs r3,#0x18','strb r3,[r0,#5]','b ret',
+    'done:','ldrb r3,[r0,#3]','cmp r3,#0x5b','bne ret','movs r3,#0','strb r3,[r0,#3]',
+    'ret:','pop {r2,r3}','movs r3,#7','movs r0,#1','bx lr','.ltorg'])
+ M._veneer(b,0x23004440,idle,'a823837007230370','W18 opt-in observation request')
+ fn['slot']=slot
+ fn['feedback']=install_feedback(b)
+ return b,patched_image(b),fn,wrappers
+if __name__=='__main__':print(mouse()[0].pools)
+

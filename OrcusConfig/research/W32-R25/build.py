@@ -1,0 +1,119 @@
+from pair import *
+import shutil,subprocess,zipfile
+from mouse23 import mouse
+from replay import verify
+from routes import transport
+from phase_timing_w9 import check_entries
+
+def control(tmp):
+ csc=Path('C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe')
+ inputs=[HERE/'Control.cs',ROOT/'control-studio-v3/OrcusTransport.cs',ROOT/'control-studio-v3/NativeProtocol.cs',ROOT/'Advanced.cs',ROOT/'Timings.cs',ROOT/'WiredProtocol.cs']
+ def run(*args):
+    subprocess.run(list(map(str,args)),cwd=tmp,check=True,creationflags=subprocess.CREATE_NO_WINDOW)
+ run(csc,'/nologo','/define:EMULATE','/main:OrcusConfig.Mock','/out:Mock.exe',HERE/'Mock.cs',*inputs)
+ run(tmp/'Mock.exe')
+ run(csc,'/nologo','/optimize+','/out:W32-Control.exe',*inputs)
+ return tmp/'W32-Control.exe'
+
+def archive(folder):
+ dest=folder.with_suffix('.zip')
+ with zipfile.ZipFile(dest,'x',zipfile.ZIP_DEFLATED) as z:
+    for p in sorted(folder.iterdir()):z.write(p,p.name)
+ with zipfile.ZipFile(dest) as z:
+    assert z.testzip() is None
+    for p in folder.iterdir():assert z.read(p.name)==p.read_bytes()
+ print(dest,sha(dest))
+
+def build():
+ if not __debug__:raise RuntimeError('assertions required')
+ old=baseline()
+ check_entries(old,R.LAYOUT,[(EARLY,EARLY+4),(0x23002280,0x2300229c),(0x2300371c,0x23003774),(0x230037f4,0x230037f8),(0x23003810,0x23003814),(0x23003814,0x23003868),(R.CALLBACK,R.CALLBACK_END),(R.CALLBACK_RAM,R.CALLBACK_RAM+208),(0x23002870,0x230028c0),(RF(0x23002870),RF(0x230028c0)),(SETUP,SETUP+148)],
+               relocated_edges=[(0x23003836,0x2300373a),(R.IRQ_PATCH,0xe0c57c8)])
+ check_entries(Image(T.IMAGES['mouse'].path),S.LAYOUT,[(0x23003856,0x23003860),(0x23004440,0x23004448),(M.SLOT,M.SLOT+8),(0x230043a8,0x230043b0)])
+ r=receiver(old)
+ candidate=mouse();b,m,fn,_=candidate
+ crc=receiver(old,True)
+ from probes import probes,late,jitter,stalls,sof_reacquire,airtime_and_cascade
+ tests=verify(candidate,r,crc)
+ tests['motion_windows']=probes(candidate)
+ tests['late_stages_restored']=late(candidate)
+ tests['sof_synthetic']=jitter(r)
+ tests['stall_recovery']=stalls(candidate)
+ tests['sof_reacquire']=sof_reacquire(r)
+ tests['crc_irq_reacquire']=sof_reacquire(crc)
+ tests['airtime_and_cascade']=airtime_and_cascade(candidate,r,old)
+ from resource_replay import run as resource_replay
+ tests['resource_evidence']=resource_replay()
+ from address_anchor_replay import run as address_anchor
+ tests['address_anchor_offline_only']=address_anchor()
+ from native_guard import check
+ tests['native_same_packet_guard']=check(r)
+ from anchor_guard import check as anchor_guard
+ tests['address_capture_guard']=anchor_guard(r)
+ from epoch_guard import check as epoch_guard
+ tests['atomic_epoch_guard']=epoch_guard(r)
+ from stationary_guard import check as stationary_guard
+ tests['stationary_recovery_guard']=stationary_guard(candidate)
+ from closure_guard import check as closure_guard
+ tests['dual_actuator_guard']=closure_guard(candidate,r)
+ from spi_hotpath import check as spi_hotpath
+ tests['spi_completion_hotpath']=spi_hotpath(candidate)
+ from link_boundary import check as link_boundary
+ tests['rf_link_loss_guard']=link_boundary(candidate,r)
+ from deadline_guard import check as deadline_guard
+ tests['deadline_guard']=deadline_guard(candidate)
+ from mode_transition import check as mode_transition
+ tests['mode_transition']=mode_transition(candidate)
+ from start_deadline import check as start_deadline
+ tests['start_deadline']=start_deadline(candidate)
+ tests['hardware_model_note']='hardware_model=true denotes the offline-only CRCOK-qualified IRQ timestamp variant, not a hardware DPPI capture. R25 uses no added DPPI channels.'
+ tests['offline_only_r18c_routes']=transport(m,crc,old)
+ from phase_rf_ack_lifecycle import ordinary
+ assert tests['ordinary']==ordinary(crc,m,R,S,Arm)
+ tests['routes']=transport(m,r,old)
+ tests['recipes']=S.verify(b)
+ out=ROOT/'release/W32-R25-PHASE-LAB'
+ recovery=ROOT/'release/W32-R25-RECOVERY'
+
+ for p in [out,recovery]:assert not p.exists() and not p.with_suffix('.zip').exists()
+ with tempfile.TemporaryDirectory(dir=HERE) as d:
+    tmp=Path(d);pub=tmp/'test';back=tmp/'recovery';pub.mkdir();back.mkdir()
+    shutil.copy2(control(tmp),pub)
+    shutil.copy2(HERE/'README.md',pub)
+    shutil.copy2(HERE/'ATK-REFERENCE-EVIDENCE.md',pub)
+    shutil.copy2(HERE/'dppic133_audit.json',pub)
+    shutil.copy2(HERE/'RECOVERY.md',back)
+    report=dict(artifacts={},hardware_tested=False,automatic_flash=False,enabled_by_default=False,
+                time_reference='DSTS.SOFFN + GRTC lower envelope at SOF IRQ; stock RADIO ADDRESS-reset TIMER020 CC5 snapshot at qualified ACK',exposure_verified=False, hardware_sof_capture=False, hardware_crc_capture=False, crc_irq_model_only=True, hardware_address_reset_reconstruction=True, physical_validation=False)
+    for role,image in [('mouse',m),('receiver_cpurad',r),('receiver_cpuapp',None)]:
+        fact=T.IMAGES[role];assert sha(fact.path)==fact.sha256
+        dest=tmp/fact.filename
+        if role=='mouse':b.write(dest)
+        elif image is None:shutil.copy2(fact.path,dest)
+        else:dest.write_bytes(hid.render_image(image,fact))
+        baseline_im=Image(fact.path);parsed=Image(dest)
+        assert parsed.entry==baseline_im.entry and parsed.mem.keys()==baseline_im.mem.keys()
+        assert parsed.mem==(image.mem if image is not None else baseline_im.mem)
+        report['artifacts'][role]=dict(file=dest.name,sha256=sha(dest))
+    assert sha(tmp/T.IMAGES['receiver_cpuapp'].filename)=='d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1'
+    for key,name in [('mouse','ORCUS-H20-W32-MOUSE-ONLY'),('receiver','CRYSTAL-8K-R25-RECEIVER-ONLY')]:
+        spec=dict(P.PACKAGES[key],name=name+'.exe',title=name+' EXPERIMENT')
+        stock,=[p for p in (ROOT/'bin/stock').glob('*.exe') if sha(p)==spec['stock_sha256']]
+        report[key]=P._package(stock,P._sfx_prefix(stock.read_bytes()),spec,tmp,report,SEVEN,tmp)
+        shutil.copy2(tmp/spec['name'],pub)
+        shutil.copy2(stock,back/('STOCK-'+key+'.exe'))
+    prior=ROOT/'release/W31-R25-PHASE-LAB'
+    assert sha(prior.with_suffix('.zip'))=='7d6210015f723c49c243c3ae52066f1cb8e54357fa8337b8547b96fa439ff219'
+    with zipfile.ZipFile(prior.with_suffix('.zip')) as z:
+        for name in ['CRYSTAL-8K-R25-RECEIVER-ONLY.exe','ORCUS-H20-W31-MOUSE-ONLY.exe','W31-Control.exe']:
+            assert z.read(name)==(prior/name).read_bytes()
+            shutil.copy2(prior/name,back)
+    (pub/'offline.json').write_text(json.dumps(tests,indent=2))
+    report['files']={p.name:sha(p) for p in pub.iterdir()}
+    (pub/'manifest.json').write_text(json.dumps(report,indent=2))
+    for f in (pub,back):
+        (f/'SHA256SUMS.txt').write_text(''.join(sha(p)+'  '+p.name+'\n' for p in sorted(f.iterdir())))
+    for src,dest in [(back,recovery),(pub,out)]:
+        shutil.copytree(src,dest);archive(dest)
+if __name__=='__main__':build()
+

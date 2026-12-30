@@ -1,0 +1,42 @@
+{
+  "parent_sha256": "8b2098aa69464764f04b79c097f64b40a5d8231cfbc7177dcebbb63e1d27e155",
+  "candidate_sha256": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e",
+  "patch": {
+    "address": "0xe08b40c",
+    "runtime": "0x23002af4",
+    "changed_bytes": 10,
+    "original": "0f2200210df1010003f03cff",
+    "candidate": "002300930193029303939b42",
+    "no_direct_interior_entry": true,
+    "stack_bytes": 56,
+    "local_record_bytes": 16
+  },
+  "schema_patch": {
+    "address": "0xe08616c",
+    "previous": "40f20810",
+    "current": "40f21210",
+    "changed_bytes": 1
+  },
+  "record_init_cases": 48,
+  "init_counts_before": [
+    70
+  ],
+  "init_counts_after": [
+    6
+  ],
+  "init_stores_before": [
+    15
+  ],
+  "init_stores_after": [
+    4
+  ],
+  "queue_producer_cases": 2304,
+  "control_routes": 8,
+  "saved_thumb": [
+    64
+  ],
+  "usb_lifecycles": 32,
+  "hardware_tested": false,
+  "physical_delay_measured": false,
+  "device_access": false
+}

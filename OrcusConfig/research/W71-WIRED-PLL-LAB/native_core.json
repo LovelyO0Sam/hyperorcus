@@ -1,0 +1,7 @@
+{
+  "native_cases": 161280,
+  "bytes": 166,
+  "model_only": true,
+  "peripheral_accesses": 0,
+  "hardware_tested": false
+}

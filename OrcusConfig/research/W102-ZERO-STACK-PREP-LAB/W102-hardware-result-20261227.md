@@ -1,0 +1,10 @@
+# W102 real-machine preparation interval, 2026-12-27 21:28 UTC+8
+Release EXE SHA256 1d536c00ca7ee71d74a7800a07f8df37e119468c6bbe0baad21027d61efb785a
+HEX SHA256 cdb937c618461a4379a35a9d630c5b7480cf94a7de71a9658e4d06ebf1d6b7ad
+21 files/rollback hashes verified; 192 native full calls, 5 injected faults, 60 wrap/flags, actual nested-entry model, 64 stock callback model, 32 invalid controls/2 lifecycle/509 fallback, 416 ring/5 rate, 96 recipes/18 ABI/124 root, host selftest. Native modeled maximum stack32 unchanged, all return registers and peripheral writes unchanged. IPSR/time injected in model explicitly.
+OEM W102 ZERO STACK PREP WIRED PASS / Update Finished / 100%, matched schema0x0102 default off, both wired0042 and receiver0036 OK. Only mouse updated. One authorized passive 16384 Handler invocation budget; host arm timestamp 21:28:31.625; final 21:28:33.714 (~2.089s), observe exit0. Final independent status 21:28:33.778, exit0:
+remaining_native_entries=0
+qualified_entries=256
+unpaired=0 valid=256 rejected=0
+min / LAST / max=8 / 9 / 10 us.
+Raw live102.log / final102.log. Native software preparation interval between a qualified same-invocation entry timestamp and the GRTC observation after original SPI START. Both marks contain observer overhead. Not electrical edge time, not physical optical exposure, not USB delivery/latency. W99 ordinary 6B separate experiment 10..16us post-START to native callback; do not add intervals as measured total or assume C041/C040 short gate command uses same preparation. W102 does confirm the ordinary native SPI path has material preparation time: W98's final software pre-call A check46..47 does not physically launch at that same tick, and narrow A-to-B window cannot be planned from wire length alone. A true hardware event-aligned design would need verified descriptor ownership/pin event authorization, exact physical timing of control commands and independent optical feedback. Do not widen W98 final guard/re-arm after fault. No active remaining budget, receiver unchanged, no further arm.

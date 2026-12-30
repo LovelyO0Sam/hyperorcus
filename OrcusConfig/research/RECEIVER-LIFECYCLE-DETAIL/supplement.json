@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "base": "research/STOCK-FUNCTION-MAP-RECEIVER/catalog.json",
+  "scope": "ordinary receiver USB lifecycle extension; stock only",
+  "evidence_meaning": {
+    "N": "native software with virtual fixtures",
+    "S": "localized static",
+    "B": "explicit external or unexamined boundary"
+  },
+  "functions": [
+    {
+      "id": "ordinary_life_registration",
+      "entry": "0x0e0bf61c",
+      "role": "register existing ordinary USB event callback",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "known ordinary context, original callback",
+      "output": "save callback only if previously empty; otherwise reject",
+      "calls": [],
+      "limit": "ordinary mutex boundary stub"
+    },
+    {
+      "id": "ordinary_life_publisher",
+      "entry": "0x0e0bf648",
+      "role": "ordinary USB event software publication",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "known context, event code and value",
+      "output": "if callback registered, create ordinary event record",
+      "calls": [
+        "ordinary_life_queue"
+      ],
+      "limit": "actual hardware event source remains outside"
+    },
+    {
+      "id": "ordinary_life_queue",
+      "entry": "0x0e0b6f8c",
+      "role": "ordinary event node FIFO append",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "known context, event record",
+      "output": "allocate node, append existing FIFO, request work wake",
+      "calls": [],
+      "limit": "node pool and wake scheduling explicit stubs"
+    },
+    {
+      "id": "ordinary_life_consumer",
+      "entry": "0x0e0b6efc",
+      "role": "normal FIFO event callback consumer",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "ordinary event work invocation",
+      "output": "initialized-context node popped; registered callback called; node returned; request new wake if more",
+      "calls": [
+        "ordinary_life_app"
+      ],
+      "limit": "worker service explicitly supplied, no actual scheduling proof"
+    },
+    {
+      "id": "ordinary_life_app",
+      "entry": "0x0e0b3604",
+      "role": "original ordinary USB application state machine",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "known normal event codes, context and class readiness",
+      "output": "set current/saved app mode, ordinary gate/busy transitions, post follow-up",
+      "calls": [
+        "ordinary_gate_set",
+        "ordinary_gate_clear",
+        "stack_enable_boundary",
+        "stack_disable_boundary",
+        "followup_post_boundary"
+      ],
+      "limit": "ordinary follow-up consumer and physical cancel not proven"
+    },
+    {
+      "id": "ordinary_gate_set",
+      "entry": "0x0e0b267c",
+      "role": "ordinary gate first transition set",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "known normal gate state",
+      "output": "set gate, on transition clear ordinary notification latch and ordinary busy words",
+      "calls": [],
+      "limit": "clearing busy does not imply real transfer cancellation"
+    },
+    {
+      "id": "ordinary_gate_clear",
+      "entry": "0x0e0b26bc",
+      "role": "ordinary gate first transition clear",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "known normal gate state",
+      "output": "if gate was set clear gate and ordinary latch",
+      "calls": [],
+      "limit": "not full ring cleanup or actual driver restart"
+    },
+    {
+      "id": "stack_enable_boundary",
+      "entry": "0x0e0be918",
+      "role": "normal USB stack enable called by ordinary application",
+      "evidence": [
+        "B",
+        "S"
+      ],
+      "input": "known ordinary USB context",
+      "output": "explicit software fixture success",
+      "calls": [],
+      "limit": "real controller initialization not executed"
+    },
+    {
+      "id": "stack_disable_boundary",
+      "entry": "0x0e0be974",
+      "role": "normal USB stack disable called by ordinary application",
+      "evidence": [
+        "B",
+        "S"
+      ],
+      "input": "known ordinary USB context",
+      "output": "explicit software fixture success",
+      "calls": [],
+      "limit": "actual configuration and driver cancellation untouched"
+    },
+    {
+      "id": "followup_post_boundary",
+      "entry": "0x0e0bb370",
+      "role": "existing ordinary app follow-up software message queue post",
+      "evidence": [
+        "B",
+        "S"
+      ],
+      "input": "known normal gate transition follow-up",
+      "output": "fixture accepts message",
+      "calls": [],
+      "limit": "does not prove any subsequent behavior"
+    },
+    {
+      "id": "followup_consumer_prefix",
+      "entry": "0x0e0b2a94",
+      "role": "existing follow-up message queue consumer prefix",
+      "evidence": [
+        "S"
+      ],
+      "input": "known ordinary software queue",
+      "output": "normal get and pass to mixed dispatcher",
+      "calls": [
+        "mixed_dispatch_boundary"
+      ],
+      "limit": "not executed or analyzed beyond ordinary known prefix"
+    },
+    {
+      "id": "mixed_dispatch_boundary",
+      "entry": "0x0e0bdaf0",
+      "role": "unexamined mixed message dispatcher boundary",
+      "evidence": [
+        "B"
+      ],
+      "input": "ordinary queued lifecycle follow-up",
+      "output": "unknown",
+      "calls": [],
+      "limit": "no analysis of mixed/nonordinary behavior"
+    }
+  ],
+  "ordinary_static_anchors": [
+    {
+      "entry": "0x0e0b3820",
+      "role": "startup binds original ordinary lifecycle callback via registration"
+    },
+    {
+      "entry": "0x0e0b38e0",
+      "role": "literal points to ordinary callback 0x0e0b3605"
+    },
+    {
+      "entry": "0x0e0b6d0c",
+      "role": "lower ordinary software pause-like bit set and event3 publish"
+    },
+    {
+      "entry": "0x0e0b6d26",
+      "role": "lower ordinary software restore-like bit clear and event2 publish"
+    },
+    {
+      "entry": "0x0e0b6546",
+      "role": "ordinary software configured-like event5 publication branch"
+    }
+  ],
+  "unknown": [
+    "exact matched local SDK public enum header absent",
+    "physical duplicate event source reachability",
+    "complete normal stack/controller cancel/enable/disable lifecycle",
+    "mixed follow-up dispatcher ordinary ring cleanup and wake relation",
+    "R38 matching accessible plain image absent",
+    "old physical descriptor lifetime/actual USB ACK and delayed completion across connection"
+  ]
+}

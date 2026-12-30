@@ -1,0 +1,110 @@
+{
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "scope": "ordinary software submit, allocation/enqueue/free explicit fixtures",
+  "model_only": true,
+  "physical_tested": false,
+  "cases": [
+    {
+      "mode": "inactive",
+      "initial_slot": 0,
+      "native_return": -13,
+      "native_boundary_calls": [],
+      "first_failure_retained_entire_ring": true,
+      "alternate_rate_callback_invocations_at_8k": 2,
+      "alternate_callback_retried_ring2": false,
+      "explicit_later_worker_required_by_fixture": true,
+      "accepted_reports": [
+        "01010b00f9ff0000",
+        "00ff030005000000"
+      ],
+      "retired_once": true
+    },
+    {
+      "mode": "inactive",
+      "initial_slot": 24,
+      "native_return": -13,
+      "native_boundary_calls": [],
+      "first_failure_retained_entire_ring": true,
+      "alternate_rate_callback_invocations_at_8k": 2,
+      "alternate_callback_retried_ring2": false,
+      "explicit_later_worker_required_by_fixture": true,
+      "accepted_reports": [
+        "01010b00f9ff0000",
+        "00ff030005000000"
+      ],
+      "retired_once": true
+    },
+    {
+      "mode": "allocation_refused",
+      "initial_slot": 0,
+      "native_return": -12,
+      "native_boundary_calls": [
+        "alloc"
+      ],
+      "first_failure_retained_entire_ring": true,
+      "alternate_rate_callback_invocations_at_8k": 2,
+      "alternate_callback_retried_ring2": false,
+      "explicit_later_worker_required_by_fixture": true,
+      "accepted_reports": [
+        "01010b00f9ff0000",
+        "00ff030005000000"
+      ],
+      "retired_once": true
+    },
+    {
+      "mode": "allocation_refused",
+      "initial_slot": 24,
+      "native_return": -12,
+      "native_boundary_calls": [
+        "alloc"
+      ],
+      "first_failure_retained_entire_ring": true,
+      "alternate_rate_callback_invocations_at_8k": 2,
+      "alternate_callback_retried_ring2": false,
+      "explicit_later_worker_required_by_fixture": true,
+      "accepted_reports": [
+        "01010b00f9ff0000",
+        "00ff030005000000"
+      ],
+      "retired_once": true
+    },
+    {
+      "mode": "queue_refused",
+      "initial_slot": 0,
+      "native_return": -16,
+      "native_boundary_calls": [
+        "alloc",
+        "enqueue",
+        "free"
+      ],
+      "first_failure_retained_entire_ring": true,
+      "alternate_rate_callback_invocations_at_8k": 2,
+      "alternate_callback_retried_ring2": false,
+      "explicit_later_worker_required_by_fixture": true,
+      "accepted_reports": [
+        "01010b00f9ff0000",
+        "00ff030005000000"
+      ],
+      "retired_once": true
+    },
+    {
+      "mode": "queue_refused",
+      "initial_slot": 24,
+      "native_return": -16,
+      "native_boundary_calls": [
+        "alloc",
+        "enqueue",
+        "free"
+      ],
+      "first_failure_retained_entire_ring": true,
+      "alternate_rate_callback_invocations_at_8k": 2,
+      "alternate_callback_retried_ring2": false,
+      "explicit_later_worker_required_by_fixture": true,
+      "accepted_reports": [
+        "01010b00f9ff0000",
+        "00ff030005000000"
+      ],
+      "retired_once": true
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "priority": "P0",
+    "id": "ordinary_report_ownership",
+    "subsystems": [
+      "mouse source/USB",
+      "receiver USB completion"
+    ],
+    "known": "Stock/W134 ordinary mouse direct button completion can retire unrelated later ring head; source ring can purge old motion. Receiver ordinary completion status does not unambiguously prove no physical delivery.",
+    "next_evidence": "Pair legitimate producer/accepted descriptor/retired report events and actual completion outcome in the same connection; do not replay nonzero completion blindly. Rate/phase optimization must not hide dropped input.",
+    "local_evidence": [
+      "W153-LAB/REPORT.md",
+      "W154-LAB/REPORT.md",
+      "W157-LAB/REPORT.md",
+      "STOCK-FUNCTION-MAP-RECEIVER/README.md",
+      "RECEIVER-VERSION-CHECK/README.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "id": "ordinary_usb_queue_backpressure",
+    "subsystems": [
+      "mouse source/USB",
+      "receiver report queue",
+      "receiver low-rate alternate ring"
+    ],
+    "known": "Existing bounded tests show full-ring and fresh enqueue/completion driven behavior. No proven general waiting-owner wake after report space becomes available; low-rate receiver ring retains a different queue contract.",
+    "next_evidence": "Verify ordinary owner, queue age and genuinely unaccepted submission vs completed or canceled transfer. Need safe verified identity and lifecycle before new retry policy. Do not count model queue losses as hardware incidence.",
+    "local_evidence": [
+      "W149-LAB/REPORT.md",
+      "W151-LAB/REPORT.md",
+      "W152-LAB/REPORT.md",
+      "W157-LAB/REPORT.md",
+      "STOCK-FUNCTION-MAP-RECEIVER/README.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "id": "same_epoch_usb_speed_and_sample_age",
+    "subsystems": [
+      "mouse SPI timing",
+      "USB software SOF",
+      "receiver USB"
+    ],
+    "known": "Stock current ordinary mouse 8K setting selects 115us internal sampling, while descriptor bInterval=1 only means 125us on HS. Current connected actual negotiated speed and active mouse interface identity are not established by static templates. W74 software timing evidence is historical, not W134.",
+    "next_evidence": "Same active session, known USB speed, active ordinary interface, capture/launch→ordinary consumer→accepted/completed report provenance. Only then compare P95/P99 input age off/on. User-run existing host USB link tool provides connection/pipe context, not latency proof.",
+    "local_evidence": [
+      "ARCH-WIRED-LAB/REPORT.md",
+      "W149-LAB/REPORT.md",
+      "W156-LAB/REPORT.md",
+      "W157-LAB/REPORT.md",
+      "STOCK-FUNCTION-MAP-USB/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "id": "actual_exposure_frame_relation",
+    "subsystems": [
+      "sensor phase",
+      "physical input latency"
+    ],
+    "known": "Ordinary software SPI/SOF timestamps and USB report timing do not measure physical exposure or prove SensorLock. Explicit unknown in prior ordinary maps.",
+    "next_evidence": "Independent physical frame feedback and matched optical/USB timing or vendor-published ordinary sensor contract. Keep exposure lock unknown without this evidence; do not duplicate uncalibrated control models.",
+    "local_evidence": [
+      "STOCK-FUNCTION-MAP-MOUSE/REPORT.md",
+      "ARCH-WIRED-LAB/REPORT.md",
+      "W156-LAB/REPORT.md",
+      "W157-LAB/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "id": "receiver_r38_exact_plain_image",
+    "subsystems": [
+      "receiver CPURAD version boundary"
+    ],
+    "known": "Earlier local scoped version audit did not find an already available readable HEX matching the R38 publish digest. Source/build lineage is strong but does not prove actual R38 published path bytes.",
+    "next_evidence": "Use authorized exact already-readable R38 application image matching the recorded digest if provided; compare only named ordinary paths. Existing stock/native map remains stock evidence, not proof of R38 installed behavior.",
+    "local_evidence": [
+      "RECEIVER-VERSION-CHECK/README.md",
+      "RECEIVER-VERSION-CHECK/version-evidence.json",
+      "STOCK-FUNCTION-MAP-RECEIVER/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "id": "normal_lifecycle",
+    "subsystems": [
+      "USB lifecycle",
+      "ordinary sleep/wake source owner"
+    ],
+    "known": "Known disconnect/connect/configure and suspend/resume software paths have limited fixtures. Software state after reconnect does not prove report queue identity or true wake/physical delivery.",
+    "next_evidence": "Ordinary same-connection accepted/completed report and queue state at actual detach/resume, and user-visible sleep/recovery. Do not treat old queue state as confirmed new epoch.",
+    "local_evidence": [
+      "W151-LAB/REPORT.md",
+      "W152-LAB/REPORT.md",
+      "W153-LAB/REPORT.md",
+      "STOCK-FUNCTION-MAP-USB/REPORT.md",
+      "STOCK-FUNCTION-MAP-RECEIVER/README.md"
+    ]
+  },
+  {
+    "priority": "P2",
+    "id": "factory_settings_and_aux_hid",
+    "subsystems": [
+      "normal user settings",
+      "non-motion auxiliary HID"
+    ],
+    "known": "14 known Factory UI settings have ordinary source/response evidence and standard HID report shapes are known; actual CPI, LOD, physical report frequency, configuration persistence, auxiliary producer and LED response remain unmeasured.",
+    "next_evidence": "Use ordinary public controls and validated external measurement to establish effect; identify normal auxiliary producer only when supported by confirmed source/API contract.",
+    "local_evidence": [
+      "W140-LAB/README.md",
+      "STOCK-FUNCTION-MAP-USB/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P2",
+    "id": "cpuapp_missing_or_unassigned",
+    "subsystems": [
+      "mouse CPUAPP",
+      "receiver CPUAPP"
+    ],
+    "known": "Mouse CPUAPP separate initial image absent from scoped local stock input list. Receiver CPUAPP exists and byte-identical in actual generated copy; ordinary independent function ownership not proved. CPUAPP absence or auxiliary-only semantics do not follow.",
+    "next_evidence": "Need legitimate ordinary source/interface documentation or already-confirmed normal entry for those core roles. Do not scan unknown/protected code or infer offload benefits from MHz/specifications.",
+    "local_evidence": [
+      "STOCK-IMAGE-COVERAGE/README.md",
+      "STOCK-FUNCTION-MAP-RECEIVER-APP/README.md"
+    ]
+  }
+]

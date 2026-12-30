@@ -1,0 +1,8 @@
+{
+  "model_only": true,
+  "worker_event_injected": true,
+  "cases": {
+    "retry_candidate": 2040,
+    "skip": 8
+  }
+}

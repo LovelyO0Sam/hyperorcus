@@ -1,0 +1,82 @@
+{
+  "source_sha256": "9d659890892203dc26bcf6e1d804175ebaee864d3b90d4f305be67472d786da4",
+  "tests": 11,
+  "passed": true,
+  "physical_validation": false,
+  "telemetry_logs": [
+    {
+      "file": "radio-1798516632548640700.json",
+      "sha256": "b02b8bd07ce69ce74a2f1f306703e37e46a3a08c88b1abdd98e531769ea4bc4f",
+      "samples": 92,
+      "seconds": 13.885316049971152,
+      "logical_frame_count": 98187,
+      "logical_frame_hz": 7071.3,
+      "error_delta": 0,
+      "recovery_delta": 0
+    },
+    {
+      "file": "radio-1798516664792703000.json",
+      "sha256": "0068d040a6e14026d859d82cd7e70717ad633192a6d31c8c1d908e90690f28c0",
+      "samples": 39,
+      "seconds": 9.780469699995592,
+      "logical_frame_count": 66906,
+      "logical_frame_hz": 6840.8,
+      "error_delta": 0,
+      "recovery_delta": 0
+    },
+    {
+      "file": "radio-1798516674854316100.json",
+      "sha256": "eee125b19e0bfbf8371336d7e8aa5994c42e50396170bd624a87ad2752855bae",
+      "samples": 28,
+      "seconds": 9.701368350011762,
+      "logical_frame_count": 65474,
+      "logical_frame_hz": 6748.9,
+      "error_delta": 0,
+      "recovery_delta": 0
+    },
+    {
+      "file": "radio-1798516684922293200.json",
+      "sha256": "e31cba154ca4aacff7bf67af519ed49389d76394bfebe411831b5563fd2249a1",
+      "samples": 28,
+      "seconds": 9.706714800006012,
+      "logical_frame_count": 67217,
+      "logical_frame_hz": 6924.8,
+      "error_delta": 0,
+      "recovery_delta": 0
+    },
+    {
+      "file": "radio-1798516694989191000.json",
+      "sha256": "8472b1534957f0efae53d94089b5dd4e802c6202f62345ee0f139a060d063790",
+      "samples": 28,
+      "seconds": 9.706437849992653,
+      "logical_frame_count": 67373,
+      "logical_frame_hz": 6941.1,
+      "error_delta": 0,
+      "recovery_delta": 0
+    },
+    {
+      "file": "radio-1798516705057736800.json",
+      "sha256": "3c10a7bd7b992cf0ecc20926cc313e6556761081caba86b9ef6a88d4f88c9775",
+      "samples": 28,
+      "seconds": 9.708087299979525,
+      "logical_frame_count": 59463,
+      "logical_frame_hz": 6125.1,
+      "error_delta": 0,
+      "recovery_delta": 0
+    },
+    {
+      "file": "radio-1798516715130648300.json",
+      "sha256": "14c7803bd8579ee364b0f8326a5df6cc31596f8a7d1d59307b8ef4fb0dbc2a14",
+      "samples": 28,
+      "seconds": 9.711708849994466,
+      "logical_frame_count": 67979,
+      "logical_frame_hz": 6999.7,
+      "error_delta": 0,
+      "recovery_delta": 0
+    }
+  ],
+  "notes": [
+    "Page 7 frame counter is logical only. No optical exposure or USB report timing measured.",
+    "Page 4 obtained later, so combined count is not a same-time loss ratio."
+  ]
+}

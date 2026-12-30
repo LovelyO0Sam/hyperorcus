@@ -1,0 +1,431 @@
+{
+  "W134_ring_native_init": {
+    "empty": true,
+    "ordinary_native_payload_storage_bytes": 32,
+    "read_and_write_at_start": true,
+    "record_bytes": 4,
+    "slots": 8
+  },
+  "comparison": {
+    "actual_native_queue_init": [
+      [
+        "0xe07f206",
+        "movs",
+        "r3, #8"
+      ],
+      [
+        "0xe07f208",
+        "movs",
+        "r2, #4"
+      ],
+      [
+        "0xe07f20a",
+        "ldr",
+        "r1, [pc, #0xc0]"
+      ],
+      [
+        "0xe07f20c",
+        "ldr",
+        "r0, [pc, #0xc0]"
+      ],
+      [
+        "0xe07f20e",
+        "bl",
+        "#0xe0855fc"
+      ]
+    ],
+    "automatic_C_init_scope_begins_after_actual_4x8_config": true,
+    "copied_completion_veneer_is_same_target": true,
+    "known_Ghidra_entries": [
+      {
+        "aliases": [
+          "source_publish"
+        ],
+        "entry": "0xe06df88",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe06df88",
+            "end_exclusive": "0xe06e018"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "usb_event_post",
+          "Post USB software event",
+          "usbd_event_carrier (role only)"
+        ],
+        "entry": "0xe077294",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe077294",
+            "end_exclusive": "0xe0772ac"
+          },
+          {
+            "begin": "0xe077294",
+            "end_exclusive": "0xe0772dc"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "motion_producer",
+          "existing normal producer guard and shared side-byte store"
+        ],
+        "entry": "0xe07eee0",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe07eee0",
+            "end_exclusive": "0xe07ef0a"
+          },
+          {
+            "begin": "0xe07eee0",
+            "end_exclusive": "0xe07ef46"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "motion_worker"
+        ],
+        "entry": "0xe07ef64",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe07ef64",
+            "end_exclusive": "0xe07ef88"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "motion_queue_init"
+        ],
+        "entry": "0xe07f212",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe07f212",
+            "end_exclusive": "0xe07f21a"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "ordinary_registered_iface_ready_callback"
+        ],
+        "entry": "0xe08053c",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe08053c",
+            "end_exclusive": "0xe08055a"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "mouse_sof_noop",
+          "Mouse user software SOF callback",
+          "ordinary_mouse_class_sof_callback"
+        ],
+        "entry": "0xe080596",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe080596",
+            "end_exclusive": "0xe080598"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "class_sof_wrapper",
+          "HID class SOF wrapper",
+          "usbd_hid_sof"
+        ],
+        "entry": "0xe0824a6",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe0824a6",
+            "end_exclusive": "0xe0824b4"
+          },
+          {
+            "begin": "0xe0824a6",
+            "end_exclusive": "0xe0824b6"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "desc_prepare",
+          "Ordinary HID application send boundary",
+          "hid_dev_submit_report"
+        ],
+        "entry": "0xe082684",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe082684",
+            "end_exclusive": "0xe082694"
+          },
+          {
+            "begin": "0xe082684",
+            "end_exclusive": "0xe082718"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "app_complete",
+          "Ordinary mouse application completion (copied code)"
+        ],
+        "entry": "0x23002c5c",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe08b574",
+            "end_exclusive": "0xe08b598"
+          },
+          {
+            "begin": "0xe08b574",
+            "end_exclusive": "0xe08b5cc"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "usb_consumer"
+        ],
+        "entry": "0x23002cbc",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe08b5d4",
+            "end_exclusive": "0xe08b60e"
+          }
+        ]
+      },
+      {
+        "aliases": [
+          "app_complete_outer",
+          "Original mouse class callback veneer (copied code)"
+        ],
+        "entry": "0x23004ea8",
+        "known_bounded_intervals": [
+          {
+            "begin": "0xe08d7c0",
+            "end_exclusive": "0xe08d7c4"
+          },
+          {
+            "begin": "0xe08d7c0",
+            "end_exclusive": "0xe08d7c8"
+          }
+        ]
+      }
+    ],
+    "known_class_lifecycle_ready_writes": [
+      [
+        "0xe08053c",
+        "push",
+        "{r4, lr}"
+      ],
+      [
+        "0xe08053e",
+        "mov",
+        "r4, r1"
+      ],
+      [
+        "0xe080540",
+        "bl",
+        "#0xe0731a8"
+      ],
+      [
+        "0xe080544",
+        "ldrb.w",
+        "r3, [r0, #0x5a]"
+      ],
+      [
+        "0xe080548",
+        "cmp",
+        "r3, r4"
+      ],
+      [
+        "0xe08054a",
+        "beq",
+        "#0xe080558"
+      ],
+      [
+        "0xe08054c",
+        "strb.w",
+        "r4, [r0, #0x5a]"
+      ],
+      [
+        "0xe080550",
+        "cbz",
+        "r4, #0xe080558"
+      ],
+      [
+        "0xe080552",
+        "movs",
+        "r3, #1"
+      ],
+      [
+        "0xe080554",
+        "strb.w",
+        "r3, [r0, #0x58]"
+      ],
+      [
+        "0xe080558",
+        "pop",
+        "{r4, pc}"
+      ]
+    ],
+    "known_generic_SOFTWARE_sof_wrapper": [
+      [
+        "0xe0824a6",
+        "ldr",
+        "r0, [r0, #0x10]"
+      ],
+      [
+        "0xe0824a8",
+        "ldr",
+        "r3, [r0, #0x10]"
+      ],
+      [
+        "0xe0824aa",
+        "ldr",
+        "r3, [r3, #4]"
+      ],
+      [
+        "0xe0824ac",
+        "ldr",
+        "r3, [r3, #0x20]"
+      ],
+      [
+        "0xe0824ae",
+        "cbz",
+        "r3, #0xe0824b2"
+      ],
+      [
+        "0xe0824b0",
+        "bx",
+        "r3"
+      ],
+      [
+        "0xe0824b2",
+        "bx",
+        "lr"
+      ]
+    ],
+    "known_source_consumer_length_type_prefix": [
+      [
+        "0xe08b5ea",
+        "ldrb",
+        "r3, [r0, #5]"
+      ],
+      [
+        "0xe08b5ec",
+        "ldrb",
+        "r2, [r0, #4]"
+      ],
+      [
+        "0xe08b5ee",
+        "subs",
+        "r3, #2"
+      ],
+      [
+        "0xe08b5f0",
+        "cmp",
+        "r3, #7"
+      ]
+    ],
+    "no_new_verified_sample_identity_or_ready_notification": true,
+    "registered_mouse_sof_is_noop": true
+  },
+  "deepseek_pins": {
+    "0x0e06df88.c": "1701e706a491a4bcbd5ebf423bf5a010d452243c05a26a9ba78f052482733cd3",
+    "0x0e077294.c": "185b07516d84e6034b0e8fbe29ece3c39912b854bb97fd5cdfbfdc74d51f9a86",
+    "0x0e07eee0.c": "487d909502d202c502b1d7cbe89ddada8280969be6f150e3c3e0f7d85c9f513a",
+    "0x0e07ef64.c": "b377439b8d6c77cd3e1aae5c3bba2faddc9d9e01086c34e6961e19a7fff8447d",
+    "0x0e07f212.c": "b45323b181aee3940a968657b7ec289fb5b2ff02f12cd21c6b8b21ed5da4aefa",
+    "0x0e08053c.c": "8505e3cc80869170e0bac5ba6d72e87b142e74cd042c95edaacdd6be273648bb",
+    "0x0e080596.c": "f1863192d3ad3615ecad90554862349e792a982eb62bd322ad8035feceaf9d51",
+    "0x0e0824a6.c": "f7b7465654856eda19c327c9ddb16a8489753783eaa65f85d9389be51b11c83d",
+    "0x0e082684.c": "0cbd0719df21540763272103ecd2f697005db8afb4eb8ccf8189c50a7e2ffd5d",
+    "0x23002c5c.c": "ac4aa87335e65aa0cd057e07ca0eab8f19ad9ae3e71acc21638baf2021503ff3",
+    "0x23002cbc.c": "431ce55cfa3fae4c7317966e4952734410876afa2042702067f8c9a6a2feed82",
+    "0x23004ea8.c": "a0cce92657fe4ae350ba08193bf1d20f6791c1f6484e89496052bb05f4d386a3"
+  },
+  "erratum": "STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md:15 W134 8x10B is wrong; native 8x4 byte XY + per-slot 4-bit status and transient handoff, with no sample ID or timestamp",
+  "firmware_generated": false,
+  "normal_W134_two_sample_cases": [
+    {
+      "callback_observation": [
+        {
+          "decoded": "01000500fdff",
+          "token": 5
+        },
+        {
+          "decoded": "0100f9ff0900",
+          "token": 5
+        }
+      ],
+      "ordinary_source_reports": [
+        "00000500fdff0000",
+        "0000f9ff09000000"
+      ],
+      "ordinary_status": "0xa0",
+      "per_slot_status_tokens": [
+        5,
+        5
+      ],
+      "physical_USB_completion_not_proven": true,
+      "queued_two_XY_records": "0500fdfff9ff0900"
+    },
+    {
+      "callback_observation": [
+        {
+          "decoded": "01010500fdff",
+          "token": 7
+        },
+        {
+          "decoded": "0101f9ff0900",
+          "token": 7
+        }
+      ],
+      "ordinary_source_reports": [
+        "00000500fdff0000",
+        "0000f9ff09000000"
+      ],
+      "ordinary_status": "0xa8",
+      "per_slot_status_tokens": [
+        7,
+        7
+      ],
+      "physical_USB_completion_not_proven": true,
+      "queued_two_XY_records": "0500fdfff9ff0900"
+    }
+  ],
+  "original_ring_native_init": {
+    "empty": true,
+    "ordinary_native_payload_storage_bytes": 32,
+    "read_and_write_at_start": true,
+    "record_bytes": 4,
+    "slots": 8
+  },
+  "physical_SOF_or_latency_or_sensor_exposure_proven": false,
+  "pins": {
+    "../phase_motion_queue_candidate.py": "92db62ac553d8a7d166a6525d50591bd231278d75581bbd87001ef55768f6975",
+    "DOT-POST-DEEPSEEK-MOUSE/evidence.json": "9ca4feeb518052ed4999321bc15d01151f437ec914348fa657db79b74e3c490a",
+    "STOCK-FUNCTION-MAP-MASTER-V5/master.json": "e4666d75e168f876244e579c7b1bdc46ae3414a65d42f561887027f8a75c2da0",
+    "STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md": "ec095df626b1f37e58259d891c877a0130f474de24a03927c911e0eab04557a2",
+    "STOCK-ORDINARY-USB-PROVENANCE/REPORT.md": "2959002b3cf01b3597350c6ba633baea26a51e896fd011018432ae746c2d0bf1",
+    "STOCK-WIRED-LIFECYCLE-DETAIL/evidence.json": "8c146d87cfefea5611f6bcc8262c8ce5dd6e92d84be74f5e7e9f024c6ab4ed4e",
+    "W113-LAB/verify113.py": "250ba5250a0ac5a307c4f28cf5c1243542295abccdc66564a836d68c89326d07",
+    "W134-LAB/README.md": "5b4b3ce550df3c9d6e9a31a62d0bff2e81b64c475f5d7d3bd5901c93937c95a3",
+    "W134-LAB/audit134.py": "baca256c3fab26e7a968f7d9b92338296b1639a3c51836a6123c6d1d71f3b78b",
+    "W134-LAB/fifo.py": "7bf3c76e5d18efc2b0dd3960953f89f53e9ea8b9fb155dfd614b4daa7ad51899",
+    "W134-LAB/motion.json": "fa754ca24945b5f5ba6e854b18a993a5a48824eccb063b60c734c8d28ed5b2a0",
+    "W157-LAB/evidence.json": "ddcdef3409b2abc800300866200434b5d1c6a1596db4a67a55488aa5fe8b363e",
+    "W158-LAB/audit158.py": "704e5f71aef7a468eb87b1b8ace896f7585b71f05468d369c00bf8d977180907"
+  },
+  "real_device_access": false,
+  "token_changes_with_ordinary_status_even_if_source_payload_same": true,
+  "total_native_W134_cases": 2,
+  "total_native_init_controls": 2,
+  "unique_token_per_sample": false
+}

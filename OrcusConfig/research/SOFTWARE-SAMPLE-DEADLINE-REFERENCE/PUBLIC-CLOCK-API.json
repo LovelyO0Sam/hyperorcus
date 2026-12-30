@@ -1,0 +1,21 @@
+{
+  "repository": "nrfconnect/sdk-zephyr",
+  "commit": "1612683d4010b571be79f21d86edf683aac37679",
+  "scope": "One fixed public SDK revision, normal clock and independent application delayable work only, no upstream polling or target hardware",
+  "sources": [
+    {
+      "path": "include/zephyr/kernel.h",
+      "blob_sha": "e7968bd2f85118ea59de0f59f2f516be6aa042f3",
+      "lines": ["584-593", "1485-1497", "1859-1868", "3826-3840", "3881-3895", "3939-3959"],
+      "meaning": "System tick is fundamental resolution; absolute tick timeout and uptime ticks are normal public APIs; delayable work schedule/reschedule/cancel have explicit return/context semantics and cancellation may not finish a running callback.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/kernel.h"
+    },
+    {
+      "path": "include/zephyr/sys_clock.h",
+      "blob_sha": "5f31d585ff139d3fa1efe65a99981963cc7c5685",
+      "lines": ["55-64", "184-192"],
+      "meaning": "Use normal timeout macros and respect actual configured tick conversion rather than inspecting private representation.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/sys_clock.h"
+    }
+  ]
+}

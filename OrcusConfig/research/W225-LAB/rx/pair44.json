@@ -1,0 +1,12 @@
+{
+  "channel": 40,
+  "anchor": 10,
+  "mouse": {
+    "file": "W224.hex",
+    "sha256": "50958f2f55c4b26b35891ac63fd36e536d4d4a970a53ca42c1d9594a64eb0e2e"
+  },
+  "receiver": {
+    "file": "rx/R44.hex",
+    "sha256": "2e6c56a6e44d3ed3b4e156360ba70e0e7282ec59f77e78c66fa592720e57d1a3"
+  }
+}

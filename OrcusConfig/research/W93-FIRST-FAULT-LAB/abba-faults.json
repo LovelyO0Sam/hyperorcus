@@ -1,0 +1,10 @@
+{
+  "model_only": true,
+  "results": {
+    "switch_after_A": true,
+    "late_64": true,
+    "late_74": true,
+    "late_84": true,
+    "rejected": 249
+  }
+}

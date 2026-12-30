@@ -1,0 +1,23 @@
+{
+  "model_only": true,
+  "native_replay": true,
+  "physical_tested": false,
+  "arm_phase_cases": 512,
+  "invalid_gap_cases": 72,
+  "max_sof_slots": 256,
+  "marker_count": 8064,
+  "default_no_tag": 512,
+  "code_layout": {
+    "tag": 587215960,
+    "host": 235689866,
+    "sizes": [
+      90,
+      22,
+      94,
+      88,
+      78
+    ],
+    "marker": 221
+  },
+  "flashable": false
+}

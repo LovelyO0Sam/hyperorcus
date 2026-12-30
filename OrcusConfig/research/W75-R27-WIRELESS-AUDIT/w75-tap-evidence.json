@@ -1,0 +1,19 @@
+{
+  "stock_spi_traces": 96,
+  "changed_recipe_abi_cases": 24,
+  "stock_0742_values_sorted": [
+    20,
+    37,
+    40
+  ],
+  "native_paired_cases": 26,
+  "native_tagged_responses": 10,
+  "native_stock_responses": 10,
+  "tx_budget_exhaustion_pass": true,
+  "rf_tap_cases": 1183,
+  "extra_recipe_abi_cases": 12,
+  "ordinary_ack_scenarios": 8,
+  "ordinary_acknowledged": 208,
+  "hardware_tested": false,
+  "mmio_accesses": 0
+}

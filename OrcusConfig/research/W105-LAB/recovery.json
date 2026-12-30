@@ -1,0 +1,1095 @@
+{
+  "model_only": true,
+  "images": 3,
+  "per_image": 96,
+  "cases": [
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 0,
+      "flag": 0,
+      "identity": 183,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 0,
+      "flag": 0,
+      "identity": 191,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 0,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 0,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 0,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 0,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 1,
+      "flag": 0,
+      "identity": 183,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 1,
+      "flag": 0,
+      "identity": 191,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 1,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 1,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 1,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 0,
+      "success": 1,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 0,
+      "flag": 0,
+      "identity": 183,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 0,
+      "flag": 0,
+      "identity": 191,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 0,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 0,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 0,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 0,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 1,
+      "flag": 0,
+      "identity": 183,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 1,
+      "flag": 0,
+      "identity": 191,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 1,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 1,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 1,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 1,
+      "success": 1,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 0,
+      "flag": 0,
+      "identity": 183,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 0,
+      "flag": 0,
+      "identity": 191,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 0,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 0,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 0,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 0,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 1,
+      "flag": 0,
+      "identity": 183,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 1,
+      "flag": 0,
+      "identity": 191,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 1,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 1,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 1,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 2,
+      "success": 1,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 0,
+      "flag": 0,
+      "identity": 183,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 0,
+      "flag": 0,
+      "identity": 191,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 0,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 0,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 0,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 0,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 1,
+      "flag": 0,
+      "identity": 183,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 1,
+      "flag": 0,
+      "identity": 191,
+      "called": 0,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 1,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 1,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 1,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 1,
+      "counter": 3,
+      "success": 1,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 0,
+      "flag": 0,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 0,
+      "flag": 0,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 0,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 0,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 0,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 0,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 1,
+      "flag": 0,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 1,
+      "flag": 0,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 1,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 1,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 1,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 0,
+      "success": 1,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 0,
+      "flag": 0,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 0,
+      "flag": 0,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 0,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 0,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 0,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 0,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [
+        10
+      ],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 1,
+      "flag": 0,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 1,
+      "flag": 0,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 1,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 1,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 1,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 1,
+      "success": 1,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 0,
+      "flag": 0,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 0,
+      "flag": 0,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 0,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 0,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 0,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 0,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 1,
+      "flag": 0,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 1,
+      "flag": 0,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 1,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 1,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 1,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 2,
+      "success": 1,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 0,
+      "flag": 0,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 0,
+      "flag": 0,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 0,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 0,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 0,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 0,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 0,
+      "sent": [],
+      "reset_branch": true
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 1,
+      "flag": 0,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 1,
+      "flag": 0,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 1,
+      "flag": 0,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 1,
+      "flag": 1,
+      "identity": 183,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 1,
+      "flag": 1,
+      "identity": 191,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    },
+    {
+      "event": 10,
+      "counter": 3,
+      "success": 1,
+      "flag": 1,
+      "identity": 0,
+      "called": 1,
+      "restore_requests": 8,
+      "sent": [],
+      "reset_branch": false
+    }
+  ]
+}

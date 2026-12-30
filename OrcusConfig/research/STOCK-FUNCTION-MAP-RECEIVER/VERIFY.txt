@@ -1,0 +1,1 @@
+PASS: 37 unique ordinary catalogue entries, 5 bounded native groups, evidence scope and call references consistent

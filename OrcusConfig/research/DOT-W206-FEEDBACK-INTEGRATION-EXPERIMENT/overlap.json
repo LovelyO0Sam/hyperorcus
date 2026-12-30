@@ -1,0 +1,319 @@
+{
+  "scope": "separate build edit overlap inventory; no merged image",
+  "old_edit_bytes": 6406,
+  "new_edit_bytes": 7067,
+  "different_reason_overlap_bytes": 4030,
+  "different_reason_pairs": 62,
+  "pairs": [
+    {
+      "old_reason": "read_only",
+      "new_reason": "hw_arm_a",
+      "overlap_bytes": 280
+    },
+    {
+      "old_reason": "timer_control71",
+      "new_reason": "putXY",
+      "overlap_bytes": 241
+    },
+    {
+      "old_reason": "rf_entry76",
+      "new_reason": "hw_arm_b",
+      "overlap_bytes": 222
+    },
+    {
+      "old_reason": "motion_watch",
+      "new_reason": "hw_isr",
+      "overlap_bytes": 183
+    },
+    {
+      "old_reason": "putXY",
+      "new_reason": "motion_hard",
+      "overlap_bytes": 178
+    },
+    {
+      "old_reason": "route_snapshot",
+      "new_reason": "hw_auto_worker",
+      "overlap_bytes": 150
+    },
+    {
+      "old_reason": "route_snapshot",
+      "new_reason": "hw_stop_b",
+      "overlap_bytes": 136
+    },
+    {
+      "old_reason": "rf_boundary78",
+      "new_reason": "hw_arm_b",
+      "overlap_bytes": 128
+    },
+    {
+      "old_reason": "extended0xe086bd6",
+      "new_reason": "motion_watch",
+      "overlap_bytes": 127
+    },
+    {
+      "old_reason": "core71",
+      "new_reason": "extended0xe08702e",
+      "overlap_bytes": 127
+    },
+    {
+      "old_reason": "extended0xe08702e",
+      "new_reason": "motion_watch",
+      "overlap_bytes": 126
+    },
+    {
+      "old_reason": "extended0xe0878e2",
+      "new_reason": "motion_watch",
+      "overlap_bytes": 124
+    },
+    {
+      "old_reason": "motion_watch",
+      "new_reason": "hw_isr_p3",
+      "overlap_bytes": 120
+    },
+    {
+      "old_reason": "motion_watch",
+      "new_reason": "hw_arm_a2",
+      "overlap_bytes": 106
+    },
+    {
+      "old_reason": "rf_apply78",
+      "new_reason": "hw_stop_a",
+      "overlap_bytes": 96
+    },
+    {
+      "old_reason": "spi_entry72",
+      "new_reason": "hw_deferred",
+      "overlap_bytes": 91
+    },
+    {
+      "old_reason": "arm71",
+      "new_reason": "hw_advance",
+      "overlap_bytes": 88
+    },
+    {
+      "old_reason": "forward16",
+      "new_reason": "extended0xe086bd6",
+      "overlap_bytes": 81
+    },
+    {
+      "old_reason": "sof_stamp69",
+      "new_reason": "diag5",
+      "overlap_bytes": 80
+    },
+    {
+      "old_reason": "sof_stamp69",
+      "new_reason": "motion_completion",
+      "overlap_bytes": 77
+    },
+    {
+      "old_reason": "route_snapshot",
+      "new_reason": "hw_stats",
+      "overlap_bytes": 76
+    },
+    {
+      "old_reason": "rf_entry76",
+      "new_reason": "hw_stop_c",
+      "overlap_bytes": 75
+    },
+    {
+      "old_reason": "timer_control71",
+      "new_reason": "getXY",
+      "overlap_bytes": 74
+    },
+    {
+      "old_reason": "motion_completion",
+      "new_reason": "stock_end",
+      "overlap_bytes": 72
+    },
+    {
+      "old_reason": "getXY",
+      "new_reason": "hw_sync_enter",
+      "overlap_bytes": 71
+    },
+    {
+      "old_reason": "rf_owner78",
+      "new_reason": "hw_realign",
+      "overlap_bytes": 71
+    },
+    {
+      "old_reason": "stats",
+      "new_reason": "diag4",
+      "overlap_bytes": 66
+    },
+    {
+      "old_reason": "spi_sample72",
+      "new_reason": "forward16",
+      "overlap_bytes": 62
+    },
+    {
+      "old_reason": "putXY",
+      "new_reason": "hw_sync_enter",
+      "overlap_bytes": 49
+    },
+    {
+      "old_reason": "core71",
+      "new_reason": "motion_completion",
+      "overlap_bytes": 44
+    },
+    {
+      "old_reason": "rf_link76",
+      "new_reason": "hw_arm_a",
+      "overlap_bytes": 40
+    },
+    {
+      "old_reason": "rf_owner78",
+      "new_reason": "hw_wrap",
+      "overlap_bytes": 39
+    },
+    {
+      "old_reason": "rf_restore78",
+      "new_reason": "hw_stop_b2",
+      "overlap_bytes": 36
+    },
+    {
+      "old_reason": "native_rate_release71",
+      "new_reason": "hw_init",
+      "overlap_bytes": 35
+    },
+    {
+      "old_reason": "timer_control71",
+      "new_reason": "dispatch",
+      "overlap_bytes": 32
+    },
+    {
+      "old_reason": "spi_phase72",
+      "new_reason": "hw_page2",
+      "overlap_bytes": 31
+    },
+    {
+      "old_reason": "rf_link76",
+      "new_reason": "hw_stop_a",
+      "overlap_bytes": 30
+    },
+    {
+      "old_reason": "push_bounds",
+      "new_reason": "hw_page2",
+      "overlap_bytes": 28
+    },
+    {
+      "old_reason": "rf_restore78",
+      "new_reason": "hw_wrap",
+      "overlap_bytes": 28
+    },
+    {
+      "old_reason": "init65",
+      "new_reason": "spi_start_clear",
+      "overlap_bytes": 24
+    },
+    {
+      "old_reason": "spi_entry72",
+      "new_reason": "hw_advance",
+      "overlap_bytes": 23
+    },
+    {
+      "old_reason": "dispatch",
+      "new_reason": "hw_sync_enter",
+      "overlap_bytes": 21
+    },
+    {
+      "old_reason": "spi_entry72",
+      "new_reason": "forward16",
+      "overlap_bytes": 20
+    },
+    {
+      "old_reason": "rf_entry76",
+      "new_reason": "hw167_body",
+      "overlap_bytes": 19
+    },
+    {
+      "old_reason": "enqueue85",
+      "new_reason": "hw_start",
+      "overlap_bytes": 16
+    },
+    {
+      "old_reason": "spi_phase72",
+      "new_reason": "dispatch",
+      "overlap_bytes": 16
+    },
+    {
+      "old_reason": "spi_phase72",
+      "new_reason": "boot",
+      "overlap_bytes": 16
+    },
+    {
+      "old_reason": "rf_apply78",
+      "new_reason": "hw167_b2",
+      "overlap_bytes": 16
+    },
+    {
+      "old_reason": "spi_phase72",
+      "new_reason": "block",
+      "overlap_bytes": 16
+    },
+    {
+      "old_reason": "spi_phase72",
+      "new_reason": "clear",
+      "overlap_bytes": 16
+    },
+    {
+      "old_reason": "boot",
+      "new_reason": "diag6",
+      "overlap_bytes": 15
+    },
+    {
+      "old_reason": "clear",
+      "new_reason": "diag6",
+      "overlap_bytes": 15
+    },
+    {
+      "old_reason": "block",
+      "new_reason": "diag6",
+      "overlap_bytes": 15
+    },
+    {
+      "old_reason": "dispatch",
+      "new_reason": "diag6",
+      "overlap_bytes": 14
+    },
+    {
+      "old_reason": "rf_owner78",
+      "new_reason": "hw_advance",
+      "overlap_bytes": 12
+    },
+    {
+      "old_reason": "init65",
+      "new_reason": "hw_init",
+      "overlap_bytes": 8
+    },
+    {
+      "old_reason": "init65",
+      "new_reason": "stock_fallback",
+      "overlap_bytes": 8
+    },
+    {
+      "old_reason": "W166 diagnostic GET",
+      "new_reason": "W167 hardware snapshot/probe/control",
+      "overlap_bytes": 4
+    },
+    {
+      "old_reason": "W134 motion snapshot",
+      "new_reason": "W202 arm after stock dispatch",
+      "overlap_bytes": 4
+    },
+    {
+      "old_reason": "init65 tap",
+      "new_reason": "W168 boot state init",
+      "overlap_bytes": 4
+    },
+    {
+      "old_reason": "native_rate_release71",
+      "new_reason": "hw_cc_offsets",
+      "overlap_bytes": 4
+    },
+    {
+      "old_reason": "stats",
+      "new_reason": "hw_start",
+      "overlap_bytes": 4
+    }
+  ]
+}

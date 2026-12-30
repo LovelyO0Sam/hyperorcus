@@ -1,0 +1,113 @@
+{
+  "op": "burst-pair",
+  "reg": "0x16",
+  "total": 2,
+  "p3_bit7_hits": 2,
+  "any_bit7_hits": 2,
+  "p3_then_p7_bit7": [
+    1,
+    1
+  ],
+  "p3_then_p7_nonzero_delta": 0,
+  "runs": [
+    {
+      "status": 1,
+      "status_name": "ok",
+      "changes": 2,
+      "done": 2,
+      "st17_pre": 94,
+      "first": 191,
+      "last": 191,
+      "min": 36,
+      "max": 36,
+      "total_us": 48,
+      "st17_post": 93,
+      "op": 5,
+      "t_pulse": 11,
+      "t_release": 41,
+      "timestamps": [],
+      "p3": [
+        255,
+        36,
+        191
+      ],
+      "p7": [
+        255,
+        36,
+        191,
+        0,
+        0,
+        0,
+        0
+      ],
+      "p3_bit7": 1,
+      "p7_bit7": 1,
+      "p7_dx": 0,
+      "p7_dy": 0,
+      "t_end1_us": 11,
+      "t_end2_us": 41,
+      "edge_gaps_us": [],
+      "period_median_us": null,
+      "period_fit_us": null,
+      "set_status": "0xa1",
+      "bank": 0,
+      "gap_us": 10,
+      "t_s": 0.042
+    },
+    {
+      "status": 1,
+      "status_name": "ok",
+      "changes": 2,
+      "done": 2,
+      "st17_pre": 93,
+      "first": 191,
+      "last": 191,
+      "min": 36,
+      "max": 36,
+      "total_us": 48,
+      "st17_post": 94,
+      "op": 5,
+      "t_pulse": 11,
+      "t_release": 41,
+      "timestamps": [],
+      "p3": [
+        255,
+        36,
+        191
+      ],
+      "p7": [
+        255,
+        36,
+        191,
+        0,
+        0,
+        0,
+        0
+      ],
+      "p3_bit7": 1,
+      "p7_bit7": 1,
+      "p7_dx": 0,
+      "p7_dy": 0,
+      "t_end1_us": 11,
+      "t_end2_us": 41,
+      "edge_gaps_us": [],
+      "period_median_us": null,
+      "period_fit_us": null,
+      "set_status": "0xa1",
+      "bank": 7,
+      "gap_us": 10,
+      "t_s": 0.285
+    }
+  ],
+  "device": {
+    "op": "info",
+    "status": "0xa1",
+    "schema": "0x022f",
+    "firmware": "W234b",
+    "is_w234": true,
+    "is_w234b": true,
+    "hw_status": 107,
+    "hw_op": 88,
+    "hw_mode": 0
+  }
+}

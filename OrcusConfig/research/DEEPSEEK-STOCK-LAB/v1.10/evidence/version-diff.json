@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "baseline": "whole-firmware 0.0.1.9 full readable stock set",
+  "current": "1.10 official readable stock set",
+  "images": {
+    "mouse_cpurad": {
+      "old_raw_sha256": "bd05f978dd78683b8fe03d2f52423152eeb26f9d615332342f402f2c44afe5e6",
+      "new_raw_sha256": "403cce67e02284e34b713746a8afb9ec216cea9aa8a31b5a47e255d23e27a7b4",
+      "old_raw_bytes": 175780,
+      "new_raw_bytes": 176020,
+      "raw_length_delta": 240,
+      "binary_identical": false,
+      "differing_byte_count_same_offset": 144531,
+      "old_functions": 1663,
+      "new_functions": 1663,
+      "old_thunks": 134,
+      "new_thunks": 132,
+      "old_instructions": 67388,
+      "new_instructions": 67139,
+      "old_instruction_bytes": 172770,
+      "new_instruction_bytes": 171958
+    },
+    "receiver_cpuapp": {
+      "old_raw_sha256": "aa20483da7eb8559fc92601a7ad05407e05e36c405ea5b1ea04d243f487c98d6",
+      "new_raw_sha256": "aa20483da7eb8559fc92601a7ad05407e05e36c405ea5b1ea04d243f487c98d6",
+      "old_raw_bytes": 43076,
+      "new_raw_bytes": 43076,
+      "raw_length_delta": 0,
+      "binary_identical": true,
+      "differing_byte_count_same_offset": 0,
+      "old_functions": 442,
+      "new_functions": 442,
+      "old_thunks": 10,
+      "new_thunks": 10,
+      "old_instructions": 11957,
+      "new_instructions": 11957,
+      "old_instruction_bytes": 31442,
+      "new_instruction_bytes": 31442,
+      "differing_bytes": [],
+      "function_start_set_identical": true
+    },
+    "receiver_cpurad": {
+      "old_raw_sha256": "67be7786631c3a5cbc19ac12c6cc7df9593825f7a1099b4955b577af384a0457",
+      "new_raw_sha256": "008a39fc321a51cf1c42bab6c496074d435456bbc4153124571969af7dfe7117",
+      "old_raw_bytes": 93572,
+      "new_raw_bytes": 93572,
+      "raw_length_delta": 0,
+      "binary_identical": false,
+      "differing_byte_count_same_offset": 1,
+      "old_functions": 1126,
+      "new_functions": 1126,
+      "old_thunks": 94,
+      "new_thunks": 94,
+      "old_instructions": 31950,
+      "new_instructions": 31950,
+      "old_instruction_bytes": 82794,
+      "new_instruction_bytes": 82794,
+      "differing_bytes": [
+        {
+          "address": "0xe0b3101",
+          "old": "0x9",
+          "new": "0xa"
+        }
+      ],
+      "function_start_set_identical": true,
+      "changed_data_word": {
+        "address": "0xe0b3100",
+        "old": "0x36000901",
+        "new": "0x36000a01",
+        "old_bytes": "01 09 00 36",
+        "new_bytes": "01 0a 00 36",
+        "referenced_by_function": "0x0e0b2ec4",
+        "usage": "case 0x81 copies this word to response buffer at puVar18+8"
+      }
+    }
+  },
+  "mouse_function_mapping": {
+    "method": "non-thunk raw-flash functions; unique normalized first-8-instruction signature with full-sequence similarity >=0.85, plus unique exact full normalized sequence; one-to-one candidates; longest monotonic subset",
+    "old_normal_flash_functions": 1409,
+    "new_normal_flash_functions": 1411,
+    "anchors": 1266,
+    "equal_normalized_instruction_sequences": 1255,
+    "different_normalized_instruction_sequences": 11,
+    "unmatched_old": 143,
+    "unmatched_new": 145,
+    "mapping_tsv": "evidence/mouse-1.09-to-1.10-functions.tsv"
+  },
+  "verified_changes": {
+    "new_cpuapp_validation_block": {
+      "new_functions": {
+        "0x0e06c350": "CRC-32 over application-core range; polynomial 0xedb88320",
+        "0x0e06c394": "write-and-verify wrapper around a 0x0e08480a memcpy call",
+        "0x0e06c3c4": "application-core signature/CRC check, conditional patch writes, and 16-byte record update",
+        "0x0e080382": "memory/cache preparation helper before comparison",
+        "0x0e080396": "helper calling 0x0e080382 then byte comparison"
+      },
+      "application_core_range": [
+        "0x0e030000",
+        "0x0e037f00"
+      ],
+      "signature_addresses": [
+        "0x0e0349c0",
+        "0x0e037f00"
+      ],
+      "comparison_sources": [
+        "0x0e089f63",
+        "0x0e089f73",
+        "0x0e089f83"
+      ],
+      "expected_crc32": [
+        "0x9c10236c",
+        "0x3b43cfb5"
+      ],
+      "recognized_variants": {
+        "signature_0x0e089f63": {
+          "compared_at": "0x0e0349c0",
+          "length": 16,
+          "expected_crc32": "0x3b43cfb5"
+        },
+        "signature_0x0e089f73": {
+          "compared_at": "0x0e0349c0",
+          "length": 16,
+          "expected_crc32": "0x9c10236c",
+          "already_patched_check": {
+            "address": "0x0e037f00",
+            "length": 96,
+            "source": "0x0e089f83"
+          }
+        }
+      },
+      "conditional_write_targets": {
+        "0x0e0349c0": "16 bytes from 0x0e089f63",
+        "0x0e037f00": "96 bytes from 0x0e089f83"
+      },
+      "write_helper_chain": "0x0e06c394 -> vtable +4 at 0x0e08480a -> memcpy (0x0e088668) to 0x0e000000 + offset -> memory barrier and 0x0e080396 verification",
+      "record_address": "0x0e1ff7f0",
+      "record_magic": "0x43505546",
+      "record_counter_max": 3,
+      "status_address": "0x2300e1bb",
+      "caller_old": "0x0e06e840",
+      "caller_new": "0x0e06e864",
+      "caller_extra_call_target": "0x0e06c3c4",
+      "binary_constant_search": {
+        "0xedb88320": {
+          "old": 0,
+          "new": 1
+        },
+        "0x0e030000": {
+          "old": 0,
+          "new": 1
+        },
+        "0x0e0349c0": {
+          "old": 0,
+          "new": 1
+        },
+        "0x0e037f00": {
+          "old": 0,
+          "new": 2
+        },
+        "0x0e1ff7f0": {
+          "old": 0,
+          "new": 1
+        },
+        "0x43505546": {
+          "old": 0,
+          "new": 1
+        },
+        "0x9c10236c": {
+          "old": 0,
+          "new": 1
+        },
+        "0x3b43cfb5": {
+          "old": 0,
+          "new": 1
+        }
+      },
+      "interpretation": "New CPURAD boot-time logic that recognizes two application-core firmware variants by byte signatures and CRC-32, conditionally copies a 16-byte block and a 96-byte block into the application-core image, and updates a 16-byte magic/counter record. The 96-byte block decodes as Thumb code that touches 0x5f99c000 and 0xe000e100 register ranges. The 1.10 mouse installer supplies only the CPURAD image, so the application-core bytes at 0x0e030000 are not part of the readable 1.10 package."
+    },
+    "shutdown_path": {
+      "old_function": "0x0e06d538",
+      "new_function": "0x0e06d56c",
+      "deviation": "The 1.09 shutdown function sets two fields to 1 at offsets +0x44 and +0x20044 of the object loaded from DAT_0e06d66c. The 1.10 successor retains the surrounding call sequence but omits those stores; no write with offset 0x20044 remains in the 1.10 mouse image."
+    },
+    "inlining_or_outlining_only": [
+      {
+        "old": [
+          "0x0e06a0a4",
+          "0x0e06a0dc"
+        ],
+        "new": "0x0e072d8c",
+        "note": "two old helper bodies are inlined at the end of the 1.10 motion callback"
+      },
+      {
+        "old": [
+          "0x0e073588"
+        ],
+        "new": "0x0e07381c",
+        "note": "old wrapper is inlined into the 1.10 scheduler function"
+      },
+      {
+        "old_inline_blocks": "0x0e08c980",
+        "new_helpers": [
+          "0x0e08be8c",
+          "0x0e08ca4c"
+        ],
+        "note": "two inline blocks were outlined as helper functions"
+      }
+    ],
+    "layout": {
+      "old_mouse_hex_bytes": 494603,
+      "new_mouse_hex_bytes": 495249,
+      "old_raw_end": "0x0e091ea4",
+      "new_raw_end": "0x0e091f94",
+      "raw_growth_bytes": 240,
+      "old_copy_sources": [
+        "0x0e08a570",
+        "0x0e08f2f8"
+      ],
+      "new_copy_sources": [
+        "0x0e08a660",
+        "0x0e08f3e8"
+      ],
+      "copy_destinations_unchanged": [
+        "0x23001c58",
+        "0x230069e0"
+      ],
+      "copy_sizes_unchanged": [
+        "0x4d88",
+        "0x2b98"
+      ]
+    }
+  }
+}

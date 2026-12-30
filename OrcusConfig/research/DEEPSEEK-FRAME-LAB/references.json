@@ -1,0 +1,89 @@
+{
+  "retrieved": "2026-12-27",
+  "stock_orcus": {
+    "path": "bin/source/firmware/ORCUS/mouse/DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+    "sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+    "note": "ORCUS ZERO / Crystal 8K 0.0.1.9 CPURAD image; read-only offline replay"
+  },
+  "dot_latest_source": {
+    "path": "research/W60-RING-BOUNDS-LAB/mouse23.py",
+    "sha256": "d4efaa18b6ee36ff54781800d8128eae376386cbca35737b1744fb069cbee0bf",
+    "readme": "research/W60-RING-BOUNDS-LAB/README.md",
+    "readme_sha256": "c239c74da3e488321f7c4c79a80467c9bbc7a125da2a0fcf8444c1f71e942223",
+    "observed_profile": "bank6 06:53=03, 06:62=03, 06:6D=8F, 06:6E=70; bank7 07:42=19; 0D:48=FC; per-frame C041/C040 gate plus extended C219; P0.08 level sampled at 56/74/84/91/106 us",
+    "note": "Not modified. Only read for integration context."
+  },
+  "flash_motion_lab": {
+    "path": "research/FLASH-MOTION-LAB",
+    "report": "HARDWARE-CAPTURE-REPORT.md",
+    "plan": "EXPERIMENT-PLAN.md",
+    "note": "Establishes unique candidate DPPI channel 3 for GPIOTE130->GRTC and GRTC CC7/13/14; not overwritten."
+  },
+  "public_references": {
+    "Nuitfanee_PAW3950_PAW3955_Frame_Sync": {
+      "url": "https://github.com/Nuitfanee/PAW3950-PAW3955-Frame-Sync",
+      "commit_or_blob": "README.md blob d4e433abdb6203bdf1eedb0080c0072c6da40600 (only README.md and README.en.md in repo at retrieval)",
+      "claims": [
+        "Design document only; no firmware/driver code, tests, or hardware capture data.",
+        "Per-frame C0 41 -> C0 40 -> 16 burst with 07:42=19, 06:53=03, 06:62=03, 06:6D=8F, 06:6E=70; 0D:48=FC.",
+        "Does not explain what 07:40.bit0 does; does not mention MOTION pin; says actual exposure phase requires independent verification."
+      ]
+    },
+    "XBAB_SensorLock_article": {
+      "url": "https://xbabtech.com/blog/sensorlock/",
+      "claims": [
+        "SensorLock synchronizes USB polls, MCU-MCU wireless, SPI reads and sensor frame captures.",
+        "PAW3950/PAW3955 do not have the Viper V4 Pro sensor's additional hardware Frame Sync; SensorLock controls sensor frame timing in firmware.",
+        "Does not disclose registers, pins, algorithm, protection band, or recovery; no mention of MOTION pin.",
+        "Motion Sync is a buffering/scaling algorithm that requires periodic SPI reads and does not change sensor frame rate; adds up to about one poll interval of latency."
+      ]
+    },
+    "Hyperdrako": {
+      "repo": "https://gitlab.jaceee.dev/open/hyperdrako",
+      "local_main_commit": "e7f20141060e25bacd06ced45dd6f028eb94f40b",
+      "dev_source_snapshot": "D:/code/hyperdrako_dev_mouse_motion.c (dev 54d2896 snapshot; sha256 a197326aad2345b6086f455415eb9daab56e2adf7753dfe9b90542fed1002e7b)",
+      "key_findings": [
+        "Frame lock on PAW3950 + nRF54H20: MOTION edge hardware-captured, 07:42 period actuator, PI + first-order sigma-delta, baseline calibration, write guard.",
+        "hc_wire(): GPIOTE130 PUBLISH_IN -> DPPIC130 ch3; DPPIC134 CHENSET ch3; PPIB bridge 0x5F925000 SEND[27] -> 0x5F9BD000 RECEIVE[3]; TIMER132 SUBSCRIBE_CAPTURE[4]=0x80000003. Proves single-channel fan-out to a second APB on another nRF54H20 board.",
+        "Write guard [-10,+4] us around predicted frame edge; writes near frame edge were followed by ~2.5 s sensor stalls.",
+        "MOTION pin falls when a frame's data is ready; edges may be absent at low speed/rest; clock wanders ~3% over hours."
+      ]
+    },
+    "Qiye_ViperV4Pro_OpenConfig": {
+      "url": "https://github.com/Qiye-Theideamaker/ViperV4Pro-OpenConfig",
+      "commit": "0e6755004a741f1e99e2afa79c5744ff5e336b67",
+      "file": "tools/PatchBuilderV7.cs",
+      "finding": "Uses bank7 07:40=0x41 ... 0x40 bracket around timing-related writes; no 07:42 phase loop, no MOTION feedback."
+    },
+    "Qiye_ViperV3Pro_OpenConfig": {
+      "url": "https://github.com/Qiye-Theideamaker/ViperV3Pro-OpenConfig",
+      "commit": "a9a24e48fd6953bcd3ecd6a2b017312a11182c02",
+      "file": "OpenV3Pro/openv3_stage3.c",
+      "finding": "GPIOTE7 P1.00 MOTION/Frame falling edge -> PPI12 -> TIMER4 capture CC4; 07:42 writes bracketed by 07:40=0x41 unlock / 0x40 lock; 5 two-byte writes; protection via safe window; idle 6 reads then restore nominal; no 07:40 per-frame gate."
+    },
+    "qimosakuyu_ViperV3ProFirmwareTools": {
+      "url": "https://github.com/qimosakuyu/ViperV3ProFirmwareTools",
+      "commit": "93a6f7ed17fb177e60e2b2134d048ff30aaf9f48",
+      "file": "framesync_v3p.c",
+      "finding": "nRF52840 PPI ch8 GPIOTE -> TIMER4 capture; 07:42-only writes (bank7 select, 07:42, bank0 select); no 07:40; restore_pending / dirty_p / fault latch."
+    },
+    "ChuJianXx_v6s_research": {
+      "path": "D:/code/v6s-research (local commit fd3446811f1baf68e3c9e1201e2e8b96f0ad5282)",
+      "report": "docs/reports/Hyperdrako帧同步复核与后续工作单-20261220.md (sha256 7ec52f701a67f26ca37b7232b0de2aa6952894adfa01abef234f363a2027f060)",
+      "finding": "Confirms Hyperdrako uses MOTION only on frames with motion data, not a constant per-frame signal; 07:42 is period executor, not PLL register; warns against copying gains/addresses."
+    },
+    "Nuitfanee_SuperLamzu": {
+      "path": "D:/SuperLamzu (local commit d4c90dc3113ef09729ec0aee48ad9d1675d15ba3)",
+      "file": "superlamzu/frame_timing.py (sha256 c04a1494f1d3b412715bbb1cc6753e3a5dba3adae8cdc8f8860056c706eef02c)",
+      "finding": "Third-party PAW3955 recipe model: U=07:42, slow=06:53, fast=06:62; fixed requires slow==fast; nominal period = U*fast*1.25 us; nominal FPS range 800000/(U*slow)..800000/(U*fast). Model only, not ORCUS datasheet."
+    },
+    "PAW3950_datasheet_notes": {
+      "path": "D:/code/hyperdrako/out/analysis/paw3950_datasheet_notes.md (sha256 43022d8c45aa020ccddff903d44d6879067cf53a605bc6058adc3b63c9a21876)",
+      "finding": "MOTION pin active-low asserts when motion data available and clears on read; with Motion Sync off pin low whenever delta non-zero; with Motion Sync on host must poll at fixed interval +-2% whenever pin low and read twice; max 1 kHz HP/LP, 8 kHz corded; Motion Sync does not change frame rate."
+    },
+    "paw3950_sdk_modes": {
+      "path": "D:/code/xa25/paw3950_sdk_modes.c (sha256 2414064cc6d1938819870cfd4583c6be44cdbc33aa961089360c6f23c1e54334)",
+      "finding": "SDK init holds 07:40=0x41 across the whole multi-bank init and clears 0x40 much later, matching ORCUS stock bracket pattern."
+    }
+  }
+}

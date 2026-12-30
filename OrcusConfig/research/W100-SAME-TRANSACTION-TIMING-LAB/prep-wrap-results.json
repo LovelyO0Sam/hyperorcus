@@ -1,0 +1,428 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "cases": 60,
+  "accepted": 9,
+  "cases_detail": [
+    {
+      "base": 1000,
+      "delta": 0,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": true
+    },
+    {
+      "base": 1000,
+      "delta": 0,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 0,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 0,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 2,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": true
+    },
+    {
+      "base": 1000,
+      "delta": 2,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 2,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 2,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 124,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": true
+    },
+    {
+      "base": 1000,
+      "delta": 124,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 124,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 124,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 125,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 125,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 125,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": 125,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": -1,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": -1,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": -1,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 1000,
+      "delta": -1,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 0,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": true
+    },
+    {
+      "base": 4294967294,
+      "delta": 0,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 0,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 0,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 2,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": true
+    },
+    {
+      "base": 4294967294,
+      "delta": 2,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 2,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 2,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 124,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": true
+    },
+    {
+      "base": 4294967294,
+      "delta": 124,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 124,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 124,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 125,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 125,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 125,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": 125,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": -1,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": -1,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": -1,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4294967294,
+      "delta": -1,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 0,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": true
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 0,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 0,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 0,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 2,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": true
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 2,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 2,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 2,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 124,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": true
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 124,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 124,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 124,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 125,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 125,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 125,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": 125,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": -1,
+      "flags0": 0,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": -1,
+      "flags0": 0,
+      "flags1": 2147483648,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": -1,
+      "flags0": 1073741824,
+      "flags1": 0,
+      "accepted": false
+    },
+    {
+      "base": 4503599627370494,
+      "delta": -1,
+      "flags0": 1073741824,
+      "flags1": 2147483648,
+      "accepted": false
+    }
+  ]
+}

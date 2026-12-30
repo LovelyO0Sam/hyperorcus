@@ -1,0 +1,36 @@
+{
+  "stale_peek": {
+    "delivered_stale_peek": "0001020304050607",
+    "queue_empty": true,
+    "retained_submission": true
+  },
+  "direct_report_epoch": {
+    "direct_sent": "4200000000000000",
+    "queued_before_completion": "0582010203040506",
+    "queued_lost_without_submit": true,
+    "pending_after": 0,
+    "hardware_tested": false
+  },
+  "disconnect_busy_lifecycle": {
+    "after_disconnect": [
+      1,
+      0,
+      0
+    ],
+    "after_configure": [
+      0,
+      2,
+      0
+    ]
+  },
+  "stale_failure_release": {
+    "stale_failure_releases_new_owner": true,
+    "new_descriptor_still_pending": true,
+    "busy_cleared": 0,
+    "model_only": true
+  },
+  "both_images_same": true,
+  "model_only": true,
+  "actual_hardware_schedule": false,
+  "firmware_generated": false
+}

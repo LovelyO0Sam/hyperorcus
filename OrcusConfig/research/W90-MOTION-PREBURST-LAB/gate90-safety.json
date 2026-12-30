@@ -1,0 +1,166 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "worker": {
+    "full_sessions": 3,
+    "rejected": 5,
+    "queue_retry": 1,
+    "deferred_fault_restore": 1,
+    "actual_event_dispatch": 1,
+    "bounded_recovery_lockout": 1,
+    "no_sof": 1,
+    "stale_rate": 1,
+    "idle": 1,
+    "lift": 1,
+    "bad_quality": 1,
+    "mode": 1,
+    "remaining_pool_total": 64,
+    "native_worker_and_queue_mocked": true,
+    "physical_timing_measured": false,
+    "hardware_tested": false,
+    "firmware_generated": false
+  },
+  "wired": {
+    "direct_cases": 1600,
+    "interleave_cases": 150,
+    "old_duplicate_final_head_cases": 50,
+    "new_duplicate_final_head_cases": 0,
+    "busy_nonempty_instructions_saved": [
+      102
+    ],
+    "empty_free_extra_instructions": [
+      3
+    ],
+    "physical_usb_tested": false,
+    "synthetic_preemption": true
+  },
+  "tail_queue": {
+    "backlog_cases": 128,
+    "capacity": 8,
+    "overflow_on_ninth": true,
+    "native_ring2_init": true,
+    "ring2_dequeue_cases": 8,
+    "ring2_full_push_pop": true,
+    "phase_lifecycle_isolation_cases": 8,
+    "startup_order_cases": 2,
+    "preemption_preserves_order": true,
+    "blocked_waiter_cases": 16,
+    "failed_get_protected": true,
+    "physical_tested": false
+  },
+  "ring_read": {
+    "W60": {
+      "valid": 96,
+      "rejected": 0,
+      "overread": 112
+    },
+    "W61": {
+      "valid": 96,
+      "rejected": 112,
+      "overread": 0
+    },
+    "valid_instruction_delta": [
+      -1
+    ]
+  },
+  "single_status": {
+    "native_status_cases": 1024,
+    "one_read_and_instruction_saved": true,
+    "physical_tested": false
+  },
+  "ordinary": [
+    {
+      "rate": 16,
+      "epoch": 0,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 16,
+      "epoch": 1,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 32,
+      "epoch": 0,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 32,
+      "epoch": 1,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 64,
+      "epoch": 0,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 64,
+      "epoch": 1,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 128,
+      "epoch": 0,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 128,
+      "epoch": 1,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    }
+  ],
+  "recipes": {
+    "spi_cases": 96,
+    "recipe_abi_cases": 42,
+    "downshift_sites": 14
+  }
+}

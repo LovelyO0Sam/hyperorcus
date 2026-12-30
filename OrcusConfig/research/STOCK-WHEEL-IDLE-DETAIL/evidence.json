@@ -1,0 +1,1526 @@
+{
+  "actual_end_to_end_latency_or_full_resume_proven": false,
+  "native_per_image": [
+    {
+      "accepted_lower_launch_fixture": "one_accepted_then_busy",
+      "button_completions": [],
+      "idle_observations": [
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 1,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 3,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 2,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        }
+      ],
+      "idle_trace_counts": {
+        "decoded_motion_callback": 0,
+        "inactive_optional_maintenance": 2,
+        "mode4_normal_launch": 16,
+        "mode4_rebind_wrapper": 0,
+        "mode4_report_selector": 16,
+        "ordinary_button_wheel_worker": 2,
+        "ordinary_mouse_sof_callback": 3,
+        "ordinary_source_publish": 0,
+        "ordinary_timer_irq_software": 16,
+        "ordinary_wheel_scan": 16,
+        "software_sof_class_dispatch": 3
+      },
+      "last_idle_state": {
+        "decoded_motion_count": 0,
+        "ordinary_motion_queue_depth": 0,
+        "ordinary_wheel_flag": true,
+        "pending_wheel": 2
+      },
+      "lower_launch_boundary_count": 1,
+      "normal_logical_direction": 1,
+      "ordinary_software_sof_count": 3,
+      "original_due_software_events": 16,
+      "original_inactive_maintenance_events": 2,
+      "partial_mode4_rebind": null,
+      "recovery_control": {
+        "first_callback_releases_retained_wheel_once": true,
+        "first_ordinary_zero_displacement_callback_report": [
+          "0002000000000000"
+        ],
+        "physical_completion_and_recovery_not_executed": true,
+        "second_zero_callback_no_duplicate": true
+      },
+      "transport_fixture": "wired"
+    },
+    {
+      "accepted_lower_launch_fixture": "already_busy",
+      "button_completions": [
+        {
+          "button_down": true,
+          "wired_wheel_byte": 0
+        },
+        {
+          "button_down": false,
+          "wired_wheel_byte": 0
+        }
+      ],
+      "idle_observations": [
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 1,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 3,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 2,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        }
+      ],
+      "idle_trace_counts": {
+        "decoded_motion_callback": 0,
+        "inactive_optional_maintenance": 2,
+        "mode4_normal_launch": 16,
+        "mode4_rebind_wrapper": 1,
+        "mode4_report_selector": 16,
+        "ordinary_button_wheel_worker": 4,
+        "ordinary_mouse_sof_callback": 4,
+        "ordinary_source_publish": 1,
+        "ordinary_timer_irq_software": 16,
+        "ordinary_wheel_scan": 16,
+        "software_sof_class_dispatch": 4
+      },
+      "last_idle_state": {
+        "decoded_motion_count": 0,
+        "ordinary_motion_queue_depth": 0,
+        "ordinary_wheel_flag": true,
+        "pending_wheel": 2
+      },
+      "lower_launch_boundary_count": 0,
+      "normal_logical_direction": 1,
+      "ordinary_software_sof_count": 4,
+      "original_due_software_events": 16,
+      "original_inactive_maintenance_events": 2,
+      "partial_mode4_rebind": {
+        "existing_opaque_mode_service_stub": true,
+        "native_rebind_wrapper_only": true,
+        "pending_unchanged": true,
+        "physical_resume_not_executed": true
+      },
+      "recovery_control": {
+        "first_callback_releases_retained_wheel_once": true,
+        "first_ordinary_zero_displacement_callback_report": [
+          "0002000000000000"
+        ],
+        "physical_completion_and_recovery_not_executed": true,
+        "second_zero_callback_no_duplicate": true
+      },
+      "transport_fixture": "wired"
+    },
+    {
+      "accepted_lower_launch_fixture": "one_accepted_then_busy",
+      "button_completions": [],
+      "idle_observations": [
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 2,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 3,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 1,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        }
+      ],
+      "idle_trace_counts": {
+        "decoded_motion_callback": 0,
+        "inactive_optional_maintenance": 2,
+        "mode4_normal_launch": 16,
+        "mode4_rebind_wrapper": 0,
+        "mode4_report_selector": 16,
+        "ordinary_button_wheel_worker": 2,
+        "ordinary_mouse_sof_callback": 3,
+        "ordinary_source_publish": 0,
+        "ordinary_timer_irq_software": 16,
+        "ordinary_wheel_scan": 16,
+        "software_sof_class_dispatch": 3
+      },
+      "last_idle_state": {
+        "decoded_motion_count": 0,
+        "ordinary_motion_queue_depth": 0,
+        "ordinary_wheel_flag": true,
+        "pending_wheel": -2
+      },
+      "lower_launch_boundary_count": 1,
+      "normal_logical_direction": -1,
+      "ordinary_software_sof_count": 3,
+      "original_due_software_events": 16,
+      "original_inactive_maintenance_events": 2,
+      "partial_mode4_rebind": null,
+      "recovery_control": {
+        "first_callback_releases_retained_wheel_once": true,
+        "first_ordinary_zero_displacement_callback_report": [
+          "00fe000000000000"
+        ],
+        "physical_completion_and_recovery_not_executed": true,
+        "second_zero_callback_no_duplicate": true
+      },
+      "transport_fixture": "wired"
+    },
+    {
+      "accepted_lower_launch_fixture": "already_busy",
+      "button_completions": [
+        {
+          "button_down": true,
+          "wired_wheel_byte": 0
+        },
+        {
+          "button_down": false,
+          "wired_wheel_byte": 0
+        }
+      ],
+      "idle_observations": [
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 2,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 3,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 1,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        }
+      ],
+      "idle_trace_counts": {
+        "decoded_motion_callback": 0,
+        "inactive_optional_maintenance": 2,
+        "mode4_normal_launch": 16,
+        "mode4_rebind_wrapper": 1,
+        "mode4_report_selector": 16,
+        "ordinary_button_wheel_worker": 4,
+        "ordinary_mouse_sof_callback": 4,
+        "ordinary_source_publish": 1,
+        "ordinary_timer_irq_software": 16,
+        "ordinary_wheel_scan": 16,
+        "software_sof_class_dispatch": 4
+      },
+      "last_idle_state": {
+        "decoded_motion_count": 0,
+        "ordinary_motion_queue_depth": 0,
+        "ordinary_wheel_flag": true,
+        "pending_wheel": -2
+      },
+      "lower_launch_boundary_count": 0,
+      "normal_logical_direction": -1,
+      "ordinary_software_sof_count": 4,
+      "original_due_software_events": 16,
+      "original_inactive_maintenance_events": 2,
+      "partial_mode4_rebind": {
+        "existing_opaque_mode_service_stub": true,
+        "native_rebind_wrapper_only": true,
+        "pending_unchanged": true,
+        "physical_resume_not_executed": true
+      },
+      "recovery_control": {
+        "first_callback_releases_retained_wheel_once": true,
+        "first_ordinary_zero_displacement_callback_report": [
+          "00fe000000000000"
+        ],
+        "physical_completion_and_recovery_not_executed": true,
+        "second_zero_callback_no_duplicate": true
+      },
+      "transport_fixture": "wired"
+    },
+    {
+      "accepted_lower_launch_fixture": "one_accepted_then_busy",
+      "button_completions": [],
+      "idle_observations": [
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 1,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 3,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 2,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        }
+      ],
+      "idle_trace_counts": {
+        "decoded_motion_callback": 0,
+        "inactive_optional_maintenance": 2,
+        "mode4_normal_launch": 16,
+        "mode4_rebind_wrapper": 0,
+        "mode4_report_selector": 16,
+        "ordinary_button_wheel_worker": 2,
+        "ordinary_mouse_sof_callback": 0,
+        "ordinary_source_publish": 0,
+        "ordinary_timer_irq_software": 16,
+        "ordinary_wheel_scan": 16,
+        "software_sof_class_dispatch": 0
+      },
+      "last_idle_state": {
+        "decoded_motion_count": 0,
+        "ordinary_motion_queue_depth": 0,
+        "ordinary_wheel_flag": true,
+        "pending_wheel": 2
+      },
+      "lower_launch_boundary_count": 1,
+      "normal_logical_direction": 1,
+      "ordinary_software_sof_count": 0,
+      "original_due_software_events": 16,
+      "original_inactive_maintenance_events": 2,
+      "partial_mode4_rebind": null,
+      "recovery_control": {
+        "first_callback_releases_retained_wheel_once": true,
+        "first_ordinary_zero_displacement_callback_report": [
+          [
+            8,
+            "0000000210000000"
+          ]
+        ],
+        "physical_completion_and_recovery_not_executed": true,
+        "second_zero_callback_no_duplicate": true
+      },
+      "transport_fixture": "wireless"
+    },
+    {
+      "accepted_lower_launch_fixture": "already_busy",
+      "button_completions": [
+        {
+          "button_down": true,
+          "normal_button_kind": 7
+        },
+        {
+          "button_down": false,
+          "normal_button_kind": 7
+        }
+      ],
+      "idle_observations": [
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 1,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 3,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 2,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": 2
+        }
+      ],
+      "idle_trace_counts": {
+        "decoded_motion_callback": 0,
+        "inactive_optional_maintenance": 2,
+        "mode4_normal_launch": 16,
+        "mode4_rebind_wrapper": 1,
+        "mode4_report_selector": 16,
+        "ordinary_button_wheel_worker": 4,
+        "ordinary_mouse_sof_callback": 0,
+        "ordinary_source_publish": 0,
+        "ordinary_timer_irq_software": 16,
+        "ordinary_wheel_scan": 16,
+        "software_sof_class_dispatch": 0
+      },
+      "last_idle_state": {
+        "decoded_motion_count": 0,
+        "ordinary_motion_queue_depth": 0,
+        "ordinary_wheel_flag": true,
+        "pending_wheel": 2
+      },
+      "lower_launch_boundary_count": 0,
+      "normal_logical_direction": 1,
+      "ordinary_software_sof_count": 0,
+      "original_due_software_events": 16,
+      "original_inactive_maintenance_events": 2,
+      "partial_mode4_rebind": {
+        "existing_opaque_mode_service_stub": true,
+        "native_rebind_wrapper_only": true,
+        "pending_unchanged": true,
+        "physical_resume_not_executed": true
+      },
+      "recovery_control": {
+        "first_callback_releases_retained_wheel_once": true,
+        "first_ordinary_zero_displacement_callback_report": [
+          [
+            8,
+            "0000000201000000"
+          ]
+        ],
+        "physical_completion_and_recovery_not_executed": true,
+        "second_zero_callback_no_duplicate": true
+      },
+      "transport_fixture": "wireless"
+    },
+    {
+      "accepted_lower_launch_fixture": "one_accepted_then_busy",
+      "button_completions": [],
+      "idle_observations": [
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 2,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 3,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 1,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        }
+      ],
+      "idle_trace_counts": {
+        "decoded_motion_callback": 0,
+        "inactive_optional_maintenance": 2,
+        "mode4_normal_launch": 16,
+        "mode4_rebind_wrapper": 0,
+        "mode4_report_selector": 16,
+        "ordinary_button_wheel_worker": 2,
+        "ordinary_mouse_sof_callback": 0,
+        "ordinary_source_publish": 0,
+        "ordinary_timer_irq_software": 16,
+        "ordinary_wheel_scan": 16,
+        "software_sof_class_dispatch": 0
+      },
+      "last_idle_state": {
+        "decoded_motion_count": 0,
+        "ordinary_motion_queue_depth": 0,
+        "ordinary_wheel_flag": true,
+        "pending_wheel": -2
+      },
+      "lower_launch_boundary_count": 1,
+      "normal_logical_direction": -1,
+      "ordinary_software_sof_count": 0,
+      "original_due_software_events": 16,
+      "original_inactive_maintenance_events": 2,
+      "partial_mode4_rebind": null,
+      "recovery_control": {
+        "first_callback_releases_retained_wheel_once": true,
+        "first_ordinary_zero_displacement_callback_report": [
+          [
+            8,
+            "000001fe11000000"
+          ]
+        ],
+        "physical_completion_and_recovery_not_executed": true,
+        "second_zero_callback_no_duplicate": true
+      },
+      "transport_fixture": "wireless"
+    },
+    {
+      "accepted_lower_launch_fixture": "already_busy",
+      "button_completions": [
+        {
+          "button_down": true,
+          "normal_button_kind": 7
+        },
+        {
+          "button_down": false,
+          "normal_button_kind": 7
+        }
+      ],
+      "idle_observations": [
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 2,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": false,
+          "pending_wheel": 0
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 3,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 1,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -1
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 1,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        },
+        {
+          "decoded_motion_count": 0,
+          "logical_phase": 0,
+          "normal_wheel_messages": 0,
+          "ordinary_motion_queue_depth": 0,
+          "ordinary_wheel_flag": true,
+          "pending_wheel": -2
+        }
+      ],
+      "idle_trace_counts": {
+        "decoded_motion_callback": 0,
+        "inactive_optional_maintenance": 2,
+        "mode4_normal_launch": 16,
+        "mode4_rebind_wrapper": 1,
+        "mode4_report_selector": 16,
+        "ordinary_button_wheel_worker": 4,
+        "ordinary_mouse_sof_callback": 0,
+        "ordinary_source_publish": 0,
+        "ordinary_timer_irq_software": 16,
+        "ordinary_wheel_scan": 16,
+        "software_sof_class_dispatch": 0
+      },
+      "last_idle_state": {
+        "decoded_motion_count": 0,
+        "ordinary_motion_queue_depth": 0,
+        "ordinary_wheel_flag": true,
+        "pending_wheel": -2
+      },
+      "lower_launch_boundary_count": 0,
+      "normal_logical_direction": -1,
+      "ordinary_software_sof_count": 0,
+      "original_due_software_events": 16,
+      "original_inactive_maintenance_events": 2,
+      "partial_mode4_rebind": {
+        "existing_opaque_mode_service_stub": true,
+        "native_rebind_wrapper_only": true,
+        "pending_unchanged": true,
+        "physical_resume_not_executed": true
+      },
+      "recovery_control": {
+        "first_callback_releases_retained_wheel_once": true,
+        "first_ordinary_zero_displacement_callback_report": [
+          [
+            8,
+            "000000fe01000000"
+          ]
+        ],
+        "physical_completion_and_recovery_not_executed": true,
+        "second_zero_callback_no_duplicate": true
+      },
+      "transport_fixture": "wireless"
+    }
+  ],
+  "pins": {
+    "STOCK-WHEEL-FUNCTION-DETAIL/evidence.json": "6b02bf1bd0cb6d0686734705b61595b1d38fe94e69cd93bc8d2e79516d1c92e0",
+    "STOCK-WHEEL-FUNCTION-DETAIL/verify_wheel_detail.py": "14fdfd981c5d22752d3b65e9ff5a06d2cefc1d5dd8a9734d440120099ca2c6c7",
+    "W145-LAB/audit.py": "32f4c7486e81ab2dd1bb6c3297c1f2822edc5e032c8e4d1a2bd70fe8b095c0d5",
+    "W146-LAB/check146.py": "0e123bb2b67525dc47d0a3ef1a1e11012a434e4a20c331fa73ff73de4d1be691",
+    "W152-LAB/audit152.py": "4bfdbbce8e54f16e1b42847361277a177984a0256c98cc4309d8cec7c9d9d13e",
+    "W154-LAB/audit154.py": "8a70f097025f960aeb8b6b81a68b5e8cbc9e40a56e32bd46e3ad9bde5ff8350c",
+    "W159-LAB/audit159.py": "3ae84a8110a7df074ac1224f3b6e932da6ac0449488b6ac98f1ba2735f8d8a9f"
+  },
+  "real_sensor_freeze_or_callback_delivery_proven": false,
+  "scope": "ordinary CPU fixture only; no device, hardware controller or MMIO accessed",
+  "static": {
+    "entries": [
+      {
+        "address": "0xe06dd02",
+        "comparison_span_not_function_length": 82,
+        "grade": "N+",
+        "meaning": "normal select then periodic inactive maintenance and normal scan",
+        "name": "ordinary_timer_software_order",
+        "sha256": "a0f6d20afc59a0e54b9c9a739e4972680d96fbe39387b3dcca8ef531b8dacfc0"
+      },
+      {
+        "address": "0xe072a7c",
+        "comparison_span_not_function_length": 52,
+        "grade": "N+",
+        "meaning": "when valid descriptor has launch callback, tail dispatch rather than fallback source",
+        "name": "ordinary_mode4_report_selector",
+        "sha256": "d87d7a8c0cafbc942e43705561de1ac27edadb0eaad5489f0dac634a2f5592f6"
+      },
+      {
+        "address": "0xe07efbc",
+        "comparison_span_not_function_length": 72,
+        "grade": "N+",
+        "meaning": "known ordinary readiness/busy decision; external SPI launch fixture",
+        "name": "ordinary_mode4_launch_prefix",
+        "sha256": "17e74fd7bad0723dd5209a0f60671ea2fbc3da5a9694d9ed9892ccaa39edc1c1"
+      },
+      {
+        "address": "0xe06b21a",
+        "comparison_span_not_function_length": 74,
+        "grade": "N+",
+        "meaning": "update byte and normal flag, loop to queue receive, no wheel report",
+        "name": "ordinary_wheel_worker_signed_path",
+        "sha256": "fc9900ca30746a9dd9de0d3c20854bea5503908fe505546b8b0851b695019318"
+      },
+      {
+        "address": "0xe0692dc",
+        "comparison_span_not_function_length": 50,
+        "grade": "N+",
+        "meaning": "optional gate disabled: clear ordinary statistics, no source path",
+        "name": "ordinary_inactive_maintenance",
+        "sha256": "c9f634bc9fe0819bb9671b8c7ea3f2f6cabbda42cb05b1d4473649b107384eba"
+      },
+      {
+        "address": "0xe07300a",
+        "comparison_span_not_function_length": 100,
+        "grade": "N",
+        "meaning": "motion callback reads ordinary flags/pending, ordinary source success permits clear",
+        "name": "ordinary_wired_motion_wheel_consume_anchor",
+        "sha256": "343a720d8f8da0ca6b8c8f6f1c9cf7964423d2506c1c6c4e9007cc9dea12697a"
+      },
+      {
+        "address": "0xe072f52",
+        "comparison_span_not_function_length": 66,
+        "grade": "N",
+        "meaning": "motion callback reads ordinary flags/pending, ordinary RF acceptance permits clear",
+        "name": "ordinary_wireless_motion_wheel_consume_anchor",
+        "sha256": "155d40b49e12f00d47c9eeae8160259f1ea551e469de5ae06cbac5c96a55f1f2"
+      },
+      {
+        "address": "0xe080596",
+        "comparison_span_not_function_length": 2,
+        "grade": "N",
+        "meaning": "existing registered no-op mouse class SOF callback",
+        "name": "ordinary_mouse_class_sof_callback",
+        "sha256": "c7dfbb7d02759eacb64dbc916c1bb6f21eabaff1c1032ea5c9176abf7fd28df8"
+      },
+      {
+        "address": "0xe072a20",
+        "comparison_span_not_function_length": 44,
+        "grade": "N+",
+        "meaning": "ordinary descriptor selection/rebind prefix, external callback not executed",
+        "name": "ordinary_mode4_rebind_wrapper",
+        "sha256": "33c99f23f31009cc36d2955b15c3bef60c6e758001ec0ef6d63601d4fcd03b12"
+      },
+      {
+        "address": "0xe06d448",
+        "comparison_span_not_function_length": 4,
+        "grade": "S",
+        "meaning": "actual ordinary runtime resume call, full surrounding services not executed",
+        "name": "ordinary_resume_rebind_call_anchor",
+        "sha256": "af190c38b5a55b0ce3602cb917ebd1e011054a27de3f5c15c691c075e7053185"
+      },
+      {
+        "address": "0xe06d3e0",
+        "comparison_span_not_function_length": 4,
+        "grade": "S",
+        "meaning": "actual ordinary runtime initial call, full services not executed",
+        "name": "ordinary_resume_initial_call_anchor",
+        "sha256": "9da92f5005f25f8d170f96b2b4f0e226bfcba0db0a506287a8247006602b6c8d"
+      }
+    ],
+    "full_resume_and_active_optional_maintenance_not_claimed": true,
+    "ordinary_wheel_worker_no_direct_publish_in_scoped_increment_branch": true,
+    "registered_mouse_class_sof_noop": true,
+    "valid_mode4_launch_owner_precludes_missing_descriptor_fallback": true
+  },
+  "stock_W134_identical": true
+}
+

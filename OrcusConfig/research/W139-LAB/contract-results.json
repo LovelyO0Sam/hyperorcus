@@ -1,0 +1,32 @@
+{
+  "abstract_model_only": true,
+  "hardware_verified": false,
+  "firmware_generated": false,
+  "successful_interleaving_cases": 144,
+  "unknown_and_epoch_cases": 514,
+  "capacity_cases": 36,
+  "competing_owner_does_not_spin": true,
+  "saturation_counterexamples": {
+    "subtract": [
+      32760,
+      20,
+      7
+    ],
+    "rollback": [
+      32767,
+      [
+        100,
+        -100
+      ],
+      32667,
+      32767
+    ]
+  },
+  "required_unproven": [
+    "ordered pending event prefix storage",
+    "unique per-epoch claim identity",
+    "trustworthy acceptance, reject or resolve boundary",
+    "scheduler and lifecycle ordering",
+    "separate button direct/queued completion contract"
+  ]
+}

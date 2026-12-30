@@ -1,0 +1,370 @@
+"""W167 hardware FrameSync capability snapshot / DPPIC133 ownership probe."""
+from pair import assemble, M
+HW_MAGIC=0x7f50
+PACKET=0x2300D340
+SCHEMA=0x0166
+
+def _peek(b):
+    return b.code('hw_peek',[
+      'push {r4,lr}','mov r4,r0',
+      '.hword 0xf3ef,0x8013','push {r0}','cpsid f',
+      'ldr r0,=0xe000ed14','ldr r1,[r0]','push {r1}','orr r1,#0x100','str r1,[r0]',
+      'ldr r0,=0xe000ed28','movs r1,#0xff','lsls r1,#8','str r1,[r0]',
+      'ldr r0,=0xe000ed24','ldr r1,[r0]','mov.w r2,#0x2000','bics r1,r2','str r1,[r0]',
+      'ldr r0,=0xe000ed28','ldr r1,[r0]','push {r1}',
+      'movs r1,#0','ldr r0,[r4]',
+      'ldr r3,=0xe000ed28','ldr r2,[r3]','ldr r3,[sp]','cmp r2,r3','bne hw_peek_err',
+      'ldr r3,=0xe000ed24','ldr r2,[r3]','tst r2,#0x2000','beq hw_peek_ok',
+      'mov.w r12,#0x2000','bics r2,r12','str r2,[r3]',
+      'hw_peek_err:','movs r1,#1','movs r0,#0',
+      'hw_peek_ok:','pop {r2}','pop {r2}','ldr r3,=0xe000ed14','str r2,[r3]',
+      'pop {r2}','.hword 0xf382,0x8813','pop {r4,pc}','.ltorg'])
+
+def install_hw(b,handler,route_addr,active,make_active):
+    WR=0x0e06dabc
+    # W194 step 1: write the sync configuration table; stop/reinit restores
+    # stock sensor configuration via the native 0xE07F311 replay.
+    # Suppress stock poll BEFORE the first bank write. Keep mode and BUSY
+    # zero so the synchronous stock driver receives its normal END interrupt.
+    se=['push {r3-r7,lr}','ldr r7,=0x2300df78','ldr r0,[r7]','cbnz r0,occupied',
+        'movs r0,#1','str r0,[r7]','dsb sy',
+        'ldr r0,=0x2300e1f1','ldrb r0,[r0]','cbnz r0,not_ready',
+        'ldr r1,=0x2300bb80','ldr r0,[r1]','cbz r0,not_ready','ldr r0,[r1,#4]','cbz r0,not_ready',
+        f'ldr r6,={WR|1:#x}','ldr r5,=tab_cfg','movs r4,#0',
+        'hw_se_wloop:','ldrb r0,[r5],#1','cmp r0,#0xff','beq hw_se_wdone',
+        'ldrb r1,[r5],#1','blx r6','cbz r0,hw_se_fail','adds r4,#1','b hw_se_wloop',
+        'hw_se_wdone:','movs r0,#1','pop {r3-r7,pc}',
+        'hw_se_fail:','cbz r4,first_failed','movs r0,#0x7f','movs r1,#0','blx r6',
+        'cbz r0,restore_failed','bl #0xe07f310','cbz r0,restore_failed',
+        'movs r0,#0x14','b release_gate',
+        'restore_failed:','movs r0,#0x15','b release_gate',
+        'first_failed:','movs r0,#0x12','b release_gate',
+        'not_ready:','movs r0,#0x13','release_gate:','movs r1,#0','str r1,[r7]','pop {r3-r7,pc}',
+        'occupied:','movs r0,#0x16','pop {r3-r7,pc}','.ltorg',
+        'tab_cfg:','.byte 0x7f,0x0d, 0x48,0xfc, 0x7f,6, 0x53,3, 0x62,3, 0x6d,0x8f, 0x6e,0x70, 0x7f,7, 0x42,0x19, 0x7f,0, 0x7f,7, 0x40,0x40, 0xff']
+    sync_enter=b.code('hw_sync_enter',se)
+    # Snapshot the last stock motion END.
+    snap=b.code('stock_end',[
+      'ldr r1,=0x5f9a5000','ldr.w r0,[r1,#0x108]','cbz r0,s_done',
+      'ldr r2,=0x2fc0e800','ldr.w r0,[r1,#0x73c]','cmp r0,r2','bne s_done',
+      'ldr.w r0,[r1,#0x704]','add r3,r2,#20','cmp r0,r3','bne s_done',
+      'ldrb r0,[r2]','cmp r0,#0x16','bne s_done',
+      'ldr.w r0,[r1,#0x70c]','str r0,[r4,#0x38]',
+      'ldr.w r0,[r1,#0x744]','str r0,[r4,#0x3c]',
+      'ldmia r2,{r0,r1,r2}','add r12,r4,#0x40','stmia r12!,{r0,r1,r2}',
+      'ldmia r3,{r0,r1,r2}','stmia r12!,{r0,r1,r2}',
+      's_done:','bx lr','.ltorg'])
+    # GET 4/5/6. Only read known registers. Keep replies coherent across IRQs.
+    pages=[]
+    for j,offsets in enumerate([list(range(0x38,0x58,4))+[0x34,0x64],
+        [0x500,0x52c,0x554,0x5ac,0x5b0,0x5b8,0x5c0,0x600,0x604,0x608,0x610,0x5a8],
+        [0x704,0x708,0x70c,0x73c,0x740,0x744,0x304,0x200,0x80]]):
+        ops=['.hword 0xf3ef,0x8310','cpsid i','ldr r6,='+('0x23024000' if j==0 else '0x5f9a5000')]
+        if j==2:ops+=['ldr r2,=0x5f938000']
+        for k in range(12):
+            if k<len(offsets):ops+=[f'ldr r0,[r6,#{offsets[k]}]']
+            elif j==2:ops+=[f'ldr r0,[r2,#{[0,0x9c,12][k-9]}]']
+            else:ops+=['movs r0,#0']
+            ops+=[f'str r0,[r4,#{16+k*4}]']
+        pages.append(b.code(f'diag{4+j}',ops+['.hword 0xf383,0x8810','bx lr','.ltorg']))
+    # ---- page 2: DPPIC133 CHEN probe ----
+    probe=['ldr r6,=0x5f9a1000','ldr.w r0,[r6,#0x500]','str r0,[r4,#16]',
+           'movs r0,#0xff','str.w r0,[r6,#0x504]','dsb sy','ldr.w r0,[r6,#0x500]','str r0,[r4,#20]',
+           'movs r1,#0xff','str.w r1,[r6,#0x508]','dsb sy','ldr.w r0,[r6,#0x500]','str r0,[r4,#24]']
+    probe+=['movs r0,#0']+[f'str r0,[r4,#{28+4*j}]' for j in range(8)]+['bx lr','.ltorg']
+    page2=b.code('hw_page2',probe)
+    # Boot-time state initialization: hook the stock init call at 0xE0805EA
+    # (selector r0==2), zero state 0x23024000..0x2F and write the magic.
+    init=b.code('hw_init',[
+      'push {r4,lr}','mov r4,r0','bl #0xe0745bc','cmp r4,#2','bne hw_init_done',
+      'ldr r4,=0x23024000','movs r1,#0','movs r2,#0x80',
+      'hw_init_z:','subs r2,#4','str r1,[r4,r2]','bne hw_init_z',
+      'ldr r1,=0x57313637','str r1,[r4,#0x30]',
+      'hw_init_done:','pop {r4,pc}','.ltorg'])
+    b.bl(0x0e0805ea,init,'W168 boot state init')
+    isr,arm_a,arm_a2,arm_b,stop_a,stop_b,stop_c,stats=_bench(b)
+    # Serialize teardown against END. Restore PRIMASK before synchronous SPI.
+    rn=['push {r3-r7,lr}','mov r6,r7','.hword 0xf3ef,0x8710','cpsid i',
+        f'bl #{stop_a:#x}',f'bl #{stop_b:#x}','cbnz r0,restore','cmp r6,#9','bne restore',
+        '.hword 0xf387,0x8810','movs r0,#1','pop {r3-r7,pc}',
+        'restore:',f'bl #{stop_c:#x}','ldr r4,=0x2300df78','movs r0,#1','str r0,[r4]',
+        'dsb sy','.hword 0xf387,0x8810',
+        f'ldr r6,={WR|1:#x}','movs r5,#1000',
+        'hw_rn_b0:','movs r0,#0x7f','movs r1,#0','blx r6','cbnz r0,hw_rn_b0ok','subs r5,#1','bne hw_rn_b0','b hw_rn_end',
+        'hw_rn_b0ok:','bl #0xe07f310','cbz r0,hw_rn_end',
+        'ldr r2,=0x2300f382','movs r0,#1','strb r0,[r2]',
+        'hw_rn_end:','movs r1,#0','str r1,[r4]','ldr r3,=0x5f9a2000','movs r1,#1','str r1,[r3]','pop {r3-r7,pc}','.ltorg']
+    sensor_reinit=b.code('hw_sensor_reinit',rn)
+
+    import struct
+    vec=0x0e067000+4*(16+421)
+    assert b.image.u32(vec)==0x0e06d7a1
+    b.edit(vec,struct.pack('<I',isr|1),'W168 hardware bench IRQ421 hook')
+    tick=0x0e067000+4*(16+418)
+    assert b.image.u32(tick)==0x0e06dce9
+    b.edit(tick,struct.pack('<I',b.symbols['hw_deferred']|1),'W201 deferred decode via TIMER130')
+    # Split the 252-byte dispatcher into header + run so each fits the
+    # fragmented proven pools; both share the same stack frame and r4/r5/r7.
+    # Small tail helpers share the stack frame pushed by hw167_get.
+    reply_fn=b.code('hw167_reply',['strb r0,[r4,#3]','strb r1,[r4]','pop.w {r0-r7,r12,pc}','.ltorg'])
+    ok_get=b.code('hw167_okget',[f'movw r0,#{SCHEMA}','strh r0,[r4,#14]','movs r0,#58','movs r1,#160',f'b.w #{reply_fn:#x}','.ltorg'])
+    ok_ctrl=b.code('hw167_okctrl',[f'movw r0,#{SCHEMA}','strh r0,[r4,#14]','movs r0,#10','movs r1,#160',f'b.w #{reply_fn:#x}','.ltorg'])
+    fail_fn=b.code('hw167_fail',['movs r0,#0','movs r1,#163',f'b.w #{reply_fn:#x}','.ltorg'])
+    pass_fn=b.code('hw167_pass',['pop.w {r0-r7,r12,lr}',f'b.w #{route_addr:#x}','.ltorg'])
+    def jcond(cond,label,absaddr):
+        # Keystone encodes conditional b.w with an absolute target incorrectly;
+        # use the inverted short branch over an unconditional b.w instead.
+        inv={'bne':'beq','beq':'bne','bhi':'bls','bls':'bhi','bhs':'blo','blo':'bhs'}[cond]
+        return [f'{inv} {label}',f'b.w #{absaddr:#x}',f'{label}:']
+    run_ops=['cmp r5,#0x96','beq hw_getdisp','cmp r7,#9','beq hw_dostop','cmp r7,#15','beq hw_doreinit']
+    run_ops+=jcond('bne','hw_r_p1',pass_fn)
+    run_ops+=['hw_getdisp:']
+    for j,page in enumerate(pages):
+        run_ops+=[f'cmp r7,#{4+j}',f'bne next{j}',f'bl #{page:#x}','b hw_finish',f'next{j}:']
+    run_ops+=['cmp r7,#4']
+    run_ops+=jcond('bhi','hw_r_p2',pass_fn)
+    run_ops+=['cmp r7,#2','beq hw_p2','cmp r7,#3','beq hw_p3',f'b.w #{fail_fn:#x}',
+         'hw_p2:',f'bl #{page2:#x}','b hw_finish',
+         'hw_p3:',f'bl #{stats:#x}','b hw_finish',
+         'hw_dostop:','hw_doreinit:',f'bl #{sensor_reinit:#x}','cmp r0,#1']
+    run_ops+=jcond('bne','hw_r_ri',fail_fn)
+    run_ops+=[f'b.w #{ok_ctrl:#x}','hw_finish:',f'b.w #{ok_get:#x}','.ltorg']
+    run=b.code('hw167_run',run_ops)
+    feed_ops=[f'bl #{arm_a:#x}','cmp r0,#1']
+    feed_ops+=jcond('bne','hw_feed_f1',fail_fn)
+    feed_ops+=[f'bl #{arm_a2:#x}','cmp r0,#1']
+    feed_ops+=jcond('bne','hw_feed_f2',fail_fn)
+    feed_ops+=[f'bl #{arm_b:#x}']
+    feed_ops+=[f'ldr r2,=0x23024000','movs r0,#3','strb r0,[r2]',f'b.w #{ok_ctrl:#x}','.ltorg']
+    feed_entry=b.code('hw167_feedarm',feed_ops)
+
+    b2_ops=['ldrh r7,[r4,#12]',f'movw r1,#{HW_MAGIC}','subs r7,r7,r1',
+      'cmp r5,#0x16','bne hw_b_run',
+      'cmp r7,#10','bne hw_b_run',f'b.w #{feed_entry:#x}',
+      'hw_b_run:',f'b.w #{run:#x}','.ltorg']
+    b2=b.code('hw167_b2',b2_ops)
+    b1_ops=['ldrh r0,[r4,#2]','cmp.w r0,#0x800','bne invalid_hdr',
+      'ldr r0,[r4,#8]','cbz r0,invalid_hdr',f'b.w #{b2:#x}','invalid_hdr:',f'b.w #{fail_fn:#x}','.ltorg']
+    body=b.code('hw167_body',b1_ops)
+    ops=['push.w {r0-r7,r12,lr}',f'ldr r4,={PACKET:#x}','ldr r0,[r4,#4]','bic r0,r0,#0x8000','ldr r1,=0x7a001601','cmp r0,r1']
+    ops+=jcond('bne','hw_g_p1',pass_fn)
+    ops+=['hw_hdr_ok:','ldrb r5,[r4,#5]',f'b.w #{body:#x}','.ltorg']
+    entry=b.code('hw167_get',ops)
+    b.branch(M.GROUP1,entry,'W167 hardware snapshot/probe/control')
+    return entry
+
+def _bench(b):
+    """Return (isr, arm_a, arm_b, stop, stats, replyfill) code addresses."""
+    HW=0x23024000; SPIM=0x5f9a5000; TIMER=0x5f9a3000; DPPIC=0x5f9a1000; GPIO=0x5f938000
+    # ---- IRQ421 handler (split into small blocks to fit fragmented pools) ----
+    # IRQ421 never enters the RTOS while at priority 0x40. Pend stock IRQ418
+    # for the decoder. Snapshot the sample before a subsequent DMA can touch it.
+    deferred=b.code('hw_deferred',[
+      f'ldr r2,={HW:#x}','ldr r0,[r2,#0x30]','ldr r1,=0x57313637','cmp r0,r1','bne stock_tick',
+      'ldrb r0,[r2]','cmp r0,#3','bne stock_tick','ldrb r0,[r2,#0x68]','cbz r0,stock_tick',
+      'push {r0,r1,r4,lr}','mov r4,r2','.hword 0xf3ef,0x8310','cpsid i',
+      'ldr r0,[r4,#0x58]','ldr r1,[r4,#0x5c]','str r0,[sp]','str r1,[sp,#4]',
+      'movs r0,#0','strb r0,[r4,#0x68]','.hword 0xf383,0x8810',
+      'ldr r0,[r4,#0x34]','adds r0,#1','str r0,[r4,#0x34]',
+      'ldr r2,=0x2300f382','movs r3,#1','strb r3,[r2]',
+      'mov r0,sp','adds r0,#1','movs r1,#6','bl #0xe07eee0','pop {r0,r1,r4,lr}',
+      'stock_tick:','b.w #0xe06dce8','.ltorg'])
+    # PUBLISH_COMPARE offsets for the five phases and two recovery steps.
+    route=b.alloc('hw_cc_offsets',bytes([0,4,16,12,20,0,0,0]),4)
+    # r3 = next phase. 5 restores Bank07, 6 restarts phase 0 after recovery.
+    advance=b.code('hw_advance',[
+      'ldr r0,=0x2fc0e800','movs r2,#2',
+      'cmp r3,#6','beq program','cmp r3,#4','blo normal',
+      'adds r0,#28','b program','normal:','add r0,r0,r3,lsl #2',
+      'cmp r3,#3','it eq','moveq r2,#7',
+      'program:','str.w r0,[r1,#0x73c]','str.w r2,[r1,#0x740]','str.w r2,[r1,#0x708]',
+      'movs r0,#32','csdelay:','subs r0,#1','bne csdelay',
+      f'ldr r2,={GPIO:#x}','movs r0,#0x80','str r0,[r2,#8]',
+      # Commit both DMA counts and CS before allowing one compare to launch.
+      f'ldr r2,={route:#x}','ldrb r2,[r2,r3]',f'ldr r0,={TIMER+0x1c0:#x}',
+      'ldr r1,[r4,#0x10]','dsb sy','str r1,[r0,r2]',
+      'cmp r3,#5','blo ordinary','it hi','movhi r3,#0','strb r3,[r4,#1]',
+      f'ldr r2,={TIMER:#x}','movs r0,#1','str r0,[r2,#0xc]','str r0,[r2]','pop {r0-r4,pc}',
+      'ordinary:','strb r3,[r4,#1]',
+      'done:','pop {r0-r4,pc}','.ltorg'])
+    recovery=b.code('hw_realign',[
+      'orr r2,r12,r0,lsl #8','orr r2,r2,r3,lsl #16','str r2,[r4,#0x1c]',
+      f'ldr r2,={TIMER:#x}','movs r0,#1','str r0,[r2,#4]',
+      'ldr r0,[r4,#8]','adds r0,#1','str r0,[r4,#8]',
+      'cmp r3,#5','bhs failed','movs r3,#5',f'b.w #{advance:#x}',
+      'failed:','movs r0,#2','strb r0,[r4]','pop {r0-r4,pc}','.ltorg'])
+    p3=b.code('hw_isr_p3',[
+      'hw_isr_p3:','orr r2,r12,r0,lsl #8',
+      'ldr r0,=0x2fc0e814','ldr r12,[r0,#4]','str r12,[r4,#0x5c]','ldr r3,[r0]','str r3,[r4,#0x58]','uxtb r3,r3',
+      'orr r0,r2,r3,lsl #16','str r0,[r4,#0x0c]',
+      'ldrb r2,[r4]','cmp r2,#3','bne hw_isr_p3done',
+      'ldr r2,=0x2fc0e814','ldrb r2,[r2,#2]','and r2,r2,#0xf7','cmp r2,#0xb7','bne hw_isr_p3done',
+      'movs r0,#1','strb r0,[r4,#0x68]','ldr r2,=0xe000e234','movs r0,#4','str r0,[r2]',
+      'hw_isr_p3done:',f'ldr r1,={SPIM:#x}',
+      'ldr r0,[r4,#4]','adds r0,#1','str r0,[r4,#4]',
+      'movs r3,#4',f'b.w #{advance:#x}','.ltorg'])
+    wrap=b.code('hw_wrap',[
+      # Only the current publisher is live. Disarm it before programming DMA.
+      'ldrb r3,[r4,#1]','cmp r3,#5','bls phase_ok','movs r3,#5','phase_ok:',
+      f'ldr r0,={route:#x}','ldrb r2,[r0,r3]',f'ldr r0,={TIMER+0x1c0:#x}',
+      'mov.w r12,#0','str r12,[r0,r2]','dsb sy',
+      # CC2 sticky wrap between ENDs. Phase 0 normally spans a wrap.
+      'subs r0,#120','ldr r2,[r0]','str r12,[r0]','cbz r2,wrap_done',
+      'cbz r3,wrap_done','cmp r3,#5','beq wrap_done',
+      'add r0,r4,#0x5f','ldrb r2,[r0,r3]','cmp r2,#255','beq wrap_done',
+      'adds r2,#1','strb r2,[r0,r3]','wrap_done:',
+      'bx lr','.ltorg'])
+    isr=b.code('hw_isr',[
+      'push {r0-r4,lr}',f'ldr r4,={HW:#x}',
+      'ldr r0,[r4,#0x30]','ldr r1,=0x57313637','cmp r0,r1','bne.w hw_isr_stock',
+      'ldrb r0,[r4]','cmp r0,#0','bne hw_active',f'bl #{b.symbols["stock_end"]:#x}','b.w hw_isr_stock','hw_active:',
+      'cmp r0,#2','bne hw_isr_not_stop2','pop {r0-r4,pc}','hw_isr_not_stop2:',
+      f'ldr r1,={SPIM:#x}','ldr.w r2,[r1,#0x108]','cbnz r2,hw_isr_end',
+      'ldr.w r2,[r1,#0x104]','cbz r2,hw_isr_ret','movs r2,#0','str.w r2,[r1,#0x104]',
+      'ldr r0,[r4,#8]','adds r0,#1','str r0,[r4,#8]','movs r0,#2','strb r0,[r4]',
+      f'ldr r2,={TIMER:#x}','movs r0,#1','str r0,[r2,#0x004]','b hw_isr_ret',
+      'hw_isr_end:','movs r2,#0','str.w r2,[r1,#0x108]','str.w r2,[r1,#0x100]',
+      f'ldr r2,={GPIO:#x}','movs r3,#0x80','str r3,[r2,#0x004]',
+      f'bl #{wrap:#x}',
+      'movs r2,#2','cmp r3,#3','it eq','moveq r2,#7',
+      'ldr.w r12,[r1,#0x70c]','ldr.w r0,[r1,#0x744]',
+      'cmp r12,r2','bne bad_length','cmp r0,r2','beq lengths_ok',
+      'bad_length:',f'b.w #{recovery:#x}',
+      'lengths_ok:','cmp r3,#3','bne write_end',f'b.w #{p3:#x}',
+      'write_end:','cmp r3,#5','bhi bad_length','bne normal_write',
+      f'ldr r2,={TIMER:#x}','movs r0,#1','str r0,[r2,#4]',
+      'normal_write:','cmp r3,#4','ite eq','moveq r3,#0','addne r3,#1',f'b.w #{advance:#x}',
+      'hw_isr_ret:','pop {r0-r4,pc}',
+      'hw_isr_stock:','pop {r0-r4,lr}','ldr r3,=0xe06d7a1','bx r3','.ltorg'])
+    # ---- arm_a: gates, DPPIC channel probe, channel select, hardware CS ----
+    a=[
+      'push {r3-r7,lr}',f'ldr r4,={HW:#x}',
+      'ldr r0,[r4,#0x30]','ldr r1,=0x57313637','cmp r0,r1','bne.w hw_a_f1',
+      'ldrb r0,[r4]','cmp r0,#0','bne.w hw_a_f1',
+      'ldr r0,=0x2300e70c','ldrb r0,[r0]','cmp r0,#0','bne.w hw_a_f1',
+      'ldr r0,=0x2300e1f3','ldrb r0,[r0]','cmp r0,#1','bne.w hw_a_f1',
+      'ldr r0,=0x2300f382','ldrb r0,[r0]','cmp r0,#1','bne.w hw_a_f1',
+      'movs r7,#0x17','ldr r0,=0x2300e1f1','ldrb r0,[r0]','cmp r0,#0','bne.w mismatch',
+      'movs r7,#0x20','ldr r2,=0x2300bb78','ldr r1,=0x2fc0e800','ldr r0,[r2,#4]','cmp r0,r1','bne.w mismatch',
+      'adds r7,#1','adds r1,#20','ldr r0,[r2]','cmp r0,r1','bne.w mismatch',
+      'adds r7,#1','ldr r0,=0x23006d04','ldr r0,[r0]',f'ldr r5,={SPIM:#x}','cmp r0,r5','bne.w mismatch',
+      # Offset in words from SPIM+0x500, signed expected byte.
+      'add r5,r5,#0x500','ldr r6,=spi_checks',
+      'spi_check:','adds r7,#1','ldrb r2,[r6],#1','ldrsb r1,[r6],#1',
+      'ldr r0,[r5,r2,lsl #2]','cmp r0,r1','bne.w mismatch','cmp r7,#0x2b','blo spi_check',
+      f'ldr r5,={TIMER:#x}',
+      'timer_check:','adds r7,#1','ldrb r2,[r6],#1','ldr r0,[r5,r2,lsl #2]',
+      'cmp r0,#0','bne.w mismatch','cmp r7,#0x35','blo timer_check',
+      'adds r7,#1',f'ldr r5,={DPPIC:#x}','ldr.w r0,[r5,#0x500]','cmp r0,#0','bne.w mismatch',
+      'movs r0,#0xff','str.w r0,[r5,#0x504]','dsb sy','ldr.w r1,[r5,#0x500]',
+      'str.w r0,[r5,#0x508]','dsb sy','ldr.w r0,[r5,#0x500]','adds r7,#1','cmp r0,#0','bne.w mismatch',
+      # ORCUS grant 158..160. Require CH0..2, only CH0 publishes START.
+      'ands r1,r1,#7','cmp r1,#7','bne hw_a_f3','strb r1,[r4,#2]',
+      'mov.w r0,#0x80000000','str r0,[r4,#0x10]',
+      f'ldr r3,={b.symbols["hw_sync_enter"]|1:#x}','blx r3','cmp r0,#1','bne hw_a_fail',
+      'movs r0,#0x10','strb r0,[r4,#3]','movs r0,#1','pop {r3-r7,pc}',
+      'hw_a_f1:','movs r0,#1','b hw_a_fail','mismatch:','str r0,[r4,#0x64]','mov r0,r7','b hw_a_fail',
+      'hw_a_f3:','movs r0,#3','hw_a_fail:','strb r0,[r4,#3]','movs r0,#0','pop {r3-r7,pc}','.ltorg',
+      'spi_checks:','.byte 0,7,11,2,21,6,44,2,46,0,68,255,64,3,65,5,66,6',
+      '.byte 193,128,112,113,114,115,116,117,48,49']
+    arm_a=b.code('hw_arm_a',a)
+    a2=[
+      'push {r3-r7,lr}',f'ldr r4,={HW:#x}',
+      # Claim the stock busy flag before touching shared DMA or CS.
+      '.hword 0xf3ef,0x8710','cpsid i','ldr r2,=0x2300e1f1','ldrb r0,[r2]','cbnz r0,a_busy',
+      'movs r0,#1','strb r0,[r2]','.hword 0xf387,0x8810','b a_claimed',
+      'a_busy:','ldr r2,=0x2300df78','movs r0,#0','str r0,[r2]','.hword 0xf387,0x8810','pop {r3-r7,pc}','a_claimed:',
+      f'ldr r3,={GPIO:#x}','movs r0,#0x80','str r0,[r3,#0x004]',
+      f'ldr r5,={SPIM:#x}','movs r0,#1','str.w r0,[r5,#0x004]','movs r0,#0',
+      'str.w r0,[r5,#0x100]','str.w r0,[r5,#0x104]','str.w r0,[r5,#0x108]','str.w r0,[r5,#0x500]',
+      'ldr r0,=0xffffffff','str.w r0,[r5,#0x610]','movs r0,#7','str.w r0,[r5,#0x500]','movs r0,#0',
+      'str.w r0,[r5,#0x100]','str.w r0,[r5,#0x104]','str.w r0,[r5,#0x108]',
+      'movs r0,#0x11','strb r0,[r4,#3]','movs r0,#1','pop {r3-r7,pc}','.ltorg']
+    arm_a2=b.code('hw_arm_a2',a2)
+    # ---- arm_b: TIMER131, buffers, routes, start ----
+    bcode=[
+      'push {r3-r7,lr}',f'ldr r4,={HW:#x}',
+      'ldr r3,=0xe000e5a5','ldrb r0,[r3]','strb r0,[r4,#0x69]',
+      'movs r0,#0','strb r0,[r4,#0x68]','str r0,[r4,#0x6c]',
+      'movs r0,#0x40','strb r0,[r3]','dsb sy','isb sy',
+      'ldr r1,=0x2fc0e800',
+      'ldr r0,=0x000041c0','str r0,[r1]',
+      'ldr r0,=0x000040c0','str r0,[r1,#4]',
+      'ldr r0,=0x000000ff','str r0,[r1,#8]',
+      'ldr r0,=0x00000016','str r0,[r1,#12]',
+      'movs r0,#0','str r0,[r1,#16]',
+      'ldr r0,=0x000007ff','str r0,[r1,#0x1c]',
+      'movs r0,#0','dsb sy','str r0,[r4,#0x34]','str r0,[r4,#0x58]','str r0,[r4,#0x5c]',
+      f'ldr r5,={SPIM:#x}','ldr r0,=0x2fc0e800','str.w r0,[r5,#0x73c]','movs r0,#2',
+      'str.w r0,[r5,#0x740]','str.w r0,[r5,#0x708]','ldr r0,=0x2fc0e814','str.w r0,[r5,#0x704]',
+      'movs r0,#0','str.w r0,[r5,#0x100]','str.w r0,[r5,#0x104]','str.w r0,[r5,#0x108]',
+      'movs r0,#4','str.w r0,[r5,#0x304]',
+      f'ldr r6,={TIMER:#x}','movs r0,#1','str.w r0,[r6,#0x004]','str.w r0,[r6,#0x00c]',
+      'movs r0,#0','str.w r0,[r6,#0x200]','ldr r0,=0xffffffff','str.w r0,[r6,#0x308]',
+      'movs r0,#3','str.w r0,[r6,#0x508]','movs r0,#0','str.w r0,[r6,#0x510]',
+      'ldr r0,=32','str.w r0,[r6,#0x540]','ldr r0,=352','str.w r0,[r6,#0x544]',
+      'ldr r0,=2000','str.w r0,[r6,#0x548]','ldr r0,=992','str.w r0,[r6,#0x54c]',
+      'ldr r0,=672','str.w r0,[r6,#0x550]','ldr r0,=1536','str.w r0,[r6,#0x554]',
+      'movs r0,#0']
+    bcode+=['add r2,r6,#0x140','movs r1,#6','zero_cc:','str r0,[r2],#4','subs r1,#1','bne zero_cc']
+    # arm_a verified all five publishers disabled. Start with CC0 only.
+    bcode+=['ldr r0,[r4,#0x10]','str.w r0,[r6,#0x1c0]',
+      'movs r0,#0','str.w r0,[r6,#0x1c8]',
+      'ldr r0,[r4,#0x10]','str.w r0,[r5,#0x080]','movs r0,#0','str.w r0,[r5,#0x08c]','str.w r0,[r5,#0x090]',
+      f'ldr r3,={DPPIC:#x}','ldrb r1,[r4,#2]','str.w r1,[r3,#0x508]','str.w r1,[r3,#0x504]',
+      'movs r0,#0','strb r0,[r4,#1]','str r0,[r4,#4]','str r0,[r4,#8]','str r0,[r4,#0xc]','str r0,[r4,#0x1c]','str r0,[r4,#0x60]',
+      'movs r0,#1','strb r0,[r4]','movs r0,#4','str.w r0,[r6,#0x200]',
+      f'ldr r3,={GPIO:#x}','movs r0,#0x80','str r0,[r3,#0x008]',
+      'movs r0,#1','str.w r0,[r6,#0x000]','movs r0,#1','pop {r3-r7,pc}','.ltorg']
+    arm_b=b.code('hw_arm_b',bcode)
+    # ---- stop (timer part + SPI/GPIO/state part) ----
+    st=['push {r3-r7,lr}',f'ldr r4,={HW:#x}',
+      'ldr r0,[r4,#0x30]','ldr r1,=0x57313637','cmp r0,r1','bne.w hw_stop_a_ret',
+      'ldrb r0,[r4]','cmp r0,#0','bne.w hw_stop_a_go',
+      'hw_stop_a_ret:','movs r0,#1','pop {r3-r7,pc}','hw_stop_a_go:',f'ldr r6,={TIMER:#x}',
+      'movs r0,#1','str.w r0,[r6,#0x004]','movs r0,#0','str.w r0,[r6,#0x200]',
+      'ldr r0,=0xffffffff','str.w r0,[r6,#0x308]','movs r0,#0','str.w r0,[r6,#0x00c]']
+    st+=['str.w r0,[r6,#0x0c0]','str.w r0,[r6,#0x0c4]','str.w r0,[r6,#0x508]','str.w r0,[r6,#0x510]']
+    for offset in (0x140,0x1c0,0x540):
+        st+=[f'add r2,r6,#{offset}','movs r1,#6',f'zero_{offset}:','str r0,[r2],#4','subs r1,#1',f'bne zero_{offset}']
+    st+=['movs r0,#1','pop {r3-r7,pc}','.ltorg']
+    stop_a=b.code('hw_stop_a',st)
+    st_b2=['push {r3-r7,lr}',f'ldr r5,={SPIM:#x}',
+      'movs r0,#6','str.w r0,[r5,#0x608]','str.w r0,[r5,#0x554]','movs r0,#5','str.w r0,[r5,#0x604]',
+      'movs r0,#3','str.w r0,[r5,#0x600]','movs r0,#0xff','str.w r0,[r5,#0x5c0]',
+      'movs r0,#2','str.w r0,[r5,#0x52c]','str.w r0,[r5,#0x5b0]','movs r0,#1','str.w r0,[r5,#0x5ac]',
+      'movs r0,#0','str.w r0,[r5,#0x5b8]','str.w r0,[r5,#0x740]','str.w r0,[r5,#0x708]',
+      'movs r0,#4','str.w r0,[r5,#0x304]','movs r0,#7','str.w r0,[r5,#0x500]','movs r0,#0',
+      'str.w r0,[r5,#0x100]','str.w r0,[r5,#0x104]','str.w r0,[r5,#0x108]',
+      'movs r0,#1','pop {r3-r7,pc}','.ltorg']
+    stop_b2=b.code('hw_stop_b2',st_b2)
+    st2=['push {r3-r7,lr}','.hword 0xf3ef,0x8710','cpsid i',f'ldr r4,={HW:#x}',
+      'ldr r0,[r4,#0x30]','ldr r1,=0x57313637','cmp r0,r1','bne.w hw_stop_b_ret',
+      'ldrb r0,[r4]','cmp r0,#0','bne.w hw_stop_b_go',
+      'hw_stop_b_ret:','movs r0,#0','.hword 0xf387,0x8810','pop {r3-r7,pc}','hw_stop_b_go:',
+      'ldr r3,=0x5f9a2000','movs r0,#1','str r0,[r3,#4]',
+      'ldr r3,=0xe000e5a5','ldrb r0,[r4,#0x69]','strb r0,[r3]',
+      'movs r0,#0','strb r0,[r4,#0x68]',
+      f'ldr r5,={SPIM:#x}','movs r0,#1','str.w r0,[r5,#0x004]','movs r0,#0',
+      'str.w r0,[r5,#0x080]','str.w r0,[r5,#0x08c]','str.w r0,[r5,#0x090]',
+      'str.w r0,[r5,#0x100]','str.w r0,[r5,#0x104]','str.w r0,[r5,#0x108]','str.w r0,[r5,#0x500]',
+      'dsb sy','ldr r0,=0xffffffff','str.w r0,[r5,#0x610]',
+      '.hword 0xf387,0x8810',f'bl #{stop_b2:#x}','pop {r3-r7,pc}','.ltorg']
+    stop_b=b.code('hw_stop_b',st2)
+    st3=['push {r3-r7,lr}','.hword 0xf3ef,0x8710','cpsid i',f'ldr r4,={HW:#x}',
+      f'ldr r3,={GPIO:#x}','movs r0,#0x80','str r0,[r3,#0x004]',
+      f'ldr r3,={DPPIC:#x}','ldrb r0,[r4,#2]','str.w r0,[r3,#0x508]',
+      'ldr r3,=0xe000e2b4','movs r0,#32','str r0,[r3]',
+      'ldr r3,=0x2300e1f1','movs r0,#0','strb r0,[r3]',
+      'ldr r3,=0x2300df78','strb r0,[r3]',
+      'strb r0,[r4]','strb r0,[r4,#1]','.hword 0xf387,0x8810','movs r0,#1','pop {r3-r7,pc}','.ltorg']
+    stop_c=b.code('hw_stop_c',st3)
+    # ---- stats filler (r4 = packet ptr) ----
+    stats=['.hword 0xf3ef,0x8310','cpsid i',f'ldr r6,={HW:#x}','ldr r0,[r6]','str r0,[r4,#16]',
+      'ldr r0,[r6,#4]','str r0,[r4,#20]','ldr r0,[r6,#8]','str r0,[r4,#24]','ldr r0,[r6,#0xc]','str r0,[r4,#28]',
+      'ldr r0,[r6,#0x10]','str r0,[r4,#32]','ldr r0,[r6,#0x6c]','str r0,[r4,#36]','ldr r0,[r6,#0x68]','str r0,[r4,#40]',
+      'ldr r0,[r6,#0x58]','str r0,[r4,#44]','ldr r0,[r6,#0x5c]','bic r0,#0xff000000','str r0,[r4,#48]',
+      'ldr r0,[r6,#0x34]','str r0,[r4,#52]','ldr r0,[r6,#0x1c]','str r0,[r4,#56]',
+      'ldr r0,[r6,#0x60]','str r0,[r4,#60]','.hword 0xf383,0x8810','bx lr','.ltorg']
+    stats=b.code('hw_stats',stats)
+    return isr,arm_a,arm_a2,arm_b,stop_a,stop_b,stop_c,stats

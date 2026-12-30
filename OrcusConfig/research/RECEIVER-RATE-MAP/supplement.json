@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "base": "research/STOCK-FUNCTION-MAP-RECEIVER/catalog.json",
+  "scope": "stock only normalized ordinary rate application and cross-queue lifecycle",
+  "functions": [
+    {
+      "id": "ordinary_rate_local_storage",
+      "kind": "known normal RAM byte",
+      "address": "0x23004443",
+      "input": "already accepted ordinary configuration value; 1/16/32/64/128 only",
+      "output": "stored ordinary rate",
+      "evidence": [
+        "S",
+        "N"
+      ],
+      "limit": "upstream UI/private setting transport not analyzed; virtual fixture sets this documented byte"
+    },
+    {
+      "id": "normalized_rate_write_a",
+      "kind": "localized ordinary instruction span",
+      "entry": "0x23002d88",
+      "input": "already accepted rate in ordinary register",
+      "output": "write known rate byte, call known apply",
+      "calls": [
+        "normal_rate_apply"
+      ],
+      "evidence": [
+        "S"
+      ],
+      "limit": "no caller/private payload followed"
+    },
+    {
+      "id": "normalized_rate_write_b",
+      "kind": "localized ordinary instruction span",
+      "entry": "0x23002f3c",
+      "input": "already accepted rate in ordinary register",
+      "output": "write known rate byte, call known apply",
+      "calls": [
+        "normal_rate_apply"
+      ],
+      "evidence": [
+        "S"
+      ],
+      "limit": "no caller/private payload followed"
+    },
+    {
+      "id": "normal_rate_apply",
+      "kind": "function",
+      "entry": "0x230029ac",
+      "input": "legal ordinary rate code following normalized store",
+      "output": "existing software period pair/config divider updated; checked ordinary rings, partial tick, busy/flag and stable buffer unchanged",
+      "calls": [],
+      "evidence": [
+        "S",
+        "N"
+      ],
+      "limit": "only known software fields; no other resource interpretation, no hardware access"
+    },
+    {
+      "id": "rate_divisor_existing",
+      "kind": "previous catalogue relation",
+      "entry": "0x0e0b2b78",
+      "input": "known rate byte",
+      "output": "ordinary service divider 8/4/2/0; 8K direct path",
+      "calls": [],
+      "evidence": [
+        "S",
+        "N",
+        "P"
+      ],
+      "limit": "physical report frequency unmeasured"
+    },
+    {
+      "id": "rate_mode_existing",
+      "kind": "previous catalogue relation",
+      "entry": "0x23001cd4",
+      "input": "native divisor",
+      "output": "ordinary low-rate alternate vs 8K ring2 discrimination",
+      "calls": [
+        "rate_divisor_existing"
+      ],
+      "evidence": [
+        "S",
+        "N"
+      ],
+      "limit": "new input route changes, existing queued ownership not automatically transferred"
+    }
+  ],
+  "normal_contract_unknown": [
+    "full UI to accepted local configuration transport",
+    "actual two transition stores reached by user action",
+    "old/new ordinary accepted report cross-queue global order at real profile switch",
+    "real descriptor readiness and complete/cancel order",
+    "actual measurement of first and steady report spacing",
+    "R38 exact ordinary release bytes"
+  ]
+}

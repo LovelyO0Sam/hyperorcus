@@ -1,0 +1,36 @@
+{
+  "groups": 66,
+  "cooldown": {
+    "synthetic_native_sequences": 16,
+    "qualified_holdoff": 24,
+    "hardware_tested": false
+  },
+  "lifecycle": {
+    "three_frame_cycles": 80,
+    "snapshot_faults": 208,
+    "physical_verified": false
+  },
+  "stationary": {
+    "stationary_frames": 2304,
+    "resumed_motion_frames": 144,
+    "asserted_motion_no_progress_restore": 2,
+    "hardware_tested": false
+  },
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "da1c6159b7f1708a2bd64cb31c97812b6d340360ecc7a0ce9a9a7d86b0222a02"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "9e172007318fbc07b661c695469d67a087bc419bba25307a5cc30d3317afe564"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "w62_archive_unchanged": true,
+  "recovery_matches": true,
+  "all_archives_verified": true
+}

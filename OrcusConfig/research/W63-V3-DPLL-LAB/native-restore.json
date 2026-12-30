@@ -1,0 +1,110 @@
+[
+  {
+    "delta": -1,
+    "n": 0,
+    "link": true,
+    "state_after_slot": 8,
+    "before_restore": 124,
+    "after_restore": 124,
+    "nominal_restored": false
+  },
+  {
+    "delta": -1,
+    "n": 0,
+    "link": false,
+    "state_after_slot": 8,
+    "before_restore": 124,
+    "after_restore": 124,
+    "nominal_restored": false
+  },
+  {
+    "delta": -1,
+    "n": 1,
+    "link": true,
+    "state_after_slot": 4,
+    "before_restore": 124,
+    "after_restore": 125,
+    "nominal_restored": true
+  },
+  {
+    "delta": -1,
+    "n": 1,
+    "link": false,
+    "state_after_slot": 8,
+    "before_restore": 124,
+    "after_restore": 124,
+    "nominal_restored": false
+  },
+  {
+    "delta": -1,
+    "n": 2,
+    "link": true,
+    "state_after_slot": 4,
+    "before_restore": 124,
+    "after_restore": 125,
+    "nominal_restored": true
+  },
+  {
+    "delta": -1,
+    "n": 2,
+    "link": false,
+    "state_after_slot": 8,
+    "before_restore": 124,
+    "after_restore": 124,
+    "nominal_restored": false
+  },
+  {
+    "delta": 1,
+    "n": 0,
+    "link": true,
+    "state_after_slot": 8,
+    "before_restore": 126,
+    "after_restore": 126,
+    "nominal_restored": false
+  },
+  {
+    "delta": 1,
+    "n": 0,
+    "link": false,
+    "state_after_slot": 8,
+    "before_restore": 126,
+    "after_restore": 126,
+    "nominal_restored": false
+  },
+  {
+    "delta": 1,
+    "n": 1,
+    "link": true,
+    "state_after_slot": 4,
+    "before_restore": 126,
+    "after_restore": 125,
+    "nominal_restored": true
+  },
+  {
+    "delta": 1,
+    "n": 1,
+    "link": false,
+    "state_after_slot": 8,
+    "before_restore": 126,
+    "after_restore": 126,
+    "nominal_restored": false
+  },
+  {
+    "delta": 1,
+    "n": 2,
+    "link": true,
+    "state_after_slot": 4,
+    "before_restore": 126,
+    "after_restore": 125,
+    "nominal_restored": true
+  },
+  {
+    "delta": 1,
+    "n": 2,
+    "link": false,
+    "state_after_slot": 8,
+    "before_restore": 126,
+    "after_restore": 126,
+    "nominal_restored": false
+  }
+]

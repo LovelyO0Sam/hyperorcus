@@ -1,0 +1,69 @@
+{
+  "total": 271,
+  "files": [
+    {
+      "file": "radio-1798516632548640700.json",
+      "sha256": "b02b8bd07ce69ce74a2f1f306703e37e46a3a08c88b1abdd98e531769ea4bc4f",
+      "samples": 92
+    },
+    {
+      "file": "radio-1798516664792703000.json",
+      "sha256": "0068d040a6e14026d859d82cd7e70717ad633192a6d31c8c1d908e90690f28c0",
+      "samples": 39
+    },
+    {
+      "file": "radio-1798516674854316100.json",
+      "sha256": "eee125b19e0bfbf8371336d7e8aa5994c42e50396170bd624a87ad2752855bae",
+      "samples": 28
+    },
+    {
+      "file": "radio-1798516684922293200.json",
+      "sha256": "e31cba154ca4aacff7bf67af519ed49389d76394bfebe411831b5563fd2249a1",
+      "samples": 28
+    },
+    {
+      "file": "radio-1798516694989191000.json",
+      "sha256": "8472b1534957f0efae53d94089b5dd4e802c6202f62345ee0f139a060d063790",
+      "samples": 28
+    },
+    {
+      "file": "radio-1798516705057736800.json",
+      "sha256": "3c10a7bd7b992cf0ecc20926cc313e6556761081caba86b9ef6a88d4f88c9775",
+      "samples": 28
+    },
+    {
+      "file": "radio-1798516715130648300.json",
+      "sha256": "14c7803bd8579ee364b0f8326a5df6cc31596f8a7d1d59307b8ef4fb0dbc2a14",
+      "samples": 28
+    }
+  ],
+  "service_age_guard_ticks": 96,
+  "sensitivity": [
+    {
+      "hypothetical_added_ticks": 0,
+      "age_guard_pass_samples": 234
+    },
+    {
+      "hypothetical_added_ticks": 4,
+      "age_guard_pass_samples": 233
+    },
+    {
+      "hypothetical_added_ticks": 8,
+      "age_guard_pass_samples": 229
+    },
+    {
+      "hypothetical_added_ticks": 16,
+      "age_guard_pass_samples": 225
+    },
+    {
+      "hypothetical_added_ticks": 32,
+      "age_guard_pass_samples": 194
+    },
+    {
+      "hypothetical_added_ticks": 64,
+      "age_guard_pass_samples": 9
+    }
+  ],
+  "model_only": true,
+  "notes": "Observed old page4 samples; hypothetical added service delay is not measured or predicted new firmware. Other guard checks are not included. No physical latency claim."
+}

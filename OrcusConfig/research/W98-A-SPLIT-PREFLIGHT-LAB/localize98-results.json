@@ -1,0 +1,116 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "actual_snapshot": [
+    1,
+    1,
+    0,
+    1
+  ],
+  "matches": [
+    53,
+    54,
+    55,
+    56
+  ],
+  "cases": [
+    {
+      "preflight": 43,
+      "launch_capture": 46,
+      "rearm_capture": 48,
+      "modeled_spi_start": true,
+      "fault": false,
+      "trace": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "restored": true
+    },
+    {
+      "preflight": 43,
+      "launch_capture": 46,
+      "rearm_capture": 50,
+      "modeled_spi_start": true,
+      "fault": false,
+      "trace": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "restored": true
+    },
+    {
+      "preflight": 43,
+      "launch_capture": 46,
+      "rearm_capture": 52,
+      "modeled_spi_start": true,
+      "fault": false,
+      "trace": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "restored": true
+    },
+    {
+      "preflight": 43,
+      "launch_capture": 46,
+      "rearm_capture": 53,
+      "modeled_spi_start": true,
+      "fault": true,
+      "trace": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "restored": true
+    },
+    {
+      "preflight": 43,
+      "launch_capture": 46,
+      "rearm_capture": 54,
+      "modeled_spi_start": true,
+      "fault": true,
+      "trace": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "restored": true
+    },
+    {
+      "preflight": 43,
+      "launch_capture": 46,
+      "rearm_capture": 55,
+      "modeled_spi_start": true,
+      "fault": true,
+      "trace": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "restored": true
+    },
+    {
+      "preflight": 43,
+      "launch_capture": 46,
+      "rearm_capture": 56,
+      "modeled_spi_start": true,
+      "fault": true,
+      "trace": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "restored": true
+    }
+  ]
+}

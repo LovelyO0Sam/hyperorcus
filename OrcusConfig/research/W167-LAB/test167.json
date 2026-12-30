@@ -1,0 +1,10 @@
+{
+  "ordinary": 768,
+  "hard_recovery": 16,
+  "bench_guard": 1,
+  "hw_pages": 8,
+  "bench": 6,
+  "vector421": "0xe0874d5",
+  "spi_start": "18f02aba",
+  "sha256": "0b6f323c852bfa541b6d70267cbc47c97f415ce0d6c014cbf86ff506d8f44057"
+}

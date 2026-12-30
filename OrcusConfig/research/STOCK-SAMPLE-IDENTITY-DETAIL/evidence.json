@@ -1,0 +1,386 @@
+{
+  "scope": "ordinary wired mode4 data-only CPU fixture; no device/physical MMIO, no firmware output",
+  "source_pins": {
+    "research/STOCK-FUNCTION-MAP-MOUSE/functions.json": "5c3e4124dd13c3c7623a2cffbbbb26deafbb39351156b5cd3f41daae15f941aa",
+    "research/STOCK-WHEEL-IDLE-DETAIL/verify_wheel_idle.py": "7786bfc75b6fa7b70d014959ccc958d32e12110aad0316beec2c133d372c053b",
+    "research/STOCK-WHEEL-IDLE-DETAIL/evidence.json": "6c7be6126201ce37dd3414493e819d2476e18f83658698622599dd1797fd0221",
+    "research/W145-LAB/audit.py": "32f4c7486e81ab2dd1bb6c3297c1f2822edc5e032c8e4d1a2bd70fe8b095c0d5",
+    "research/W152-LAB/audit152.py": "4bfdbbce8e54f16e1b42847361277a177984a0256c98cc4309d8cec7c9d9d13e",
+    "research/W154-LAB/audit154.py": "8a70f097025f960aeb8b6b81a68b5e8cbc9e40a56e32bd46e3ad9bde5ff8350c",
+    "research/W158-LAB/audit158.py": "704e5f71aef7a468eb87b1b8ace896f7585b71f05468d369c00bf8d977180907",
+    "research/W157-LAB/evidence.json": "ddcdef3409b2abc800300866200434b5d1c6a1596db4a67a55488aa5fe8b363e",
+    "research/W113-LAB/REPORT.md": "eef9361c01cf76e4cfcac2de90c90ad9cfef2cacc6571974d609048bdc9f8953",
+    "research/W134-LAB/fifo.py": "7bf3c76e5d18efc2b0dd3960953f89f53e9ea8b9fb155dfd614b4daa7ad51899",
+    "phase_motion_queue_candidate.py": "92db62ac553d8a7d166a6525d50591bd231278d75581bbd87001ef55768f6975"
+  },
+  "static": {
+    "compared_existing_entries": [
+      {
+        "address": "0xe07eee0",
+        "compared_span_not_function_length": 42,
+        "sha256": "7b75cec0275ee90c6261b20bedda6b014e960f926edb51e74b7a0bcbf9702d62",
+        "name": "existing normal producer guard and shared side-byte store",
+        "grade": "N+",
+        "existing_entry_evidence_upgrade_only": true
+      },
+      {
+        "address": "0xe072d64",
+        "compared_span_not_function_length": 48,
+        "sha256": "dd07a6e8b9c56eb0325db3b52ed47d27601bffdb526f306a93da746380945c33",
+        "name": "existing normal callback aggregate counters and motion-valid gate",
+        "grade": "N+",
+        "existing_entry_evidence_upgrade_only": true
+      }
+    ],
+    "new_independent_function_entries": 0,
+    "stock_W134_same_selected_spans": true,
+    "ordinary_data_anchors": [
+      {
+        "address": "0x2300f377",
+        "role": "latest producer-admitted raw byte1, shared outside per-record callback ABI"
+      },
+      {
+        "address": "0x2300f378",
+        "role": "latest raw byte0 bit5 inverted, shared outside per-record callback ABI"
+      },
+      {
+        "address": "0x2300e030",
+        "role": "16-bit ordinary callback-entry and motion-valid-branch counters"
+      }
+    ],
+    "physical_sensor_status_semantics_proven": false,
+    "decoded_flags": "ordinary record byte0=raw[0]>>7; byte1=(raw[0]>>3)&1; XY=raw[2:6]",
+    "no_payload_guard": "zero length checks before reads of raw buffer; no assertion lower hardware emits zero length"
+  },
+  "ordinary_retry_cases_per_image": 8,
+  "stock_W134_retry_results_identical": true,
+  "retry_cases": [
+    {
+      "original_movement": [
+        5,
+        -3
+      ],
+      "later_zero_source_flag_pair": [
+        0,
+        0
+      ],
+      "initial_explicit_source_refusal": true,
+      "pending_after_refusal": "fdff0500",
+      "callback_counter_delta_first": [
+        1,
+        1
+      ],
+      "no_payload_gate": {
+        "cpu_data_reads": 0,
+        "new_callbacks": 0,
+        "queue_depth": 0,
+        "pending_unchanged": true
+      },
+      "callback_counter_delta_zero": [
+        1,
+        0
+      ],
+      "existing_opaque_post_status_boundary": "0xe06a0dc",
+      "zero_callback_publishes_retained_ordinary_source": "00000500fdff0000",
+      "ordinary_software_completion_payload": "00000500fdff0000",
+      "next_zero_callback_posts_no_source": true,
+      "final_callbacks": 3,
+      "final_software_reports": 1
+    },
+    {
+      "original_movement": [
+        5,
+        -3
+      ],
+      "later_zero_source_flag_pair": [
+        0,
+        1
+      ],
+      "initial_explicit_source_refusal": true,
+      "pending_after_refusal": "fdff0500",
+      "callback_counter_delta_first": [
+        1,
+        1
+      ],
+      "no_payload_gate": {
+        "cpu_data_reads": 0,
+        "new_callbacks": 0,
+        "queue_depth": 0,
+        "pending_unchanged": true
+      },
+      "callback_counter_delta_zero": [
+        1,
+        0
+      ],
+      "existing_opaque_post_status_boundary": "0xe06a0a4",
+      "zero_callback_publishes_retained_ordinary_source": "00000500fdff0000",
+      "ordinary_software_completion_payload": "00000500fdff0000",
+      "next_zero_callback_posts_no_source": true,
+      "final_callbacks": 3,
+      "final_software_reports": 1
+    },
+    {
+      "original_movement": [
+        5,
+        -3
+      ],
+      "later_zero_source_flag_pair": [
+        1,
+        0
+      ],
+      "initial_explicit_source_refusal": true,
+      "pending_after_refusal": "fdff0500",
+      "callback_counter_delta_first": [
+        1,
+        1
+      ],
+      "no_payload_gate": {
+        "cpu_data_reads": 0,
+        "new_callbacks": 0,
+        "queue_depth": 0,
+        "pending_unchanged": true
+      },
+      "callback_counter_delta_zero": [
+        1,
+        1
+      ],
+      "existing_opaque_post_status_boundary": "0xe06a0dc",
+      "zero_callback_publishes_retained_ordinary_source": "00000500fdff0000",
+      "ordinary_software_completion_payload": "00000500fdff0000",
+      "next_zero_callback_posts_no_source": true,
+      "final_callbacks": 3,
+      "final_software_reports": 1
+    },
+    {
+      "original_movement": [
+        5,
+        -3
+      ],
+      "later_zero_source_flag_pair": [
+        1,
+        1
+      ],
+      "initial_explicit_source_refusal": true,
+      "pending_after_refusal": "fdff0500",
+      "callback_counter_delta_first": [
+        1,
+        1
+      ],
+      "no_payload_gate": {
+        "cpu_data_reads": 0,
+        "new_callbacks": 0,
+        "queue_depth": 0,
+        "pending_unchanged": true
+      },
+      "callback_counter_delta_zero": [
+        1,
+        1
+      ],
+      "existing_opaque_post_status_boundary": "0xe06a0a4",
+      "zero_callback_publishes_retained_ordinary_source": "00000500fdff0000",
+      "ordinary_software_completion_payload": "00000500fdff0000",
+      "next_zero_callback_posts_no_source": true,
+      "final_callbacks": 3,
+      "final_software_reports": 1
+    },
+    {
+      "original_movement": [
+        -7,
+        9
+      ],
+      "later_zero_source_flag_pair": [
+        0,
+        0
+      ],
+      "initial_explicit_source_refusal": true,
+      "pending_after_refusal": "0900f9ff",
+      "callback_counter_delta_first": [
+        1,
+        1
+      ],
+      "no_payload_gate": {
+        "cpu_data_reads": 0,
+        "new_callbacks": 0,
+        "queue_depth": 0,
+        "pending_unchanged": true
+      },
+      "callback_counter_delta_zero": [
+        1,
+        0
+      ],
+      "existing_opaque_post_status_boundary": "0xe06a0dc",
+      "zero_callback_publishes_retained_ordinary_source": "0000f9ff09000000",
+      "ordinary_software_completion_payload": "0000f9ff09000000",
+      "next_zero_callback_posts_no_source": true,
+      "final_callbacks": 3,
+      "final_software_reports": 1
+    },
+    {
+      "original_movement": [
+        -7,
+        9
+      ],
+      "later_zero_source_flag_pair": [
+        0,
+        1
+      ],
+      "initial_explicit_source_refusal": true,
+      "pending_after_refusal": "0900f9ff",
+      "callback_counter_delta_first": [
+        1,
+        1
+      ],
+      "no_payload_gate": {
+        "cpu_data_reads": 0,
+        "new_callbacks": 0,
+        "queue_depth": 0,
+        "pending_unchanged": true
+      },
+      "callback_counter_delta_zero": [
+        1,
+        0
+      ],
+      "existing_opaque_post_status_boundary": "0xe06a0a4",
+      "zero_callback_publishes_retained_ordinary_source": "0000f9ff09000000",
+      "ordinary_software_completion_payload": "0000f9ff09000000",
+      "next_zero_callback_posts_no_source": true,
+      "final_callbacks": 3,
+      "final_software_reports": 1
+    },
+    {
+      "original_movement": [
+        -7,
+        9
+      ],
+      "later_zero_source_flag_pair": [
+        1,
+        0
+      ],
+      "initial_explicit_source_refusal": true,
+      "pending_after_refusal": "0900f9ff",
+      "callback_counter_delta_first": [
+        1,
+        1
+      ],
+      "no_payload_gate": {
+        "cpu_data_reads": 0,
+        "new_callbacks": 0,
+        "queue_depth": 0,
+        "pending_unchanged": true
+      },
+      "callback_counter_delta_zero": [
+        1,
+        1
+      ],
+      "existing_opaque_post_status_boundary": "0xe06a0dc",
+      "zero_callback_publishes_retained_ordinary_source": "0000f9ff09000000",
+      "ordinary_software_completion_payload": "0000f9ff09000000",
+      "next_zero_callback_posts_no_source": true,
+      "final_callbacks": 3,
+      "final_software_reports": 1
+    },
+    {
+      "original_movement": [
+        -7,
+        9
+      ],
+      "later_zero_source_flag_pair": [
+        1,
+        1
+      ],
+      "initial_explicit_source_refusal": true,
+      "pending_after_refusal": "0900f9ff",
+      "callback_counter_delta_first": [
+        1,
+        1
+      ],
+      "no_payload_gate": {
+        "cpu_data_reads": 0,
+        "new_callbacks": 0,
+        "queue_depth": 0,
+        "pending_unchanged": true
+      },
+      "callback_counter_delta_zero": [
+        1,
+        1
+      ],
+      "existing_opaque_post_status_boundary": "0xe06a0a4",
+      "zero_callback_publishes_retained_ordinary_source": "0000f9ff09000000",
+      "ordinary_software_completion_payload": "0000f9ff09000000",
+      "next_zero_callback_posts_no_source": true,
+      "final_callbacks": 3,
+      "final_software_reports": 1
+    }
+  ],
+  "side_identity_native_controls": {
+    "stock": {
+      "callbacks": [
+        {
+          "decoded": "0100f9ff0900",
+          "side_bytes_at_callback": "0001"
+        },
+        {
+          "decoded": "0100f9ff0900",
+          "side_bytes_at_callback": "0001"
+        }
+      ],
+      "published_sources": [
+        "0000f9ff09000000",
+        "0000f9ff09000000"
+      ],
+      "earlier_side_status": "b700",
+      "later_side_status": "0001",
+      "native_callback_side_cpu_reads": 0,
+      "callback_counter_deltas": [
+        2,
+        2
+      ],
+      "ordinary_queue_never_full": true,
+      "same_side_data_at_both_callbacks": true,
+      "physical_side_status_meaning_unknown": true,
+      "ordinary_software_report_completion_order": [
+        "0000f9ff09000000",
+        "0000f9ff09000000"
+      ]
+    },
+    "W134": {
+      "callbacks": [
+        {
+          "decoded": "01000500fdff",
+          "side_bytes_at_callback": "0001"
+        },
+        {
+          "decoded": "0100f9ff0900",
+          "side_bytes_at_callback": "0001"
+        }
+      ],
+      "published_sources": [
+        "00000500fdff0000",
+        "0000f9ff09000000"
+      ],
+      "earlier_side_status": "b700",
+      "later_side_status": "0001",
+      "native_callback_side_cpu_reads": 0,
+      "callback_counter_deltas": [
+        2,
+        2
+      ],
+      "ordinary_queue_never_full": true,
+      "same_side_data_at_both_callbacks": true,
+      "physical_side_status_meaning_unknown": true,
+      "ordinary_software_report_completion_order": [
+        "00000500fdff0000",
+        "0000f9ff09000000"
+      ]
+    }
+  },
+  "physical_exposure_or_SPI_launch_identity_proven": false,
+  "unique_acquisition_id_known_in_ordinary_callback_data": false,
+  "zero_length_lower_physical_reachability_proven": false,
+  "no_callback_does_not_imply_physical_stall": true,
+  "statuses_are_observed_software_flags_not_sensor_register_semantics": true,
+  "zero_xy_with_motion_valid_flag_zero_can_publish_existing_pending": true,
+  "hardware_tested": false,
+  "device_access": false,
+  "firmware_generated": false
+}

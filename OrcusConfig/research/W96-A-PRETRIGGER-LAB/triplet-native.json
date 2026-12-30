@@ -1,0 +1,47 @@
+{
+  "model_only": true,
+  "hardware_tested": false,
+  "flashable": false,
+  "variants": {
+    "54": {
+      "mode": 15,
+      "histogram": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "reads": 96,
+      "confirmed_positions": [
+        64,
+        74,
+        84
+      ],
+      "restore": true
+    },
+    "56": {
+      "mode": 17,
+      "histogram": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "reads": 96,
+      "confirmed_positions": [
+        64,
+        74,
+        84
+      ],
+      "restore": true
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "fields": [
+    "instructions",
+    "primask_masked"
+  ],
+  "W86_early": {
+    "default_ack": [
+      10,
+      0
+    ],
+    "idle_boundary": [
+      108,
+      0
+    ],
+    "queue_tag": [
+      123,
+      0
+    ],
+    "apply_irq": [
+      236,
+      114
+    ],
+    "restore_irq": [
+      194,
+      70
+    ]
+  },
+  "W87_early": {
+    "default_ack": [
+      10,
+      0
+    ],
+    "idle_boundary": [
+      108,
+      0
+    ],
+    "queue_tag": [
+      122,
+      0
+    ],
+    "apply_irq": [
+      236,
+      114
+    ],
+    "restore_irq": [
+      194,
+      70
+    ]
+  },
+  "W87_late": {
+    "default_ack": [
+      10,
+      0
+    ],
+    "idle_boundary": [
+      108,
+      0
+    ],
+    "queue_tag": [
+      126,
+      0
+    ],
+    "apply_irq": [
+      234,
+      112
+    ],
+    "restore_irq": [
+      192,
+      68
+    ]
+  },
+  "model_only": true
+}

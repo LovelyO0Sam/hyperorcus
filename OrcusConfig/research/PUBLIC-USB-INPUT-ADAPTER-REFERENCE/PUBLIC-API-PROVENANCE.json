@@ -1,0 +1,79 @@
+{
+  "scope": "one fixed public SDK revision; ordinary device class and UDC API only; no current-branch polling or actual device",
+  "commit": "1612683d4010b571be79f21d86edf683aac37679",
+  "repository": "nrfconnect/sdk-zephyr",
+  "sources": [
+    {
+      "key": "include/zephyr/usb/usbd.h",
+      "blob": "029741f076d0d17b12d813f20c31675b40bea04b",
+      "lines": [
+        "333-348",
+        "1014-1074"
+      ],
+      "meaning": "Public class request callback has descriptor and result; allocate/enqueue/dequeue/free public class/stack API.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/usb/usbd.h"
+    },
+    {
+      "key": "include/zephyr/usb/class/usbd_hid.h",
+      "blob": "3772bb970d2d0766f4cc18fdc00427c00b17ea96",
+      "lines": [
+        "87-104",
+        "154-180",
+        "199-205"
+      ],
+      "meaning": "HID user callbacks must not block; iface_ready marks configuration; input_report_done lacks result; SOF may jitter.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/usb/class/usbd_hid.h"
+    },
+    {
+      "key": "subsys/usb/device_next/class/usbd_hid.c",
+      "blob": "d978aea0d27cd7e937a537754f2ecee4cd9b8b60",
+      "lines": [
+        "113-143",
+        "525-540",
+        "588-621"
+      ],
+      "meaning": "Generic HID loses IN status in notification, releases external buffer descriptor; synchronous wait returns previous enqueue success rather than callback result.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c"
+    },
+    {
+      "key": "subsys/usb/device_next/usbd_core.c",
+      "blob": "9f24530fc2c2c79b66c50273ee8fd36a3434f8db",
+      "lines": [
+        "40-57",
+        "170-172"
+      ],
+      "meaning": "Normal non-control endpoint request routes status from UDC metadata into class handler.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_core.c"
+    },
+    {
+      "key": "subsys/usb/device_next/usbd_class.c",
+      "blob": "48f3d6d72681c450e3f21c61ab2542677277556b",
+      "lines": [
+        "117-137"
+      ],
+      "meaning": "Normal class dispatch passes original owner, buffer, and err.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_class.c"
+    },
+    {
+      "key": "subsys/usb/device_next/usbd_endpoint.c",
+      "blob": "1e0ef658d35ca1a0a17650b1dd7c229e115bd94d",
+      "lines": [
+        "98-100",
+        "125-158"
+      ],
+      "meaning": "Public allocate/free/dequeue wrap UDC; enqueue binds class owner and can reject suspended IN.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_endpoint.c"
+    },
+    {
+      "key": "include/zephyr/drivers/usb/udc.h",
+      "blob": "197cfe60e5575f88e1bfde72bd93c0a156bdcbd3",
+      "lines": [
+        "183-202",
+        "621-654",
+        "656-681"
+      ],
+      "meaning": "UDC reports transfer result and release event on dequeue; a return code is distinct from completion event.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/drivers/usb/udc.h"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "cases": 768,
+  "motion": 4,
+  "sampled": 2,
+  "model_only": true,
+  "unknown_pointer_dereferenced": false,
+  "hardware_tested": false
+}

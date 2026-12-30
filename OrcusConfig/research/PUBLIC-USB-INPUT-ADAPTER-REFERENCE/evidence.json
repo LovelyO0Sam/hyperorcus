@@ -1,0 +1,123 @@
+{
+  "case_count": 6,
+  "cases": [
+    {
+      "attempt_times": [
+        10,
+        42,
+        52
+      ],
+      "case": "ordinary queued wheel/press/XY, exact free then same-worker next attempt, stale copied event rejected",
+      "final": {
+        "adapter_quarantined": false,
+        "current": null,
+        "driver_error_count": 0,
+        "epoch": 1,
+        "host_consumption": "not observed",
+        "lease": null,
+        "link_success_count": 3,
+        "local_eligible": true,
+        "logical_queue": [],
+        "unverified_delivery": false
+      }
+    },
+    {
+      "case": "normal early driver request before enqueue returns; deferred token processing, one buffer free",
+      "final": {
+        "adapter_quarantined": false,
+        "current": null,
+        "driver_error_count": 0,
+        "epoch": 1,
+        "host_consumption": "not observed",
+        "lease": null,
+        "link_success_count": 1,
+        "local_eligible": true,
+        "logical_queue": [],
+        "unverified_delivery": false
+      }
+    },
+    {
+      "case": "outer disable return0 does not free; error request frees memory but leaves logical transfer uncertain",
+      "final": {
+        "adapter_quarantined": false,
+        "current": {
+          "attempt": 0,
+          "epoch": 1,
+          "report": 0
+        },
+        "driver_error_count": 1,
+        "epoch": 1,
+        "host_consumption": "not observed",
+        "lease": null,
+        "link_success_count": 0,
+        "local_eligible": false,
+        "logical_queue": [
+          [
+            0,
+            "0001000000000000"
+          ]
+        ],
+        "unverified_delivery": true
+      }
+    },
+    {
+      "case": "allocation/submit definitive rejection, exact source head retained; qualified capacity retry only",
+      "final": {
+        "adapter_quarantined": false,
+        "current": null,
+        "driver_error_count": 0,
+        "epoch": 1,
+        "host_consumption": "not observed",
+        "lease": null,
+        "link_success_count": 1,
+        "local_eligible": true,
+        "logical_queue": [],
+        "unverified_delivery": false
+      }
+    },
+    {
+      "case": "successful driver transfer but free fails; logical retirement not storage reuse",
+      "final": {
+        "adapter_quarantined": true,
+        "current": null,
+        "driver_error_count": 0,
+        "epoch": 1,
+        "host_consumption": "not observed",
+        "lease": {
+          "attempt": 0,
+          "epoch": 1,
+          "report": 0
+        },
+        "link_success_count": 1,
+        "local_eligible": false,
+        "logical_queue": [
+          [
+            1,
+            "00ff000000000000"
+          ]
+        ],
+        "unverified_delivery": false
+      }
+    },
+    {
+      "case": "old delayed request drains exact stopped epoch; copied stale event not new lease after restart",
+      "final": {
+        "adapter_quarantined": false,
+        "current": null,
+        "driver_error_count": 0,
+        "epoch": 2,
+        "host_consumption": "not observed",
+        "lease": null,
+        "link_success_count": 2,
+        "local_eligible": true,
+        "logical_queue": [],
+        "unverified_delivery": false
+      }
+    }
+  ],
+  "compiled_C": false,
+  "fixture_clock_not_physical": true,
+  "host_delivery_not_measured": true,
+  "no_device": true,
+  "no_firmware": true
+}

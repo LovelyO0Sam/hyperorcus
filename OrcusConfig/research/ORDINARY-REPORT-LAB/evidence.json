@@ -1,0 +1,173 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "stock_cpurad_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "scope": "ordinary accepted report after receive, no device or firmware output",
+  "full_queue_cases": [
+    {
+      "depth": 24,
+      "start": 0,
+      "wheel": -1,
+      "ordinary_offer_count": 25,
+      "final_button": 0,
+      "observed_wheel": -1,
+      "expected_wheel": -1,
+      "observed_xy": [
+        377,
+        -348
+      ],
+      "expected_xy": [
+        377,
+        -348
+      ],
+      "worker_release_count": 1,
+      "adapter_result": 1
+    },
+    {
+      "depth": 24,
+      "start": 0,
+      "wheel": 1,
+      "ordinary_offer_count": 25,
+      "final_button": 0,
+      "observed_wheel": 1,
+      "expected_wheel": 1,
+      "observed_xy": [
+        377,
+        -348
+      ],
+      "expected_xy": [
+        377,
+        -348
+      ],
+      "worker_release_count": 1,
+      "adapter_result": 1
+    },
+    {
+      "depth": 24,
+      "start": 24,
+      "wheel": -1,
+      "ordinary_offer_count": 25,
+      "final_button": 0,
+      "observed_wheel": -1,
+      "expected_wheel": -1,
+      "observed_xy": [
+        377,
+        -348
+      ],
+      "expected_xy": [
+        377,
+        -348
+      ],
+      "worker_release_count": 1,
+      "adapter_result": 1
+    },
+    {
+      "depth": 24,
+      "start": 24,
+      "wheel": 1,
+      "ordinary_offer_count": 25,
+      "final_button": 0,
+      "observed_wheel": 1,
+      "expected_wheel": 1,
+      "observed_xy": [
+        377,
+        -348
+      ],
+      "expected_xy": [
+        377,
+        -348
+      ],
+      "worker_release_count": 1,
+      "adapter_result": 1
+    },
+    {
+      "depth": 25,
+      "start": 0,
+      "wheel": -1,
+      "ordinary_offer_count": 25,
+      "final_button": 1,
+      "observed_wheel": 0,
+      "expected_wheel": -1,
+      "observed_xy": [
+        325,
+        -325
+      ],
+      "expected_xy": [
+        402,
+        -373
+      ],
+      "worker_release_count": 1,
+      "adapter_result": 0,
+      "later_neutral_restored_button": true,
+      "lost_wheel_not_recovered": true
+    },
+    {
+      "depth": 25,
+      "start": 0,
+      "wheel": 1,
+      "ordinary_offer_count": 25,
+      "final_button": 1,
+      "observed_wheel": 0,
+      "expected_wheel": 1,
+      "observed_xy": [
+        325,
+        -325
+      ],
+      "expected_xy": [
+        402,
+        -373
+      ],
+      "worker_release_count": 1,
+      "adapter_result": 0,
+      "later_neutral_restored_button": true,
+      "lost_wheel_not_recovered": true
+    },
+    {
+      "depth": 25,
+      "start": 24,
+      "wheel": -1,
+      "ordinary_offer_count": 25,
+      "final_button": 1,
+      "observed_wheel": 0,
+      "expected_wheel": -1,
+      "observed_xy": [
+        325,
+        -325
+      ],
+      "expected_xy": [
+        402,
+        -373
+      ],
+      "worker_release_count": 1,
+      "adapter_result": 0,
+      "later_neutral_restored_button": true,
+      "lost_wheel_not_recovered": true
+    },
+    {
+      "depth": 25,
+      "start": 24,
+      "wheel": 1,
+      "ordinary_offer_count": 25,
+      "final_button": 1,
+      "observed_wheel": 0,
+      "expected_wheel": 1,
+      "observed_xy": [
+        325,
+        -325
+      ],
+      "expected_xy": [
+        402,
+        -373
+      ],
+      "worker_release_count": 1,
+      "adapter_result": 0,
+      "later_neutral_restored_button": true,
+      "lost_wheel_not_recovered": true
+    }
+  ],
+  "direct_completion_control": {
+    "direct_completion_did_not_retire_ring": true,
+    "later_worker_submitted_retained_head": true,
+    "conditional_virtual_state": true
+  }
+}

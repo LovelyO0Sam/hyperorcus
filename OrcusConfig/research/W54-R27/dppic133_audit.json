@@ -1,0 +1,77 @@
+{
+  "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "results": {
+    "DPPIC130": {
+      "address": "0x5f922000",
+      "stock_gppi_record": "0xe089da4",
+      "aligned_literal_hits": [
+        "0xe089da4"
+      ]
+    },
+    "DPPIC132": {
+      "address": "0x5f991000",
+      "stock_gppi_record": "0xe089dbc",
+      "aligned_literal_hits": [
+        "0xe089dbc"
+      ]
+    },
+    "DPPIC133": {
+      "address": "0x5f9a1000",
+      "stock_gppi_record": "0x0",
+      "aligned_literal_hits": []
+    },
+    "DPPIC134": {
+      "address": "0x5f9b1000",
+      "stock_gppi_record": "0xe089dd4",
+      "aligned_literal_hits": [
+        "0xe089dd4"
+      ]
+    },
+    "PPIB134": {
+      "address": "0x5f9ad000",
+      "stock_gppi_record": "0x0",
+      "aligned_literal_hits": []
+    },
+    "SPIM130": {
+      "address": "0x5f9a5000",
+      "stock_gppi_record": "0x0",
+      "aligned_literal_hits": [
+        "0xe08f61c"
+      ]
+    },
+    "TIMER130": {
+      "address": "0x5f9a2000",
+      "stock_gppi_record": "0x0",
+      "aligned_literal_hits": [
+        "0xe06dd68",
+        "0xe06de08",
+        "0xe06de60",
+        "0xe06de8c"
+      ]
+    },
+    "TIMER131": {
+      "address": "0x5f9a3000",
+      "stock_gppi_record": "0x0",
+      "aligned_literal_hits": []
+    },
+    "TIMER132": {
+      "address": "0x5f9b2000",
+      "stock_gppi_record": "0xe089dd4",
+      "aligned_literal_hits": [
+        "0xe06a744",
+        "0xe06a7f8",
+        "0xe06a854",
+        "0xe06a86c",
+        "0xe08b0e4"
+      ]
+    }
+  },
+  "peripheral_accesses": 0,
+  "factory_channel_ownership_confirmed": false,
+  "physical_route_tested": false,
+  "sources": [
+    "https://raw.githubusercontent.com/zephyrproject-rtos/zephyr/main/dts/vendor/nordic/nrf54h20.dtsi",
+    "https://github.com/zephyrproject-rtos/zephyr/blob/main/dts/arm/nordic/nrf54h20_cpurad.dtsi"
+  ],
+  "conclusion": "Stock lookup groups peripherals by address region. Region 0x9a (DPPIC133, TIMER130/131 and SPIM130) is absent. Public CPURAD default explicitly assigns selected channels of DPPIC130 and 132, not 133. This is a software/resource-ownership boundary, not proof that the silicon lacks the route."
+}

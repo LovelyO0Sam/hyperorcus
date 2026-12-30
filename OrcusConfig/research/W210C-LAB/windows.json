@@ -1,0 +1,102 @@
+[
+  {
+    "file": "radio-1798516632548640700.json",
+    "hz": 7071.3,
+    "frames": 98187,
+    "wraps": 12866,
+    "stages_low": [
+      5728,
+      1188,
+      570,
+      0
+    ],
+    "accounted": 7997.9,
+    "corrections": 159,
+    "ref_changes": 26,
+    "samples": 92,
+    "valid": 86,
+    "delay": [
+      31,
+      43.0,
+      131
+    ],
+    "service_rejects": 3795,
+    "in_band": 0,
+    "failures": 0
+  },
+  {
+    "file": "radio-1798516664792703000.json",
+    "hz": 6840.8,
+    "frames": 66906,
+    "wraps": 11977,
+    "stages_low": [
+      2919,
+      47,
+      348,
+      0
+    ],
+    "accounted": 8065.4,
+    "corrections": 2415,
+    "ref_changes": 37,
+    "samples": 39,
+    "valid": 27,
+    "delay": [
+      32,
+      46,
+      212
+    ],
+    "service_rejects": 7732,
+    "in_band": 11,
+    "failures": 0
+  },
+  {
+    "file": "radio-1798516674854316100.json",
+    "hz": 6748.9,
+    "frames": 65474,
+    "wraps": 12049,
+    "stages_low": [
+      2773,
+      647,
+      208,
+      0
+    ],
+    "accounted": 7990.9,
+    "corrections": 1037,
+    "ref_changes": 20,
+    "samples": 28,
+    "valid": 23,
+    "delay": [
+      32,
+      43.0,
+      105
+    ],
+    "service_rejects": 3986,
+    "in_band": 4,
+    "failures": 0
+  },
+  {
+    "file": "radio-1798516684922293200.json",
+    "hz": 6924.8,
+    "frames": 67217,
+    "wraps": 10436,
+    "stages_low": [
+      1897,
+      518,
+      85,
+      0
+    ],
+    "accounted": 7999.9,
+    "corrections": 3365,
+    "ref_changes": 27,
+    "samples": 28,
+    "valid": 24,
+    "delay": [
+      38,
+      44.0,
+      142
+    ],
+    "service_rejects": 5084,
+    "in_band": 18,
+    "failures": 0
+  }
+]

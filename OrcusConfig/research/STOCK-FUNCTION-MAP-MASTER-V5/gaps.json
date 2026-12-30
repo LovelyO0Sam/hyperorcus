@@ -1,0 +1,301 @@
+[
+  {
+    "priority": "P0",
+    "id": "ordinary_report_ownership",
+    "subsystems": [
+      "mouse source/USB",
+      "receiver USB completion"
+    ],
+    "known": "Stock/W134 ordinary mouse direct button completion can retire unrelated later ring head; source ring can purge old motion. Receiver ordinary completion status does not unambiguously prove no physical delivery. Receiver lifecycle supplement proves ordinary app events can clear busy while the accepted-report ring persists, with one controlled later-completion case; does not establish real cancel ordering or physical delivery. Receiver SOURCE-DETAIL now executes ordinary FIFO get, append and allocator provenance through successful ordinary downstream copy. Source reuse after release retains accepted payload bytes. Generic direct waiter handoff remains static, and the existing notifier operates on a different object. The independent wheel-idle owner source reference demonstrates only a feasible ordinary design: one serialized ingress, exact immutable report/epoch/attempt identity, one owner and known ready/terminal. No actual ORCUS adapter contract has been proved. Exact SDK ordinary HID completion callback carries device and report buffer but no transport result; original W154 observed the same API limit. Actual mouse ordinary wired app/class lifecycle tested here can clear BUSY/source gate while preserving queued ring/FIFO; ready-specific resume branch may retain BUSY. Generic RTOS queue get means ownership of a node, not completed USB.",
+    "next_evidence": "Pair legitimate producer/accepted descriptor/retired report events and actual completion outcome in the same connection; do not replay nonzero completion blindly. Rate/phase optimization must not hide dropped input. Separate ordinary software pause/reconfiguration from actual completion/cancellation identity; do not generalize the controlled late completion or repeated-event case to real incidence. Need real normal producer/consumer notification, bounded retention, cancellation and accepted/completed identity; do not infer a safe queue republish or failed-submit retry from generic FIFO availability. Actual producer retention and independent ready/cancel/terminal ownership must first be established. Never use software-only report numbering to claim that the existing completion identifies a real attempt or to justify an injected second owner. Obtain real same-epoch ordinary transfer acceptance/terminal and actual prior cancellation before assigning report identity; a public generic callback with no transport status cannot supply this contract.",
+    "local_evidence": [
+      "W153-LAB/REPORT.md",
+      "W154-LAB/REPORT.md",
+      "W157-LAB/REPORT.md",
+      "STOCK-FUNCTION-MAP-RECEIVER/README.md",
+      "RECEIVER-VERSION-CHECK/README.md",
+      "RECEIVER-LIFECYCLE-DETAIL/README.md",
+      "RECEIVER-SOURCE-DETAIL/README.md",
+      "WHEEL-IDLE-OWNER-REFERENCE/REPORT.md",
+      "STOCK-ORDINARY-USB-PROVENANCE/REPORT.md",
+      "STOCK-WIRED-LIFECYCLE-DETAIL/REPORT.md",
+      "STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "id": "ordinary_usb_queue_backpressure",
+    "subsystems": [
+      "mouse source/USB",
+      "receiver report queue",
+      "receiver low-rate alternate ring"
+    ],
+    "known": "Existing bounded tests show full-ring and fresh enqueue/completion driven behavior. No proven general waiting-owner wake after report space becomes available; low-rate receiver ring retains a different queue contract. Normal receiver legal rate apply changes route/timing but leaves both queue stores and tick intact in the bounded native fixture. Failed unaccepted old press then newer release can be accepted in reverse order under one explicitly controlled legal service sequence; no physical occurrence or R38 incidence proved. Independent source-only ordering reference has 5 offline tests, not a firmware patch. STOCK-SAMPLE-IDENTITY shows a precise upstream/downstream distinction: explicit ordinary source allocation refusal retains old XY; the next complete zeroXY data callback (even decoded motion-valid flag0) can send the old pending once. With no data callback this does not happen; a downstream ring-only failure without upstream pending remains W152. Exact RTOS provenance separates fixed record msgq, purge and intrusive pointer source queue. A complete normal USB context suspend getter proves enabled class can reject ordinary submit during supplied legitimate suspended state; descriptor allocated then freed, no enqueue. Not a physical event test.",
+    "next_evidence": "Verify ordinary owner, queue age and genuinely unaccepted submission vs completed or canceled transfer. Need safe verified identity and lifecycle before new retry policy. Do not count model queue losses as hardware incidence. Address old/new ordinary report sequence and a confirmed transition boundary before changing rate scheduling. No blind clear, requeue, replay, or assumption about current R38. Measure same-epoch actual source acceptance/refusal/loss, FIFO and completion ownership; do not confuse an upstream retained delta with downstream in-flight/queued failure or claim every zero callback independently retries the ring. Need legal normal readiness/recovery publication and a unique accepted transaction contract; suspension, queue-space and physical transfer delivery are distinct conditions.",
+    "local_evidence": [
+      "W149-LAB/REPORT.md",
+      "W151-LAB/REPORT.md",
+      "W152-LAB/REPORT.md",
+      "W157-LAB/REPORT.md",
+      "STOCK-FUNCTION-MAP-RECEIVER/README.md",
+      "RECEIVER-RATE-MAP/README.md",
+      "RECEIVER-RATE-TRANSITION-REFERENCE/README.md",
+      "RECEIVER-SOURCE-DETAIL/README.md",
+      "STOCK-SAMPLE-IDENTITY-DETAIL/REPORT.md",
+      "STOCK-ORDINARY-USB-PROVENANCE/REPORT.md",
+      "STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md",
+      "STOCK-WIRED-LIFECYCLE-DETAIL/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "id": "same_epoch_usb_speed_and_sample_age",
+    "subsystems": [
+      "mouse SPI timing",
+      "USB software SOF",
+      "receiver USB"
+    ],
+    "known": "Stock current ordinary mouse 8K setting selects 115us internal sampling, while descriptor bInterval=1 only means 125us on HS. Current connected actual negotiated speed and active mouse interface identity are not established by static templates. W74 software timing evidence is historical, not W134. The original callback counters reflect ordinary entry and motion-valid branch, not exposure or USB events. W134 preserves per-record XY and two flags, but raw byte1/inverse raw bit5 are shared latest state outside that record and can both reflect a later accepted producer in a two-record backlog; no native reads in the tested ordinary callback path and no direct physical effect proved. Normal native registration populates both FS/HS template report descriptor lengths (mouse91/aux163); initial length zero is not a live descriptor bug. Fixed SDK ordinary SOF is software stack callback with jitter; local stock carrier/worker dispatch behavior only role-matched.",
+    "next_evidence": "Same active session, known USB speed, active ordinary interface, capture/launch\u2192ordinary consumer\u2192accepted/completed report provenance. Only then compare P95/P99 input age off/on. User-run existing host USB link tool provides connection/pipe context, not latency proof. Separate shared latest status from each accepted ordinary observation; need legitimate per-acquisition provenance and same-epoch accepted/purged/retired identities rather than equal counters, data or SOF timestamps. Use actual physical speed/interface and independent timing measurements; code-level source names, callback counts and class registration do not constitute current connection or exposure proof.",
+    "local_evidence": [
+      "ARCH-WIRED-LAB/REPORT.md",
+      "W149-LAB/REPORT.md",
+      "W156-LAB/REPORT.md",
+      "W157-LAB/REPORT.md",
+      "STOCK-FUNCTION-MAP-USB/REPORT.md",
+      "STOCK-SAMPLE-IDENTITY-DETAIL/REPORT.md",
+      "STOCK-ORDINARY-USB-PROVENANCE/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "id": "actual_exposure_frame_relation",
+    "subsystems": [
+      "sensor phase",
+      "physical input latency"
+    ],
+    "known": "Ordinary software SPI/SOF timestamps and USB report timing do not measure physical exposure or prove SensorLock. Explicit unknown in prior ordinary maps.",
+    "next_evidence": "Independent physical frame feedback and matched optical/USB timing or vendor-published ordinary sensor contract. Keep exposure lock unknown without this evidence; do not duplicate uncalibrated control models.",
+    "local_evidence": [
+      "STOCK-FUNCTION-MAP-MOUSE/REPORT.md",
+      "ARCH-WIRED-LAB/REPORT.md",
+      "W156-LAB/REPORT.md",
+      "W157-LAB/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "id": "motion_quality_effective_gain",
+    "subsystems": [
+      "ordinary motion quality",
+      "DPI software coefficients"
+    ],
+    "known": "New stock/W134 bounded ordinary evidence identifies optional velocity-estimate IIR and nonlinear gain, not invented displacement interpolation. In the scoped 3200-DPI normal mode4 case with optional curve/X adjustment off and no queue backlog, software motion-to-report path did not add displacement smoothing/interpolation. Current actual user flags and sensor-internal behavior unknown. Ordinary button delay cache/rapid parameters identified; physical debounce timing not proved.",
+    "next_evidence": "Obtain verified ordinary actual settings for the same connection and legal current mode. Isolate physical sensor and queue/report age timing from software gain. Only compare known curve/X state, no unsupported 0-smoothing or SensorLock claim.",
+    "local_evidence": [
+      "STOCK-MOTION-QUALITY-DETAIL/REPORT.md",
+      "STOCK-MOUSE-FUNCTION-DETAIL/REPORT.md",
+      "W157-LAB/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "id": "receiver_r38_exact_plain_image",
+    "subsystems": [
+      "receiver CPURAD version boundary"
+    ],
+    "known": "Earlier local scoped version audit did not find an already available readable HEX matching the R38 publish digest. Source/build lineage is strong but does not prove actual R38 published path bytes.",
+    "next_evidence": "Use authorized exact already-readable R38 application image matching the recorded digest if provided; compare only named ordinary paths. Existing stock/native map remains stock evidence, not proof of R38 installed behavior.",
+    "local_evidence": [
+      "RECEIVER-VERSION-CHECK/README.md",
+      "RECEIVER-VERSION-CHECK/version-evidence.json",
+      "STOCK-FUNCTION-MAP-RECEIVER/README.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "id": "normal_lifecycle",
+    "subsystems": [
+      "USB lifecycle",
+      "ordinary sleep/wake source owner"
+    ],
+    "known": "Known disconnect/connect/configure and suspend/resume software paths have limited fixtures. Software state after reconnect does not prove report queue identity or true wake/physical delivery. New receiver registration/publish/FIFO/consumer proof covers six bounded groups and 14 nodes; paused/resumed software state can differ after conditional repeated notification while ring data remains. Existing event names are observed normal semantics, not assumed SDK enums. Mouse normal registration shows eight original work objects, six actual ordinary callback paths compensating post-accept pending transitions; ordinary shutdown requests cancellation of eight and resets records 2..7. Actual linked timer removal and synchronous cancellation/join not proved. Normal sleep work registration, rearm and software suspend/resume request are now traced in scoped native code. Legal sleep profile seconds are independent from rate code; ordinary request versus actual physical wake and full resume remain distinct. Mouse wired class enable prefix and disable call real iface_ready callback, class suspend/resume no-op; native normal app event paths show differing BUSY/source gate and ring/FIFO retained under explicit software event fixtures. Actual app publisher/registration and physical cancel barriers unknown. Delayed work is asynchronous reschedule/cancel, not join.",
+    "next_evidence": "Ordinary same-connection accepted/completed report and queue state at actual detach/resume, and user-visible sleep/recovery. Do not treat old queue state as confirmed new epoch. Need actual ordinary source of notifications and observed legitimate order, plus report in-flight provenance. No repeated synthetic replay without new evidence. Establish button work callback generation and ordinary resume/cancel ownership, preserving existing compensation and current normal timing rather than removing pending windows. Prove actual legitimate wake event source and same-epoch first report ownership and new configuration application; do not infer physical idle or wake from zero XY, callback flags, guard state, or cached battery. Obtain real normal USB class/event publisher sequence, queue drain/cancel, and app ordinary state transitions on same epoch. Do not generalize receiver lifecycle to mouse or infer physical resume from software return.",
+    "local_evidence": [
+      "W151-LAB/REPORT.md",
+      "W152-LAB/REPORT.md",
+      "W153-LAB/REPORT.md",
+      "STOCK-FUNCTION-MAP-USB/REPORT.md",
+      "STOCK-FUNCTION-MAP-RECEIVER/README.md",
+      "RECEIVER-LIFECYCLE-DETAIL/README.md",
+      "RECEIVER-LIFECYCLE-DETAIL/native-evidence.json",
+      "STOCK-BUTTON-RECOVERY-DETAIL/REPORT.md",
+      "STOCK-IDLE-LIFECYCLE-DETAIL/REPORT.md",
+      "STOCK-SAMPLE-IDENTITY-DETAIL/REPORT.md",
+      "STOCK-WIRED-LIFECYCLE-DETAIL/REPORT.md",
+      "STOCK-ORDINARY-USB-PROVENANCE/REPORT.md",
+      "STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "id": "auxiliary_USB_conditional_lock",
+    "subsystems": [
+      "ordinary USB auxiliary HID",
+      "software controller locking"
+    ],
+    "known": "Eight bounded ordinary software cases show mouse and standard auxiliary HID can enqueue two distinct legitimate endpoint queues under the same native controller mutex/K_FOREVER contract; a pending auxiliary report need not block mouse software enqueue. Conditional serialization is possible if real concurrent callers overlap. Auxiliary ordinary producer identity, callback body, active endpoint assignment, physical bus ordering and actual waiting latency unknown. New normal registered IN completion veneer has a known direct callback boundary; its first unknown state branch was not followed. The actual auxiliary keyboard/media producer, its priority and post-completion wake remain unproved by existing ordinary mouse button and macro priorities. Fixed public UDC API confirms controller lock surrounds normal software enqueue; actual RTOS recursive mutex contract and previously observed normal callback slots now identified. No independent standard auxiliary keyboard/media producer or observed lock contention duration.",
+    "next_evidence": "Use paired ordinary user input and same connection legitimate timing/provenance to determine whether actual mutex overlap matters. No interface removal or scheduling modification solely on this sequential fixture. Need actual legitimate standard auxiliary mapping source and its producer ownership; no predicate from unverified mixed route or unknown state. Do not block or add report submit from unrelated software SOF callback; first measure ordinary real contention only if a legitimate producer and shared clock have been verified.",
+    "local_evidence": [
+      "STOCK-AUX-HID-DETAIL/README.md",
+      "STOCK-AUX-HID-DETAIL/evidence.json",
+      "STOCK-FUNCTION-MAP-USB/REPORT.md",
+      "STOCK-AUX-PRODUCER-DETAIL/README.md",
+      "STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md",
+      "STOCK-ORDINARY-USB-PROVENANCE/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P2",
+    "id": "factory_settings_and_aux_hid",
+    "subsystems": [
+      "normal user settings",
+      "non-motion auxiliary HID"
+    ],
+    "known": "14 known Factory UI settings have ordinary source/response evidence and standard HID report shapes are known; actual CPI, LOD, physical report frequency, configuration persistence, auxiliary producer and LED response remain unmeasured. Mouse detail now identifies effective DPI resolver, temporary override state, ordinary mode4 coefficient clamp (40000 per axis), and ordinary delay/cache pathways. This distinguishes configured 50000 from the observed software coefficient path and is not a physical CPI or debounce timing measurement. Button timing identifies four distinct delay-cache values, matching Rapid slot bypasses both pre-confirm waits but retains post-accept pending. Positive delay mapping is internal scheduler ticks; default delay, legal user setter, and actual physical button identities remain unknown. Scoped ordinary LOD/Motion Sync/Ripple/angle/snap readback proves independent profile stores and selected profile driver callback requests, not physical application. Tracking active mode-service completion is unproved. Normal sleep and rate selector fixture differ; valid rate echo may coexist with unchanged readback, already handled by W140 current real readback checks. Old UI reads ordinary battery two-byte reply only as usability check; W140 has no battery/charge field. Known normal profile/DPI/rate auxiliary markers are distinct; neither marker consumers nor physical effect identified. Five ordinary rate codes mapped, but legal model4 path is the only proved runtime mode; internal cap tag is different from ordinary model/report state.",
+    "next_evidence": "Use ordinary public controls and validated external measurement to establish effect; identify normal auxiliary producer only when supported by confirmed source/API contract. Treat display/config values and measured effective physical behavior separately. Verify actual legal settings and normal active mode before declaring precision or hardware options. Do not infer 0 debounce or measured click latency from Rapid flags or tick arithmetic. Verify legitimate ordinary settings/physical input and current profile application together. Preserve current W140 readback, no blind retry or physical claim; physical user controls need legitimate actual identity and ordinary external measurement. Do not label markers as LED/notification or expose arbitrary modes. Restrict supported ordinary settings and verify real low-latency effect versus readback.",
+    "local_evidence": [
+      "W140-LAB/README.md",
+      "STOCK-FUNCTION-MAP-USB/REPORT.md",
+      "STOCK-MOUSE-FUNCTION-DETAIL/REPORT.md",
+      "STOCK-MOTION-QUALITY-DETAIL/REPORT.md",
+      "STOCK-BUTTON-TIMING-DETAIL/REPORT.md",
+      "STOCK-BUTTON-RECOVERY-DETAIL/REPORT.md",
+      "STOCK-LOD-SETTINGS-DETAIL/REPORT.md",
+      "STOCK-BATTERY-STATUS-DETAIL/REPORT.md",
+      "STOCK-IDLE-LIFECYCLE-DETAIL/REPORT.md",
+      "STOCK-USER-STATUS-DETAIL/REPORT.md",
+      "STOCK-ORDINARY-MODE-DETAIL/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P2",
+    "id": "cpuapp_missing_or_unassigned",
+    "subsystems": [
+      "mouse CPUAPP",
+      "receiver CPUAPP"
+    ],
+    "known": "Mouse CPUAPP separate initial image absent from scoped local stock input list. Receiver CPUAPP exists and byte-identical in actual generated copy; ordinary independent function ownership not proved. CPUAPP absence or auxiliary-only semantics do not follow.",
+    "next_evidence": "Need legitimate ordinary source/interface documentation or already-confirmed normal entry for those core roles. Do not scan unknown/protected code or infer offload benefits from MHz/specifications.",
+    "local_evidence": [
+      "STOCK-IMAGE-COVERAGE/README.md",
+      "STOCK-FUNCTION-MAP-RECEIVER-APP/README.md"
+    ]
+  },
+  {
+    "priority": "P0",
+    "id": "ordinary_button_and_profile_generation",
+    "subsystems": [
+      "button accepted/pending state",
+      "normal profile active index and delay cache"
+    ],
+    "known": "Bounded ordinary orig/W134 native evidence confirms four delay stages and original six registered compensation callbacks. Active Rapid flags can reflect a new profile index while current delay cache reflects an old profile. Later compensation may apply a different current flag/cache. No real event overlap incidence observed; no verified user write interface for the four delays. Named selected default profile cache fields verified (evidence only), existing profile apply remains deferred; default templates are not actual current/reset behavior. Ordinary delayed work async cancel not synchronous callback join.",
+    "next_evidence": "Keep accepted edge and callback generation consistent during legal profile apply; need ordinary physical state, current validated settings, work dispatch and same-epoch accepted/completed report identity. Do not drop post-accept pending or change physical rearm. Require actual generation-aligned ordinary profile apply and pending button callback ownership; no hypothetical default reset or cache use to infer real physical trigger delay.",
+    "local_evidence": [
+      "STOCK-BUTTON-TIMING-DETAIL/REPORT.md",
+      "STOCK-BUTTON-RECOVERY-DETAIL/REPORT.md",
+      "STOCK-PROFILE-DEFAULT-DETAIL/REPORT.md",
+      "STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md",
+      "STOCK-USER-STATUS-DETAIL/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "id": "ordinary_wheel_quantization_and_pending",
+    "subsystems": [
+      "mechanical encoder normal scan",
+      "ordinary worker and report accumulation"
+    ],
+    "known": "Ordinary 3-changed-phase recognition, two mapped events for complete synthetic four-phase cycle in common mode0, optional age/gate paths and native signed byte accumulator are now mapped; no detent-to-logical-phase calibration or actual selector/gate timing claim. Existing scoped native worker path has no byte saturation. New ordinary wheel-idle fixture shows valid mode4 has wheel mapped and accumulated, zero decoded callback, no wheel report even with ordinary timer/inactive maintenance/software SOF/independent buttons. A later zeroXY complete sample publishes pending once; the condition is not proof of real physical stall. Source-only wheel owner reference is not deployable against unproved ORCUS attempt/ready/ownership contracts.",
+    "next_evidence": "Calibrate actual mechanical detent-to-phase count and ordinary gate mode/age behavior with known legal settings and report sequence. Preserve exact relative wheel deltas and button/motion report ownership; do not assume two events per physical detent. Preserve existing wheel steps in reports; distinguish actual source mapping, decoded callback presence and host payload before adjusting latency. Need independent validated logical event ingress and confirmed transport identity to avoid a duplicate owner.",
+    "local_evidence": [
+      "STOCK-WHEEL-FUNCTION-DETAIL/REPORT.md",
+      "W139-LAB/REPORT.md",
+      "W149-LAB/REPORT.md",
+      "W150-LAB/REPORT.md",
+      "STOCK-WHEEL-IDLE-DETAIL/REPORT.md",
+      "WHEEL-IDLE-OWNER-REFERENCE/REPORT.md",
+      "STOCK-SAMPLE-IDENTITY-DETAIL/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "id": "ordinary_idle_sleep_and_resume_first_report",
+    "subsystems": [
+      "sleep setting profile",
+      "native normal activity request",
+      "ordinary resume thread and first report"
+    ],
+    "known": "Scoped stock/W134 evidence proves legal sleep presets seconds stored in profile, owner work rearm/cancel marker, limited suspend/resume scheduler marker, and some activity request cases. Zero XY without wheel does not request that refresh; ordinary wireless nonzero XY requests even on explicit send rejection, accepted wheel-only requests but refused wheel-only does not. Actual guarded refresh completion and wake physical source not proved. Selector0 rate SET response may echo but readback unchanged in fixture; existing W140 verifies actual configuration readback. Precise standard reschedule semantics confirm repeated still-delayed work requests can arrange new timeout; actual running callback not joined. Mouse ordinary class/app resume paths do not automatically imply source FIFO/ring drain and physical first report.",
+    "next_evidence": "Capture legitimate current selector/configuration and sleep/wake/first callback/source/accepted-completed report identities in a common epoch using supported normal evidence. Distinguish ordinary software timer request from actual suspension/resumption, and test only supported legitimate settings. Do not force a refresh or guess a wake source. Need actual normal publisher, wake/terminal identity and known restoration; keep delayed timeout request distinct from physical shutdown and actual USB readiness.",
+    "local_evidence": [
+      "STOCK-IDLE-LIFECYCLE-DETAIL/REPORT.md",
+      "STOCK-WHEEL-IDLE-DETAIL/REPORT.md",
+      "STOCK-SAMPLE-IDENTITY-DETAIL/REPORT.md",
+      "W140-LAB/README.md",
+      "STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md",
+      "STOCK-WIRED-LIFECYCLE-DETAIL/REPORT.md",
+      "STOCK-ORDINARY-USB-PROVENANCE/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "id": "ordinary_feature_readback_vs_physical_apply",
+    "subsystems": [
+      "LOD/Motion Sync/Ripple/angle/snap",
+      "normal profile/init/rebind",
+      "Tracking"
+    ],
+    "known": "Five supported LOD stored presets and standard feature flags/angle have scoped ordinary setter/readback and selected callback-request proof. Feature apply order is known in selected profile/init prefix, but partial rebind does not independently show these five callbacks; full resume and lower services unproven. Active Tracking handlers stop before unverified service boundary. Normal profile/DPI/rate marker and default named fields do not show actual optical apply. Fixed native ordinary mode4 uses actual descriptor/callback rather than internal tag; alternate mode support not established.",
+    "next_evidence": "Verify actual supported values and completed legitimate feature application in same normal configuration generation; use independent physical LOD/latency/optical measurement, not display values, callback marker or readback as proof. No 0.1 mm or exposure lock claim without physical/authorized source evidence. No arbitrary mode writes or inference from software flags; confirm legal actual rate, CPI/LOD, active generation and independent physical timing.",
+    "local_evidence": [
+      "STOCK-LOD-SETTINGS-DETAIL/REPORT.md",
+      "STOCK-MOTION-QUALITY-DETAIL/REPORT.md",
+      "STOCK-IDLE-LIFECYCLE-DETAIL/REPORT.md",
+      "STOCK-USER-STATUS-DETAIL/REPORT.md",
+      "STOCK-PROFILE-DEFAULT-DETAIL/REPORT.md",
+      "STOCK-ORDINARY-MODE-DETAIL/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P2",
+    "id": "ordinary_battery_status_freshness",
+    "subsystems": [
+      "public normal battery reply",
+      "user UI and sleep setting"
+    ],
+    "known": "Existing ordinary getter accepts cached second byte percent in0\u2013100 under an opaque external validity gate; first byte, actual freshness/charging state and low-battery effects unproved. Synthetic cache response independent of legal sleep profile selection; W140 does not expose battery/charge field.",
+    "next_evidence": "Use only supported normal read-only battery contract with unambiguous freshness/availability, preferably legitimate documented physical meaning, before UI display. Failed status means unknown rather than 0%; no inference of charging or physical throttling from opaque data.",
+    "local_evidence": [
+      "STOCK-BATTERY-STATUS-DETAIL/REPORT.md",
+      "STOCK-IDLE-LIFECYCLE-DETAIL/REPORT.md"
+    ]
+  },
+  {
+    "priority": "P1",
+    "id": "ordinary_configuration_persistence_and_work_completion",
+    "subsystems": [
+      "ordinary profile setting/readback",
+      "rate and global save ordinary delayed work"
+    ],
+    "known": "Inactive DPI table route changes ordinary profile RAM and GET but no own save request. Later legal ordinary settings may request global dirty/save while inactive profile table remains in RAM. RTOS correct queue/dwork role and reschedule semantics established; ordinary rate request 157 ticks, global save 18750 ticks nominal 600ms. No physical persistence, actual worker content/complete profile snapshot or precise execution time proven. W140 edits selected profile and already verifies readback, not a physical save promise.",
+    "next_evidence": "Need ordinary confirmed completion/persistent readback contract, not access to unknown storage backend or forced restart. If future panel supports inactive edits, distinguish live readback from proven persistence and avoid automatic extra writes. Do not treat requested timeout as real input latency.",
+    "local_evidence": [
+      "STOCK-USER-STATUS-DETAIL/REPORT.md",
+      "STOCK-PROFILE-SAVE-DETAIL/REPORT.md",
+      "STOCK-PROFILE-DEFAULT-DETAIL/REPORT.md",
+      "STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md",
+      "W140-LAB/README.md"
+    ]
+  }
+]

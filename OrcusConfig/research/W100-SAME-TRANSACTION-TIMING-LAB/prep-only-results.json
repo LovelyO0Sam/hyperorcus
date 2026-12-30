@@ -1,0 +1,970 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "cases": 96,
+  "unchanged_native_mmio_writes": true,
+  "stock_stack": 32,
+  "candidate_stack": 72,
+  "cases_detail": [
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 6,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 0,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 0,
+      "wireless": 1,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 0,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16383,
+      "wireless": 1,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 0,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 0,
+      "age": 0,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 0,
+      "age": 10,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 0,
+      "age": 124,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 0,
+      "age": 125,
+      "ret": 1,
+      "stock_stack": 32,
+      "candidate_stack": 72
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 1,
+      "age": 0,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 1,
+      "age": 10,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 1,
+      "age": 124,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    },
+    {
+      "length": 8,
+      "budget": 16384,
+      "wireless": 1,
+      "busy": 1,
+      "age": 125,
+      "ret": 0,
+      "stock_stack": 32,
+      "candidate_stack": 64
+    }
+  ]
+}

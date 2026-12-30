@@ -1,0 +1,33 @@
+[
+  {
+    "file": "moving.csv",
+    "sha256": "e7c27fdb9ff565ebad9459b189aee7489a210c20dd4f74e34c94f29778261f12",
+    "accepted": [
+      16,
+      16
+    ],
+    "reject": 0,
+    "pin_low": 11,
+    "bracket_us": {
+      "2": 10,
+      "1": 6
+    },
+    "resources": {
+      "bc0000000c000000fb0000000d00000080600000000001001f000000ffffff7f09000000": 16
+    },
+    "route": {
+      "d49d080ea49d080e02ffff00": 16
+    },
+    "channels": {
+      "(0, 0, 0, 0, 0, 0, 72, 66)": 16
+    },
+    "cc_indices": {
+      "(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3)": 16
+    },
+    "status": {
+      "bf000000": 16
+    },
+    "grant_confirmed": false,
+    "optical_feedback_verified": false
+  }
+]

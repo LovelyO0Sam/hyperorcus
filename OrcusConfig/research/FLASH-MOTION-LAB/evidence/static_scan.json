@@ -1,0 +1,1236 @@
+{
+  "sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "vector_table": [
+    {
+      "irq": -15,
+      "addr": "0xe067004",
+      "handler": "0xe075651"
+    },
+    {
+      "irq": -14,
+      "addr": "0xe067008",
+      "handler": "0xe0812cb"
+    },
+    {
+      "irq": -13,
+      "addr": "0xe06700c",
+      "handler": "0xe07563d"
+    },
+    {
+      "irq": -12,
+      "addr": "0xe067010",
+      "handler": "0xe07563d"
+    },
+    {
+      "irq": -11,
+      "addr": "0xe067014",
+      "handler": "0xe07563d"
+    },
+    {
+      "irq": -10,
+      "addr": "0xe067018",
+      "handler": "0xe07563d"
+    },
+    {
+      "irq": -9,
+      "addr": "0xe06701c",
+      "handler": "0xe07563d"
+    },
+    {
+      "irq": -5,
+      "addr": "0xe06702c",
+      "handler": "0xe0757c1"
+    },
+    {
+      "irq": -4,
+      "addr": "0xe067030",
+      "handler": "0xe07563d"
+    },
+    {
+      "irq": -2,
+      "addr": "0xe067038",
+      "handler": "0xe075759"
+    },
+    {
+      "irq": -1,
+      "addr": "0xe06703c",
+      "handler": "0xe07563d"
+    },
+    {
+      "irq": 0,
+      "addr": "0xe067040",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 1,
+      "addr": "0xe067044",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 2,
+      "addr": "0xe067048",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 3,
+      "addr": "0xe06704c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 4,
+      "addr": "0xe067050",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 5,
+      "addr": "0xe067054",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 6,
+      "addr": "0xe067058",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 7,
+      "addr": "0xe06705c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 8,
+      "addr": "0xe067060",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 9,
+      "addr": "0xe067064",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 10,
+      "addr": "0xe067068",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 11,
+      "addr": "0xe06706c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 12,
+      "addr": "0xe067070",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 13,
+      "addr": "0xe067074",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 14,
+      "addr": "0xe067078",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 15,
+      "addr": "0xe06707c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 16,
+      "addr": "0xe067080",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 17,
+      "addr": "0xe067084",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 18,
+      "addr": "0xe067088",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 19,
+      "addr": "0xe06708c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 20,
+      "addr": "0xe067090",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 21,
+      "addr": "0xe067094",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 22,
+      "addr": "0xe067098",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 23,
+      "addr": "0xe06709c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 24,
+      "addr": "0xe0670a0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 25,
+      "addr": "0xe0670a4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 26,
+      "addr": "0xe0670a8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 27,
+      "addr": "0xe0670ac",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 28,
+      "addr": "0xe0670b0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 29,
+      "addr": "0xe0670b4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 30,
+      "addr": "0xe0670b8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 31,
+      "addr": "0xe0670bc",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 32,
+      "addr": "0xe0670c0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 33,
+      "addr": "0xe0670c4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 34,
+      "addr": "0xe0670c8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 35,
+      "addr": "0xe0670cc",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 36,
+      "addr": "0xe0670d0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 37,
+      "addr": "0xe0670d4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 38,
+      "addr": "0xe0670d8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 39,
+      "addr": "0xe0670dc",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 41,
+      "addr": "0xe0670e4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 42,
+      "addr": "0xe0670e8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 43,
+      "addr": "0xe0670ec",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 45,
+      "addr": "0xe0670f4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 46,
+      "addr": "0xe0670f8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 47,
+      "addr": "0xe0670fc",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 48,
+      "addr": "0xe067100",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 49,
+      "addr": "0xe067104",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 50,
+      "addr": "0xe067108",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 51,
+      "addr": "0xe06710c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 52,
+      "addr": "0xe067110",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 53,
+      "addr": "0xe067114",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 54,
+      "addr": "0xe067118",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 55,
+      "addr": "0xe06711c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 56,
+      "addr": "0xe067120",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 57,
+      "addr": "0xe067124",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 58,
+      "addr": "0xe067128",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 59,
+      "addr": "0xe06712c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 60,
+      "addr": "0xe067130",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 61,
+      "addr": "0xe067134",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 62,
+      "addr": "0xe067138",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 63,
+      "addr": "0xe06713c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 64,
+      "addr": "0xe067140",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 65,
+      "addr": "0xe067144",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 66,
+      "addr": "0xe067148",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 67,
+      "addr": "0xe06714c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 68,
+      "addr": "0xe067150",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 69,
+      "addr": "0xe067154",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 70,
+      "addr": "0xe067158",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 71,
+      "addr": "0xe06715c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 72,
+      "addr": "0xe067160",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 73,
+      "addr": "0xe067164",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 74,
+      "addr": "0xe067168",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 75,
+      "addr": "0xe06716c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 76,
+      "addr": "0xe067170",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 77,
+      "addr": "0xe067174",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 78,
+      "addr": "0xe067178",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 79,
+      "addr": "0xe06717c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 80,
+      "addr": "0xe067180",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 81,
+      "addr": "0xe067184",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 82,
+      "addr": "0xe067188",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 83,
+      "addr": "0xe06718c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 84,
+      "addr": "0xe067190",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 85,
+      "addr": "0xe067194",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 86,
+      "addr": "0xe067198",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 87,
+      "addr": "0xe06719c",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 88,
+      "addr": "0xe0671a0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 89,
+      "addr": "0xe0671a4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 90,
+      "addr": "0xe0671a8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 91,
+      "addr": "0xe0671ac",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 92,
+      "addr": "0xe0671b0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 93,
+      "addr": "0xe0671b4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 94,
+      "addr": "0xe0671b8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 95,
+      "addr": "0xe0671bc",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 96,
+      "addr": "0xe0671c0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 97,
+      "addr": "0xe0671c4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 98,
+      "addr": "0xe0671c8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 99,
+      "addr": "0xe0671cc",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 100,
+      "addr": "0xe0671d0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 101,
+      "addr": "0xe0671d4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 102,
+      "addr": "0xe0671d8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 103,
+      "addr": "0xe0671dc",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 104,
+      "addr": "0xe0671e0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 105,
+      "addr": "0xe0671e4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 106,
+      "addr": "0xe0671e8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 107,
+      "addr": "0xe0671ec",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 108,
+      "addr": "0xe0671f0",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 109,
+      "addr": "0xe0671f4",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 110,
+      "addr": "0xe0671f8",
+      "handler": "0xe075985"
+    },
+    {
+      "irq": 111,
+      "addr": "0xe0671fc",
+      "handler": "0xe075985"
+    }
+  ],
+  "peripherals": {
+    "ldr_references": {
+      "GPIO0/P0": [
+        {
+          "literal": "0x5f938200",
+          "offset": "0x200",
+          "ldr": "0xe06c2da",
+          "pool": "0xe06c470",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x400",
+          "ldr": "0xe06d094",
+          "pool": "0xe06d0b0",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x400",
+          "ldr": "0xe06d0ba",
+          "pool": "0xe06d0c8",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f938000",
+          "offset": "0x0",
+          "ldr": "0xe06eb70",
+          "pool": "0xe06ec64",
+          "rt": 7
+        },
+        {
+          "literal": "0x5f938200",
+          "offset": "0x200",
+          "ldr": "0xe06eb74",
+          "pool": "0xe06ec68",
+          "rt": 6
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x400",
+          "ldr": "0xe06eb7c",
+          "pool": "0xe06ec6c",
+          "rt": 5
+        },
+        {
+          "literal": "0x5f938000",
+          "offset": "0x0",
+          "ldr": "0xe0728ba",
+          "pool": "0xe0728c0",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938000",
+          "offset": "0x0",
+          "ldr": "0xe0729c6",
+          "pool": "0xe072a1c",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938c00",
+          "offset": "0xc00",
+          "ldr": "0xe08acf2",
+          "pool": "0xe08adb4",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x400",
+          "ldr": "0xe08acf6",
+          "pool": "0xe08adb8",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938200",
+          "offset": "0x200",
+          "ldr": "0xe08acfa",
+          "pool": "0xe08adbc",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938000",
+          "offset": "0x0",
+          "ldr": "0xe08acfe",
+          "pool": "0xe08adc0",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938e00",
+          "offset": "0xe00",
+          "ldr": "0xe08ad02",
+          "pool": "0xe08adc4",
+          "rt": 3
+        }
+      ],
+      "GPIO1/P1": [
+        {
+          "literal": "0x5f938200",
+          "offset": "0x0",
+          "ldr": "0xe06c2da",
+          "pool": "0xe06c470",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x200",
+          "ldr": "0xe06d094",
+          "pool": "0xe06d0b0",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x200",
+          "ldr": "0xe06d0ba",
+          "pool": "0xe06d0c8",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f938200",
+          "offset": "0x0",
+          "ldr": "0xe06eb74",
+          "pool": "0xe06ec68",
+          "rt": 6
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x200",
+          "ldr": "0xe06eb7c",
+          "pool": "0xe06ec6c",
+          "rt": 5
+        },
+        {
+          "literal": "0x5f938c00",
+          "offset": "0xa00",
+          "ldr": "0xe08acf2",
+          "pool": "0xe08adb4",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x200",
+          "ldr": "0xe08acf6",
+          "pool": "0xe08adb8",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938200",
+          "offset": "0x0",
+          "ldr": "0xe08acfa",
+          "pool": "0xe08adbc",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938e00",
+          "offset": "0xc00",
+          "ldr": "0xe08ad02",
+          "pool": "0xe08adc4",
+          "rt": 3
+        }
+      ],
+      "GPIO2/P2": [
+        {
+          "literal": "0x5f938400",
+          "offset": "0x0",
+          "ldr": "0xe06d094",
+          "pool": "0xe06d0b0",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x0",
+          "ldr": "0xe06d0ba",
+          "pool": "0xe06d0c8",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x0",
+          "ldr": "0xe06eb7c",
+          "pool": "0xe06ec6c",
+          "rt": 5
+        },
+        {
+          "literal": "0x5f939200",
+          "offset": "0xe00",
+          "ldr": "0xe06eb86",
+          "pool": "0xe06ec70",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f939200",
+          "offset": "0xe00",
+          "ldr": "0xe08ac90",
+          "pool": "0xe08ada0",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938c00",
+          "offset": "0x800",
+          "ldr": "0xe08acf2",
+          "pool": "0xe08adb4",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938400",
+          "offset": "0x0",
+          "ldr": "0xe08acf6",
+          "pool": "0xe08adb8",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938e00",
+          "offset": "0xa00",
+          "ldr": "0xe08ad02",
+          "pool": "0xe08adc4",
+          "rt": 3
+        }
+      ],
+      "GPIO6/P6": [
+        {
+          "literal": "0x5f939200",
+          "offset": "0x600",
+          "ldr": "0xe06eb86",
+          "pool": "0xe06ec70",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f939200",
+          "offset": "0x600",
+          "ldr": "0xe08ac90",
+          "pool": "0xe08ada0",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938c00",
+          "offset": "0x0",
+          "ldr": "0xe08acf2",
+          "pool": "0xe08adb4",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938e00",
+          "offset": "0x200",
+          "ldr": "0xe08ad02",
+          "pool": "0xe08adc4",
+          "rt": 3
+        }
+      ],
+      "GPIO7/P7": [
+        {
+          "literal": "0x5f939200",
+          "offset": "0x400",
+          "ldr": "0xe06eb86",
+          "pool": "0xe06ec70",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f939200",
+          "offset": "0x400",
+          "ldr": "0xe08ac90",
+          "pool": "0xe08ada0",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f938e00",
+          "offset": "0x0",
+          "ldr": "0xe08ad02",
+          "pool": "0xe08adc4",
+          "rt": 3
+        }
+      ],
+      "GPIO9/P9": [
+        {
+          "literal": "0x5f939200",
+          "offset": "0x0",
+          "ldr": "0xe06eb86",
+          "pool": "0xe06ec70",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f939200",
+          "offset": "0x0",
+          "ldr": "0xe08ac90",
+          "pool": "0xe08ada0",
+          "rt": 3
+        }
+      ],
+      "GPIOTE130": [
+        {
+          "literal": "0x5f934000",
+          "offset": "0x0",
+          "ldr": "0xe0681d0",
+          "pool": "0xe0681f0",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f934000",
+          "offset": "0x0",
+          "ldr": "0xe07b002",
+          "pool": "0xe07b00c",
+          "rt": 0
+        }
+      ],
+      "GPIOTE131": [],
+      "IPCT130": [],
+      "DPPIC130": [],
+      "PPIB130": [],
+      "PPIB131": [],
+      "GRTC": [
+        {
+          "literal": "0x5f99c770",
+          "offset": "0x770",
+          "ldr": "0xe07b01c",
+          "pool": "0xe07b038",
+          "rt": 5
+        },
+        {
+          "literal": "0x5f99c000",
+          "offset": "0x0",
+          "ldr": "0xe07b058",
+          "pool": "0xe07b068",
+          "rt": 2
+        },
+        {
+          "literal": "0x5f99c100",
+          "offset": "0x100",
+          "ldr": "0xe07b0e2",
+          "pool": "0xe07b110",
+          "rt": 5
+        },
+        {
+          "literal": "0x5f99c100",
+          "offset": "0x100",
+          "ldr": "0xe07b156",
+          "pool": "0xe07b190",
+          "rt": 5
+        },
+        {
+          "literal": "0x5f99c000",
+          "offset": "0x0",
+          "ldr": "0xe07b1d6",
+          "pool": "0xe07b278",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f99c100",
+          "offset": "0x100",
+          "ldr": "0xe07b1f6",
+          "pool": "0xe07b280",
+          "rt": 1
+        }
+      ],
+      "DPPIC132": [],
+      "DPPIC133": [],
+      "TIMER130": [
+        {
+          "literal": "0x5f9a2000",
+          "offset": "0x0",
+          "ldr": "0xe06dcf2",
+          "pool": "0xe06dd68",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f9a2000",
+          "offset": "0x0",
+          "ldr": "0xe06ddc2",
+          "pool": "0xe06de08",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f9a2000",
+          "offset": "0x0",
+          "ldr": "0xe06de2e",
+          "pool": "0xe06de60",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f9a2000",
+          "offset": "0x0",
+          "ldr": "0xe06de68",
+          "pool": "0xe06de8c",
+          "rt": 3
+        }
+      ],
+      "TIMER131": [],
+      "SPIM130": [],
+      "DPPIC134": [],
+      "TIMER132": [
+        {
+          "literal": "0x5f9b2000",
+          "offset": "0x0",
+          "ldr": "0xe06a722",
+          "pool": "0xe06a744",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f9b2000",
+          "offset": "0x0",
+          "ldr": "0xe06a786",
+          "pool": "0xe06a7f8",
+          "rt": 4
+        },
+        {
+          "literal": "0x5f9b2148",
+          "offset": "0x148",
+          "ldr": "0xe06a7d6",
+          "pool": "0xe06a808",
+          "rt": 1
+        },
+        {
+          "literal": "0x5f9b2000",
+          "offset": "0x0",
+          "ldr": "0xe06a826",
+          "pool": "0xe06a854",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f9b2000",
+          "offset": "0x0",
+          "ldr": "0xe06a85a",
+          "pool": "0xe06a86c",
+          "rt": 3
+        },
+        {
+          "literal": "0x5f9b2148",
+          "offset": "0x148",
+          "ldr": "0xe06a8e4",
+          "pool": "0xe06a91c",
+          "rt": 1
+        },
+        {
+          "literal": "0x5f9b2148",
+          "offset": "0x148",
+          "ldr": "0xe06aa2c",
+          "pool": "0xe06aa74",
+          "rt": 1
+        },
+        {
+          "literal": "0x5f9b2000",
+          "offset": "0x0",
+          "ldr": "0xe08af6a",
+          "pool": "0xe08b0e4",
+          "rt": 3
+        }
+      ],
+      "TIMER133": [],
+      "SPIM132": [],
+      "SPIM133": [],
+      "SECDOMBELLBOARD": [],
+      "SPU130": [],
+      "UICR": []
+    },
+    "aligned_literal_hits": {
+      "GPIO0/P0": [
+        "0xe06ec64",
+        "0xe0728c0",
+        "0xe072a1c",
+        "0xe089240",
+        "0xe089588",
+        "0xe0895c4",
+        "0xe0895ec",
+        "0xe089664",
+        "0xe0896bc",
+        "0xe0896e4",
+        "0xe089ae0",
+        "0xe089b7c",
+        "0xe089bb8",
+        "0xe089c44",
+        "0xe089c4c",
+        "0xe089d3c",
+        "0xe089d7c",
+        "0xe089e74",
+        "0xe08adc0"
+      ],
+      "GPIO1/P1": [
+        "0xe06c470",
+        "0xe06ec68",
+        "0xe089244",
+        "0xe08958c",
+        "0xe0895c8",
+        "0xe0895f0",
+        "0xe089668",
+        "0xe0896c0",
+        "0xe0896e8",
+        "0xe089ae4",
+        "0xe089b60",
+        "0xe089bbc",
+        "0xe089c3c",
+        "0xe089c50",
+        "0xe089d40",
+        "0xe089d80",
+        "0xe089e78",
+        "0xe08adbc"
+      ],
+      "GPIO2/P2": [
+        "0xe06d0b0",
+        "0xe06d0c8",
+        "0xe06ec6c",
+        "0xe089248",
+        "0xe089590",
+        "0xe0895cc",
+        "0xe0895f4",
+        "0xe08966c",
+        "0xe0896c4",
+        "0xe0896ec",
+        "0xe089ae8",
+        "0xe089b44",
+        "0xe089bc0",
+        "0xe089c34",
+        "0xe089c54",
+        "0xe089d44",
+        "0xe089d84",
+        "0xe089e7c",
+        "0xe08adb8"
+      ],
+      "GPIO6/P6": [
+        "0xe08924c",
+        "0xe0895a0",
+        "0xe0895dc",
+        "0xe089604",
+        "0xe08967c",
+        "0xe0896d4",
+        "0xe0896fc",
+        "0xe089af8",
+        "0xe089b28",
+        "0xe089bd0",
+        "0xe089c2c",
+        "0xe089c64",
+        "0xe089d54",
+        "0xe089d94",
+        "0xe089e8c",
+        "0xe08adb4"
+      ],
+      "GPIO7/P7": [
+        "0xe089250",
+        "0xe0895a4",
+        "0xe0895e0",
+        "0xe089608",
+        "0xe089680",
+        "0xe0896d8",
+        "0xe089700",
+        "0xe089afc",
+        "0xe089bd4",
+        "0xe089c24",
+        "0xe089c68",
+        "0xe089d58",
+        "0xe089d98",
+        "0xe089e90",
+        "0xe08adc4"
+      ],
+      "GPIO9/P9": [
+        "0xe06ec70",
+        "0xe089254",
+        "0xe0895ac",
+        "0xe0895e8",
+        "0xe089610",
+        "0xe089688",
+        "0xe0896e0",
+        "0xe089708",
+        "0xe089b04",
+        "0xe089b0c",
+        "0xe089bdc",
+        "0xe089c1c",
+        "0xe089c70",
+        "0xe089d60",
+        "0xe089da0",
+        "0xe089e98",
+        "0xe08ada0"
+      ],
+      "GPIOTE130": [
+        "0xe0681f0",
+        "0xe0681f8",
+        "0xe07b00c",
+        "0xe089b18",
+        "0xe089b50",
+        "0xe089b6c",
+        "0xe089b88",
+        "0xe08f614"
+      ],
+      "GPIOTE131": [],
+      "IPCT130": [
+        "0xe089e04"
+      ],
+      "DPPIC130": [
+        "0xe089da4"
+      ],
+      "PPIB130": [],
+      "PPIB131": [],
+      "GRTC": [
+        "0xe07b068",
+        "0xe07b278"
+      ],
+      "DPPIC132": [
+        "0xe089dbc"
+      ],
+      "DPPIC133": [],
+      "TIMER130": [
+        "0xe06dd68",
+        "0xe06de08",
+        "0xe06de60",
+        "0xe06de8c"
+      ],
+      "TIMER131": [],
+      "SPIM130": [
+        "0xe08f61c"
+      ],
+      "DPPIC134": [
+        "0xe089dd4"
+      ],
+      "TIMER132": [
+        "0xe06a744",
+        "0xe06a7f8",
+        "0xe06a854",
+        "0xe06a86c",
+        "0xe08b0e4"
+      ],
+      "TIMER133": [],
+      "SPIM132": [],
+      "SPIM133": [],
+      "SECDOMBELLBOARD": [
+        "0xe089bb4"
+      ],
+      "SPU130": [],
+      "UICR": []
+    }
+  }
+}

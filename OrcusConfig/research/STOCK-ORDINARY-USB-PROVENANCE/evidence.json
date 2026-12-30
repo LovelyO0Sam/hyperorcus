@@ -1,0 +1,288 @@
+{
+  "device_access": false,
+  "exact_compiler_linker_rebuild_performed": false,
+  "firmware_generated": false,
+  "hardware_tested": false,
+  "native_observations_equal": {
+    "registration": [
+      {
+        "after_registration_FS_HS": [
+          91,
+          91
+        ],
+        "callback_descriptor_and_length_in_native_data_verified": true,
+        "ordinary_class": "mouse",
+        "shared_HID_descriptor_header": true,
+        "template_report_descriptor_length": 0
+      },
+      {
+        "after_registration_FS_HS": [
+          163,
+          163
+        ],
+        "callback_descriptor_and_length_in_native_data_verified": true,
+        "ordinary_class": "standard-auxiliary",
+        "shared_HID_descriptor_header": true,
+        "template_report_descriptor_length": 0
+      }
+    ],
+    "submit": [
+      {
+        "accepted": 1,
+        "actual_getter_executed": true,
+        "actual_physical_submission": false,
+        "descriptor_fixture_events": [
+          "allocate",
+          "enqueue"
+        ],
+        "normal_suspended_status": 0,
+        "ordinary_mouse_class_enabled": true,
+        "submit_return": 0
+      },
+      {
+        "accepted": 0,
+        "actual_getter_executed": true,
+        "actual_physical_submission": false,
+        "descriptor_fixture_events": [
+          "allocate",
+          "free"
+        ],
+        "normal_suspended_status": 1,
+        "ordinary_mouse_class_enabled": true,
+        "submit_return": -1
+      }
+    ]
+  },
+  "new_cases_both_images": 8,
+  "new_entry": {
+    "address": "0xe0816f2",
+    "comparison_span_not_function_length": 10,
+    "complete_nontrivial_function_claim": false,
+    "complete_trivial_getter": true,
+    "grade": "N+",
+    "label": "ordinary_usb_suspend_status_getter",
+    "public_status_field_order": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/usb/usbd.h#L229-L241",
+    "sha256": "54b81340c718d1727368d75597f2c12c5c7b919ceb2c31255f7f4e7e6b8eca2b",
+    "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_device.c#L212-L215",
+    "stock_W134_equal": true
+  },
+  "new_finite_native_case_groups_per_image": 4,
+  "new_independent_entries": 1,
+  "new_ordinary_status_boundary_evidence_existing_entry_e0823c6": true,
+  "new_registration_coverage_existing_entry_e08271e": true,
+  "prior_native_evidence_reused": true,
+  "proof_limits": {
+    "actual_application_message_publisher_registration": null,
+    "actual_host_delivery": null,
+    "actual_physical_usb_speed": null,
+    "all_complex_functions_reconstructed": false,
+    "exact_stack_fork_configuration": null
+  },
+  "protected_or_private_payload_analyzed": false,
+  "public_source_refs_reviewed_once_not_stored_as_local_source_tree": true,
+  "sdk_commit": "1612683d4010b571be79f21d86edf683aac37679",
+  "source_mapping": [
+    {
+      "address": "0xe08271e",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "actual registered class data pointer/length and both descriptor lists updated; prior normal registration + four new normal observations",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "hid_dev_register",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L581-L619"
+    },
+    {
+      "address": "0xe0824b6",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "B native selects correct FS/HS arrays, confirmed again; hardware speed unknown",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_hid_get_desc",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L454-L465"
+    },
+    {
+      "address": "0xe0824a6",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "normal class table slot and ordinary callback dispatch match existing native",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_hid_sof",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L398-L407"
+    },
+    {
+      "address": "0xe0825a4",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "actual class enable prefix sets active and invokes ready(true); optional later service not followed",
+      "provenance_strength": "prefix",
+      "sdk_symbol_candidate": "usbd_hid_enable",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L408-L426"
+    },
+    {
+      "address": "0xe082582",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "normal active bit clear and registered ready(false) callback",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_hid_disable",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L428-L440"
+    },
+    {
+      "address": "0xe0824b4",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "actual known no-op return, source only logging",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_hid_suspended",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L441-L446"
+    },
+    {
+      "address": "0xe0825e6",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "actual known no-op return, source only logging",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_hid_resumed",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L448-L453"
+    },
+    {
+      "address": "0xe082684",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "ordinary 8B allocation and enqueue, actual failure vs accepted path; no physical delivery",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "hid_dev_submit_report",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L548-L580"
+    },
+    {
+      "address": "0xe0824ec",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "normal IN completion data pointer ABI and freeing; no private reports studied",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_hid_request",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L105-L134"
+    },
+    {
+      "address": "0xe0823c6",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "ordinary IN software suspend gate, owner association, controller wrapper call",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_ep_enqueue",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_endpoint.c#L126-L140"
+    },
+    {
+      "address": "0xe0816f2",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": true,
+      "observed_ordinary_scope": "complete 3 instruction ordinary status accessor; new independent entry",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_is_suspended",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_device.c#L212-L215"
+    },
+    {
+      "address": "0xe082bac",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "ordinary shared controller lock, status gate, endpoint selection and enqueue; hardware not followed",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "udc_ep_enqueue",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/drivers/usb/udc/udc_common.c#L514-L554"
+    },
+    {
+      "address": "0xe082000",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "normal class-owner routing, buffer and status at lower layer",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_class_handle_xfer",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_class.c#L111-L129"
+    },
+    {
+      "address": "0xe082086",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "known normal class names registered to speed/cfg list and same context",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "usbd_register_class",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_class.c#L279-L322"
+    },
+    {
+      "address": "0xe082c8a",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "known software controller wrapper successful ordinary initialization/enable status; external hardware stub",
+      "provenance_strength": "partial",
+      "sdk_symbol_candidate": "udc_enable",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/drivers/usb/udc/udc_common.c#L666-L693"
+    },
+    {
+      "address": "0xe082d1c",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "ordinary callback/context binding and status, driver init boundary fixture",
+      "provenance_strength": "strong",
+      "sdk_symbol_candidate": "udc_init",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/drivers/usb/udc/udc_common.c#L717-L745"
+    },
+    {
+      "address": "0xe081a80",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "ordinary SOF configuration-list traversal matches; other source branches not inferred",
+      "provenance_strength": "prefix",
+      "sdk_symbol_candidate": "usbd_class_bcast_event",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_core.c#L58-L87"
+    },
+    {
+      "address": "0xe077470",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "native normal thread creation priority -8; source K_PRIO_COOP(8); configuration stack size linkage not exact symbol proof",
+      "provenance_strength": "partial",
+      "sdk_symbol_candidate": "usbd_pre_init",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_core.c#L248-L267"
+    },
+    {
+      "address": "0xe077294",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "normal UDC-to-stack event publication; observed completion coalescing differs from simple published carrier",
+      "provenance_strength": "role_only",
+      "sdk_symbol_candidate": "usbd_event_carrier (role only)",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_core.c#L32-L35"
+    },
+    {
+      "address": "0xe0772dc",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "actual stack event worker; native drains pending completions before type dispatch; no exact compiled source match",
+      "provenance_strength": "role_only",
+      "sdk_symbol_candidate": "usbd_thread (role only)",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_core.c#L177-L193"
+    },
+    {
+      "address": "0xe077504",
+      "full_compiled_sdk_identity_claim": false,
+      "new_independent_entry": false,
+      "observed_ordinary_scope": "actual normal init callback/context binding path; entire configuration init not traversed",
+      "provenance_strength": "role_only",
+      "sdk_symbol_candidate": "usbd_device_init_core (role only)",
+      "source": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_core.c#L195-L214"
+    }
+  ],
+  "source_pins": {
+    "phase_usb_submit_lifecycle.py": "a5b959c83bf6f7e8e752ff02fb6c0d4c8ff1fcc6f1364936378f9775e426f554",
+    "research/FLASH-MOTION-LAB/sdk/PROVENANCE.md": "90f7b1035f85b71dd6e37a57f611c5d2148b048f1822d260761897cb11eff169",
+    "research/STOCK-AUX-HID-DETAIL/evidence.json": "f21a149457c2f1885024153ff4cf1652305e63f475a723858b364ac8c04729a9",
+    "research/STOCK-FUNCTION-MAP-MASTER-V4/master.json": "b83a4ed7f7a29a64a8a21e0974125e4e5de8c982e25a777316a58eb8d567e008",
+    "research/STOCK-FUNCTION-MAP-USB/catalog.json": "16e175fed69ac43abf3736a77dfebdbef8b782be7f4b4436f88a1af80e7c6c37",
+    "research/STOCK-FUNCTION-MAP-USB/evidence.json": "543da03b9d16d56c0932bdfe4e8858bd8e97f4e1982e3ed1e72cb4d12188774f",
+    "research/STOCK-WIRED-LIFECYCLE-DETAIL/evidence.json": "8c146d87cfefea5611f6bcc8262c8ce5dd6e92d84be74f5e7e9f024c6ab4ed4e",
+    "research/W151-LAB/audit151.py": "780611c2f41019e788235e61c65dcfca2b555df473460d2082af0c4cf9aa12b4",
+    "research/W152-LAB/evidence.json": "d4b56fadaedf3da7ddb3744c48e4f0a2dc7ced00aca9bf77b1b8c9a0df7b998b",
+    "research/W153-LAB/evidence.json": "6738d073aad8f81d7ee10cf18080d2f7dd471a88ab4f07e97a4379e5d4c6ec51",
+    "research/W154-LAB/evidence.json": "d0c8ea6d54eb942d65b032c15561269a6582c1fd9b492c4c4e407df529abf681"
+  }
+}

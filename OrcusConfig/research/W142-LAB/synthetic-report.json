@@ -1,0 +1,375 @@
+{
+  "native": {
+    "evidence_kind": "saved offline native replay; SPI read stubs, no physical periods",
+    "image_sha256": "345e7f4c8359bb689df257109a282a0c5b4edbb2323d905c3e79ef5aeb606620",
+    "entries_per_stub": 40,
+    "entries_with_one_p": 28,
+    "entries_without_p": 12,
+    "native_runs_both_images": 240,
+    "per_stub_cross_value_comparisons": {
+      "stub_0x00": {
+        "37/40": {
+          "pairs": 72,
+          "same_ordered_bracket": 0,
+          "same_other_last_write_map": 0,
+          "same_summary": 0,
+          "minimum_shared_other_changed": 3,
+          "minimum_other_key_presence_diff": 0,
+          "same_dispatch_family_pairs": 0,
+          "same_family_minimum_shared_other_changed": null
+        },
+        "20/40": {
+          "pairs": 24,
+          "same_ordered_bracket": 0,
+          "same_other_last_write_map": 0,
+          "same_summary": 0,
+          "minimum_shared_other_changed": 24,
+          "minimum_other_key_presence_diff": 0,
+          "same_dispatch_family_pairs": 0,
+          "same_family_minimum_shared_other_changed": null
+        },
+        "20/37": {
+          "pairs": 3,
+          "same_ordered_bracket": 0,
+          "same_other_last_write_map": 0,
+          "same_summary": 0,
+          "minimum_shared_other_changed": 81,
+          "minimum_other_key_presence_diff": 0,
+          "same_dispatch_family_pairs": 3,
+          "same_family_minimum_shared_other_changed": 81
+        }
+      },
+      "stub_0xA5": {
+        "37/40": {
+          "pairs": 72,
+          "same_ordered_bracket": 0,
+          "same_other_last_write_map": 0,
+          "same_summary": 0,
+          "minimum_shared_other_changed": 3,
+          "minimum_other_key_presence_diff": 0,
+          "same_dispatch_family_pairs": 0,
+          "same_family_minimum_shared_other_changed": null
+        },
+        "20/40": {
+          "pairs": 24,
+          "same_ordered_bracket": 0,
+          "same_other_last_write_map": 0,
+          "same_summary": 0,
+          "minimum_shared_other_changed": 24,
+          "minimum_other_key_presence_diff": 0,
+          "same_dispatch_family_pairs": 0,
+          "same_family_minimum_shared_other_changed": null
+        },
+        "20/37": {
+          "pairs": 3,
+          "same_ordered_bracket": 0,
+          "same_other_last_write_map": 0,
+          "same_summary": 0,
+          "minimum_shared_other_changed": 81,
+          "minimum_other_key_presence_diff": 0,
+          "same_dispatch_family_pairs": 3,
+          "same_family_minimum_shared_other_changed": 81
+        }
+      },
+      "stub_0xFF": {
+        "37/40": {
+          "pairs": 72,
+          "same_ordered_bracket": 0,
+          "same_other_last_write_map": 0,
+          "same_summary": 0,
+          "minimum_shared_other_changed": 3,
+          "minimum_other_key_presence_diff": 0,
+          "same_dispatch_family_pairs": 0,
+          "same_family_minimum_shared_other_changed": null
+        },
+        "20/40": {
+          "pairs": 24,
+          "same_ordered_bracket": 0,
+          "same_other_last_write_map": 0,
+          "same_summary": 0,
+          "minimum_shared_other_changed": 24,
+          "minimum_other_key_presence_diff": 0,
+          "same_dispatch_family_pairs": 0,
+          "same_family_minimum_shared_other_changed": null
+        },
+        "20/37": {
+          "pairs": 3,
+          "same_ordered_bracket": 0,
+          "same_other_last_write_map": 0,
+          "same_summary": 0,
+          "minimum_shared_other_changed": 81,
+          "minimum_other_key_presence_diff": 0,
+          "same_dispatch_family_pairs": 3,
+          "same_family_minimum_shared_other_changed": 81
+        }
+      }
+    },
+    "total_cross_value_pairs_across_stubs": 297,
+    "equal_masked_bracket_count": 0,
+    "equal_other_last_write_map_count": 0,
+    "equal_summary_count": 0,
+    "trace_labels_not_device_states": {
+      "startup": {
+        "observed_p": 40,
+        "non_p_trace_label": "a205397a01438a64a6a34df774849050c52e1475f27bffcab5a2409ba7073bec"
+      },
+      "flash_recipe_0": {
+        "observed_p": 40,
+        "non_p_trace_label": "bf5e72d4d38752d478563a19506d81558f39d7aadbb16d95b653d0159785c705"
+      },
+      "flash_recipe_1": {
+        "observed_p": 40,
+        "non_p_trace_label": "99e68212287ec483b6498de63af23956f2c96327b9dd5de19a1fdec739f1f88a"
+      },
+      "flash_recipe_2": {
+        "observed_p": 40,
+        "non_p_trace_label": "4589e21835eb00552561624ff23e359a2cd20f82c64e00b8798216351bdeb166"
+      },
+      "flash_recipe_3": {
+        "observed_p": 40,
+        "non_p_trace_label": "8b6a5dc9c7f926206b4a747faad670e1a7d9b877cf01dd65dda74ce2a8d34137"
+      },
+      "flash_recipe_4": {
+        "observed_p": 40,
+        "non_p_trace_label": "05316d9d83093d36e40a7c342dbc4635f5568784c05e7bfb5a71bc6cac7dc2a1"
+      },
+      "flash_recipe_5": {
+        "observed_p": 40,
+        "non_p_trace_label": "3ac201ff19ab4c7e71b49114000f527979663adbd41bca155e49a966e23ab148"
+      },
+      "flash_recipe_6": {
+        "observed_p": 40,
+        "non_p_trace_label": "6eda66ba5103a68d0dd05953b6f4b0f52705904fb94e60fa362d641a6b0d0b32"
+      },
+      "dispatch_2_0": {
+        "observed_p": 40,
+        "non_p_trace_label": "6eda66ba5103a68d0dd05953b6f4b0f52705904fb94e60fa362d641a6b0d0b32"
+      },
+      "dispatch_2_1": {
+        "observed_p": 40,
+        "non_p_trace_label": "6eda66ba5103a68d0dd05953b6f4b0f52705904fb94e60fa362d641a6b0d0b32"
+      },
+      "dispatch_2_2": {
+        "observed_p": 40,
+        "non_p_trace_label": "6eda66ba5103a68d0dd05953b6f4b0f52705904fb94e60fa362d641a6b0d0b32"
+      },
+      "dispatch_2_3": {
+        "observed_p": 40,
+        "non_p_trace_label": "6eda66ba5103a68d0dd05953b6f4b0f52705904fb94e60fa362d641a6b0d0b32"
+      },
+      "dispatch_3_0": {
+        "observed_p": 40,
+        "non_p_trace_label": "99e68212287ec483b6498de63af23956f2c96327b9dd5de19a1fdec739f1f88a"
+      },
+      "dispatch_3_1": {
+        "observed_p": 40,
+        "non_p_trace_label": "e9b547ab13bb3aa2499646a487ee2da9af14ca0d277399fa3af90922b17eb244"
+      },
+      "dispatch_3_2": {
+        "observed_p": 40,
+        "non_p_trace_label": "bf5e72d4d38752d478563a19506d81558f39d7aadbb16d95b653d0159785c705"
+      },
+      "dispatch_3_3": {
+        "observed_p": 40,
+        "non_p_trace_label": "99e68212287ec483b6498de63af23956f2c96327b9dd5de19a1fdec739f1f88a"
+      },
+      "dispatch_4_0": {
+        "observed_p": 37,
+        "non_p_trace_label": "3cdee44630fa97914815cd9cd8a49b28a595bcdeda55ff95803bf8bc4469459b"
+      },
+      "dispatch_4_1": {
+        "observed_p": 20,
+        "non_p_trace_label": "c10e4a1302b41331eee57445a00cc78e799228535604bfd3e5681f0595729b29"
+      },
+      "dispatch_4_2": {
+        "observed_p": 37,
+        "non_p_trace_label": "3d3edbb390e377d9c042cf992e9af38ac7cef7b093524014640864d986744d36"
+      },
+      "dispatch_4_3": {
+        "observed_p": 37,
+        "non_p_trace_label": "3cdee44630fa97914815cd9cd8a49b28a595bcdeda55ff95803bf8bc4469459b"
+      },
+      "dispatch_6_0": {
+        "observed_p": 40,
+        "non_p_trace_label": "05316d9d83093d36e40a7c342dbc4635f5568784c05e7bfb5a71bc6cac7dc2a1"
+      },
+      "dispatch_6_1": {
+        "observed_p": 40,
+        "non_p_trace_label": "4589e21835eb00552561624ff23e359a2cd20f82c64e00b8798216351bdeb166"
+      },
+      "dispatch_6_2": {
+        "observed_p": 40,
+        "non_p_trace_label": "8b6a5dc9c7f926206b4a747faad670e1a7d9b877cf01dd65dda74ce2a8d34137"
+      },
+      "dispatch_6_3": {
+        "observed_p": 40,
+        "non_p_trace_label": "05316d9d83093d36e40a7c342dbc4635f5568784c05e7bfb5a71bc6cac7dc2a1"
+      },
+      "dispatch_7_0": {
+        "observed_p": 40,
+        "non_p_trace_label": "78b67fd961e9dd4a02f8a60d0f38141501574d3148d730abcebd7781b9f324dc"
+      },
+      "dispatch_7_1": {
+        "observed_p": 40,
+        "non_p_trace_label": "3ac201ff19ab4c7e71b49114000f527979663adbd41bca155e49a966e23ab148"
+      },
+      "dispatch_7_2": {
+        "observed_p": 40,
+        "non_p_trace_label": "f56168c87754582324aa5b7920bdf7004eb486ac389b64a48860093e68b04359"
+      },
+      "dispatch_7_3": {
+        "observed_p": 40,
+        "non_p_trace_label": "78b67fd961e9dd4a02f8a60d0f38141501574d3148d730abcebd7781b9f324dc"
+      }
+    },
+    "physical_period_observations": 0,
+    "limitation": "Last-write maps are incomplete observed writes, not live state; different maps prove a recipe difference, equal maps would not prove full runtime equivalence. Stubs are not independent physical captures."
+  },
+  "HY41_existing_fit": {
+    "insufficient": {
+      "fitted": false,
+      "reason": "need_at_least_two_distinct_P_values",
+      "k_us_per_p": null,
+      "b_us": null,
+      "actuator_allowed": false
+    },
+    "two_points": {
+      "fitted": true,
+      "n": 2,
+      "p_values": [
+        20,
+        40
+      ],
+      "k_us_per_p": 1.249,
+      "b_us": -0.16,
+      "residual_rms_us": 0.0,
+      "actuator_allowed": false,
+      "note": "k/b only; exposure mapping, same-clock and <=500ns uncertainty still required"
+    }
+  },
+  "two_points_interpolation_dof": 0,
+  "W121_existing_fixture": {
+    "capture_kind": "synthetic",
+    "device": "SYNTHETIC FIXTURE - NOT ORCUS",
+    "fixture_optical_summaries": [
+      {
+        "id": "active-demo",
+        "role": "active",
+        "continuous": true,
+        "median_us": 125.0,
+        "short": 1,
+        "long": 1
+      },
+      {
+        "id": "pause-demo",
+        "role": "pause_mixed",
+        "continuous": true,
+        "median_us": 125.0,
+        "short": 0,
+        "long": 0
+      }
+    ],
+    "template_capture_kind": "orcus_external",
+    "template_calibration_status": "unknown",
+    "template_exposure_mapping_status": "unverified",
+    "missing_for_identification": [
+      "native recipe/P binding and non-P context",
+      "independent acquisition/trace identity",
+      "period-specific calibrated scale and per-edge error bounds",
+      "predeclared train/held-out partition"
+    ]
+  },
+  "physical_period_observations_ORCUS": 0,
+  "sensorlock_verified": false,
+  "frame_sync_verified": false,
+  "hardware_verified": false,
+  "device_accessed": false,
+  "actuator_allowed": false,
+  "dataset": {
+    "metadata_self_reported_not_authenticated": true,
+    "rows": 6,
+    "invalid": [],
+    "groups": [
+      {
+        "source_kind": "synthetic",
+        "device_instance": "synthetic-model-only",
+        "opaque_recipe_trace": "self-described non-P context only",
+        "exposure_mapping_self_reported": "unverified",
+        "context": {
+          "link": "wired-fixture",
+          "polling_hz": 8000,
+          "profile": "fixture-config",
+          "surface": "fixture-surface",
+          "motion_state": "fixture-active",
+          "power_state": "fixture-power",
+          "temperature_band": "fixture-temp",
+          "other_settings_fingerprint": "model-constant",
+          "measurement_chain_id": "fixture-chain"
+        },
+        "training_independent_counts": {
+          "20": 2,
+          "30": 2
+        },
+        "heldout_independent_counts": {
+          "40": 2
+        },
+        "observed_P_levels": [
+          20,
+          30,
+          40
+        ],
+        "fit": {
+          "descriptive_slope_us_per_p": 1.249,
+          "descriptive_intercept_us": 0.025000000000005684,
+          "level_mean_residual_rms_us": 7.105427357601002e-15,
+          "distinct_training_levels": 2,
+          "lack_of_fit_df": 0,
+          "slope_worst_case_bound_us_per_p": 0.007031264999999403,
+          "intercept_worst_case_bound_us": 0.17575039999998862,
+          "bounds_method": "sum absolute coefficient weights times conservative level bounds, no independence or confidence-level claim",
+          "two_level_line_is_exact_interpolation": true
+        },
+        "heldout": [
+          {
+            "sample_id": "synthetic-sample-4",
+            "p": 40,
+            "novel_level": true,
+            "absolute_error_us": 0.014999999999993463,
+            "prediction_bound_us": 0.1055001999999875,
+            "observation_bound_us": 0.030250049999998013,
+            "compatible_with_descriptive_line": true
+          },
+          {
+            "sample_id": "synthetic-sample-5",
+            "p": 40,
+            "novel_level": true,
+            "absolute_error_us": 0.024999999999991473,
+            "prediction_bound_us": 0.1055001999999875,
+            "observation_bound_us": 0.03025009999999801,
+            "compatible_with_descriptive_line": true
+          }
+        ],
+        "level_summaries": [
+          {
+            "p": 20,
+            "mean_optical_period_us": 25.005000000000003,
+            "bound_us": 0.03512510000000057
+          },
+          {
+            "p": 30,
+            "mean_optical_period_us": 37.495000000000005,
+            "bound_us": 0.03518754999999346
+          }
+        ],
+        "status": "descriptive_line_not_refuted_in_sampled_context_only"
+      }
+    ],
+    "never_authorizes_actuator": true,
+    "sensorlock_verified": false,
+    "frame_sync_verified": false,
+    "hardware_verified": false,
+    "split_declared_before_data_self_reported": true,
+    "strata_count": 1,
+    "fit_status": "descriptive_strata_only"
+  }
+}

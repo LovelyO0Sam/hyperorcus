@@ -1,0 +1,1942 @@
+{
+  "no_firmware_output": true,
+  "no_device_access": true,
+  "static": {
+    "hid_wheel_and_pan_logical_range": [
+      -127,
+      127
+    ],
+    "hid_signed_xy_range": [
+      -32768,
+      32767
+    ],
+    "compared_regions": [
+      {
+        "native_address": "0x23002bb2",
+        "length": 92,
+        "identical": true
+      },
+      {
+        "native_address": "0x23002cbc",
+        "length": 90,
+        "identical": true
+      },
+      {
+        "native_address": "0x23002c5c",
+        "length": 86,
+        "identical": true
+      },
+      {
+        "native_address": "0x23002dc0",
+        "length": 70,
+        "identical": false
+      },
+      {
+        "native_address": "0x23002e08",
+        "length": 82,
+        "identical": true
+      }
+    ],
+    "known_consumer_entry": "0x23002cbc",
+    "ordinary_worker_priority": 9,
+    "single_normal_consumer_pointer_literal": true,
+    "consumer_frees_after_both_returns": true,
+    "producer_success_means_message_queued_not_USB_delivered": true
+  },
+  "exhaustive": {
+    "byte_domain_pairs": 65536,
+    "counts": {
+      "merge": 48769,
+      "invalid": 511,
+      "overflow": 16256,
+      "strict_direction": 32258,
+      "strict_merge": 16511
+    },
+    "gate_negatives": 4
+  },
+  "stock": {
+    "actual_native_worker_templates": {
+      "-2": "00fe0500fdff0000",
+      "-1": "00ff0500fdff0000",
+      "0": "00000500fdff0000",
+      "1": "00010500fdff0000",
+      "2": "00020500fdff0000"
+    },
+    "ordinary_full_ring": [
+      {
+        "start_slot": 0,
+        "old_wheel": 1,
+        "new_wheel": -2,
+        "decision": "merge",
+        "reported_total": [
+          23,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -1,
+        "new_wheel": 2,
+        "decision": "merge",
+        "reported_total": [
+          -23,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 0,
+        "new_wheel": -1,
+        "decision": "merge",
+        "reported_total": [
+          -1,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          0,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 0,
+        "new_wheel": 1,
+        "decision": "merge",
+        "reported_total": [
+          1,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          0,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 127,
+        "new_wheel": 0,
+        "decision": "merge",
+        "reported_total": [
+          3175,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -127,
+        "new_wheel": 0,
+        "decision": "merge",
+        "reported_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 126,
+        "new_wheel": 1,
+        "decision": "merge",
+        "reported_total": [
+          3151,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          3150,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -126,
+        "new_wheel": -1,
+        "decision": "merge",
+        "reported_total": [
+          -3151,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -3150,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 127,
+        "new_wheel": 1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -127,
+        "new_wheel": -1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 127,
+        "new_wheel": 127,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -127,
+        "new_wheel": -127,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -128,
+        "new_wheel": 1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3200,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3200,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 1,
+        "new_wheel": -128,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          25,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 1,
+        "new_wheel": -2,
+        "decision": "merge",
+        "reported_total": [
+          23,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -1,
+        "new_wheel": 2,
+        "decision": "merge",
+        "reported_total": [
+          -23,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 0,
+        "new_wheel": -1,
+        "decision": "merge",
+        "reported_total": [
+          -1,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          0,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 0,
+        "new_wheel": 1,
+        "decision": "merge",
+        "reported_total": [
+          1,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          0,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 127,
+        "new_wheel": 0,
+        "decision": "merge",
+        "reported_total": [
+          3175,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -127,
+        "new_wheel": 0,
+        "decision": "merge",
+        "reported_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 126,
+        "new_wheel": 1,
+        "decision": "merge",
+        "reported_total": [
+          3151,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          3150,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -126,
+        "new_wheel": -1,
+        "decision": "merge",
+        "reported_total": [
+          -3151,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -3150,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 127,
+        "new_wheel": 1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -127,
+        "new_wheel": -1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 127,
+        "new_wheel": 127,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -127,
+        "new_wheel": -127,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -128,
+        "new_wheel": 1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3200,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3200,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 1,
+        "new_wheel": -128,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          25,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      }
+    ],
+    "near_full_original": [
+      {
+        "start_slot": 0,
+        "old": 127,
+        "new": 127,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 0,
+        "old": -127,
+        "new": -127,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 0,
+        "old": 1,
+        "new": -2,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 0,
+        "old": -128,
+        "new": 1,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 24,
+        "old": 127,
+        "new": 127,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 24,
+        "old": -127,
+        "new": -127,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 24,
+        "old": 1,
+        "new": -2,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 24,
+        "old": -128,
+        "new": 1,
+        "ordinary_no_merge": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "slot": 0,
+        "driver_fail": "allocfail",
+        "action": "retry",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": false
+      },
+      {
+        "slot": 0,
+        "driver_fail": "allocfail",
+        "action": "reconnect",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": true
+      },
+      {
+        "slot": 0,
+        "driver_fail": "enqueuefail",
+        "action": "retry",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": false
+      },
+      {
+        "slot": 0,
+        "driver_fail": "enqueuefail",
+        "action": "reconnect",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": true
+      },
+      {
+        "slot": 24,
+        "driver_fail": "allocfail",
+        "action": "retry",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": false
+      },
+      {
+        "slot": 24,
+        "driver_fail": "allocfail",
+        "action": "reconnect",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": true
+      },
+      {
+        "slot": 24,
+        "driver_fail": "enqueuefail",
+        "action": "retry",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": false
+      },
+      {
+        "slot": 24,
+        "driver_fail": "enqueuefail",
+        "action": "reconnect",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": true
+      }
+    ],
+    "semantics": [
+      {
+        "kind": "button",
+        "old": [
+          0,
+          1,
+          5,
+          -3,
+          0,
+          0
+        ],
+        "new": [
+          1,
+          2,
+          5,
+          -3,
+          0,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          1,
+          3,
+          10,
+          -6,
+          0,
+          0
+        ],
+        "strict_refusal": "button boundary",
+        "exact_report_chronology_not_preserved": true
+      },
+      {
+        "kind": "pan",
+        "old": [
+          0,
+          1,
+          5,
+          -3,
+          1,
+          0
+        ],
+        "new": [
+          0,
+          2,
+          5,
+          -3,
+          2,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          0,
+          3,
+          10,
+          -6,
+          1,
+          0
+        ],
+        "strict_refusal": "unsupported aggregate auxiliary fields",
+        "exact_report_chronology_not_preserved": true
+      },
+      {
+        "kind": "xy_positive",
+        "old": [
+          0,
+          1,
+          32767,
+          -3,
+          0,
+          0
+        ],
+        "new": [
+          0,
+          2,
+          1,
+          -3,
+          0,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          0,
+          3,
+          32767,
+          -6,
+          0,
+          0
+        ],
+        "strict_refusal": "XY not representable",
+        "exact_report_chronology_not_preserved": true
+      },
+      {
+        "kind": "xy_negative",
+        "old": [
+          0,
+          1,
+          -32768,
+          -3,
+          0,
+          0
+        ],
+        "new": [
+          0,
+          2,
+          -1,
+          -3,
+          0,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          0,
+          3,
+          -32768,
+          -6,
+          0,
+          0
+        ],
+        "strict_refusal": "XY not representable",
+        "exact_report_chronology_not_preserved": true
+      },
+      {
+        "kind": "direction",
+        "old": [
+          0,
+          1,
+          5,
+          -3,
+          0,
+          0
+        ],
+        "new": [
+          0,
+          -1,
+          5,
+          -3,
+          0,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          0,
+          0,
+          10,
+          -6,
+          0,
+          0
+        ],
+        "strict_refusal": "wheel direction reversal",
+        "exact_report_chronology_not_preserved": true
+      }
+    ],
+    "conditional_completion_interleave": {
+      "before_failed_enqueue_depth": 25,
+      "after_supplied_completion_depth": 24,
+      "stock_still_merged": true,
+      "reference_retry_ordinary_enqueue": true,
+      "stock_wheel_sum": 25,
+      "expected_sum": 27,
+      "hardware_interleave_unmeasured": true
+    },
+    "source_mode_gate": {
+      "ordinary_wired_entry_cases": [
+        {
+          "wired_flag": 0,
+          "mode": 0,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 0,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 1,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 1,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 2,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 2,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 3,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 3,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 0,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 0,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 1,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 1,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 2,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 2,
+          "allocation_fixture": true,
+          "queued": true
+        },
+        {
+          "wired_flag": 1,
+          "mode": 3,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 3,
+          "allocation_fixture": true,
+          "queued": false
+        }
+      ],
+      "conditional_already_queued_on_disconnect": {
+        "old_message_supplied_after_disconnect": true,
+        "ordinary_consumer_keeps_it": true,
+        "queued_after_reconnect": 2,
+        "simulated_wheel_order": [
+          1,
+          -2
+        ],
+        "allowed_stock_backlog_policy_unknown": true,
+        "actual_cancellation_delivery_and_mode_epoch_unknown": true
+      }
+    },
+    "worker_init": {
+      "priority": 9,
+      "initial_scheduler_lock": 0,
+      "initial_not_started_state": 4,
+      "actual_context_switch_emulated": false
+    }
+  },
+  "W134": {
+    "actual_native_worker_templates": {
+      "-2": "00fe0500fdff0000",
+      "-1": "00ff0500fdff0000",
+      "0": "00000500fdff0000",
+      "1": "00010500fdff0000",
+      "2": "00020500fdff0000"
+    },
+    "ordinary_full_ring": [
+      {
+        "start_slot": 0,
+        "old_wheel": 1,
+        "new_wheel": -2,
+        "decision": "merge",
+        "reported_total": [
+          23,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -1,
+        "new_wheel": 2,
+        "decision": "merge",
+        "reported_total": [
+          -23,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 0,
+        "new_wheel": -1,
+        "decision": "merge",
+        "reported_total": [
+          -1,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          0,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 0,
+        "new_wheel": 1,
+        "decision": "merge",
+        "reported_total": [
+          1,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          0,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 127,
+        "new_wheel": 0,
+        "decision": "merge",
+        "reported_total": [
+          3175,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -127,
+        "new_wheel": 0,
+        "decision": "merge",
+        "reported_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 126,
+        "new_wheel": 1,
+        "decision": "merge",
+        "reported_total": [
+          3151,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          3150,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -126,
+        "new_wheel": -1,
+        "decision": "merge",
+        "reported_total": [
+          -3151,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -3150,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 127,
+        "new_wheel": 1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -127,
+        "new_wheel": -1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 127,
+        "new_wheel": 127,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -127,
+        "new_wheel": -127,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": -128,
+        "new_wheel": 1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3200,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3200,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 0,
+        "old_wheel": 1,
+        "new_wheel": -128,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          25,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 1,
+        "new_wheel": -2,
+        "decision": "merge",
+        "reported_total": [
+          23,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -1,
+        "new_wheel": 2,
+        "decision": "merge",
+        "reported_total": [
+          -23,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 0,
+        "new_wheel": -1,
+        "decision": "merge",
+        "reported_total": [
+          -1,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          0,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 0,
+        "new_wheel": 1,
+        "decision": "merge",
+        "reported_total": [
+          1,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          0,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 127,
+        "new_wheel": 0,
+        "decision": "merge",
+        "reported_total": [
+          3175,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -127,
+        "new_wheel": 0,
+        "decision": "merge",
+        "reported_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 126,
+        "new_wheel": 1,
+        "decision": "merge",
+        "reported_total": [
+          3151,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          3150,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -126,
+        "new_wheel": -1,
+        "decision": "merge",
+        "reported_total": [
+          -3151,
+          130,
+          -78
+        ],
+        "unmodified_baseline_total": [
+          -3150,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 127,
+        "new_wheel": 1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -127,
+        "new_wheel": -1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 127,
+        "new_wheel": 127,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -127,
+        "new_wheel": -127,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3175,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3175,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": -128,
+        "new_wheel": 1,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          -3200,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          -3200,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      },
+      {
+        "start_slot": 24,
+        "old_wheel": 1,
+        "new_wheel": -128,
+        "decision": "defer_no_mutation",
+        "reported_total": [
+          25,
+          125,
+          -75
+        ],
+        "unmodified_baseline_total": [
+          25,
+          130,
+          -78
+        ],
+        "event_freed_even_on_refusal": true,
+        "inflight_payload_unchanged": true
+      }
+    ],
+    "near_full_original": [
+      {
+        "start_slot": 0,
+        "old": 127,
+        "new": 127,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 0,
+        "old": -127,
+        "new": -127,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 0,
+        "old": 1,
+        "new": -2,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 0,
+        "old": -128,
+        "new": 1,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 24,
+        "old": 127,
+        "new": 127,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 24,
+        "old": -127,
+        "new": -127,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 24,
+        "old": 1,
+        "new": -2,
+        "ordinary_no_merge": true
+      },
+      {
+        "start_slot": 24,
+        "old": -128,
+        "new": 1,
+        "ordinary_no_merge": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "slot": 0,
+        "driver_fail": "allocfail",
+        "action": "retry",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": false
+      },
+      {
+        "slot": 0,
+        "driver_fail": "allocfail",
+        "action": "reconnect",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": true
+      },
+      {
+        "slot": 0,
+        "driver_fail": "enqueuefail",
+        "action": "retry",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": false
+      },
+      {
+        "slot": 0,
+        "driver_fail": "enqueuefail",
+        "action": "reconnect",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": true
+      },
+      {
+        "slot": 24,
+        "driver_fail": "allocfail",
+        "action": "retry",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": false
+      },
+      {
+        "slot": 24,
+        "driver_fail": "allocfail",
+        "action": "reconnect",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": true
+      },
+      {
+        "slot": 24,
+        "driver_fail": "enqueuefail",
+        "action": "retry",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": false
+      },
+      {
+        "slot": 24,
+        "driver_fail": "enqueuefail",
+        "action": "reconnect",
+        "modeled_received_reports": 25,
+        "simulated_wheel_xy": [
+          23,
+          130,
+          -78
+        ],
+        "real_host_delivery_before_cancel_unknown": true
+      }
+    ],
+    "semantics": [
+      {
+        "kind": "button",
+        "old": [
+          0,
+          1,
+          5,
+          -3,
+          0,
+          0
+        ],
+        "new": [
+          1,
+          2,
+          5,
+          -3,
+          0,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          1,
+          3,
+          10,
+          -6,
+          0,
+          0
+        ],
+        "strict_refusal": "button boundary",
+        "exact_report_chronology_not_preserved": true
+      },
+      {
+        "kind": "pan",
+        "old": [
+          0,
+          1,
+          5,
+          -3,
+          1,
+          0
+        ],
+        "new": [
+          0,
+          2,
+          5,
+          -3,
+          2,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          0,
+          3,
+          10,
+          -6,
+          1,
+          0
+        ],
+        "strict_refusal": "unsupported aggregate auxiliary fields",
+        "exact_report_chronology_not_preserved": true
+      },
+      {
+        "kind": "xy_positive",
+        "old": [
+          0,
+          1,
+          32767,
+          -3,
+          0,
+          0
+        ],
+        "new": [
+          0,
+          2,
+          1,
+          -3,
+          0,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          0,
+          3,
+          32767,
+          -6,
+          0,
+          0
+        ],
+        "strict_refusal": "XY not representable",
+        "exact_report_chronology_not_preserved": true
+      },
+      {
+        "kind": "xy_negative",
+        "old": [
+          0,
+          1,
+          -32768,
+          -3,
+          0,
+          0
+        ],
+        "new": [
+          0,
+          2,
+          -1,
+          -3,
+          0,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          0,
+          3,
+          -32768,
+          -6,
+          0,
+          0
+        ],
+        "strict_refusal": "XY not representable",
+        "exact_report_chronology_not_preserved": true
+      },
+      {
+        "kind": "direction",
+        "old": [
+          0,
+          1,
+          5,
+          -3,
+          0,
+          0
+        ],
+        "new": [
+          0,
+          -1,
+          5,
+          -3,
+          0,
+          0
+        ],
+        "minimal_wheel_aggregate": [
+          0,
+          0,
+          10,
+          -6,
+          0,
+          0
+        ],
+        "strict_refusal": "wheel direction reversal",
+        "exact_report_chronology_not_preserved": true
+      }
+    ],
+    "conditional_completion_interleave": {
+      "before_failed_enqueue_depth": 25,
+      "after_supplied_completion_depth": 24,
+      "stock_still_merged": true,
+      "reference_retry_ordinary_enqueue": true,
+      "stock_wheel_sum": 25,
+      "expected_sum": 27,
+      "hardware_interleave_unmeasured": true
+    },
+    "source_mode_gate": {
+      "ordinary_wired_entry_cases": [
+        {
+          "wired_flag": 0,
+          "mode": 0,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 0,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 1,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 1,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 2,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 2,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 3,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 0,
+          "mode": 3,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 0,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 0,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 1,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 1,
+          "allocation_fixture": true,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 2,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 2,
+          "allocation_fixture": true,
+          "queued": true
+        },
+        {
+          "wired_flag": 1,
+          "mode": 3,
+          "allocation_fixture": false,
+          "queued": false
+        },
+        {
+          "wired_flag": 1,
+          "mode": 3,
+          "allocation_fixture": true,
+          "queued": false
+        }
+      ],
+      "conditional_already_queued_on_disconnect": {
+        "old_message_supplied_after_disconnect": true,
+        "ordinary_consumer_keeps_it": true,
+        "queued_after_reconnect": 2,
+        "simulated_wheel_order": [
+          1,
+          -2
+        ],
+        "allowed_stock_backlog_policy_unknown": true,
+        "actual_cancellation_delivery_and_mode_epoch_unknown": true
+      }
+    },
+    "worker_init": {
+      "priority": 9,
+      "initial_scheduler_lock": 0,
+      "initial_not_started_state": 4,
+      "actual_context_switch_emulated": false
+    }
+  },
+  "reference_owner": {
+    "reference_only": true,
+    "ownership_cases": 32,
+    "no_native_wait_or_reset_or_wake_contract_established": true
+  },
+  "candidate_deployable": false,
+  "blockers": [
+    "Native consumer frees failed event; no proven same-epoch retain-and-wake.",
+    "Refusing overflow would additionally discard incoming XY/button/pan compared with stock.",
+    "Current merge folds sign reversals and button changes and discards pan; sum conservation is not report chronology.",
+    "Actual USB delivery before cancel and mode-switch ownership not proven.",
+    "Cannot add unproven memory, waiter, clock, priority, ring capacity or transport changes."
+  ]
+}

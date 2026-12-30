@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "scope": "ordinary borrowed HID buffer lifetime through existing generic USB config/disable and documented public interfaces; controller/scheduler explicit boundary",
+  "physical_tested": false,
+  "firmware_generated": false,
+  "exact_R38_clear_verified": false,
+  "source_commit": "1612683d4010b571be79f21d86edf683aac37679",
+  "receiver_exact_sdk_commit_self_report_verified": false,
+  "functions": [
+    {
+      "entry": "0x0e0be974",
+      "api": "usbd_disable",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_device.c#L296-L321",
+      "limit": "actual old config status discarded; controller result returned; no release fence"
+    },
+    {
+      "entry": "0x0e0bef9a",
+      "api": "usbd_config_set / inline reset",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_config.c#L55-L132",
+      "limit": "old configuration shutdown status retained even when class flags/config cleared"
+    },
+    {
+      "entry": "0x0e0bef68",
+      "api": "usbd_config_get_current",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_config.c#L43-L53",
+      "limit": "normal configured context lookup; no alternate private paths"
+    },
+    {
+      "entry": "0x0e0bef40",
+      "api": "usbd_config_get",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_config.c#L29-L42",
+      "limit": "one ordinary configured-class fixture list"
+    },
+    {
+      "entry": "0x0e0bf36c",
+      "api": "usbd_interface_shutdown",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_interface.c#L103-L132",
+      "limit": "ordinary active endpoint shutdown; returns error"
+    },
+    {
+      "entry": "0x0e0bf4dc",
+      "api": "usbd_ep_disable",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_endpoint.c#L32-L53",
+      "limit": "disable boundary, clear bitmap, dequeue boundary, optional yield"
+    },
+    {
+      "entry": "0x0e0bf488",
+      "api": "active endpoint bitmap clear helper",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_endpoint.c#L43-L45",
+      "limit": "actual cleared ordinary active bit; not physical closure"
+    },
+    {
+      "entry": "0x0e0bfc7e",
+      "api": "udc_ep_disable",
+      "grade": "B/S",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/drivers/usb/udc.h#L543-L557",
+      "limit": "ordinary call boundary and public contract; body not executed"
+    },
+    {
+      "entry": "0x0e0bfdba",
+      "api": "udc_ep_dequeue",
+      "grade": "B/S",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/drivers/usb/udc/udc_common.c#L554-L590",
+      "limit": "generic lock/empty queue/driver dispatch known static; lower callback not followed"
+    },
+    {
+      "entry": "0x0e0bc150",
+      "api": "scheduler yield boundary",
+      "grade": "B",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/usbd_endpoint.c#L45-L52",
+      "limit": "requested only on success, not executed scheduler"
+    },
+    {
+      "entry": "0x0e0bfe9a",
+      "api": "udc_disable",
+      "grade": "B/S",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/drivers/usb/udc/udc_common.c#L695-L714",
+      "limit": "ordinary boundary; driver internals unknown"
+    },
+    {
+      "entry": "0x0e0bf740",
+      "api": "usbd_hid_disable",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L427-L439",
+      "limit": "ordinary ready callback without cancellation identity"
+    },
+    {
+      "entry": "0x0e0bcfe6",
+      "api": "ordinary app readiness callback",
+      "grade": "N",
+      "source": null,
+      "limit": "only known ordinary flag fields changed, no independent wake"
+    }
+  ],
+  "ownership": {
+    "preaccept_refusal": "no current attempt hold if definite, not any previous owner",
+    "accepted": "hold immutable external storage",
+    "matching_driver_release": "current owner release with identity, delivery separate",
+    "ready": "not release",
+    "suspend_resume_config_reset_remove": "not release",
+    "disable_success": "not release",
+    "ambiguous_completion_or_failed_teardown": "not release",
+    "independent_ready_retry_wake_proven": false,
+    "actual_udc_driver_release_or_cancel_chain_proven": false
+  },
+  "public_dequeue_contract": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/drivers/usb/udc.h#L601-L618"
+}

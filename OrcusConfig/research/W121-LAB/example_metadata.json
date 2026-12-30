@@ -1,0 +1,68 @@
+{
+  "format": "w121-capture-v1",
+  "time_unit": "ns",
+  "timestamp_order": "monotonic_unwrapped_per_segment",
+  "capture_kind": "synthetic",
+  "device": "SYNTHETIC FIXTURE - NOT ORCUS",
+  "capture_source": "generated synthetic event stream",
+  "clock": {
+    "same_domain": true,
+    "optical_clock_id": "synthetic-common",
+    "usb_clock_id": "synthetic-common",
+    "common_clock_evidence": "synthetic common clock assumption",
+    "usb_sof_source": "hardware_usb_sof"
+  },
+  "calibration": {
+    "status": "documented",
+    "optical_event_definition": "pulse_centroid",
+    "edge_extraction_evidence": "synthetic one marker per pulse",
+    "reference": "synthetic calibration fixture, not measured",
+    "calibration_date": "synthetic",
+    "dark_control_passed": true,
+    "waveform_reviewed": true,
+    "no_clipping": true,
+    "threshold_calibrated": true,
+    "uncertainty_includes_offset_resolution_timewalk": true,
+    "uncertainty_includes_timebase_sync": true,
+    "optical_sample_interval_ns": 50,
+    "min_optical_pulse_width_ns": 1000,
+    "detector_bandwidth_hz": 5000000,
+    "signal_snr": 20,
+    "usb_timestamp_resolution_ns": 16.67,
+    "relative_uncertainty_ns": 100,
+    "optical_offset_ns": 250
+  },
+  "exposure_mapping": {
+    "status": "unverified"
+  },
+  "USB_target": {
+    "verified_target_only": true,
+    "endpoint": "synthetic ep",
+    "evidence": "fixture target endpoint"
+  },
+  "external_marker_evidence": "fixture external marker, not actual motion",
+  "external_marker_clock_id": "synthetic-common",
+  "external_marker_uncertainty_ns": 100,
+  "reference_phase": {
+    "fraction_of_microframe": 0.16,
+    "source": "synthetic predeclared baseline"
+  },
+  "segments": [
+    {
+      "id": "active-demo",
+      "start": 0,
+      "end": 1506000,
+      "continuous": true,
+      "role": "active",
+      "condition": "synthetic active"
+    },
+    {
+      "id": "pause-demo",
+      "start": 0,
+      "end": 3006000,
+      "continuous": true,
+      "role": "pause_mixed",
+      "condition": "synthetic pause_mixed"
+    }
+  ]
+}

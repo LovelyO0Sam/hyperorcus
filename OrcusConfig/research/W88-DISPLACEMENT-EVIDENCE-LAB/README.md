@@ -1,0 +1,6 @@
+# W88 displacement evidence — offline only
+Based on the report-window discussion in https://github.com/8e9nQxe/Wireless-mouse-firmware-reverse-engineering/tree/main/NINJUTSO ; independent implementation, not a firmware build.
+
+Six scenarios and 112 phase-offset tests pass. At 8k report rate, a synthetic 20k free-running source creates recurring report-window alternation. A free-running 16k source has exactly two completed frames per report: its displacement can look just as clean as an 8k locked source despite arbitrary exposure phase. A resampled 20k source also appears clean. Quantization can obscure the alternation at low counts; missed reports invalidate regular-grid inference. Thus displacement bands can flag an asynchronous window but absence of bands cannot validate true per-frame exposure control. Actual motion dynamics can also produce bands; an independent mechanical displacement reference is required.
+
+Run python -B test_displacement.py. For actual independently synchronized trace data, columns t_us (bus report timestamp), dx_counts, ref_delta_counts (independent physical displacement over the matching interval). The result never sets sensorlock_verified. No HID, no firmware modifications, no hardware tests.

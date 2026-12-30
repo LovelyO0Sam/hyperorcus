@@ -1,0 +1,13 @@
+{
+  "index_verification_sha256": "c0f5964a9e8571f3207553033c6bd82c53c28ac239fbebc6b095afd23d051e02",
+  "real_device_access": false,
+  "index_readme_sha256": "21648b0b32158b88b00cbbdf0b888ecc433f8e86a6baca318efba3a2770b1f57",
+  "pinned_checksum_manifests": 9,
+  "verified_file_count": 150,
+  "index_verifier_sha256": "6ced0622749fd6282430b652ee43094390f08e308ad4de52665f1f65b81c9978",
+  "existing_only": true,
+  "evidence_files": 11,
+  "physical_latency_measured": false,
+  "new_firmware_generated": false,
+  "index": "release/ORCUS-VERIFIED-FIRMWARE-INDEX"
+}

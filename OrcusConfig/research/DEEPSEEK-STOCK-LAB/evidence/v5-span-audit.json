@@ -1,0 +1,122 @@
+[
+  {
+    "image_role": "mouse_cpurad",
+    "entry": "0xe0728c4",
+    "alias": "ordinary_mode_initializer_selection_prefix",
+    "v5_interval": {
+      "begin": "0xe0728c4",
+      "end_exclusive": "0xe0729f2"
+    },
+    "recovered_footprint": {
+      "begin": "0xe0728c4",
+      "end_exclusive": "0xe0729b0"
+    },
+    "excess_bytes": 66,
+    "later_catalogue_entries_inside_v5_interval": []
+  },
+  {
+    "image_role": "mouse_cpurad",
+    "entry": "0xe0824a6",
+    "alias": "usbd_hid_sof",
+    "v5_interval": {
+      "begin": "0xe0824a6",
+      "end_exclusive": "0xe0824b6"
+    },
+    "recovered_footprint": {
+      "begin": "0xe0824a6",
+      "end_exclusive": "0xe0824b4"
+    },
+    "excess_bytes": 2,
+    "later_catalogue_entries_inside_v5_interval": [
+      {
+        "address": "0xe0824b4",
+        "alias": "usbd_hid_suspended"
+      }
+    ]
+  },
+  {
+    "image_role": "mouse_cpurad",
+    "entry": "0xe0824ec",
+    "alias": "usbd_hid_request",
+    "v5_interval": {
+      "begin": "0xe0824ec",
+      "end_exclusive": "0xe08258c"
+    },
+    "recovered_footprint": {
+      "begin": "0xe0824ec",
+      "end_exclusive": "0xe082582"
+    },
+    "excess_bytes": 10,
+    "later_catalogue_entries_inside_v5_interval": [
+      {
+        "address": "0xe082582",
+        "alias": "usbd_hid_disable"
+      }
+    ]
+  },
+  {
+    "image_role": "mouse_cpurad",
+    "entry": "0xe082718",
+    "alias": "hid_submit",
+    "v5_interval": {
+      "begin": "0xe082718",
+      "end_exclusive": "0xe082728"
+    },
+    "recovered_footprint": {
+      "begin": "0xe082718",
+      "end_exclusive": "0xe08271e"
+    },
+    "excess_bytes": 10,
+    "later_catalogue_entries_inside_v5_interval": [
+      {
+        "address": "0xe08271e",
+        "alias": "hid_dev_register"
+      }
+    ]
+  },
+  {
+    "image_role": "mouse_cpurad",
+    "entry": "0xe08289e",
+    "alias": "Software endpoint dequeue at simulated completion",
+    "v5_interval": {
+      "begin": "0xe08289e",
+      "end_exclusive": "0xe0828ae"
+    },
+    "recovered_footprint": {
+      "begin": "0xe08289e",
+      "end_exclusive": "0xe0828a6"
+    },
+    "excess_bytes": 8,
+    "later_catalogue_entries_inside_v5_interval": []
+  },
+  {
+    "image_role": "mouse_cpurad",
+    "entry": "0xe085e8c",
+    "alias": "source_free",
+    "v5_interval": {
+      "begin": "0xe085e8c",
+      "end_exclusive": "0xe085e9e"
+    },
+    "recovered_footprint": {
+      "begin": "0xe085e8c",
+      "end_exclusive": "0xe085e9a"
+    },
+    "excess_bytes": 4,
+    "later_catalogue_entries_inside_v5_interval": []
+  },
+  {
+    "image_role": "mouse_cpurad",
+    "entry": "0x23004ea8",
+    "alias": "Original mouse class callback veneer (copied code)",
+    "v5_interval": {
+      "begin": "0x23004ea8",
+      "end_exclusive": "0x23004eb0"
+    },
+    "recovered_footprint": {
+      "begin": "0x23004ea8",
+      "end_exclusive": "0x23004eac"
+    },
+    "excess_bytes": 4,
+    "later_catalogue_entries_inside_v5_interval": []
+  }
+]

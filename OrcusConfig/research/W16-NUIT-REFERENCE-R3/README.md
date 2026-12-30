@@ -1,0 +1,9 @@
+# W16 reference adaptation R3 (offline, not flashable)
+
+Source: Nuitfanee PAW3950/PAW3955 Frame-Sync README, sections 1.4, 3.2, 4, 5.1 and 6, at https://github.com/Nuitfanee/PAW3950-PAW3955-Frame-Sync . This is a new, hardware-neutral Python model with no device backend. The user's assumed PAW3955 family equivalence is an experimental premise, not a measurement.
+
+- SOF predictor: 14-bit frame wrap, duplicate detection, bounded jitter accumulation, large same-direction correction, discontinuity handling and stale-reference rejection.
+- Timing planner: preserves a 46 us control-to-read phase interval; adapts the raw wire budget to ORCUS's 8 Mbps SPI. A 9-byte burst requires 9 us of wire time; an illustrative 3.75 us pause leaves 2.25 us for extra completion overhead in a 15 us budget. This is arithmetic, not a measured MCU execution time. At default 44 us start, first write starts +46, second +50, switch +53.75, read +91, check +106. Actual SPI overhead and chip-select ownership remain unverified.
+- Sample validation: checks matching transaction completion and exact DMA length, plausible observation values, quality, motion/lift/mode, three successful starts and repeated quality handling. No fictitious independent exposure counter is assumed. Fault states stop model acceptance; actual register snapshot restore and ordinary input handoff need a verified hardware backend.
+
+10 unittest groups pass, including 23,205 synthetic timing-budget combinations and 2,000 simulated valid reports. Run `python -B -m unittest -v test_reference`. No hardware device accessed or modified. No actual W16 binary generated. Original R1/R2 preserved. The next implementation gate is safe binding to the real ORCUS SPI/USB resource and verified restore pathway; the ATK official Sync packages are separately archived for reference, not for flashing ORCUS.

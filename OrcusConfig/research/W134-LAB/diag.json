@@ -1,0 +1,20 @@
+{
+  "stock_spi_traces": 96,
+  "changed_recipe_abi_cases": 6,
+  "stock_0742_values_sorted": [
+    20,
+    37,
+    40
+  ],
+  "valid": 64,
+  "rejected": 129,
+  "diagnostic_mmio_writes": 0,
+  "fallbacks": 255,
+  "experiment_set_rejected": 2,
+  "rejected_pages": 255,
+  "stack": 40,
+  "calibration": 47,
+  "cs": 7,
+  "recovery": 112,
+  "hardware_tested": false
+}

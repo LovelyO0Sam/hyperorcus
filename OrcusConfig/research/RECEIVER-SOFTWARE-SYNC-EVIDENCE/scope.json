@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "scope": "ordinary known receiver HID completion and software SOF markers only",
+  "reference_sdk_commit": "1612683d4010b571be79f21d86edf683aac37679",
+  "receiver_exact_sdk_self_report_verified": false,
+  "physical_tested": false,
+  "firmware_generated": false,
+  "exact_R38_clear_verified": false,
+  "entries": [
+    {
+      "entry": "0x0e0b5d44",
+      "api": "net_buf_alloc_len",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/lib/net_buf/buf.c#L215-L325",
+      "limit": "actual ordinary zero-size external-view descriptor allocation; no-wait timepoint stub"
+    },
+    {
+      "entry": "0x0e0b5e40",
+      "api": "net_buf_unref",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/lib/net_buf/buf.c#L399-L438",
+      "limit": "actual ref drop and legitimate return of descriptor"
+    },
+    {
+      "entry": "0x0e0b5cb4",
+      "api": "net_buf_destroy role",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/net_buf.h#L1334-L1345",
+      "limit": "actual external-data descriptor return to its own LIFO, no independent ordinary source wake proof"
+    },
+    {
+      "entry": "0x0e0bfe00",
+      "api": "udc_ep_buf_free",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/drivers/usb/udc/udc_common.c#L630-L640",
+      "limit": "actual generic wrapper locks/unlocks around actual unref; lock fixture only"
+    },
+    {
+      "entry": "0x0e0bf664",
+      "api": "usbd_hid_sof",
+      "grade": "N",
+      "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010b571be79f21d86edf683aac37679/subsys/usb/device_next/class/usbd_hid.c#L397-L406",
+      "limit": "actual class API table and registered ordinary callback dispatch, no physical token"
+    },
+    {
+      "entry": "0x23001d5c",
+      "api": "ordinary known lower-rate alternate service",
+      "grade": "N",
+      "source": null,
+      "limit": "native idle credit saturates then earliest next eligible callback serves ordinary report"
+    },
+    {
+      "entry": "0x23001838",
+      "api": "ordinary known current completion successor attempt",
+      "grade": "N",
+      "source": null,
+      "limit": "actual existing normal immediate successor offer before descriptor unref"
+    }
+  ],
+  "ordinary_pool_initial_metadata": {
+    "count": 256,
+    "uninit": 256,
+    "user_data_size": 10,
+    "descriptor_stride": 36,
+    "custom_destroy_callback_absent": true,
+    "runtime_occupancy_proven": false
+  },
+  "independent_retry_ready_proven": false,
+  "physical_SOFT_or_actual_IN_alignment_proven": false,
+  "actual_sensor_exposure_lock_proven": false
+}

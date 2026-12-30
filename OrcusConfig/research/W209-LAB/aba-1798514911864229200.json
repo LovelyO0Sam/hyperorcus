@@ -1,0 +1,182 @@
+[
+  {
+    "kind": "on",
+    "first": {
+      "t": 0.3917112000344787,
+      "frame": 311529,
+      "ref": 51609861,
+      "corrected_ref": 51594254,
+      "seq": 244,
+      "source": 2,
+      "phase": 0,
+      "short": 0,
+      "long": 0,
+      "errors": 0,
+      "wraps": [
+        255,
+        255,
+        255,
+        5
+      ],
+      "lift": 0,
+      "capture": 0,
+      "paired": 0,
+      "recoveries": 0,
+      "rx": [
+        true,
+        107,
+        63
+      ]
+    },
+    "last": {
+      "t": 3.447734750021482,
+      "frame": 331479,
+      "ref": 54675105,
+      "corrected_ref": 54671058,
+      "seq": 192,
+      "source": 2,
+      "phase": 0,
+      "short": 0,
+      "long": 0,
+      "errors": 0,
+      "wraps": [
+        255,
+        255,
+        255,
+        5
+      ],
+      "lift": 0,
+      "capture": 0,
+      "paired": 0,
+      "recoveries": 0,
+      "rx": [
+        true,
+        49,
+        163
+      ]
+    },
+    "hz": 6528.1,
+    "ref_delta": 3065244,
+    "corrected_ref_delta": 3076804
+  },
+  {
+    "kind": "off",
+    "first": {
+      "t": 3.881580200017197,
+      "frame": 334309,
+      "ref": 54730604,
+      "corrected_ref": 54730554,
+      "seq": 124,
+      "source": 2,
+      "phase": 0,
+      "short": 0,
+      "long": 0,
+      "errors": 0,
+      "wraps": [
+        255,
+        255,
+        255,
+        5
+      ],
+      "lift": 0,
+      "capture": 0,
+      "paired": 0,
+      "recoveries": 0,
+      "rx": [
+        false,
+        null,
+        0
+      ]
+    },
+    "last": {
+      "t": 6.9376645000011194,
+      "frame": 354427,
+      "ref": 54730604,
+      "corrected_ref": 54730554,
+      "seq": 124,
+      "source": 2,
+      "phase": 0,
+      "short": 0,
+      "long": 0,
+      "errors": 0,
+      "wraps": [
+        255,
+        255,
+        255,
+        5
+      ],
+      "lift": 0,
+      "capture": 0,
+      "paired": 0,
+      "recoveries": 0,
+      "rx": [
+        false,
+        null,
+        0
+      ]
+    },
+    "hz": 6582.9,
+    "ref_delta": 0,
+    "corrected_ref_delta": 0
+  },
+  {
+    "kind": "restored",
+    "first": {
+      "t": 7.3717234499927144,
+      "frame": 357189,
+      "ref": 58598829,
+      "corrected_ref": 58598821,
+      "seq": 96,
+      "source": 2,
+      "phase": 0,
+      "short": 0,
+      "long": 0,
+      "errors": 0,
+      "wraps": [
+        255,
+        255,
+        255,
+        5
+      ],
+      "lift": 0,
+      "capture": 0,
+      "paired": 0,
+      "recoveries": 0,
+      "rx": [
+        true,
+        9,
+        67
+      ]
+    },
+    "last": {
+      "t": 10.427906450000592,
+      "frame": 376851,
+      "ref": 61654727,
+      "corrected_ref": 61654652,
+      "seq": 224,
+      "source": 2,
+      "phase": 0,
+      "short": 0,
+      "long": 0,
+      "errors": 0,
+      "wraps": [
+        255,
+        255,
+        255,
+        5
+      ],
+      "lift": 0,
+      "capture": 0,
+      "paired": 0,
+      "recoveries": 0,
+      "rx": [
+        true,
+        75,
+        186
+      ]
+    },
+    "hz": 6433.5,
+    "ref_delta": 3055898,
+    "corrected_ref_delta": 3055831
+  }
+]

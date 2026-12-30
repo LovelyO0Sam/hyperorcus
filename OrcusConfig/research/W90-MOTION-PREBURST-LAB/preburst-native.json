@@ -1,0 +1,38 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "flashable": false,
+  "variants": {
+    "54": {
+      "mode": 11,
+      "gpio_reads": 64,
+      "only_slots": [
+        54,
+        91
+      ],
+      "histogram": [
+        16,
+        16,
+        0,
+        0
+      ],
+      "restore": true
+    },
+    "56": {
+      "mode": 13,
+      "gpio_reads": 64,
+      "only_slots": [
+        56,
+        91
+      ],
+      "histogram": [
+        16,
+        16,
+        0,
+        0
+      ],
+      "restore": true
+    },
+    "mode_refused": 252
+  }
+}

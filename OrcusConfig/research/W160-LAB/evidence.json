@@ -1,0 +1,70 @@
+{
+  "no_network": true,
+  "no_device": true,
+  "no_firmware_changes": true,
+  "no_protected_material": true,
+  "source_facts": {
+    "public_snapshots_provenance": "Existing HY41 source snapshots; no network update; stated commit identities from pinned provenance.",
+    "rawm": {
+      "commit": "eec154d",
+      "source_proven": true,
+      "hardware_not_tested_as_reported": true,
+      "ordinary_pattern": "sample timer + separate receiver data notification + USB completion semaphore",
+      "counterexample_1_source_order": "button snapshot before wait can be stale by the next sampling interval",
+      "counterexample_2_source_order": "USB accumulator take consumes before submission and known refusal branch lacks restoration",
+      "counterexample_3_source_order": "latest button state in accumulator can collapse press and release before take",
+      "blocking_wait_2ms_not_a_low_latency_or_no_loss_contract": true,
+      "foreign_code_executed": false
+    },
+    "dareu": {
+      "commit": "c2ba353",
+      "source_proven": true,
+      "ordinary_pattern": "USB poll and wheel scan before sample tick check; clear pending only after accepted submission",
+      "report_rate_gate": "report interval remains a distinct limit, latest button/pending accum semantics not general FIFO; no use of 1ms values on H20",
+      "fixed_wheel_absolute_cadence_not_proven": true
+    },
+    "m1k_titan": {
+      "commits": [
+        "696f6a7",
+        "8bd978f"
+      ],
+      "source_proven": true,
+      "pattern": "common frame reference on their wired AVR, separate 125us subintervals",
+      "blocking_and_endpoint_bank_cancellation_not_portable": true,
+      "not_H20": true
+    },
+    "hyperdrako": {
+      "source_docs_only": true,
+      "ordinary_pattern": "independent read/grid clock and explicit fallback when no live grid; old input scan timer separately documented on that mouse",
+      "other_mouse_4_and_8k_10s_lock_reported_not_independently_reproduced": true,
+      "sleep_wake_acceptance_not_reported_in_pinned_doc": true,
+      "not_an_ORCUS_independent_timing_or_ownership_API": true
+    },
+    "current_ORCUS": {
+      "independent_ordinary_transport_ready_notification_and_exact_report_owner_not_proved": true,
+      "known_software_SOF_is_noop_and_shared_original_timer_maint_wheel": true,
+      "ordinary_rate_115_unchanged": true,
+      "adapter_for_new_design_absent": true
+    }
+  },
+  "model": {
+    "model_only": true,
+    "device_adapter_present": false,
+    "clock": "deterministic supplied monotonic integer us",
+    "case_count": 8,
+    "cases": [
+      "qualified_ready_fixture_before_deadline_submits_at_190_not_next_tick_250_no_new_input",
+      "absent_expired_duplicate_lost_marker_does_not_delay_or_drop_ordinary_input",
+      "single_fifo_press_motion_wheel_release_signed_extreme_backpressure_and_duplicate_completion",
+      "explicit_ready_wake_retains_old_head_and_one_attempt_per_event",
+      "ambiguous_terminal_preserves_owner_and_no_retry",
+      "stop_resume_epoch_old_callback_is_not_new_owner_no_phase_wait",
+      "fixed_independent_cadence_phase_interruptions_and_late_tick_no_fake_replay",
+      "late_ready_after_opportunity_submits_now_not_at_next_marker"
+    ],
+    "illustrative_transport_ready_t_us": 190,
+    "illustrative_old_next_tick_us": 250,
+    "illustrative_earlier_software_attempt_us": 60,
+    "physical_delay_measured": false
+  }
+}

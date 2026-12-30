@@ -1,0 +1,538 @@
+{
+  "actual_ORCUS_adapter_contract_not_proven": true,
+  "measured_physical_latency": false,
+  "no_firmware_or_device_operations": true,
+  "prior_native_evidence": {
+    "existing_original_no_callback_wheel_retention_confirmed": true,
+    "prior_native_scenarios": 8,
+    "source_pins": {
+      "STOCK-WHEEL-FUNCTION-DETAIL/evidence.json": "6b02bf1bd0cb6d0686734705b61595b1d38fe94e69cd93bc8d2e79516d1c92e0",
+      "STOCK-WHEEL-IDLE-DETAIL/evidence.json": "6c7be6126201ce37dd3414493e819d2476e18f83658698622599dd1797fd0221",
+      "W150-LAB/evidence.json": "1b3d80bdee86a78e1afb756e617b25c19cec2a42147e0f9251825ba14881a4fb",
+      "W151-LAB/evidence.json": "ec2e7f2865790c447577815304ef503f7935800c87bfcd8668b2f90439258ec8",
+      "W152-LAB/evidence.json": "d4b56fadaedf3da7ddb3744c48e4f0a2dc7ced00aca9bf77b1b8c9a0df7b998b",
+      "W154-LAB/evidence.json": "d0c8ea6d54eb942d65b032c15561269a6582c1fd9b492c4c4e407df529abf681",
+      "W155-LAB/evidence.json": "4942c1deb343fb483a721d64c54c5a68986a51aa1f283cc43f595bb9fc8249b5",
+      "W160-LAB/event_reference.py": "03da4c0ad0c607709fce28273fddc2355c94ce14cb791b60370fa1a8cf687a2b"
+    }
+  },
+  "reference_cases": [
+    {
+      "name": "idle_wheel_attempt_at_real_ready_input_not_first_future_motion",
+      "state": {
+        "active": true,
+        "attempts": [
+          [
+            11,
+            0,
+            0,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            502,
+            1,
+            1,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": false,
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ],
+        "epoch": 1,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [],
+        "seen_ready": 2,
+        "source_next": 4,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    },
+    {
+      "name": "ordered_button_snapshots_signed_wheel_no_overwrite_on_full_source_retention",
+      "state": {
+        "active": true,
+        "attempts": [
+          [
+            2,
+            0,
+            0,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            7,
+            1,
+            1,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            9,
+            2,
+            2,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            11,
+            3,
+            3,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            12,
+            4,
+            4,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": false,
+        "completed": [
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            32767,
+            -32768,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ],
+        "epoch": 1,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [],
+        "seen_ready": 5,
+        "source_next": 5,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    },
+    {
+      "name": "rejected_submit_and_known_not_delivered_terminal_retry_exact_head_only_on_fresh_ready",
+      "state": {
+        "active": true,
+        "attempts": [
+          [
+            2,
+            0,
+            0,
+            "definitely-not-accepted",
+            null
+          ],
+          [
+            5,
+            0,
+            1,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            7,
+            0,
+            2,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": false,
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "epoch": 1,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [],
+        "seen_ready": 3,
+        "source_next": 2,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    },
+    {
+      "name": "ambiguous_submit",
+      "state": {
+        "active": true,
+        "attempts": [
+          [
+            2,
+            0,
+            0,
+            "acceptance-ambiguous",
+            null
+          ],
+          [
+            10,
+            1,
+            1,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": false,
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ],
+        "epoch": 1,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [],
+        "seen_ready": 3,
+        "source_next": 2,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    },
+    {
+      "name": "ambiguous_terminal",
+      "state": {
+        "active": true,
+        "attempts": [
+          [
+            2,
+            0,
+            0,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            10,
+            1,
+            1,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": false,
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ],
+        "epoch": 1,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [],
+        "seen_ready": 3,
+        "source_next": 2,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    },
+    {
+      "name": "drained_neutral_quiescent_epoch_change_rejects_stale_ready_terminal",
+      "state": {
+        "active": true,
+        "attempts": [
+          [
+            2,
+            0,
+            0,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            5,
+            1,
+            1,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            10,
+            2,
+            2,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": false,
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "epoch": 2,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [],
+        "seen_ready": 0,
+        "source_next": 1,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    },
+    {
+      "name": "late_source_event_retained_and_requested_transition_can_be_reopened_held_button_blocks",
+      "state": {
+        "active": true,
+        "attempts": [
+          [
+            5,
+            0,
+            0,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            9,
+            1,
+            1,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            11,
+            2,
+            2,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": false,
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "epoch": 2,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [],
+        "seen_ready": -1,
+        "source_next": 0,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    },
+    {
+      "name": "abrupt_disconnect_retains_unresolved_owner_without_invented_retry_or_epoch",
+      "state": {
+        "active": false,
+        "attempts": [
+          [
+            2,
+            0,
+            0,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": true,
+        "completed": [],
+        "epoch": 1,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [
+          0,
+          1
+        ],
+        "seen_ready": 2,
+        "source_next": 2,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    },
+    {
+      "actual_reference_cadence_log": [
+        [
+          "wheel",
+          115,
+          125
+        ],
+        [
+          "maintenance",
+          920,
+          920
+        ]
+      ],
+      "name": "missing_phase_and_maintenance_do_not_gate_or_fabricate_transport_readiness",
+      "state": {
+        "active": true,
+        "attempts": [
+          [
+            921,
+            0,
+            0,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": false,
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "epoch": 1,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [],
+        "seen_ready": 1,
+        "source_next": 1,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    },
+    {
+      "name": "qualified_ready_withdrawal_keeps_event_and_rejects_old_credit",
+      "state": {
+        "active": true,
+        "attempts": [
+          [
+            5,
+            0,
+            0,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "buttons": 0,
+        "closing": false,
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "epoch": 1,
+        "inflight": null,
+        "inflight_attempt": null,
+        "queued_report_ids": [],
+        "seen_ready": 3,
+        "source_next": 1,
+        "source_refusal_ordinal": null,
+        "terminal_unknown": false
+      }
+    }
+  ],
+  "source_level_reference_only": true
+}
+

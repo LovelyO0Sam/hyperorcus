@@ -1,0 +1,82 @@
+{
+  "model_only": true,
+  "bracket_compatible_1us_pulses": {
+    "125000": [
+      188,
+      [
+        8250,
+        8500,
+        8750
+      ]
+    ],
+    "62500": [
+      50,
+      [
+        8250,
+        8500,
+        8750
+      ]
+    ],
+    "50000": [
+      8,
+      [
+        45250,
+        45500,
+        45750
+      ]
+    ],
+    "46250": [
+      11,
+      [
+        14750,
+        15000,
+        15250
+      ]
+    ],
+    "93750": [
+      93,
+      [
+        11000,
+        11250,
+        11500
+      ]
+    ]
+  },
+  "segmented": {
+    "33": {
+      "span_ns": 46000,
+      "margin_at_46250_ns": 250,
+      "before_46_after_1_5_late_and_8_cost_ns": 3500,
+      "sequences": 12128,
+      "edges": 56625
+    },
+    "34": {
+      "span_ns": 45000,
+      "margin_at_46250_ns": 1250,
+      "before_46_after_1_5_late_and_8_cost_ns": 2500,
+      "sequences": 12128,
+      "edges": 56625
+    },
+    "35": {
+      "span_ns": 44000,
+      "margin_at_46250_ns": 2250,
+      "before_46_after_1_5_late_and_8_cost_ns": 1500,
+      "sequences": 12128,
+      "edges": 56625
+    },
+    "36": {
+      "span_ns": 43000,
+      "margin_at_46250_ns": 3250,
+      "before_46_after_1_5_late_and_8_cost_ns": 500,
+      "sequences": 12128,
+      "edges": 56625
+    },
+    "37": {
+      "span_ns": 42000,
+      "margin_at_46250_ns": 4250,
+      "before_46_after_1_5_late_and_8_cost_ns": -500,
+      "sequences": 12128,
+      "edges": 56625
+    }
+  }
+}

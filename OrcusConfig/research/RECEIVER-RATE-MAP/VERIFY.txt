@@ -1,0 +1,1 @@
+PASS: 5 legal setting rows + 5 ordinary transition scenarios; static post-normalization boundaries and all evidence constraints verified

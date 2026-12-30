@@ -1,0 +1,20 @@
+{
+  "hardware_enabled": false,
+  "hardware_tested": false,
+  "math": {
+    "native_math_cases": 8890,
+    "native_code_bytes": 48,
+    "lifecycle": {
+      "confirmed_model_pulses": 6,
+      "blocked_votes": 13,
+      "completion_outcomes": 8,
+      "physical_tested": false
+    },
+    "hardware_tested": false
+  },
+  "capture_cases": 544,
+  "count_cases": 781,
+  "8000_synthetic_pulses": 36,
+  "16000_synthetic_pulses": 0,
+  "20000_synthetic_pulses": 0
+}

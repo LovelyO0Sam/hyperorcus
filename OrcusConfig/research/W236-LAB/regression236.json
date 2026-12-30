@@ -1,0 +1,37 @@
+{
+  "W225": [
+    "test41",
+    "native_expiry",
+    "usb41",
+    "firmware",
+    "test_clock",
+    "test210",
+    "test_smooth",
+    "test_compare",
+    "test_loop",
+    "test_extra",
+    "test_diag",
+    "test_early_publish",
+    "test_fast0_wrap",
+    "test_copy8",
+    "test_copy8_heap",
+    "test_host",
+    "test_wireless_ref",
+    "coupled",
+    "audit214",
+    "deadline",
+    "replay215",
+    "test_updater"
+  ],
+  "W235": [
+    "test235",
+    "test_host235"
+  ],
+  "W236": [
+    "build236",
+    "test236",
+    "test_host236",
+    "model236"
+  ],
+  "sha256": "c9200cb328b1a10e84666bb42091442f0516950797ab65f531f9d17d747db5fa"
+}

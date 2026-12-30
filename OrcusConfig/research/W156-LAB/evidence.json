@@ -1,0 +1,405 @@
+{
+  "history_only": true,
+  "no_device_or_physical_MMIO": true,
+  "no_firmware_build_or_output": true,
+  "EGG_published_changelog_text_only": true,
+  "EGG_concepts": [
+    "align SPI read scheduling with USB SOF",
+    "check click path during motion",
+    "check wheel lifecycle after mode transition"
+  ],
+  "old_phase_trials_separate": {
+    "W71": {
+      "file": "research/W71-WIRED-PLL-LAB/trial-20261227-122707.csv",
+      "validated_distinct_response_headers": 21,
+      "separate_trials": [
+        {
+          "target_us": 75,
+          "arm_ack_host_utc": "2026-12-27T04:27:07.9043363Z",
+          "last_stats_host_utc": "2026-12-27T04:27:10.0389019Z",
+          "baseline_idle_excluded_from_trial": true,
+          "active_poll_snapshots": 18,
+          "terminal_snapshots": 1,
+          "accepted_timer_phase_count": 16384,
+          "timer_latest_values_observed_range_us": [
+            74,
+            78
+          ],
+          "timer_last_us": 76,
+          "active_compare_values_observed_range_us": [
+            122,
+            125
+          ],
+          "compare_updates": 2286,
+          "compare_updates_per_accepted_timer_phase": 0.139526367,
+          "sparse_motion_SPI_callback_accepted_count": 0,
+          "cumulative_sampled_callback_SOFTWARE_SOF_age_min_last_max_us": null,
+          "device_diagnostic_reject_count": 0,
+          "terminal_compare_us": 115,
+          "terminal_lease_remaining": 0,
+          "terminal_owner": 0,
+          "terminal_state": 3,
+          "software_sof_marker_minus_accepted_timer_phase_snapshot_histogram": {
+            "0": 19,
+            "1": 0
+          },
+          "equal_terminal_counts_do_not_prove_per_cycle_pairing": true,
+          "monotonic_counts_and_sampled_extrema": true,
+          "software_timestamp_only_not_physical_spi_start_end_or_USB_completion": true,
+          "nonce_uniqueness_checked_independent_request_bytes_unavailable": true
+        }
+      ]
+    },
+    "W72": {
+      "file": "research/W72-PLL-SPI-VERIFY-LAB/trial-20261227-123321.csv",
+      "validated_distinct_response_headers": 21,
+      "separate_trials": [
+        {
+          "target_us": 75,
+          "arm_ack_host_utc": "2026-12-27T04:33:21.7618286Z",
+          "last_stats_host_utc": "2026-12-27T04:33:23.8968105Z",
+          "baseline_idle_excluded_from_trial": true,
+          "active_poll_snapshots": 18,
+          "terminal_snapshots": 1,
+          "accepted_timer_phase_count": 16384,
+          "timer_latest_values_observed_range_us": [
+            74,
+            78
+          ],
+          "timer_last_us": 75,
+          "active_compare_values_observed_range_us": [
+            122,
+            125
+          ],
+          "compare_updates": 3192,
+          "compare_updates_per_accepted_timer_phase": 0.194824219,
+          "sparse_motion_SPI_callback_accepted_count": 255,
+          "cumulative_sampled_callback_SOFTWARE_SOF_age_min_last_max_us": [
+            79,
+            87,
+            90
+          ],
+          "device_diagnostic_reject_count": 0,
+          "terminal_compare_us": 115,
+          "terminal_lease_remaining": 0,
+          "terminal_owner": 0,
+          "terminal_state": 3,
+          "software_sof_marker_minus_accepted_timer_phase_snapshot_histogram": {
+            "0": 19,
+            "1": 0
+          },
+          "equal_terminal_counts_do_not_prove_per_cycle_pairing": true,
+          "monotonic_counts_and_sampled_extrema": true,
+          "software_timestamp_only_not_physical_spi_start_end_or_USB_completion": true,
+          "nonce_uniqueness_checked_independent_request_bytes_unavailable": true
+        }
+      ]
+    },
+    "W73": {
+      "file": "research/W73-PHASE-TUNING-LAB/trial-20261227-123856.csv",
+      "validated_distinct_response_headers": 83,
+      "separate_trials": [
+        {
+          "target_us": 75,
+          "arm_ack_host_utc": "2026-12-27T04:38:57.0801342Z",
+          "last_stats_host_utc": "2026-12-27T04:38:59.2122705Z",
+          "baseline_idle_excluded_from_trial": true,
+          "active_poll_snapshots": 18,
+          "terminal_snapshots": 1,
+          "accepted_timer_phase_count": 16384,
+          "timer_latest_values_observed_range_us": [
+            73,
+            79
+          ],
+          "timer_last_us": 75,
+          "active_compare_values_observed_range_us": [
+            121,
+            125
+          ],
+          "compare_updates": 2607,
+          "compare_updates_per_accepted_timer_phase": 0.159118652,
+          "sparse_motion_SPI_callback_accepted_count": 255,
+          "cumulative_sampled_callback_SOFTWARE_SOF_age_min_last_max_us": [
+            80,
+            84,
+            91
+          ],
+          "device_diagnostic_reject_count": 0,
+          "terminal_compare_us": 115,
+          "terminal_lease_remaining": 0,
+          "terminal_owner": 0,
+          "terminal_state": 3,
+          "software_sof_marker_minus_accepted_timer_phase_snapshot_histogram": {
+            "0": 19,
+            "1": 0
+          },
+          "equal_terminal_counts_do_not_prove_per_cycle_pairing": true,
+          "monotonic_counts_and_sampled_extrema": true,
+          "software_timestamp_only_not_physical_spi_start_end_or_USB_completion": true,
+          "nonce_uniqueness_checked_independent_request_bytes_unavailable": true
+        },
+        {
+          "target_us": 81,
+          "arm_ack_host_utc": "2026-12-27T04:38:59.6282849Z",
+          "last_stats_host_utc": "2026-12-27T04:39:01.7593707Z",
+          "baseline_idle_excluded_from_trial": true,
+          "active_poll_snapshots": 18,
+          "terminal_snapshots": 1,
+          "accepted_timer_phase_count": 16384,
+          "timer_latest_values_observed_range_us": [
+            80,
+            87
+          ],
+          "timer_last_us": 83,
+          "active_compare_values_observed_range_us": [
+            121,
+            125
+          ],
+          "compare_updates": 2648,
+          "compare_updates_per_accepted_timer_phase": 0.161621094,
+          "sparse_motion_SPI_callback_accepted_count": 255,
+          "cumulative_sampled_callback_SOFTWARE_SOF_age_min_last_max_us": [
+            86,
+            91,
+            95
+          ],
+          "device_diagnostic_reject_count": 0,
+          "terminal_compare_us": 115,
+          "terminal_lease_remaining": 0,
+          "terminal_owner": 0,
+          "terminal_state": 3,
+          "software_sof_marker_minus_accepted_timer_phase_snapshot_histogram": {
+            "0": 19,
+            "1": 0
+          },
+          "equal_terminal_counts_do_not_prove_per_cycle_pairing": true,
+          "monotonic_counts_and_sampled_extrema": true,
+          "software_timestamp_only_not_physical_spi_start_end_or_USB_completion": true,
+          "nonce_uniqueness_checked_independent_request_bytes_unavailable": true
+        },
+        {
+          "target_us": 87,
+          "arm_ack_host_utc": "2026-12-27T04:39:02.1745971Z",
+          "last_stats_host_utc": "2026-12-27T04:39:04.3053612Z",
+          "baseline_idle_excluded_from_trial": true,
+          "active_poll_snapshots": 18,
+          "terminal_snapshots": 1,
+          "accepted_timer_phase_count": 16384,
+          "timer_latest_values_observed_range_us": [
+            86,
+            90
+          ],
+          "timer_last_us": 88,
+          "active_compare_values_observed_range_us": [
+            122,
+            125
+          ],
+          "compare_updates": 2368,
+          "compare_updates_per_accepted_timer_phase": 0.14453125,
+          "sparse_motion_SPI_callback_accepted_count": 255,
+          "cumulative_sampled_callback_SOFTWARE_SOF_age_min_last_max_us": [
+            93,
+            99,
+            103
+          ],
+          "device_diagnostic_reject_count": 0,
+          "terminal_compare_us": 115,
+          "terminal_lease_remaining": 0,
+          "terminal_owner": 0,
+          "terminal_state": 3,
+          "software_sof_marker_minus_accepted_timer_phase_snapshot_histogram": {
+            "0": 17,
+            "1": 2
+          },
+          "equal_terminal_counts_do_not_prove_per_cycle_pairing": true,
+          "monotonic_counts_and_sampled_extrema": true,
+          "software_timestamp_only_not_physical_spi_start_end_or_USB_completion": true,
+          "nonce_uniqueness_checked_independent_request_bytes_unavailable": true
+        },
+        {
+          "target_us": 90,
+          "arm_ack_host_utc": "2026-12-27T04:39:04.7212481Z",
+          "last_stats_host_utc": "2026-12-27T04:39:06.8522592Z",
+          "baseline_idle_excluded_from_trial": true,
+          "active_poll_snapshots": 17,
+          "terminal_snapshots": 1,
+          "accepted_timer_phase_count": 16384,
+          "timer_latest_values_observed_range_us": [
+            87,
+            93
+          ],
+          "timer_last_us": 89,
+          "active_compare_values_observed_range_us": [
+            122,
+            128
+          ],
+          "compare_updates": 2465,
+          "compare_updates_per_accepted_timer_phase": 0.15045166,
+          "sparse_motion_SPI_callback_accepted_count": 255,
+          "cumulative_sampled_callback_SOFTWARE_SOF_age_min_last_max_us": [
+            94,
+            98,
+            105
+          ],
+          "device_diagnostic_reject_count": 0,
+          "terminal_compare_us": 115,
+          "terminal_lease_remaining": 0,
+          "terminal_owner": 0,
+          "terminal_state": 3,
+          "software_sof_marker_minus_accepted_timer_phase_snapshot_histogram": {
+            "0": 6,
+            "1": 12
+          },
+          "equal_terminal_counts_do_not_prove_per_cycle_pairing": true,
+          "monotonic_counts_and_sampled_extrema": true,
+          "software_timestamp_only_not_physical_spi_start_end_or_USB_completion": true,
+          "nonce_uniqueness_checked_independent_request_bytes_unavailable": true
+        }
+      ],
+      "host_read_errors_not_device_rejects": 1
+    },
+    "W74": {
+      "file": "research/W74-LONG-LEASE-LAB/soak.csv",
+      "validated_distinct_response_headers": 37,
+      "separate_trials": [
+        {
+          "target_us": 87,
+          "arm_ack_host_utc": "2026-12-27T04:47:52.3569456Z",
+          "last_stats_host_utc": "2026-12-27T04:48:23.2374573Z",
+          "baseline_idle_excluded_from_trial": true,
+          "active_poll_snapshots": 34,
+          "terminal_snapshots": 1,
+          "accepted_timer_phase_count": 240000,
+          "timer_latest_values_observed_range_us": [
+            84,
+            94
+          ],
+          "timer_last_us": 88,
+          "active_compare_values_observed_range_us": [
+            121,
+            128
+          ],
+          "compare_updates": 31930,
+          "compare_updates_per_accepted_timer_phase": 0.133041667,
+          "sparse_motion_SPI_callback_accepted_count": 3749,
+          "cumulative_sampled_callback_SOFTWARE_SOF_age_min_last_max_us": [
+            90,
+            96,
+            105
+          ],
+          "device_diagnostic_reject_count": 0,
+          "terminal_compare_us": 115,
+          "terminal_lease_remaining": 0,
+          "terminal_owner": 0,
+          "terminal_state": 3,
+          "software_sof_marker_minus_accepted_timer_phase_snapshot_histogram": {
+            "0": 33,
+            "1": 2
+          },
+          "equal_terminal_counts_do_not_prove_per_cycle_pairing": true,
+          "monotonic_counts_and_sampled_extrema": true,
+          "software_timestamp_only_not_physical_spi_start_end_or_USB_completion": true,
+          "nonce_uniqueness_checked_independent_request_bytes_unavailable": true
+        }
+      ]
+    }
+  },
+  "prior_W69_unchanged_passive_observations": [
+    {
+      "file": "live-20261227-120601.csv",
+      "callback_ordinal_mean_us": 115.14995659722223,
+      "baseline_and_final_min_us": [
+        4,
+        4
+      ],
+      "baseline_and_final_max_us": [
+        124,
+        124
+      ],
+      "motion_per_sof_marker": 1.0857343640196768
+    },
+    {
+      "file": "pre-W70-20261227-120959.csv",
+      "callback_ordinal_mean_us": 115.14040798611111,
+      "baseline_and_final_min_us": [
+        4,
+        4
+      ],
+      "baseline_and_final_max_us": [
+        124,
+        124
+      ],
+      "motion_per_sof_marker": 1.0857677027342838
+    }
+  ],
+  "prior_W99_separate_passive_observation": {
+    "mean_us_per_sampled_ordinal": 115.183873,
+    "sparse_valid": 255,
+    "sparse_reject": 0,
+    "software_post_start_to_callback_entry_us": [
+      10,
+      12,
+      16
+    ]
+  },
+  "W1": {
+    "manifest_experimental": true,
+    "default_disabled": true,
+    "hardware_not_tested": true,
+    "ambiguous_guard_rejections": 160
+  },
+  "code_lineage": {
+    "known_old_W74_phase_taps_not_inherited": true,
+    "stock_identical_W134_ordinary_timing_regions": [
+      "old_software_timer_post_dispatch_tap",
+      "old_software_usb_sof_stamp_tap",
+      "old_sparse_callback_observer_tap",
+      "old_lease_init_tap",
+      "ordinary_native_rate_select",
+      "ordinary_timer_irq",
+      "ordinary_report_selector",
+      "ordinary_mouse_class_software_sof_callback"
+    ],
+    "ordinary_software_class_sof_noop": true,
+    "confirmed_W112_ordinary_optimizations_retained_exact_bytes": [
+      "W112 acquire_load_A",
+      "W112 acquire_load_B",
+      "W112 ordinary type3 private stack record init"
+    ],
+    "prior_independent_offline_instruction_counts_W108_W112_W134": [
+      112,
+      108,
+      108
+    ],
+    "native_cs_to_start_instruction_count_unchanged": 67,
+    "prior_offline_type3_init_before_after": [
+      70,
+      6
+    ],
+    "W134_current_known_fifo_offline_only": {
+      "changed": 625,
+      "boot": 256,
+      "random_gets_purges": [
+        4213,
+        196
+      ],
+      "native": 256,
+      "callback_preemption": true,
+      "queued_path_instruction_delta": [
+        -17
+      ],
+      "offline": true
+    },
+    "cannot_exclude_every_dynamic_or_uncovered_path": true,
+    "no_physical_latency_claim": true
+  },
+  "evidence_limits": [
+    "No paired same-image phase OFF and ON optical/USB/SPI/worker latency trial.",
+    "W74 fixed 30 s finite lease and automatic restoration actually logged; no indefinite 30min run shown, no physical fault/cancel acceptance.",
+    "Sparse eligible callback entrance samples every64, no denominator proof for every acquisition, no physical exposure or SPI clock timing.",
+    "Latest timer phase values from host polls are not a per-cycle phase distribution or paired with each SPI event.",
+    "W71/W72/W73/W74 are distinct trials. W69/W99 passive nominal timing not the same-image controls; no cross-version subtraction as measured improvement.",
+    "W134 ordinary software SOF callback is no-op and known old active timing taps absent; W112 ordinary latency optimizations retained. No safe active transplant or direct 115us change justified.",
+    "W149 and W154/155 ordinary report correctness blockers remain independent of phase timing; EGG mode-specific wheel bug is not proved in ORCUS."
+  ]
+}

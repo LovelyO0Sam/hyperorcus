@@ -1,0 +1,13 @@
+{
+  "W82": {
+    "cases": 60,
+    "idle_timer_instructions": 16,
+    "aborts_on_reused_or_skipped_epoch": false
+  },
+  "W86": {
+    "cases": 60,
+    "idle_timer_instructions": 8,
+    "aborts_on_reused_or_skipped_epoch": true
+  },
+  "model_only": true
+}

@@ -1,0 +1,2 @@
+# W77 实机结论 / W78 研究
+2026-12-27 14:15 UTC+8: R29 ACTIVE=False COUNT=255 LAST=59 us. W77 TAGGED_CRC=63 SEQUENCE_MATCH=63 LINK_READY=62 PHASE_RANGE=49 NATIVE_OWNER=62 NATIVE_COMPARES=62 EVENTS_CLEAR=62 DYNAMIC_ZERO=0. 无线标签完整交付且原厂序列过滤不丢失；实际阻断点是动态 CC0/CC4 非零，不能简单清零。原厂 0x2300388c、0x23004112 在原生 AA 或恢复时会清零，0x23003cea 设 CC0=period-100，0x230039fc/0x23003a00 与 0x2300484a/0x2300484e 设 CC0/CC4=period-41/-63。W78 初始离线候选可构建，但尚无实机安全性证明；严禁直接刷入。应进一步使用 CC3 真实周期边界，避免在 ACK 到达时重写已经发生或即将发生的比较事件。原厂动态比较不得被我们的恢复覆盖。当前用户可正常使用 W77/R29，反馈已关闭。

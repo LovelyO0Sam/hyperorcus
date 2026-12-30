@@ -1,0 +1,17 @@
+DEEPSEEK-STOCK-LAB verification
+V5 files verified: 5
+stock images verified: 2 (fixed SHA-256)
+entries: 236 (176 mouse + 60 receiver)
+static entry roots: 236
+CFG-closed entry roots: 236
+former no-span roots now CFG-closed: 56
+recovered jump tables: 21 (12 TBB + 6 TBH + 3 pointer tables)
+supplemental direct-call helper candidates: 268 (205 mouse + 63 receiver), CFG-closed 268
+supplemental helper instructions: 6999
+instructions: 12693 (33072 bytes)
+footprint union: mouse 30274 B; receiver 5706 B; sum 35980 B
+V5 interval containment exceptions audited: 7
+deterministic generation: yes
+output manifest: checked if present
+device I/O: none
+firmware output: none

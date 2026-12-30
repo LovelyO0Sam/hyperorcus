@@ -1,0 +1,2953 @@
+{
+  "native_per_image": {
+    "existing_gate_branch_sequences": [
+      {
+        "event_count": 3,
+        "gated_direction": true,
+        "nominal_direction": 1,
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              30,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              14,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "synthetic_mode": 1
+      },
+      {
+        "event_count": 3,
+        "gated_direction": true,
+        "nominal_direction": -1,
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              11,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              45,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              13,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "synthetic_mode": 1
+      },
+      {
+        "event_count": 3,
+        "gated_direction": true,
+        "nominal_direction": 1,
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              30,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              14,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "synthetic_mode": 2
+      },
+      {
+        "event_count": 4,
+        "gated_direction": false,
+        "nominal_direction": -1,
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              13,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              13,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "synthetic_mode": 2
+      },
+      {
+        "event_count": 4,
+        "gated_direction": false,
+        "nominal_direction": 1,
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              14,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              14,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "synthetic_mode": 3
+      },
+      {
+        "event_count": 3,
+        "gated_direction": true,
+        "nominal_direction": -1,
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              11,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              45,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              2,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              13,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "synthetic_mode": 3
+      },
+      {
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": 3,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              1,
+              3
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              30,
+              1,
+              3
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              0
+            ]
+          }
+        ],
+        "static_age": 3,
+        "synthetic_mode": 1,
+        "threshold": 4
+      },
+      {
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": 4,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              30,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              120,
+              1,
+              0
+            ]
+          }
+        ],
+        "static_age": 4,
+        "synthetic_mode": 1,
+        "threshold": 4
+      },
+      {
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": 5,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              30,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              120,
+              1,
+              0
+            ]
+          }
+        ],
+        "static_age": 5,
+        "synthetic_mode": 1,
+        "threshold": 4
+      },
+      {
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": 2,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              29,
+              1,
+              2
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "opposite_direction_bypass_retains_age": true,
+        "synthetic_mode": 2
+      },
+      {
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              11,
+              1,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": 2,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              46,
+              1,
+              2
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "opposite_direction_bypass_retains_age": true,
+        "synthetic_mode": 3
+      }
+    ],
+    "normal_logical_phase_sequences": [
+      {
+        "case": "stable0",
+        "mapped": [],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 0,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "stable3",
+        "mapped": [],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 0,
+        "synthetic_origin": 3
+      },
+      {
+        "case": "complete_A",
+        "mapped": [
+          1,
+          1
+        ],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              30,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              120,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 2,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "complete_B",
+        "mapped": [
+          -1,
+          -1
+        ],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              11,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              45,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              180,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": -2,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "complete_A_start3",
+        "mapped": [
+          1,
+          1
+        ],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              14,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              56,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              225,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              135,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 2,
+        "synthetic_origin": 3
+      },
+      {
+        "case": "complete_B_start3",
+        "mapped": [
+          -1,
+          -1
+        ],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              13,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              52,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              210,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              75,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": -2,
+        "synthetic_origin": 3
+      },
+      {
+        "case": "A_with_repeats_and_return",
+        "mapped": [
+          1,
+          1
+        ],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              4,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              17,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              17,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              71,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              30,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              30,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              120,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 2,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "B_with_repeats_and_return",
+        "mapped": [
+          -1,
+          -1
+        ],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              2,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              8,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              34,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              34,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              139,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              45,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              45,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              180,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": -2,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "incomplete_return",
+        "mapped": [],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              4,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 0,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "half_cycle_reversal",
+        "mapped": [
+          1,
+          -1
+        ],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              29,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              116,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 0,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "two_bit_skip",
+        "mapped": [],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              12,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 0,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "skip_then_valid_triple",
+        "mapped": [
+          1
+        ],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [],
+            "ordinary_state": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              14,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              56,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 1,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "partial_then_static",
+        "mapped": [],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 0,
+        "synthetic_origin": 0
+      },
+      {
+        "case": "complete_then_reverse",
+        "mapped": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "observations": [
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [],
+            "ordinary_state": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              30,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              120,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 2,
+            "mapped": [],
+            "ordinary_state": [
+              2,
+              2,
+              226,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 3,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              3,
+              3,
+              139,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 1,
+            "mapped": [],
+            "ordinary_state": [
+              1,
+              1,
+              45,
+              0,
+              0
+            ]
+          },
+          {
+            "externally_supplied_age": null,
+            "logical_phase": 0,
+            "mapped": [
+              -1
+            ],
+            "ordinary_state": [
+              0,
+              0,
+              180,
+              0,
+              0
+            ]
+          }
+        ],
+        "sum": 0,
+        "synthetic_origin": 0
+      }
+    ],
+    "ordinary_native_worker_replay": [
+      {
+        "actual_transport_not_executed": true,
+        "case": "complete_A",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "total_ordinary_pending": 2,
+        "transport_fixture": "wired"
+      },
+      {
+        "actual_transport_not_executed": true,
+        "case": "complete_B",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            -1
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -2
+          ]
+        ],
+        "total_ordinary_pending": -2,
+        "transport_fixture": "wired"
+      },
+      {
+        "actual_transport_not_executed": true,
+        "case": "A_with_repeats_and_return",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "total_ordinary_pending": 2,
+        "transport_fixture": "wired"
+      },
+      {
+        "actual_transport_not_executed": true,
+        "case": "half_cycle_reversal",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "total_ordinary_pending": 0,
+        "transport_fixture": "wired"
+      },
+      {
+        "actual_transport_not_executed": true,
+        "case": "partial_then_static",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "total_ordinary_pending": 0,
+        "transport_fixture": "wired"
+      },
+      {
+        "observed_pending_signed": 1,
+        "ordinary_delta": 1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": 0,
+        "transport_fixture": "wired"
+      },
+      {
+        "observed_pending_signed": -1,
+        "ordinary_delta": -1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": 0,
+        "transport_fixture": "wired"
+      },
+      {
+        "observed_pending_signed": 127,
+        "ordinary_delta": 1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": 126,
+        "transport_fixture": "wired"
+      },
+      {
+        "observed_pending_signed": -128,
+        "ordinary_delta": 1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": true,
+        "synthetic_seed_pending": 127,
+        "transport_fixture": "wired"
+      },
+      {
+        "observed_pending_signed": -128,
+        "ordinary_delta": -1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": -127,
+        "transport_fixture": "wired"
+      },
+      {
+        "observed_pending_signed": 127,
+        "ordinary_delta": -1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": true,
+        "synthetic_seed_pending": -128,
+        "transport_fixture": "wired"
+      },
+      {
+        "observed_pending_signed": 126,
+        "ordinary_delta": -1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": 127,
+        "transport_fixture": "wired"
+      },
+      {
+        "observed_pending_signed": -127,
+        "ordinary_delta": 1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": -128,
+        "transport_fixture": "wired"
+      },
+      {
+        "actual_transport_not_executed": true,
+        "case": "complete_A",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "total_ordinary_pending": 2,
+        "transport_fixture": "wireless"
+      },
+      {
+        "actual_transport_not_executed": true,
+        "case": "complete_B",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            -1
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -2
+          ]
+        ],
+        "total_ordinary_pending": -2,
+        "transport_fixture": "wireless"
+      },
+      {
+        "actual_transport_not_executed": true,
+        "case": "A_with_repeats_and_return",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "total_ordinary_pending": 2,
+        "transport_fixture": "wireless"
+      },
+      {
+        "actual_transport_not_executed": true,
+        "case": "half_cycle_reversal",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "total_ordinary_pending": 0,
+        "transport_fixture": "wireless"
+      },
+      {
+        "actual_transport_not_executed": true,
+        "case": "partial_then_static",
+        "scan_to_native_queue_worker_observations": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "total_ordinary_pending": 0,
+        "transport_fixture": "wireless"
+      },
+      {
+        "observed_pending_signed": 1,
+        "ordinary_delta": 1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": 0,
+        "transport_fixture": "wireless"
+      },
+      {
+        "observed_pending_signed": -1,
+        "ordinary_delta": -1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": 0,
+        "transport_fixture": "wireless"
+      },
+      {
+        "observed_pending_signed": 127,
+        "ordinary_delta": 1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": 126,
+        "transport_fixture": "wireless"
+      },
+      {
+        "observed_pending_signed": -128,
+        "ordinary_delta": 1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": true,
+        "synthetic_seed_pending": 127,
+        "transport_fixture": "wireless"
+      },
+      {
+        "observed_pending_signed": -128,
+        "ordinary_delta": -1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": -127,
+        "transport_fixture": "wireless"
+      },
+      {
+        "observed_pending_signed": 127,
+        "ordinary_delta": -1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": true,
+        "synthetic_seed_pending": -128,
+        "transport_fixture": "wireless"
+      },
+      {
+        "observed_pending_signed": 126,
+        "ordinary_delta": -1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": 127,
+        "transport_fixture": "wireless"
+      },
+      {
+        "observed_pending_signed": -127,
+        "ordinary_delta": 1,
+        "physical_reachability_not_proven": true,
+        "representation_wrap": false,
+        "synthetic_seed_pending": -128,
+        "transport_fixture": "wireless"
+      }
+    ],
+    "profile_index_boundary": {
+      "full_physical_profile_apply_or_resume_not_executed": true,
+      "mode0_retains_old_gate_until_mode1_check": true,
+      "native_legal_profile_index_selection": true,
+      "observations": [
+        {
+          "externally_supplied_age": null,
+          "logical_phase": 1,
+          "mapped": [],
+          "ordinary_state": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "externally_supplied_age": null,
+          "logical_phase": 3,
+          "mapped": [],
+          "ordinary_state": [
+            3,
+            3,
+            7,
+            1,
+            0
+          ]
+        },
+        {
+          "externally_supplied_age": 4,
+          "logical_phase": 3,
+          "mapped": [],
+          "ordinary_state": [
+            3,
+            3,
+            7,
+            1,
+            4
+          ]
+        },
+        {
+          "externally_supplied_age": null,
+          "logical_phase": 3,
+          "mapped": [],
+          "ordinary_state": [
+            3,
+            3,
+            7,
+            0,
+            0
+          ]
+        }
+      ],
+      "old_partial_phase_history_preserved": true,
+      "synthetic_internal_mode_values": true
+    },
+    "zero_xy_report_cases": [
+      {
+        "case": "complete_A",
+        "extra_zero_xy_did_not_repeat": true,
+        "normal_wheel_pending": 2,
+        "physical_transport_and_sensor_observation_fixtures": true,
+        "transport_fixture": "wired",
+        "zero_xy_native_ordinary_report_boundary": [
+          "0002000000000000"
+        ]
+      },
+      {
+        "case": "complete_B",
+        "extra_zero_xy_did_not_repeat": true,
+        "normal_wheel_pending": -2,
+        "physical_transport_and_sensor_observation_fixtures": true,
+        "transport_fixture": "wired",
+        "zero_xy_native_ordinary_report_boundary": [
+          "00fe000000000000"
+        ]
+      },
+      {
+        "case": "stable0",
+        "extra_zero_xy_did_not_repeat": true,
+        "normal_wheel_pending": 0,
+        "physical_transport_and_sensor_observation_fixtures": true,
+        "transport_fixture": "wired",
+        "zero_xy_native_ordinary_report_boundary": []
+      },
+      {
+        "case": "complete_A",
+        "extra_zero_xy_did_not_repeat": true,
+        "normal_wheel_pending": 2,
+        "physical_transport_and_sensor_observation_fixtures": true,
+        "transport_fixture": "wireless",
+        "zero_xy_native_ordinary_report_boundary": [
+          [
+            8,
+            "0000000200000000"
+          ]
+        ]
+      },
+      {
+        "case": "complete_B",
+        "extra_zero_xy_did_not_repeat": true,
+        "normal_wheel_pending": -2,
+        "physical_transport_and_sensor_observation_fixtures": true,
+        "transport_fixture": "wireless",
+        "zero_xy_native_ordinary_report_boundary": [
+          [
+            8,
+            "000000fe01000000"
+          ]
+        ]
+      },
+      {
+        "case": "stable0",
+        "extra_zero_xy_did_not_repeat": true,
+        "normal_wheel_pending": 0,
+        "physical_transport_and_sensor_observation_fixtures": true,
+        "transport_fixture": "wireless",
+        "zero_xy_native_ordinary_report_boundary": []
+      }
+    ]
+  },
+  "physical_encoder_detents_and_actual_gate_time_unknown": true,
+  "scope": "ordinary CPU fixture; no device/peripheral read or write; no firmware generated",
+  "source_pins": {
+    "STOCK-BUTTON-TIMING-DETAIL/verify_button_timing.py": "d9fb9c336522c7921a5132bd5fc871c87f1c114d398cda1980141f70c31ad3c6",
+    "W139-LAB/native_audit.py": "bfd8c2a8c75182d233c424ceb571ef96def06d32d97a2f7953b4200de869cc04",
+    "W145-LAB/audit.py": "32f4c7486e81ab2dd1bb6c3297c1f2822edc5e032c8e4d1a2bd70fe8b095c0d5",
+    "W149-LAB/audit149.py": "c62068b0bd9d09d9ad85771c1e67d279eddbe300e9b3fa7c92759d928c66e14d",
+    "W158-LAB/audit158.py": "704e5f71aef7a468eb87b1b8ace896f7585b71f05468d369c00bf8d977180907",
+    "W159-LAB/audit159.py": "3ae84a8110a7df074ac1224f3b6e932da6ac0449488b6ac98f1ba2735f8d8a9f"
+  },
+  "static": {
+    "entries": [
+      {
+        "address": "0xe06c2c8",
+        "comparison_span_not_function_length": 416,
+        "grade": "N+",
+        "meaning": "mode0 and three existing gated branch cases, complete normal scan code span",
+        "name": "ordinary_wheel_scan_complete",
+        "sha256": "ee6888d3e59e71d5c932e950622d2cd873a8fe44bd48e614e23e95c436a91895"
+      },
+      {
+        "address": "0xe06c468",
+        "comparison_span_not_function_length": 44,
+        "grade": "S",
+        "meaning": "same existing ordinary state references; not a callable entry",
+        "name": "ordinary_wheel_state_literals",
+        "sha256": "aece44e3350a77fa7f2688d7b5035711a9ffcf05f4137aefd28af829db35d4d4"
+      },
+      {
+        "address": "0xe06c2fa",
+        "comparison_span_not_function_length": 40,
+        "grade": "N+",
+        "meaning": "changed phase 2-bit history, 6-bit triple and direction mapping",
+        "name": "ordinary_phase_history_classifier_anchor",
+        "sha256": "0f771c0eb014c299c59dec16959dfaf88d7f0d59d97e6fafc35c04fae312831a"
+      },
+      {
+        "address": "0xe06c366",
+        "comparison_span_not_function_length": 88,
+        "grade": "N+",
+        "meaning": "existing logical age threshold and endpoint gate",
+        "name": "ordinary_optional_wheel_gate_anchor",
+        "sha256": "72a877c7b27625fb46458786a2b173effa9ccab23a50958e07ba3b29d39ccbd5"
+      },
+      {
+        "address": "0xe06b21a",
+        "comparison_span_not_function_length": 74,
+        "grade": "N+",
+        "meaning": "ordinary mapped +/-1 and byte writeback; no saturation",
+        "name": "ordinary_wheel_worker_signed_delta_anchor",
+        "sha256": "fc9900ca30746a9dd9de0d3c20854bea5503908fe505546b8b0851b695019318"
+      },
+      {
+        "address": "0x230027f0",
+        "comparison_span_not_function_length": 120,
+        "grade": "N",
+        "meaning": "existing normal action map/queue ownership",
+        "name": "ordinary_wheel_map_queue_prefix",
+        "sha256": "2b055d6f76477204626d060c8de8543dc58bbacd9e1269259efc0f2e6295762b"
+      },
+      {
+        "address": "0xe06dd1a",
+        "comparison_span_not_function_length": 20,
+        "grade": "S",
+        "meaning": "prior W159 actual ordinary scan cadence, not a new timing measurement",
+        "name": "ordinary_timer_wheel_dispatch_anchor",
+        "sha256": "c40ae299aaa216dfab46e92704a71da819badbc41ac112e78505bccc2a14b8be"
+      }
+    ],
+    "history_keys_A": [
+      7,
+      56
+    ],
+    "history_keys_B": [
+      11,
+      52
+    ],
+    "mode_fields_profile_offsets": [
+      20,
+      21
+    ],
+    "no_supported_user_configuration_writer_proven": true,
+    "ordinary_gate_age_source_not_proven": true,
+    "worker_accumulator_width_bits": 8
+  },
+  "stock_W134_identical": true
+}
+

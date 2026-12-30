@@ -1,0 +1,582 @@
+{
+  "base_sha256": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137",
+  "facts": {
+    "usb_controller": "stock USBHS DWC2 native API",
+    "driver": "0xe088ec0",
+    "api": "0xe0899c0",
+    "dequeue": "0xe083b8a",
+    "event_carrier": "0xe077294",
+    "request_worker": "0xe0772dc",
+    "deferred_publication": "0xe08248a",
+    "deferred_dispatch": "0xe077588",
+    "native_worker_priority": -8,
+    "system_workqueue_priority": -1,
+    "first_queue_worker_priority": 9,
+    "busy_literal_references": [
+      "0xe06e108",
+      "0xe06ead8",
+      "0xe0734cc",
+      "0xe08b5cc",
+      "0x23002cb4"
+    ],
+    "native_carrier_differs_from_vanilla_sdk": true
+  },
+  "cancellation_drain_cases": 40,
+  "rows": [
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 2,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 2,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 2,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 2,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 4,
+      "mode": 2,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 4,
+      "mode": 2,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 6,
+      "mode": 2,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 0,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 6,
+      "mode": 2,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 2,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 2,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 2,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 2,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 4,
+      "mode": 2,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 4,
+      "mode": 2,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 6,
+      "mode": 2,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 1,
+      "origin": "queued",
+      "queued": 2,
+      "first_event": 6,
+      "mode": 2,
+      "enqueue_outcome": "enqueuefail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": false
+    },
+    {
+      "speed": 0,
+      "origin": "direct",
+      "queued": 0,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "direct",
+      "queued": 0,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "direct",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 0,
+      "origin": "direct",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "direct",
+      "queued": 0,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "direct",
+      "queued": 0,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "direct",
+      "queued": 1,
+      "first_event": 4,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    },
+    {
+      "speed": 1,
+      "origin": "direct",
+      "queued": 1,
+      "first_event": 6,
+      "mode": 0,
+      "enqueue_outcome": "allocfail",
+      "cancel_was_posted_not_completed": true,
+      "old_request_drained_before_event_dispatch": true,
+      "queue_empty": true
+    }
+  ],
+  "busy_cases": [
+    {
+      "initial": 0,
+      "paths": {
+        "first": {
+          "busy": 1,
+          "submissions": 1,
+          "queue_empty": false
+        },
+        "submit": {
+          "busy": 1,
+          "submissions": 1,
+          "queue_empty": false
+        },
+        "complete": {
+          "busy": 0,
+          "submissions": 0,
+          "queue_empty": false
+        }
+      }
+    },
+    {
+      "initial": 1,
+      "paths": {
+        "first": {
+          "busy": 1,
+          "submissions": 0,
+          "queue_empty": false
+        },
+        "submit": {
+          "busy": 1,
+          "submissions": 0,
+          "queue_empty": false
+        },
+        "complete": {
+          "busy": 0,
+          "submissions": 0,
+          "queue_empty": true
+        }
+      }
+    },
+    {
+      "initial": 2,
+      "paths": {
+        "first": {
+          "busy": 2,
+          "submissions": 0,
+          "queue_empty": false
+        },
+        "submit": {
+          "busy": 1,
+          "submissions": 1,
+          "queue_empty": false
+        },
+        "complete": {
+          "busy": 2,
+          "submissions": 0,
+          "queue_empty": false
+        }
+      }
+    },
+    {
+      "initial": 3,
+      "paths": {
+        "first": {
+          "busy": 3,
+          "submissions": 0,
+          "queue_empty": false
+        },
+        "submit": {
+          "busy": 1,
+          "submissions": 1,
+          "queue_empty": false
+        },
+        "complete": {
+          "busy": 3,
+          "submissions": 0,
+          "queue_empty": false
+        }
+      }
+    },
+    {
+      "initial": 4294967295,
+      "paths": {
+        "first": {
+          "busy": 4294967295,
+          "submissions": 0,
+          "queue_empty": false
+        },
+        "submit": {
+          "busy": 1,
+          "submissions": 1,
+          "queue_empty": false
+        },
+        "complete": {
+          "busy": 4294967295,
+          "submissions": 0,
+          "queue_empty": false
+        }
+      }
+    }
+  ],
+  "deferred": {
+    "configuration_publication_is_deferred": true,
+    "app_busy_unchanged_until_worker": true,
+    "config_callback_clears_busy": true,
+    "native_worklist_drained": true
+  },
+  "hardware_tested": false,
+  "firmware_generated": false,
+  "notes": [
+    "Driver hardware disable and endpoint detached-list source modeled; actual DWC2 dequeue, event carrier, linked-list drain, HID callback, app completion executed.",
+    "Ordinary event 4 or endpoint event 6 passed to native worker with pending request list; list drained before requested dispatch. Scheduling reachability not inferred from emulation.",
+    "No app token and non-Boolean busy values fail existing native checks."
+  ]
+}

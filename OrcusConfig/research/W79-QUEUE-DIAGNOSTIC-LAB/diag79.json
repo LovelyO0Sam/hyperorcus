@@ -1,0 +1,62 @@
+{
+  "cases": 7,
+  "model_only": true,
+  "scenarios": [
+    {
+      "case": "success",
+      "votes": 4,
+      "queued": 1,
+      "attempted": 1,
+      "dynamic": 0,
+      "last_reject": 0
+    },
+    {
+      "case": "late",
+      "votes": 4,
+      "queued": 0,
+      "attempted": 0,
+      "dynamic": 0,
+      "last_reject": 0
+    },
+    {
+      "case": "link",
+      "votes": 4,
+      "queued": 1,
+      "attempted": 1,
+      "dynamic": 0,
+      "last_reject": 2
+    },
+    {
+      "case": "expired",
+      "votes": 4,
+      "queued": 1,
+      "attempted": 1,
+      "dynamic": 0,
+      "last_reject": 3
+    },
+    {
+      "case": "owner",
+      "votes": 4,
+      "queued": 1,
+      "attempted": 1,
+      "dynamic": 0,
+      "last_reject": 4
+    },
+    {
+      "case": "event",
+      "votes": 4,
+      "queued": 1,
+      "attempted": 1,
+      "dynamic": 0,
+      "last_reject": 5
+    },
+    {
+      "case": "dynamic",
+      "votes": 4,
+      "queued": 1,
+      "attempted": 1,
+      "dynamic": 124,
+      "last_reject": 6
+    }
+  ]
+}

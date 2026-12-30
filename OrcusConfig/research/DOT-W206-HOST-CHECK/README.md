@@ -1,0 +1,15 @@
+# DOT-W206-HOST-CHECK | Ordinary wired diagnostic host fix
+This is a standalone host-side companion to the existing W206 wired stats reader; **no firmware is included**. All published firmware and release scripts are unchanged. W206/R39 wireless SensorLock and exposure phase remain untested here.
+
+From this directory (Python 3.13, no added dependencies):
+- Offline synthetic example: `python -B diag.py monitor --input fixture.json`
+- Offline original monitor JSON: `python -B diag.py monitor --input saved-monitor.json`; raw start/finish and reported time are used, not the old calculated Hz.
+- Offline regression: `python -B test_host.py`. The original release reader is checked by SHA for the regression; its device backend is not run.
+- Optional MANUAL ordinary wired read: `python -B diag.py stats --live-wired` or `python -B diag.py monitor --live-wired --seconds 60`. No actual device reads were run while producing or testing this tool. Requires existing verified W206 release reader at its standard location. Only wired mouse 37B0:0042 MI_02; no receiver, no flash, no register/config writes, no feed/stop/reinit/probe/compare. Like stock diagnostic stats, a logical page-3 GET uses an outbound HID feature report followed by a response; it is not a physically listen-only capture. Monitor no longer automatically waits for movement: inactive initial state reports inconclusive. Duration limited to 1–600s. Default CLI requires an explicit input file or explicit manual live selection.
+- Exit 0 means usable ordinary stats/interval, **not** proof of SensorLock or healthy tracking. Check `reasons`; no progress, increasing errors or a negative counter residual are reported. Exit 2 means unavailable/invalid input; exit 3 means no reliable interval can be derived (for example a counter moved backwards or takeover mode changed).
+
+### Two failures reproduced offline on the shipping reader
+1. With start frames=8000, finish=4 and 1 second elapsed, the old modulo calculation prints 4,294,959,300 Hz. The counters lack an independent session identity. Reset and natural 32-bit wrap cannot be disambiguated; this tool suppresses the rate instead of guessing. Nondecreasing counts cannot prove that an unobserved intervening reset never occurred.
+2. A host scheduling delay exceeding the requested interval before the original loop first ran caused an uninitialized terminal sample and an UnboundLocalError. We always take a distinct terminal read (or report the error); bounded read intervals provide rate uncertainty. Legacy JSON lacks these brackets, so no uncertainty bounds are fabricated.
+
+A fresh auto_remaining/retries fingerprint and timeout are **not** unique firmware IDs. Callback/decoded/frame rate measures traffic through the instrumented code, not optical exposure time, radio ACK delivery, USB IN throughput or motion-to-host latency. Negative residuals are explicitly not interpreted as loss counts. The original `compare` command can request takeover and stop it depending on initial state; it is intentionally not exposed here. The fixture is synthetic, not an ORCUS trace.

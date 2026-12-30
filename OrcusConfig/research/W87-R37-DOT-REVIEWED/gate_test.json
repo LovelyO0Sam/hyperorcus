@@ -1,0 +1,470 @@
+{
+  "synthetic": true,
+  "token_phases": 125,
+  "cases": {
+    "good": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 64
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 0,
+        "step_us": [
+          14.0,
+          -14.0,
+          14.0
+        ],
+        "lag_mod125_us": 30.0,
+        "peak_residual_us": 0.0,
+        "follows_b": true
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "free": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 64
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 0,
+        "step_us": [
+          14.0,
+          -14.0,
+          14.0
+        ],
+        "lag_mod125_us": 23.0,
+        "peak_residual_us": 7.0,
+        "follows_b": false
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "fixed_gate": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 64
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 0
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "a_moves": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 64
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 0,
+        "step_us": [
+          14.0,
+          -14.0,
+          14.0
+        ],
+        "lag_mod125_us": 30.0,
+        "peak_residual_us": 0.0,
+        "follows_b": false
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "short": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 64
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 1
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "reverse": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 64
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 64
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "missing_b": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 64
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "stuck": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 63,
+        "0": 1
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 0
+      },
+      "motion": {
+        "multi_exposure_windows": 28,
+        "excluded": 1,
+        "patterns": {
+          "one_per_exposure": 28
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "double": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 63,
+        "2": 1
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 0
+      },
+      "motion": {
+        "multi_exposure_windows": 29,
+        "excluded": 1,
+        "patterns": {
+          "one_per_exposure": 29
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "gap": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 1
+    },
+    "clock": {
+      "sensorlock_verified": false,
+      "epochs": 63,
+      "invalid_epochs": 1
+    },
+    "completion_only": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 64,
+      "exposure_counts": {
+        "1": 64
+      },
+      "gate": {
+        "short_or_reversed": 0,
+        "step_us": [
+          14.0,
+          -14.0,
+          14.0
+        ],
+        "lag_mod125_us": 30.0,
+        "peak_residual_us": 0.0,
+        "follows_b": true
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "unstable": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 64
+      },
+      "tin": {
+        "phase_us": 6.5,
+        "max_deviation_us": 3.5,
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 0,
+        "step_us": [
+          14.0,
+          -14.0,
+          14.0
+        ],
+        "lag_mod125_us": 30.0,
+        "peak_residual_us": 0.0,
+        "follows_b": true
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "duplicate": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 1,
+      "exposure_counts": {
+        "1": 64
+      },
+      "gate": {
+        "short_or_reversed": 0,
+        "step_us": [
+          14.0,
+          -14.0,
+          14.0
+        ],
+        "lag_mod125_us": 30.0,
+        "peak_residual_us": 0.0,
+        "follows_b": true
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "one_per_exposure": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    },
+    "latch": {
+      "sensorlock_verified": false,
+      "epochs": 64,
+      "invalid_epochs": 0,
+      "in_missing_or_multiple": 0,
+      "exposure_counts": {
+        "1": 64
+      },
+      "tin": {
+        "phase_us": 3.0,
+        "max_deviation_us": 0.0,
+        "candidate_ready_phases_us": {
+          "22": 106.0,
+          "16": 112.0,
+          "12": 116.0,
+          "10": 118.0
+        },
+        "nonpositive_same_epoch": 64,
+        "min_same_epoch_us": -96.0
+      },
+      "gate": {
+        "short_or_reversed": 0,
+        "step_us": [
+          14.0,
+          -14.0,
+          14.0
+        ],
+        "lag_mod125_us": 30.0,
+        "peak_residual_us": 0.0,
+        "follows_b": true
+      },
+      "motion": {
+        "multi_exposure_windows": 30,
+        "excluded": 0,
+        "patterns": {
+          "first_only": 30
+        },
+        "inconclusive": false,
+        "sensorlock_verified": false
+      }
+    }
+  }
+}

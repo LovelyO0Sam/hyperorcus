@@ -1,0 +1,9 @@
+# W16 native SPI command adapter experiment
+
+This experiment executes the real, hash-verified W15 instructions in Unicorn, inserting an explicitly wired-only lab adapter into emulated RAM. No device code was produced, no real hardware accessed. It uses only command bytes already published by Nuitfanee, corroborated in official ATK 1.1.9. Native read preparation masks off the write bit and uses zero filler; the reference requires two distinct two-byte control writes and a 9-byte motion burst with FF filler. This replay verifies the native SPI launch path can prepare those exact buffers in a separate lab-only mode and retain existing END cleanup.
+
+64 normal-path before/after comparisons and 128 sequence transactions: exact TX byte comparison, busy rejection, no END/no publication, short control completions never publish, long burst normal sample path preserved, resource release and duplicate completion protection. With the mock opt-in off or wireless mode, only original read preparation applies. Instruction counts before DMA START: controls 68/71, 9-byte burst 80; completion controls 48; burst 104-108. These are actual executed instructions in a stubbed emulator, not cycles or measured timing. Real RTOS/helper, physical CS, bus/interrupt latency and hardware compare timing still require validation.
+
+Storage feasibility: the existing ORCUS builder's proven unused pool capacity after its baseline build is 42 bytes total; largest contiguous pool 14 bytes, prior to subsequent W-series edits. The lab adapter is 116 bytes and completion guard 16 bytes. The firmware allocator cannot simply place them in the known spare area; an explicitly reclaimed optional feature or legitimate source rebuild is necessary. The physical bus scheduling/restore implementation is not yet integrated, and no image is ready to flash.
+
+Run `python -B replay_adapter.py`. R3 and existing W15 binaries unchanged.

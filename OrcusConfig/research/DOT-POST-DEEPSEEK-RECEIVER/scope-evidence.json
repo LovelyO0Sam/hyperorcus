@@ -1,0 +1,331 @@
+{
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "deepseek_raw_sha256": "67be7786631c3a5cbc19ac12c6cc7df9593825f7a1099b4955b577af384a0457",
+  "deepseek_target_manifest_identity_consistent": true,
+  "reference_sdk_commit": "1612683d4010b571be79f21d86edf683aac37679",
+  "receiver_exact_sdk_self_report_verified": false,
+  "physical_tested": false,
+  "selected_span_count": 26,
+  "total_nonoverlapping_selected_bytes": 1466,
+  "spans": [
+    {
+      "entry": "0x0e0bb67c",
+      "start": "0x0e0bb67c",
+      "end_exclusive": "0x0e0bb6dc",
+      "bytes": 96,
+      "sha256": "25547b9894d81246a45e2024afc90049f07b13451d0f70f58d89683484cab0aa",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 37
+    },
+    {
+      "entry": "0x0e0c2144",
+      "start": "0x0e0c2144",
+      "end_exclusive": "0x0e0c2154",
+      "bytes": 16,
+      "sha256": "d3532bf82ee3d571d9d76f757b1b3278df0bc59aedf47251c73256f7d9190633",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 5
+    },
+    {
+      "entry": "0x0e0c2154",
+      "start": "0x0e0c2154",
+      "end_exclusive": "0x0e0c216a",
+      "bytes": 22,
+      "sha256": "9b4d78f0d6900f552f44b4dbe6e915d9f8459481e0ec70dacad61ca7536ead35",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 9
+    },
+    {
+      "entry": "0x0e0c205c",
+      "start": "0x0e0c205c",
+      "end_exclusive": "0x0e0c212c",
+      "bytes": 208,
+      "sha256": "de54ddb6f6e0e49f90dae2adc88a35b03e67a9870eff539ba3f5975e197d52f3",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 78
+    },
+    {
+      "entry": "0x0e0c212c",
+      "start": "0x0e0c212c",
+      "end_exclusive": "0x0e0c2144",
+      "bytes": 24,
+      "sha256": "23745603366484fc3b5ecf996961d59b003e10bbbf86cc561b92cbf506f5eab8",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 11
+    },
+    {
+      "entry": "0x0e0c27ba",
+      "start": "0x0e0c27ba",
+      "end_exclusive": "0x0e0c27ea",
+      "bytes": 48,
+      "sha256": "748aa222fb76233cd37ca818bd40d773ba242a2dcbe4d2eccbcd7b18d60a31e7",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 17
+    },
+    {
+      "entry": "0x0e0c27ea",
+      "start": "0x0e0c27ea",
+      "end_exclusive": "0x0e0c27f8",
+      "bytes": 14,
+      "sha256": "be5f6ff1f28036ed5200ddb552c0e958cd9f8c0fa3749b0b895d123651c96c1e",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 5
+    },
+    {
+      "entry": "0x0e0be668",
+      "start": "0x0e0be668",
+      "end_exclusive": "0x0e0be68e",
+      "bytes": 38,
+      "sha256": "4bd68ecfd0ef6c48c94b437cbbe2a7ab3304c115ca37f3323aead02208cc3d62",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 16
+    },
+    {
+      "entry": "0x0e0be6f0",
+      "start": "0x0e0be6f0",
+      "end_exclusive": "0x0e0be6fc",
+      "bytes": 12,
+      "sha256": "17abd8496f4d9a77bc6a915b6e6feb8eb1205480fbc4ca8cde8b5ef0214fc4a7",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 6
+    },
+    {
+      "entry": "0x0e0bf842",
+      "start": "0x0e0bf842",
+      "end_exclusive": "0x0e0bf8d6",
+      "bytes": 148,
+      "sha256": "72e29376da96df57a3e4add4d22346436dc781f16aff399bc18016bbbc012e33",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 52
+    },
+    {
+      "entry": "0x0e0bf6aa",
+      "start": "0x0e0bf6fa",
+      "end_exclusive": "0x0e0bf740",
+      "bytes": 70,
+      "sha256": "989fefc0da24aa888c802fbaa4158582b40aa3a45045a57d527f80b41c76fff5",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 25
+    },
+    {
+      "entry": "0x0e0bf740",
+      "start": "0x0e0bf740",
+      "end_exclusive": "0x0e0bf762",
+      "bytes": 34,
+      "sha256": "9ac52eb4f2caaca42be195a43003cfcd65cbf4c8f6c0f4af889bb4e8cd2ed32c",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 14
+    },
+    {
+      "entry": "0x0e0bf762",
+      "start": "0x0e0bf762",
+      "end_exclusive": "0x0e0bf78e",
+      "bytes": 44,
+      "sha256": "22ff2e3c58bc910f5d94b60340ce3ff1cd2424cfe7932111fa7218177561e681",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 17
+    },
+    {
+      "entry": "0x0e0bf7a6",
+      "start": "0x0e0bf7a6",
+      "end_exclusive": "0x0e0bf7ee",
+      "bytes": 72,
+      "sha256": "7da8d4cf1c8837ffcd4b4d60bb9f63901bb1b556cea6bad1e294d5e0a0407077",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 30
+    },
+    {
+      "entry": "0x0e0bf584",
+      "start": "0x0e0bf584",
+      "end_exclusive": "0x0e0bf5b4",
+      "bytes": 48,
+      "sha256": "f2600bb15c093c269e8c2b5e70bff6a15451c323f83c121551df545ca4ca8bdc",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 18
+    },
+    {
+      "entry": "0x0e0bf61c",
+      "start": "0x0e0bf61c",
+      "end_exclusive": "0x0e0bf648",
+      "bytes": 44,
+      "sha256": "6aa4f5765d1cf96666f4fdc9af0897f940a50a107b8d27816c8047bcfa125277",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 17
+    },
+    {
+      "entry": "0x0e0bf648",
+      "start": "0x0e0bf648",
+      "end_exclusive": "0x0e0bf664",
+      "bytes": 28,
+      "sha256": "007a88a70397d11f01428e6440e2857f753d62e5125d94d2e2ec99a34796bb83",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 11
+    },
+    {
+      "entry": "0x0e0b6f8c",
+      "start": "0x0e0b6f8c",
+      "end_exclusive": "0x0e0b6fee",
+      "bytes": 98,
+      "sha256": "3ebc80d063c606eb0669d436bac918764b99584e356a04187dbfc76fc6a9469b",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 38
+    },
+    {
+      "entry": "0x0e0b6efc",
+      "start": "0x0e0b6efc",
+      "end_exclusive": "0x0e0b6f84",
+      "bytes": 136,
+      "sha256": "0fa46bfff7206ee1f9738737e4ee08c1e1df4cb82dcf390b708c9a48b985a3b0",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 49
+    },
+    {
+      "entry": "0x0e0bbaf8",
+      "start": "0x0e0bbaf8",
+      "end_exclusive": "0x0e0bbb4e",
+      "bytes": 86,
+      "sha256": "87b5519f93934a621d7e253a47eac29c1d37d3c82ee7ffed55aaf049664ea550",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 32
+    },
+    {
+      "entry": "0x0e0bbb54",
+      "start": "0x0e0bbb54",
+      "end_exclusive": "0x0e0bbb5c",
+      "bytes": 8,
+      "sha256": "9e2ca4671ba0b926a1bae1aad542961d88c9a26cdee13aa860838319d8796d50",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 3
+    },
+    {
+      "entry": "0x0e0bbaec",
+      "start": "0x0e0bbaec",
+      "end_exclusive": "0x0e0bbaf4",
+      "bytes": 8,
+      "sha256": "b9b700485cbf587eefd04a7b4828c43f6e85eada25b748effd22401bd8ae0981",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 3
+    },
+    {
+      "entry": "0x0e0bba98",
+      "start": "0x0e0bba98",
+      "end_exclusive": "0x0e0bbae6",
+      "bytes": 78,
+      "sha256": "4ff34b1a527dbe7c9c3b8417427d2e8fcc7b9c1fe38506f9755dd09e28fff1cc",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 29
+    },
+    {
+      "entry": "0x0e0c21b4",
+      "start": "0x0e0c21b4",
+      "end_exclusive": "0x0e0c21d2",
+      "bytes": 30,
+      "sha256": "33e9a204d14f7e53d50a96408037684b630e7adc4c5c3bf0973cebabd1663edf",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 11
+    },
+    {
+      "entry": "0x0e0b270c",
+      "start": "0x0e0b270c",
+      "end_exclusive": "0x0e0b2730",
+      "bytes": 36,
+      "sha256": "df82b6aef504560602a0da3295fe4d1aeeb8e6c35f6447aa85a96d581db533e9",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 14
+    },
+    {
+      "entry": "0x0e0b26f4",
+      "start": "0x0e0b26f4",
+      "end_exclusive": "0x0e0b2708",
+      "bytes": 20,
+      "sha256": "2984ec0f03e77d5c4ee30f2689025287d748a9803c3286e05caf48b15fd23079",
+      "deepseek_raw_equal": true,
+      "ordinary_selected_span_only": true,
+      "instruction_count": 8
+    }
+  ],
+  "distinctive_instruction_anchors": 34,
+  "new_small_independently_localized_entries": [
+    {
+      "entry": "0x0e0be6f0",
+      "span_bytes": 12,
+      "complete_function": true,
+      "why": "Native six instructions return; actual ordinary HID path now reaches it."
+    },
+    {
+      "entry": "0x0e0bbb54",
+      "span_bytes": 8,
+      "complete_function": true,
+      "why": "Three ordinary instructions tail-call known reschedule."
+    },
+    {
+      "entry": "0x0e0bbaec",
+      "span_bytes": 8,
+      "complete_function": true,
+      "why": "Three ordinary instructions tail-call known schedule-for-queue."
+    },
+    {
+      "entry": "0x0e0c21b4",
+      "span_bytes": 30,
+      "complete_function": true,
+      "why": "Ordinary delayed-work helper directly called by verified reschedule."
+    },
+    {
+      "entry": "0x0e0bba98",
+      "span_bytes": 78,
+      "complete_function": false,
+      "why": "Known ordinary schedule body; Ghidra combined with 0xe0bbaec as discontiguous function, count separate non-overlapping spans not extra recovered source function."
+    }
+  ],
+  "pinned_input_hashes": {
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bb67c.c": "fd92f4fed604eb4c1a9e25cd9cb13cf5ab4ddd5d493451caef7ddb6cc807eccb",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bbaf8.c": "86174fd8f5fe66bb4cce60679f07bc926105fa4881588298ce6d4150aeda2019",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bbaec.c": "69951072b24754cdbb500ff7e02c279fc4eec4fcc34a89346b8515ac66b9f8aa",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bbb54.c": "a96236e52f1697b3ad8ba4b74a48dbef47025b50c45d9f5f3a029e5d5bf9890e",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0c21b4.c": "e11639c2dadd04f12e45ded244a29672d4cf0c4e754adae8196dd32565925204",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0be668.c": "8038409138af6a633ab96aa35af7a70590c66c4ce2cda8e4033566f1f1a0a682",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0be6f0.c": "0dbd53198d93b88dedd69d5a36900ce78bb4fff6588b3974323fd63856af70df",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bf842.c": "211544dad75505a947a3b65f9008384654de1b7fe2291785de2b79e458a621ea",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bf6aa.c": "b12c787f187c6641a89cf84c33227b8978fd938e6bd3d74122f8c08d9f69184b",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bf584.c": "cce2f17608af0e626d6a067dce5725873e0a15e66f1e0f494c018a919bb8338b",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bf5b4.c": "0c6eddf00f2b59802dd437e5ab26edfa98110de975f10e3613da4908c6d1f644",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0b270c.c": "f62c92421661754a98dfc574692f615dc682f3647bc62c23d1709892554bb61b",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0b26f4.c": "73d288de0d7681519a4f5958641ee1117bae4180a42a9b8b3631d4994eb6a7a7",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/evidence/input-provenance.json": "5d808517d27394e4454e9f3c44213466aca36f754690d252f82ac812be86d7df",
+    "research/STOCK-ORDINARY-RTOS-PROVENANCE/REPORT.md": "ec095df626b1f37e58259d891c877a0130f474de24a03927c911e0eab04557a2",
+    "research/STOCK-ORDINARY-USB-PROVENANCE/REPORT.md": "2959002b3cf01b3597350c6ba633baea26a51e896fd011018432ae746c2d0bf1",
+    "research/STOCK-FUNCTION-MAP-RECEIVER/native-evidence.json": "ccc4d458512b9fc26651fe3610cb70633b0faefd1256c9ece4abe8057ed18777",
+    "research/STOCK-FUNCTION-MAP-RECEIVER/rate_lifecycle_native.py": "a5c49ae0f6082625e8ae61debddcadb7e55a3736f077b9a36a774baff4b7568b",
+    "research/RECEIVER-SOURCE-DETAIL/native-evidence.json": "718cb0944ef0a9b294ff6796c482b631df0bd2ee8a542d609953db6f04aa9266",
+    "research/RECEIVER-LIFECYCLE-DETAIL/native-evidence.json": "9208691d124e761a039da63e284cae79db8a530aa5b4f2e563275ba151ebbc26",
+    "research/RECEIVER-RATE-MAP/native-evidence.json": "59a3122c437bfe49e3075cf1a664b3624a36082eb984c4da77e01114920bb4c5",
+    "research/RECEIVER-VERSION-CHECK/retry-evidence.json": "2811eac03539f74e562b3a761185b40b4937dc17611907a0595ba10abf84a33f",
+    "research/STOCK-FUNCTION-MAP-MASTER-V5/master.json": "e4666d75e168f876244e579c7b1bdc46ae3414a65d42f561887027f8a75c2da0"
+  },
+  "whole_firmware_scan_or_coverage_percentage": false
+}

@@ -1,0 +1,247 @@
+{
+  "scope": "receiver CPUAPP legitimate ordinary-function ownership gap and build lineage",
+  "stock_cpuapp": {
+    "path": "bin/source/firmware/ORCUS/receiver/DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+    "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+    "file_bytes": 121267,
+    "record_defined_bytes": 43056
+  },
+  "direct_generated_copy": {
+    "path": "bin/source/build/orcus/super/CRYSTAL_8K_CPUAPP_STOCK_0.0.1.9.hex",
+    "same_bytes": true,
+    "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+  },
+  "direct_generated_cpurad": {
+    "path": "bin/source/build/orcus/super/CRYSTAL_8K_CPURAD_PREVIEW_0.0.1.9.hex",
+    "sha256": "f37e9ae0765e561f8b923a41bacce868986a364d5a650fe4eb57eece0b33482a",
+    "original_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+    "matches_beta10_record": true
+  },
+  "manifests": [
+    {
+      "label": "beta1 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta1.json",
+      "record_sha256": "046c34da6a5d19d62bbff0ddff5e6766bcf5432e51e6e2e84ea9ef597b0dee57",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "6c477f7e7d2a458508bdd65b79c7006e7ccb5f3291839017b1df4e7a4110ab1d",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta2 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta2.json",
+      "record_sha256": "b0eb8e34f2785b4888a82d1e99451914f7a3c709df5f6d155c55ea916d18184c",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "6c477f7e7d2a458508bdd65b79c7006e7ccb5f3291839017b1df4e7a4110ab1d",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta3 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta3.json",
+      "record_sha256": "be4c2a05e7625e1b1eb548ecc5562c0e2a2f70cc38f35809df3478cf0b6a0d13",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "6c477f7e7d2a458508bdd65b79c7006e7ccb5f3291839017b1df4e7a4110ab1d",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta4 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta4.json",
+      "record_sha256": "baa91707c2c5cc881983307914175c56f03b75d282f0909648643716e15d892b",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "6c477f7e7d2a458508bdd65b79c7006e7ccb5f3291839017b1df4e7a4110ab1d",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta5 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta5.json",
+      "record_sha256": "5995752d689778f9b11f44c644f9d54107de4ceb59a5f702b96f260c5996732c",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "6c477f7e7d2a458508bdd65b79c7006e7ccb5f3291839017b1df4e7a4110ab1d",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta6 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta6.json",
+      "record_sha256": "098f7fbab0dff8476e02149364a6a71ed8dbfb43edd2779d4e4bea54ca616054",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "6c477f7e7d2a458508bdd65b79c7006e7ccb5f3291839017b1df4e7a4110ab1d",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta7 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta7.json",
+      "record_sha256": "04443c331018081427632309603992a7c7a7584ba84879c4c907a45aa86d74c4",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "5113929bae14454c2ea743aa7c8e3635fd4f5639a29c043b13a94f75020435ca",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta8 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta8.json",
+      "record_sha256": "b2e06b219ce6140bf825a38e9b51802e11426f461dccd8ffd5b2954c94f83ff3",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "f79e0921709737bcd6486542be3a63480e0fab68567a4e4c49be72c06f3faed4",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta9 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta9.json",
+      "record_sha256": "458688d49c15cb33aa407022f14a01ca1f1545187de19207b637a1c7cd006ed5",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "4df6b3345b77dbaef412e61d2690ccc547ad81e1f93ae468f2510ff64fa2acc3",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta10 build",
+      "kind": "build",
+      "record": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta10.json",
+      "record_sha256": "9da583b589a7a9d198430dd9bc05eacb1aed3be3f12729551a721d5f69b51044",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "f37e9ae0765e561f8b923a41bacce868986a364d5a650fe4eb57eece0b33482a",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "beta10 release",
+      "kind": "release",
+      "record": "release/beta10/installers.json",
+      "record_sha256": "969543168d72899aa51aa278c76668473fce52594908d51e20042d90a49295e6",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "f37e9ae0765e561f8b923a41bacce868986a364d5a650fe4eb57eece0b33482a",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "R4 release",
+      "kind": "release",
+      "record": "release/LOW-LATENCY-R4/R4-manifest.json",
+      "record_sha256": "650b0f799f19c0e38fe61916fcd0e7a409935cb7c7c99bdc79a0f26f76a71f57",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "62587d6ccdd8dc207bea00d638dc69ad48c29d613a5785040a7f821d60c2e342",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "W81-R31 release",
+      "kind": "diagnostic_release",
+      "record": "release/W81-R31-DIAGNOSTIC/manifest.json",
+      "record_sha256": "e0402a9d9d93837100e0b10fbf6b4b41cd136f49558033c7bc6db883b0967181",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "51c55fae79a230f9470ee689c53ebb690d4fc313d5a69e379c87e8e530e1e34e",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "W86-R36 release",
+      "kind": "diagnostic_release",
+      "record": "release/W86-R36-DIAGNOSTIC/manifest.json",
+      "record_sha256": "624ccf05162df72aa2287815f143fe50f58c3fcce82c976478ff4557486b7678",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "9f357274ab523c4ef8404f9bf0b2659e3aa21d901a1f0971344220497f60ea3f",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "W87-R37 release",
+      "kind": "diagnostic_release",
+      "record": "release/W87-R37-DIAGNOSTIC/manifest.json",
+      "record_sha256": "e935f36395edbab83c250d8e15c964607d5d0125d1b53e55854accca2635e931",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "108c66ae1bc14a4cbb149bf9d3e2953b246776b7c5701b968597147af147e46e",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    },
+    {
+      "label": "W88-R38 release",
+      "kind": "diagnostic_release",
+      "record": "release/W88-R38-DIAGNOSTIC/manifest.json",
+      "record_sha256": "adae4350e0629a950570007477d903b707083ad98ce5d7dda2d4801d01e58142",
+      "cpuapp_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "cpurad_sha256": "690af5fe7b4812fe3aa968928e4fabe2682634888c2d5b73ae7699927cbc5f01",
+      "cpuapp_reported_unchanged": true,
+      "record_only": true
+    }
+  ],
+  "metrics": {
+    "records_checked": 16,
+    "distinct_labels": 16,
+    "distinct_reported_cpurad_digests": 10,
+    "cpuapp_digests": 1,
+    "proved_cpuapp_normal_function_entries": 0
+  },
+  "ordinary_cpurad_prior_evidence": {
+    "path": "research/RECEIVER-VERSION-CHECK/retry-evidence.json",
+    "sha256": "2811eac03539f74e562b3a761185b40b4937dc17611907a0595ba10abf84a33f",
+    "case_count": 6,
+    "model_only": true,
+    "physical_tested": false,
+    "scope": "ordinary software submit, allocation/enqueue/free explicit fixtures"
+  },
+  "cpuapp_function_catalogue": [],
+  "ordinary_role_matrix": [
+    {
+      "role": "ordinary USB HID report submission and completion",
+      "known": "receiver CPURAD identified normal software submit path",
+      "evidence": "RECEIVER-VERSION-CHECK/README.md:30-42 and retry-evidence.json",
+      "cpuapp_entry": null,
+      "cpuapp_conclusion": "Unknown whether separate USB/UI handling exists; CPURAD path positive evidence does not exclude another path"
+    },
+    {
+      "role": "software SOF and radio/USB report timing",
+      "known": "receiver CPURAD ordinary timing code and historical R30 diagnostics",
+      "evidence": "R30-USB-SERVICE-PHASE-LAB/README.md; LIVE-RESULTS.md",
+      "cpuapp_entry": null,
+      "cpuapp_conclusion": "No proved CPUAPP report-time producer/consumer"
+    },
+    {
+      "role": "ordinary host settings/status UI",
+      "known": "LAMZU public driver exposes mouse settings; existing W140 host tool limited to confirmed wired mouse; receiver identity/readback is host-visible",
+      "evidence": "https://lamzu.com/pages/crystalwirelessdownload; research/W140-LAB/README.md; release/USB-LINK-AUDIT/README.md",
+      "cpuapp_entry": null,
+      "cpuapp_conclusion": "No CPUAPP-specific user setting dispatcher or UI state proved"
+    },
+    {
+      "role": "on-device LED/display state",
+      "known": "No confirmed Crystal CPUAPP ordinary LED/display ownership in scoped evidence",
+      "evidence": "Selected local normal build records and existing functional maps lack a confirmed CPUAPP ordinary entry",
+      "cpuapp_entry": null,
+      "cpuapp_conclusion": "Unknown whether this core controls LED/display, board feature itself not assigned"
+    },
+    {
+      "role": "ordinary power/idle/suspend/resume",
+      "known": "Platform supports distinct cores and normal power states; no receiver CPUAPP ordinary application lifecycle entry proved here",
+      "evidence": "https://www.nordicsemi.com/Products/nRF54H20; existing normal receiver records",
+      "cpuapp_entry": null,
+      "cpuapp_conclusion": "Unknown; no assumption about sleep authority or wake timing"
+    },
+    {
+      "role": "ordinary runtime image presence",
+      "known": "A separate CPUAPP stock image is present and kept byte-identical in the sampled builds/releases",
+      "evidence": "Direct local equality and manifest audit",
+      "cpuapp_entry": null,
+      "cpuapp_conclusion": "Positive file lineage, not code-level function/ownership evidence"
+    }
+  ],
+  "conclusion": "Known receiver CPURAD has an ordinary USB software path and CPUAPP file is preserved. CPUAPP itself is not shown to own independent USB/UI; neither exclusive auxiliary role nor absence of USB is proved.",
+  "no_cpuapp_instruction_scan": true,
+  "no_exe_container_content_access": true,
+  "no_device_io": true,
+  "no_firmware_output": true
+}

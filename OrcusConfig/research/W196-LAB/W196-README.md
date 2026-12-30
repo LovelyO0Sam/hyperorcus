@@ -1,0 +1,69 @@
+# ORCUS H20 8K 有线 W196 实验固件 · 五相时序与失步恢复 + 原厂 DMA 读
+
+适用于 37B0:0042，原厂 0.0.1.9。只改鼠标 CPURAD。基于 W195：保留原厂 DMA 缓冲
+TX `0x2FC0E800` / RX `0x2FC0E814`、GPIO P0.07 软件片选、原厂 Bank0 7 字节运动读、
+DF78 抑制原厂 poll 和诊断页（page 4/5/6、snapshot/compare）。
+
+## W196 时序
+
+沿用 W195 同步配置，接管时保持 Bank07。SPIM130 PRESCALER 保持 2。
+按 SPI 8 MHz、TIMER131 16 MHz 估算，第一笔写结束到第二笔开始约 6 µs。
+这些时间是定时器目标，实际 SCK、CS 高电平是否达到 300 ns 和曝光同步仍需实测。
+
+| phase | 触发 | 发送 | 长度 | 说明 |
+|---|---|---|---:|---|
+| 0 | CC0=32 (2 µs) | `C0 41` (`0x2FC0E800`) | 2 | Bank07 置 `07:40.bit0` |
+| 1 | CC1=160 (10 µs) | `C0 40` (`0x2FC0E804`) | 2 | Bank07 清 `07:40.bit0` |
+| 2 | CC4=400 (25 µs) | `FF 00` (`0x2FC0E808`) | 2 | 切回 Bank0 |
+| 3 | CC3=560 (35 µs) | `16 00×6` (`0x2FC0E80C`) | 7 | Bank0 原厂运动读，RX `0x2FC0E814`；门禁 `RX[2]&0xF7==0xB7`，解码 `0xE07EEE0(RX+1,6)` |
+| 4 | CC5=1200 (75 µs) | `FF 07` (`0x2FC0E81C` = RX+8) | 2 | 回到 Bank07 准备下一帧 |
+
+- TIMER131 CC0/CC1/CC3/CC4/CC5 全部发布到 SPIM START 通道（CH0）；CC2=2000 清计数保持 125 µs。
+- GPIO P0.07 软件片选：每个 END 先拉高，循环延时 32 次 后拉低为下一次传输做准备；
+  `FF 07` 暂存在 RX 缓冲 +8（`0x2FC0E81C`），7 字节读只覆盖 `RX[0..6]`，不冲突。
+- `stop`/`reinit` 先切 Bank0，再通过原厂 `0xE07F311` 配置重放恢复原厂传感器配置；
+  TIMER130 在重放完成后重启。
+- 诊断保留：`snapshot`/`compare`、GET page 4（原厂 END 快照）、page 5/6（SPIM/GPIO 寄存器）、
+  `stats` 的 `frames/errors/decoded/feed_rx`。
+
+## 长度校验与失步恢复
+
+END 逐相核对 RXD 和 TXD 的 AMOUNT。长度不符时 errors 加一，暂停并清零 TIMER131，
+用临时 phase 5 单独发送 FF 07。成功后再次清计数，从 CC0 开始 phase 0。恢复传输也失败时停在 mode 2，请执行 stop。
+last_bad_amount 按 00 PP TT RR 显示最近异常的相位、TX 和 RX 长度，例如 00030202。
+若 phase 0 双向长度均为 0，需结合 errors 判断。相同长度的写相错位无法仅凭 AMOUNT 区分。
+
+last 和 feed_rx 仅保留最近一次长度正确的 phase 3 读。frames 统计此类读，decoded 统计通过门禁并调用解码器的次数。
+检查 frames 持续增长、errors=0、last=00FF0707、decoded=frames，且光标正常。单看相等的计数不足以证明未失步。
+
+## 预期结果
+
+- `feed` 返回 `a0`，`feed_rx` 的 `RX[2]` 为 `B7/BF`，`decoded` 与 `frames` 同步增长。
+- 移动鼠标光标正常移动；`stop` 正常返回 `mode=0`。
+- 若 feed 返回 a3，先查 stats。mode=3 时已接管，无需重复 feed。
+
+## 实机采集
+
+刷写有风险，请先准备备用鼠标和 Recovery。在发布目录运行（采集期间持续移动鼠标）：
+
+~~~powershell
+python.exe Tools/w167_diag.py snapshot
+python.exe Tools/w167_diag.py compare --yes > W196-compare.json
+~~~
+
+若异常：
+
+~~~powershell
+python.exe Tools/w167_diag.py stop
+python.exe Tools/w167_diag.py reinit --yes
+~~~
+
+## 离线回归
+
+`test196.py` 通过：realign 21、diagnostics 5、factory_equal 192、`768/16/1/3/2/6/2/2/3/4/1`；
+验证了 5 相逐帧序列、原厂 DMA 缓冲布局、Bank07 配置写入、门禁/解码、GPIO 软件片选、
+真实解码/队列/回调/USB 报告投递、stop 触发原厂重放。
+
+更新器 SHA-256 为 `__EXE_SHA__`；`W196.hex` SHA-256：
+`__HEX_SHA__`。
+完整文件哈希见 SHA256SUMS.txt。

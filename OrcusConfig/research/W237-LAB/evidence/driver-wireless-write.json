@@ -1,0 +1,200 @@
+﻿[
+    {
+        "step":  "open",
+        "time":  "2026-12-30T12:16:34.7531814+08:00",
+        "data":  {
+                     "receiver":  true,
+                     "path":  "\\\\?\\hid#vid_37b0\u0026pid_0036\u0026mi_02#8\u002615c5e24d\u00260\u00260000#{4d1e55b2-f16f-11cf-88cb-001111000030}"
+                 }
+    },
+    {
+        "step":  "initial",
+        "time":  "2026-12-30T12:16:34.8029712+08:00",
+        "data":  {
+                     "supported":  true,
+                     "schema":  "0x0232",
+                     "mode":  3,
+                     "status":  "0x11",
+                     "phase":  20,
+                     "period":  90,
+                     "gain":  1,
+                     "run":  40,
+                     "r1":  true,
+                     "lockState":  "SPI 接管中",
+                     "words":  "22680576,285409283,2048800,0,0,263436,977243,0,90,452985404,2048800,-72810496"
+                 }
+    },
+    {
+        "step":  "initial-page7",
+        "time":  "2026-12-30T12:16:34.8335257+08:00",
+        "data":  {
+                     "reads":  2049081,
+                     "accepted":  227441,
+                     "src":  2,
+                     "seq":  60,
+                     "phase":  27
+                 }
+    },
+    {
+        "step":  "stopped",
+        "time":  "2026-12-30T12:16:35.4959628+08:00",
+        "data":  {
+                     "supported":  true,
+                     "schema":  "0x0232",
+                     "mode":  0,
+                     "status":  "0x11",
+                     "phase":  20,
+                     "period":  90,
+                     "gain":  1,
+                     "run":  40,
+                     "r1":  true,
+                     "lockState":  "空闲",
+                     "words":  "22680576,285409280,2049298,0,22,0,23234,12526847,-1811939328,452985404,2049298,-307691520"
+                 }
+    },
+    {
+        "step":  "payload",
+        "time":  "2026-12-30T12:16:35.4992466+08:00",
+        "data":  {
+                     "hex":  "14-5A-41",
+                     "newRun":  64
+                 }
+    },
+    {
+        "step":  "set64-read",
+        "time":  "2026-12-30T12:16:35.6115746+08:00",
+        "data":  {
+                     "supported":  true,
+                     "schema":  "0x0232",
+                     "mode":  0,
+                     "status":  "0x11",
+                     "phase":  20,
+                     "period":  90,
+                     "gain":  1,
+                     "run":  64,
+                     "r1":  true,
+                     "lockState":  "空闲",
+                     "words":  "1096422400,285409280,2049298,0,22,0,23234,12526847,-1811939328,452985404,2049298,-307691520"
+                 }
+    },
+    {
+        "step":  "armed64",
+        "time":  "2026-12-30T12:16:36.2320584+08:00",
+        "data":  {
+                     "supported":  true,
+                     "schema":  "0x0232",
+                     "mode":  3,
+                     "status":  "0x11",
+                     "phase":  20,
+                     "period":  90,
+                     "gain":  1,
+                     "run":  64,
+                     "r1":  true,
+                     "lockState":  "SPI 接管中",
+                     "words":  "1096422400,285409283,3652,0,0,0,0,0,90,0,3652,1135149056"
+                 }
+    },
+    {
+        "step":  "sample-motion",
+        "time":  "2026-12-30T12:16:56.4291738+08:00",
+        "data":  {
+                     "motion":  false,
+                     "waitSeconds":  20
+                 }
+    },
+    {
+        "step":  "restore-current",
+        "time":  "2026-12-30T12:16:56.4582000+08:00",
+        "data":  {
+                     "supported":  true,
+                     "schema":  "0x0232",
+                     "mode":  3,
+                     "status":  "0x11",
+                     "phase":  20,
+                     "period":  90,
+                     "gain":  1,
+                     "run":  64,
+                     "r1":  true,
+                     "lockState":  "SPI 接管中",
+                     "words":  "1096422400,285409283,165466,0,0,0,0,0,90,0,165466,1504247808"
+                 }
+    },
+    {
+        "step":  "restore-stopped",
+        "time":  "2026-12-30T12:16:57.1195853+08:00",
+        "data":  {
+                     "supported":  true,
+                     "schema":  "0x0232",
+                     "mode":  0,
+                     "status":  "0x11",
+                     "phase":  20,
+                     "period":  90,
+                     "gain":  1,
+                     "run":  64,
+                     "r1":  true,
+                     "lockState":  "空闲",
+                     "words":  "1096422400,285409280,165682,0,22,0,23234,12526847,-1811939328,0,165682,833159168"
+                 }
+    },
+    {
+        "step":  "restore-set-read",
+        "time":  "2026-12-30T12:16:57.2258168+08:00",
+        "data":  {
+                     "supported":  true,
+                     "schema":  "0x0232",
+                     "mode":  0,
+                     "status":  "0x11",
+                     "phase":  20,
+                     "period":  90,
+                     "gain":  1,
+                     "run":  40,
+                     "r1":  true,
+                     "lockState":  "空闲",
+                     "words":  "22680576,285409280,165682,0,22,0,23234,12526847,-1811939328,0,165682,833159168"
+                 }
+    },
+    {
+        "step":  "restore-armed",
+        "time":  "2026-12-30T12:16:57.7101722+08:00",
+        "data":  {
+                     "supported":  true,
+                     "schema":  "0x0232",
+                     "mode":  3,
+                     "status":  "0x11",
+                     "phase":  20,
+                     "period":  90,
+                     "gain":  1,
+                     "run":  40,
+                     "r1":  true,
+                     "lockState":  "SPI 接管中",
+                     "words":  "22680576,285409283,3653,0,0,0,0,0,90,0,3653,1151926272"
+                 }
+    },
+    {
+        "step":  "restore-result",
+        "time":  "2026-12-30T12:16:57.7121723+08:00",
+        "data":  {
+                     "restored":  true,
+                     "cfg":  {
+                                 "supported":  true,
+                                 "schema":  "0x0232",
+                                 "mode":  3,
+                                 "status":  "0x11",
+                                 "phase":  20,
+                                 "period":  90,
+                                 "gain":  1,
+                                 "run":  40,
+                                 "r1":  true,
+                                 "lockState":  "SPI 接管中",
+                                 "words":  "22680576,285409283,3653,0,0,0,0,0,90,0,3653,1151926272"
+                             }
+                 }
+    },
+    {
+        "step":  "done",
+        "time":  "2026-12-30T12:16:57.7131724+08:00",
+        "data":  {
+                     "restored":  true
+                 }
+    }
+]

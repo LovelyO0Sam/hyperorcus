@@ -1,0 +1,16 @@
+{
+  "baseline_exe_sha256": "7b0c6c5f6fe77552f66836d5bf3f08494fa4291181e4420a92f9837b42310460",
+  "baseline_selftest": "offline OK",
+  "baseline_prefix": [
+    "wired win32: accepted",
+    "wired nt: accepted",
+    "radio win32: accepted",
+    "radio nt: rejected"
+  ],
+  "baseline_first_ms_without_painted_cue": 15000,
+  "candidate_exe_sha256": "30a05076736ec0af1be85d3cf0ad41abf48a75f53484a37fa53c540328dce68a",
+  "selftest_stdout": "W137 synthetic checks: 3155\r\noffline OK: legacy and W137 regressions; no device opened",
+  "unchanged_readonly_transport_and_protocol": true,
+  "device_access_in_this_development": false,
+  "hardware_validated": false
+}

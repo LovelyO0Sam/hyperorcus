@@ -1,0 +1,15 @@
+{
+  "cases": 1440,
+  "accepted": 96,
+  "second_allocation_races": 256,
+  "physical_route": false,
+  "synthetic_inputs": [
+    "SPU grant",
+    "global lease",
+    "CC bitmap",
+    "edge count",
+    "freeze acknowledgment",
+    "register readback",
+    "timestamp"
+  ]
+}

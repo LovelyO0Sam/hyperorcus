@@ -1,0 +1,2018 @@
+{
+  "native_offline_only": true,
+  "physical_device_access": false,
+  "no_original_files_changed": true,
+  "no_executable_firmware": true,
+  "static": {
+    "ordinary_completion_and_direct_mapping_code_identical_stock_W134": true,
+    "known_W134_ring_record_zero_init_optimized": true,
+    "descriptor_user_data_bytes": 10,
+    "descriptor_userdata_known_fields": [
+      "endpoint byte",
+      "flags byte",
+      "class pointer (4 bytes)",
+      "completion result (4 bytes)"
+    ],
+    "unknown_flag_bits_are_not_verified_storage": true,
+    "struct_has_no_separate_verified_report_origin_or_epoch_field": true
+  },
+  "stock": {
+    "normal_orders": [
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 0,
+        "following_motion_count": 0,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 0,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [],
+        "first_following_motion_lost": false,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 0,
+        "following_motion_count": 1,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [
+          "01010500fdff0000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 0,
+        "following_motion_count": 2,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [
+          "01fef9ff09000000"
+        ],
+        "expected_following_motion": [
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 24,
+        "following_motion_count": 0,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 0,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [],
+        "first_following_motion_lost": false,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 24,
+        "following_motion_count": 1,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [
+          "01010500fdff0000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 24,
+        "following_motion_count": 2,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [
+          "01fef9ff09000000"
+        ],
+        "expected_following_motion": [
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 0,
+        "normal_equal_payload_two_distinct_allocations_and_pops": true,
+        "completions": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          }
+        ]
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 24,
+        "normal_equal_payload_two_distinct_allocations_and_pops": true,
+        "completions": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          }
+        ]
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 0,
+        "following_motion_count": 0,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 0,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [],
+        "first_following_motion_lost": false,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 0,
+        "following_motion_count": 1,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [
+          "01010500fdff0000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 0,
+        "following_motion_count": 2,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [
+          "01fef9ff09000000"
+        ],
+        "expected_following_motion": [
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 24,
+        "following_motion_count": 0,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 0,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [],
+        "first_following_motion_lost": false,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 24,
+        "following_motion_count": 1,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [
+          "01010500fdff0000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 24,
+        "following_motion_count": 2,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [
+          "01fef9ff09000000"
+        ],
+        "expected_following_motion": [
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 0,
+        "normal_equal_payload_two_distinct_allocations_and_pops": true,
+        "completions": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          }
+        ]
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 24,
+        "normal_equal_payload_two_distinct_allocations_and_pops": true,
+        "completions": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          }
+        ]
+      }
+    ],
+    "equal_payload_ownership_collision": {
+      "distinct_normal_input_histories": [
+        {
+          "actual_call_history_origin": "direct",
+          "correct_pop_count": 0,
+          "actual_pop_count": 1,
+          "descriptor_address_reused_by_external_pool": true,
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ]
+        },
+        {
+          "actual_call_history_origin": "queued",
+          "correct_pop_count": 1,
+          "actual_pop_count": 1,
+          "descriptor_address_reused_by_external_pool": true,
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ]
+        }
+      ],
+      "all_compared_known_ownership_fields_bit_identical": true,
+      "shared_visible_state": {
+        "scratch": "0100000000000000",
+        "stable": "0100000000000000",
+        "desc": "00000000000000000101000a21e200230800080021e200238100f46f002300000000",
+        "busy": 1,
+        "mode": 2,
+        "connected": 1,
+        "source": "0000000000000000d4930023d4930023",
+        "button_words": [
+          1,
+          0
+        ],
+        "slot_indices": [
+          2,
+          1
+        ],
+        "descriptor": "0x23020080",
+        "depth": 1,
+        "endpoint_queue": [
+          587333760,
+          587333760
+        ],
+        "completion_list": [
+          0,
+          0
+        ],
+        "ring_640B_sha256": "8f47aeffb1a320e001b7c053471743ee4d8cdf2b3b4d8cd2e39cc97c9cac6b20"
+      },
+      "head_payload_equals_submitted_payload_in_both": true,
+      "different_correct_actions_despite_identical_observables": true,
+      "physical_schedule_not_measured": true
+    },
+    "failure_and_lifecycle": [
+      {
+        "initial_submit_failure": "allocfail",
+        "no_desc_or_busy_after_failure": true,
+        "existing_new_input_retry_then_fifo_success": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00fef9ff09000000"
+          }
+        ]
+      },
+      {
+        "initial_submit_failure": "native_endpoint_not_ready",
+        "no_desc_or_busy_after_failure": true,
+        "existing_new_input_retry_then_fifo_success": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00fef9ff09000000"
+          }
+        ]
+      },
+      {
+        "ordinary_input_completion_result_fixture": 0,
+        "application_receives_same_callback_and_pops": true,
+        "completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "00010500fdff0000"
+        },
+        "physical_error_delivery_not_claimed": true
+      },
+      {
+        "ordinary_input_completion_result_fixture": -5,
+        "application_receives_same_callback_and_pops": true,
+        "completion": {
+          "driver_status": -5,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "00010500fdff0000"
+        },
+        "physical_error_delivery_not_claimed": true
+      },
+      {
+        "ordinary_input_completion_result_fixture": -1,
+        "application_receives_same_callback_and_pops": true,
+        "completion": {
+          "driver_status": -1,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "00010500fdff0000"
+        },
+        "physical_error_delivery_not_claimed": true
+      },
+      {
+        "conditional_old_completion_after_reconnect": true,
+        "lifecycle_states_mode_connected_busy_depth": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            1
+          ]
+        ],
+        "stale_error_completion": {
+          "driver_status": -5,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1
+        },
+        "two_different_new_live_descriptors_share_stable_storage": true,
+        "accepted_new_payload_before_old_completion": "00010500fdff0000",
+        "shared_payload_after_old_completion": "00fef9ff09000000",
+        "physical_cancellation_order_unknown": true
+      }
+    ]
+  },
+  "W134": {
+    "normal_orders": [
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 0,
+        "following_motion_count": 0,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 0,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [],
+        "first_following_motion_lost": false,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 0,
+        "following_motion_count": 1,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [
+          "01010500fdff0000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 0,
+        "following_motion_count": 2,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [
+          "01fef9ff09000000"
+        ],
+        "expected_following_motion": [
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 24,
+        "following_motion_count": 0,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 0,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [],
+        "first_following_motion_lost": false,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 24,
+        "following_motion_count": 1,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [
+          "01010500fdff0000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 24,
+        "following_motion_count": 2,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [
+          "01fef9ff09000000"
+        ],
+        "expected_following_motion": [
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 0,
+        "normal_equal_payload_two_distinct_allocations_and_pops": true,
+        "completions": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          }
+        ]
+      },
+      {
+        "speed_fixture": 0,
+        "initial_ring_index": 24,
+        "normal_equal_payload_two_distinct_allocations_and_pops": true,
+        "completions": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          }
+        ]
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 0,
+        "following_motion_count": 0,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 0,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [],
+        "first_following_motion_lost": false,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 0,
+        "following_motion_count": 1,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [
+          "01010500fdff0000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 0,
+        "following_motion_count": 2,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [
+          "01fef9ff09000000"
+        ],
+        "expected_following_motion": [
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 24,
+        "following_motion_count": 0,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 0,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [],
+        "first_following_motion_lost": false,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 24,
+        "following_motion_count": 1,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [],
+        "expected_following_motion": [
+          "01010500fdff0000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 24,
+        "following_motion_count": 2,
+        "direct_completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1,
+          "payload_at_completion_boundary": "0100000000000000"
+        },
+        "sent_following_motion": [
+          "01fef9ff09000000"
+        ],
+        "expected_following_motion": [
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "first_following_motion_lost": true,
+        "direct_inflight_unchanged_before_completion": true,
+        "subsequent_release_ordinary_ring": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "0000000000000000"
+        }
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 0,
+        "normal_equal_payload_two_distinct_allocations_and_pops": true,
+        "completions": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          }
+        ]
+      },
+      {
+        "speed_fixture": 1,
+        "initial_ring_index": 24,
+        "normal_equal_payload_two_distinct_allocations_and_pops": true,
+        "completions": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          }
+        ]
+      }
+    ],
+    "equal_payload_ownership_collision": {
+      "distinct_normal_input_histories": [
+        {
+          "actual_call_history_origin": "direct",
+          "correct_pop_count": 0,
+          "actual_pop_count": 1,
+          "descriptor_address_reused_by_external_pool": true,
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ]
+        },
+        {
+          "actual_call_history_origin": "queued",
+          "correct_pop_count": 1,
+          "actual_pop_count": 1,
+          "descriptor_address_reused_by_external_pool": true,
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ]
+        }
+      ],
+      "all_compared_known_ownership_fields_bit_identical": true,
+      "shared_visible_state": {
+        "scratch": "0100000000000000",
+        "stable": "0100000000000000",
+        "desc": "00000000000000000101000a21e200230800080021e200238100f46f002300000000",
+        "busy": 1,
+        "mode": 2,
+        "connected": 1,
+        "source": "0000000000000000d4930023d4930023",
+        "button_words": [
+          1,
+          0
+        ],
+        "slot_indices": [
+          2,
+          1
+        ],
+        "descriptor": "0x23020080",
+        "depth": 1,
+        "endpoint_queue": [
+          587333760,
+          587333760
+        ],
+        "completion_list": [
+          0,
+          0
+        ],
+        "ring_640B_sha256": "8f47aeffb1a320e001b7c053471743ee4d8cdf2b3b4d8cd2e39cc97c9cac6b20"
+      },
+      "head_payload_equals_submitted_payload_in_both": true,
+      "different_correct_actions_despite_identical_observables": true,
+      "physical_schedule_not_measured": true
+    },
+    "failure_and_lifecycle": [
+      {
+        "initial_submit_failure": "allocfail",
+        "no_desc_or_busy_after_failure": true,
+        "existing_new_input_retry_then_fifo_success": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00fef9ff09000000"
+          }
+        ]
+      },
+      {
+        "initial_submit_failure": "native_endpoint_not_ready",
+        "no_desc_or_busy_after_failure": true,
+        "existing_new_input_retry_then_fifo_success": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "00010500fdff0000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "00fef9ff09000000"
+          }
+        ]
+      },
+      {
+        "ordinary_input_completion_result_fixture": 0,
+        "application_receives_same_callback_and_pops": true,
+        "completion": {
+          "driver_status": 0,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "00010500fdff0000"
+        },
+        "physical_error_delivery_not_claimed": true
+      },
+      {
+        "ordinary_input_completion_result_fixture": -5,
+        "application_receives_same_callback_and_pops": true,
+        "completion": {
+          "driver_status": -5,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "00010500fdff0000"
+        },
+        "physical_error_delivery_not_claimed": true
+      },
+      {
+        "ordinary_input_completion_result_fixture": -1,
+        "application_receives_same_callback_and_pops": true,
+        "completion": {
+          "driver_status": -1,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 0,
+          "busy_after": 0,
+          "payload_at_completion_boundary": "00010500fdff0000"
+        },
+        "physical_error_delivery_not_claimed": true
+      },
+      {
+        "conditional_old_completion_after_reconnect": true,
+        "lifecycle_states_mode_connected_busy_depth": [
+          [
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            1
+          ]
+        ],
+        "stale_error_completion": {
+          "driver_status": -5,
+          "descriptor": "0x23020080",
+          "callback_args": [
+            "0xe088e98",
+            "0x2300e221"
+          ],
+          "native_pop_count": 1,
+          "native_chain": [
+            "0xe082000",
+            "0xe0824ec",
+            "0x23004ea8",
+            "0x23002c5c"
+          ],
+          "ring_depth_after": 1,
+          "busy_after": 1
+        },
+        "two_different_new_live_descriptors_share_stable_storage": true,
+        "accepted_new_payload_before_old_completion": "00010500fdff0000",
+        "shared_payload_after_old_completion": "00fef9ff09000000",
+        "physical_cancellation_order_unknown": true
+      }
+    ]
+  },
+  "conclusion": "Existing ordinary IN completion chain does not encode per-report ownership; identical known metadata can require different actions. Error result is not supplied to the ordinary application completion. Do not infer a safe production patch, add state/permissions, or change the fast path."
+}

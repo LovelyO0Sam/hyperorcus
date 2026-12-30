@@ -1,0 +1,79 @@
+[
+  {
+    "file": "before.csv",
+    "grants_verified": false,
+    "exposure_verified": false,
+    "accepted": {
+      "0": 1,
+      "2": 9
+    },
+    "rejected": 23,
+    "resources": [
+      [
+        "0xbc",
+        "0xc",
+        "0xfb",
+        "0xd",
+        "0x6080",
+        "0x10000",
+        "0x1f",
+        "0x7fffffff",
+        "0x9"
+      ]
+    ],
+    "hardware": [],
+    "aperture_us": {
+      "1": 67,
+      "2": 41
+    },
+    "windows": [
+      {
+        "low": 0,
+        "span_us": 82,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 82,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 26,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 54,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 89,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 42,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 83,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 53,
+        "changes": 0
+      },
+      {
+        "low": 0,
+        "span_us": 54,
+        "changes": 0
+      }
+    ],
+    "low_samples": 0,
+    "sample_changes": 0
+  }
+]

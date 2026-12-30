@@ -1,0 +1,37 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "injected_core_register_values": true,
+  "cases": 448,
+  "accepted": 18,
+  "invalid": 24,
+  "no_extra_stack": true,
+  "no_peripheral_access": true,
+  "registers_flags_mask_preserved": true,
+  "special_instructions": {
+    "0xe0863b2": [
+      "r6",
+      "ipsr"
+    ],
+    "0xe0863ba": [
+      "r6",
+      "control"
+    ],
+    "0xe0863e4": [
+      "r5",
+      "ipsr"
+    ],
+    "0xe0863f0": [
+      "r5",
+      "control"
+    ],
+    "0xe0863fc": [
+      "r7",
+      "msplim"
+    ],
+    "0xe086404": [
+      "r7",
+      "psplim"
+    ]
+  }
+}

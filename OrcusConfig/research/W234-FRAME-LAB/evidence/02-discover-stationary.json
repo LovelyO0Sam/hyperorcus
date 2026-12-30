@@ -1,0 +1,372 @@
+{
+  "op": "discover",
+  "bank": 0,
+  "sweeps": [
+    {
+      "start": "0x02",
+      "count": 30,
+      "hits": [
+        {
+          "reg": "0x07",
+          "changes": 12
+        },
+        {
+          "reg": "0x08",
+          "changes": 12
+        },
+        {
+          "reg": "0x0a",
+          "changes": 12
+        },
+        {
+          "reg": "0x17",
+          "changes": 17
+        }
+      ]
+    },
+    {
+      "start": "0x20",
+      "count": 30,
+      "hits": []
+    },
+    {
+      "start": "0x3e",
+      "count": 30,
+      "hits": []
+    },
+    {
+      "start": "0x5c",
+      "count": 30,
+      "hits": [
+        {
+          "reg": "0x69",
+          "changes": 5
+        }
+      ]
+    },
+    {
+      "start": "0x7a",
+      "count": 5,
+      "hits": []
+    }
+  ],
+  "scans": [
+    {
+      "reg": "0x07",
+      "runs": [
+        {
+          "status": 1,
+          "status_name": "ok",
+          "changes": 48,
+          "done": 128,
+          "st17_pre": 100,
+          "first": 198,
+          "last": 195,
+          "min": 193,
+          "max": 201,
+          "total_us": 2898,
+          "st17_post": 100,
+          "op": 0,
+          "t_pulse": 0,
+          "t_release": 0,
+          "timestamps": [],
+          "edge_gaps_us": [],
+          "period_median_us": null,
+          "period_fit_us": null,
+          "set_status": "0xa1",
+          "raw": [
+            198,
+            197,
+            197,
+            198,
+            198,
+            197,
+            197,
+            197,
+            196,
+            196,
+            196,
+            196,
+            196,
+            196,
+            196,
+            197,
+            197,
+            196,
+            196,
+            197,
+            197,
+            199,
+            199,
+            199,
+            198,
+            198,
+            195,
+            195,
+            201,
+            201,
+            193,
+            193
+          ]
+        }
+      ]
+    },
+    {
+      "reg": "0x08",
+      "runs": [
+        {
+          "status": 1,
+          "status_name": "ok",
+          "changes": 21,
+          "done": 128,
+          "st17_pre": 100,
+          "first": 78,
+          "last": 79,
+          "min": 77,
+          "max": 79,
+          "total_us": 2884,
+          "st17_post": 99,
+          "op": 0,
+          "t_pulse": 0,
+          "t_release": 0,
+          "timestamps": [],
+          "edge_gaps_us": [],
+          "period_median_us": null,
+          "period_fit_us": null,
+          "set_status": "0xa1",
+          "raw": [
+            78,
+            79,
+            79,
+            78,
+            78,
+            79,
+            79,
+            79,
+            78,
+            78,
+            79,
+            79,
+            79,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            78,
+            79
+          ]
+        }
+      ]
+    },
+    {
+      "reg": "0x0a",
+      "runs": [
+        {
+          "status": 1,
+          "status_name": "ok",
+          "changes": 21,
+          "done": 128,
+          "st17_pre": 98,
+          "first": 27,
+          "last": 28,
+          "min": 26,
+          "max": 28,
+          "total_us": 2822,
+          "st17_post": 99,
+          "op": 0,
+          "t_pulse": 0,
+          "t_release": 0,
+          "timestamps": [],
+          "edge_gaps_us": [],
+          "period_median_us": null,
+          "period_fit_us": null,
+          "set_status": "0xa1",
+          "raw": [
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            26,
+            26,
+            27,
+            27,
+            26,
+            26,
+            26,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            27,
+            26,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "reg": "0x17",
+      "runs": [
+        {
+          "status": 1,
+          "status_name": "ok",
+          "changes": 45,
+          "done": 128,
+          "st17_pre": 98,
+          "first": 98,
+          "last": 98,
+          "min": 95,
+          "max": 100,
+          "total_us": 2837,
+          "st17_post": 97,
+          "op": 0,
+          "t_pulse": 0,
+          "t_release": 0,
+          "timestamps": [],
+          "edge_gaps_us": [],
+          "period_median_us": null,
+          "period_fit_us": null,
+          "set_status": "0xa1",
+          "raw": [
+            98,
+            95,
+            95,
+            98,
+            98,
+            98,
+            96,
+            96,
+            98,
+            98,
+            95,
+            95,
+            95,
+            99,
+            99,
+            97,
+            97,
+            98,
+            98,
+            98,
+            95,
+            95,
+            96,
+            96,
+            96,
+            97,
+            97,
+            96,
+            96,
+            99,
+            99,
+            99
+          ]
+        }
+      ]
+    },
+    {
+      "reg": "0x69",
+      "runs": [
+        {
+          "status": 1,
+          "status_name": "ok",
+          "changes": 10,
+          "done": 128,
+          "st17_pre": 98,
+          "first": 35,
+          "last": 35,
+          "min": 34,
+          "max": 35,
+          "total_us": 2844,
+          "st17_post": 99,
+          "op": 0,
+          "t_pulse": 0,
+          "t_release": 0,
+          "timestamps": [],
+          "edge_gaps_us": [],
+          "period_median_us": null,
+          "period_fit_us": null,
+          "set_status": "0xa1",
+          "raw": [
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            34,
+            34,
+            34,
+            34,
+            34,
+            34,
+            34,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            34,
+            34,
+            34,
+            34,
+            34,
+            34
+          ]
+        }
+      ]
+    }
+  ],
+  "changing_regs": [
+    "0:07",
+    "0:08",
+    "0:0A",
+    "0:17",
+    "0:69"
+  ],
+  "device": {
+    "op": "info",
+    "status": "0xa1",
+    "schema": "0x022e",
+    "firmware": "W234",
+    "is_w234": true,
+    "hw_status": 1,
+    "hw_op": 0,
+    "hw_mode": 0
+  }
+}

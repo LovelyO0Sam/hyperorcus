@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "scope": "Official ORCUS H20 8K Mouse / Crystal 8K Receiver 1.10 readable stock images",
+  "tool": "Ghidra 12.2_PUBLIC headless, ARM:LE:32:v8-m, raw BinaryLoader, JDK 25",
+  "images": {
+    "mouse_cpurad": {
+      "title": "LAMZU ORCUS H20 8K Mouse CPU RAD",
+      "source_installer": "D:/Orcus/1.10/LAMZU ORCUS H20 8K Mouse 00.00.01.10 Fac 37B0 0042 37B0 0043 1 20261207_14_16_16.exe",
+      "installer_sha256": "a0a1d69f7ed81afe9b389ae91c44cdfa1cc9dc9d8e65c81fcecd75ce8e31818f",
+      "zip_member": "1.hex",
+      "hex": "inputs/mouse_cpurad.hex",
+      "raw_bin": "inputs/mouse_cpurad.bin",
+      "hex_sha256": "1fc5cfc8803edb9d79aa001f13b43ff52ffb90067386a07d0c4fd5468a972244",
+      "hex_bytes": 495249,
+      "base": "0xe067000",
+      "end_exclusive": "0xe091f94",
+      "span_bytes": 176020,
+      "raw_bytes": 176020,
+      "functions": 1663,
+      "thunks": 132,
+      "decompiled_functions": 1663,
+      "decompile_failures": 0,
+      "instructions": 67139,
+      "instruction_bytes": 171958,
+      "instruction_bytes_outside_functions": 0,
+      "instruction_bytes_outside_functions_note": "",
+      "unresolved_code_references": 0,
+      "unassigned_clusters": [],
+      "decompiled_c_files": 1663,
+      "decompiled_c_bytes": 1752377,
+      "warning_files": 362,
+      "warning_lines": 889,
+      "warning_categories": {
+        "Could not recover switch/jump table": 264,
+        "Treating indirect jump as call": 264,
+        "Removing unreachable block": 126,
+        "Globals overlap smaller symbols": 107,
+        "Bad instruction data in control flow": 53,
+        "Bad instruction truncation": 52,
+        "Does not return": 10,
+        "Do-nothing infinite loop block": 7,
+        "Restarted to delay deadcode elimination for space: stack */": 4,
+        "Type propagation algorithm not settling */": 2
+      },
+      "coverage_blocks": [
+        {
+          "block": "ram",
+          "start": "0xe067000",
+          "end": "0xe091f94",
+          "size": 176020,
+          "function_body_bytes": 150348,
+          "instruction_bytes": 150346,
+          "other_bytes": 25672
+        },
+        {
+          "block": "BOOTCOPY_23001c58",
+          "start": "0x23001c58",
+          "end": "0x230069e0",
+          "size": 19848,
+          "function_body_bytes": 16958,
+          "instruction_bytes": 16958,
+          "other_bytes": 2890
+        },
+        {
+          "block": "BOOTCOPY_230069e0",
+          "start": "0x230069e0",
+          "end": "0x23009578",
+          "size": 11160,
+          "function_body_bytes": 4656,
+          "instruction_bytes": 4654,
+          "other_bytes": 6504
+        }
+      ]
+    },
+    "receiver_cpuapp": {
+      "title": "LAMZU Crystal 8K Receiver CPUAPP",
+      "source_installer": "D:/Orcus/1.10/LAMZU Crystal 8K Receiver 00.00.01.10 Fac 37B0 0036 37B0 0037 2 20261207_14_17_42.exe",
+      "installer_sha256": "5d4f40cf70d5bce7d9b16dcfc8b3dd87eeea207fe75429e8b606b29047a5df1f",
+      "zip_member": "1.hex",
+      "hex": "inputs/receiver_cpuapp.hex",
+      "raw_bin": "inputs/receiver_cpuapp.bin",
+      "hex_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "hex_bytes": 121267,
+      "base": "0xe03a800",
+      "end_exclusive": "0xe045044",
+      "span_bytes": 43076,
+      "raw_bytes": 43076,
+      "functions": 442,
+      "thunks": 10,
+      "decompiled_functions": 442,
+      "decompile_failures": 0,
+      "instructions": 11957,
+      "instruction_bytes": 31442,
+      "instruction_bytes_outside_functions": 0,
+      "instruction_bytes_outside_functions_note": "",
+      "unresolved_code_references": 0,
+      "unassigned_clusters": [],
+      "decompiled_c_files": 442,
+      "decompiled_c_bytes": 382905,
+      "warning_files": 46,
+      "warning_lines": 109,
+      "warning_categories": {
+        "Could not recover switch/jump table": 35,
+        "Treating indirect jump as call": 35,
+        "Globals overlap smaller symbols": 22,
+        "Bad instruction data in control flow": 5,
+        "Bad instruction truncation": 5,
+        "Do-nothing infinite loop block": 3,
+        "Does not return": 2,
+        "Removing unreachable block": 2
+      },
+      "coverage_blocks": [
+        {
+          "block": "ram",
+          "start": "0xe03a800",
+          "end": "0xe045044",
+          "size": 43076,
+          "function_body_bytes": 31442,
+          "instruction_bytes": 31442,
+          "other_bytes": 11634
+        }
+      ]
+    },
+    "receiver_cpurad": {
+      "title": "LAMZU Crystal 8K Receiver CPU RAD",
+      "source_installer": "D:/Orcus/1.10/LAMZU Crystal 8K Receiver 00.00.01.10 Fac 37B0 0036 37B0 0037 2 20261207_14_17_42.exe",
+      "installer_sha256": "5d4f40cf70d5bce7d9b16dcfc8b3dd87eeea207fe75429e8b606b29047a5df1f",
+      "zip_member": "2.hex",
+      "hex": "inputs/receiver_cpurad.hex",
+      "raw_bin": "inputs/receiver_cpurad.bin",
+      "hex_sha256": "c174d9113ed525d817dd82282fb9d02282babfd1f259f374b8f1df4ff6e9b53a",
+      "hex_bytes": 263337,
+      "base": "0xe0b1000",
+      "end_exclusive": "0xe0c7d84",
+      "span_bytes": 93572,
+      "raw_bytes": 93572,
+      "functions": 1126,
+      "thunks": 94,
+      "decompiled_functions": 1126,
+      "decompile_failures": 0,
+      "instructions": 31950,
+      "instruction_bytes": 82794,
+      "instruction_bytes_outside_functions": 10,
+      "instruction_bytes_outside_functions_note": "5 data-like instructions (10 bytes) after 0x0e0c30a4; not promoted to a function",
+      "unresolved_code_references": 0,
+      "unassigned_clusters": [
+        {
+          "cluster": "0",
+          "start": "0xe0c3200",
+          "end_exclusive": "0xe0c320a",
+          "instructions": "5",
+          "first_mnemonic": "ldr",
+          "second_mnemonic": "lsrs",
+          "preceding_instruction": "0e0c30a4:bx"
+        }
+      ],
+      "decompiled_c_files": 1126,
+      "decompiled_c_bytes": 937568,
+      "warning_files": 209,
+      "warning_lines": 331,
+      "warning_categories": {
+        "Could not recover switch/jump table": 103,
+        "Treating indirect jump as call": 103,
+        "Do-nothing infinite loop block": 72,
+        "Globals overlap smaller symbols": 20,
+        "Bad instruction data in control flow": 11,
+        "Bad instruction truncation": 11,
+        "Removing unreachable block": 7,
+        "Does not return": 3,
+        "Possible PIC construction": 1
+      },
+      "coverage_blocks": [
+        {
+          "block": "ram",
+          "start": "0xe0b1000",
+          "end": "0xe0c7d84",
+          "size": 93572,
+          "function_body_bytes": 74492,
+          "instruction_bytes": 74502,
+          "other_bytes": 19070
+        },
+        {
+          "block": "BOOTCOPY_230017a0",
+          "start": "0x230017a0",
+          "end": "0x230039e0",
+          "size": 8768,
+          "function_body_bytes": 7598,
+          "instruction_bytes": 7598,
+          "other_bytes": 1170
+        },
+        {
+          "block": "BOOTCOPY_230039e0",
+          "start": "0x230039e0",
+          "end": "0x23005a60",
+          "size": 8320,
+          "function_body_bytes": 694,
+          "instruction_bytes": 694,
+          "other_bytes": 7626
+        }
+      ]
+    }
+  },
+  "totals": {
+    "functions": 3231,
+    "thunks": 236,
+    "decompiled_c_files": 3231,
+    "decompiled_c_bytes": 3072850,
+    "instructions": 111046,
+    "instruction_bytes": 286194,
+    "instruction_bytes_outside_functions": 10,
+    "unresolved_code_references": 0,
+    "warning_files": 617,
+    "warning_lines": 1329,
+    "warning_categories": {
+      "Could not recover switch/jump table": 402,
+      "Treating indirect jump as call": 402,
+      "Globals overlap smaller symbols": 149,
+      "Removing unreachable block": 135,
+      "Do-nothing infinite loop block": 82,
+      "Bad instruction data in control flow": 69,
+      "Bad instruction truncation": 68,
+      "Does not return": 15,
+      "Restarted to delay deadcode elimination for space: stack */": 4,
+      "Type propagation algorithm not settling */": 2,
+      "Possible PIC construction": 1
+    }
+  },
+  "missing_core_inputs": {
+    "mouse_cpuapp": "Not present as a separate file in either 1.10 installer, target image set, or the scanned readable firmware. The 1.10 mouse CPURAD now contains code which accesses and validates the application-core program area at 0x0E030000."
+  },
+  "limitations": [
+    "Ghidra reports function objects, including some tiny targets and pointer/table artifacts with warnings; count is not a semantic function count.",
+    "Decompiled C is Ghidra pseudo-C, not original source and not guaranteed to recompile.",
+    "The mouse image was substantially relaid out; function counts match 0.0.1.9 but individual functions were inlined, outlined, shifted, or removed.",
+    "No device I/O, firmware flashing, RF capture, or hardware timing validation was performed.",
+    "No mouse CPUAPP bytes are available for decompilation; its presence is inferred from the new CPURAD validation logic and separately provided platform notes."
+  ],
+  "files": {
+    "all_functions_tsv": "ALL-FUNCTIONS.tsv",
+    "function_index_md": "FUNCTION-INDEX.md",
+    "extraction_evidence": "evidence/extraction.json",
+    "decompiler_warnings": "evidence/decompiler-warnings.json",
+    "version_diff": "evidence/version-diff.json"
+  }
+}

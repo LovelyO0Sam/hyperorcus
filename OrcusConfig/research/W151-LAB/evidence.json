@@ -1,0 +1,367 @@
+{
+  "physical_device_access": false,
+  "firmware_changed": false,
+  "native_heap_initialized_in_virtual_memory": true,
+  "static": {
+    "queue_literal_sites": [
+      "0xe06e030",
+      "0xe08b630",
+      "0x23002d18"
+    ],
+    "direct": {
+      "0xe06dee8": [
+        "0xe06d568"
+      ],
+      "0xe06defc": [
+        "0xe06d402"
+      ],
+      "0xe06e0d8": [],
+      "0xe07d6ec": [
+        "0xe0726b6",
+        "0xe075ed0",
+        "0xe075f56",
+        "0xe0828a2",
+        "0xe0828ae",
+        "0xe0828c6"
+      ],
+      "0xe0857d0": [
+        "0xe06e018",
+        "0xe071f6c",
+        "0xe0828d8"
+      ],
+      "0xe0857fa": [
+        "0xe0828d4"
+      ],
+      "0x23002c5c": [
+        "0x23004ea8"
+      ],
+      "0x230068d8": [
+        "0x23002cf6"
+      ]
+    },
+    "pointer_literals": {
+      "0xe06dee8": [],
+      "0xe06defc": [],
+      "0xe06e0d8": [
+        "0xe08f1f4",
+        "0x230068dc"
+      ],
+      "0xe07d6ec": [
+        "0xe08f19c",
+        "0x23006884"
+      ],
+      "0xe0857d0": [],
+      "0xe0857fa": [],
+      "0x23002c5c": [],
+      "0x230068d8": []
+    },
+    "ordinary_source_enqueue_and_heap_get_free_same_between_images": true,
+    "scoped_finite_direct_and_literal_scan": true
+  },
+  "stock": {
+    "isolated_heap": {
+      "original_shared_heap_bytes": 8192,
+      "isolated_initial_message_capacity": 254,
+      "ordinary_alloc_failure_at": 255,
+      "user_message_allocation_bytes": 24,
+      "raw_allocator_requested_bytes": 28,
+      "intrusive_append_wrapper_allocations": 0,
+      "held_message_uses_allocator_slot": true,
+      "after_release_new_message_reused_same_address": true,
+      "peek_does_not_unlink": true,
+      "native_fifo_order_verified": true,
+      "exact_release_pointer_and_heap_verified": true,
+      "isolated_refill_capacity": 254,
+      "not_live_available_headroom_or_dedicated_queue_limit": true
+    },
+    "peek_append": {
+      "peek_held_oldest_while_new_appends": true,
+      "actual_order": [
+        "0081ff7ffdff0000",
+        "007f0080fdff0000",
+        "00000000fdff0000",
+        "00fffefffdff0000"
+      ],
+      "no_new_heap_wrapper": true,
+      "peek_no_notification_contract": true
+    },
+    "actual_ordinary_message_waiter_delivery": [
+      {
+        "wheel": -127,
+        "native_delivery_to_waiting_tcb": true,
+        "head_fifo_stays_empty": true,
+        "current_higher_priority_motion_remains_ready": true,
+        "actual_context_switch": false
+      },
+      {
+        "wheel": 127,
+        "native_delivery_to_waiting_tcb": true,
+        "head_fifo_stays_empty": true,
+        "current_higher_priority_motion_remains_ready": true,
+        "actual_context_switch": false
+      }
+    ],
+    "native_usb_completion": [
+      {
+        "ordinary_ring_before": 1,
+        "ring_after": 0,
+        "next_submit_status": "ok",
+        "pending_driver_transfer": 0,
+        "source_fifo_waiter_unchanged": true,
+        "source_fifo_append_or_wake_calls": 0
+      },
+      {
+        "ordinary_ring_before": 3,
+        "ring_after": 2,
+        "next_submit_status": "ok",
+        "pending_driver_transfer": 1,
+        "source_fifo_waiter_unchanged": true,
+        "source_fifo_append_or_wake_calls": 0
+      },
+      {
+        "ordinary_ring_before": 3,
+        "ring_after": 2,
+        "next_submit_status": "allocfail",
+        "pending_driver_transfer": 0,
+        "source_fifo_waiter_unchanged": true,
+        "source_fifo_append_or_wake_calls": 0
+      },
+      {
+        "ordinary_ring_before": 3,
+        "ring_after": 2,
+        "next_submit_status": "enqueuefail",
+        "pending_driver_transfer": 0,
+        "source_fifo_waiter_unchanged": true,
+        "source_fifo_append_or_wake_calls": 0
+      }
+    ],
+    "initial_driver_failure_and_optional_later_input": [
+      {
+        "initial_driver_error": "allocfail",
+        "later_source_message": false,
+        "ordinary_worker_enters_existing_empty_fifo_wait": true,
+        "report_ring_pending": 1,
+        "hardware_descriptor_pending": 0,
+        "actual_context_switch_not_executed": true
+      },
+      {
+        "initial_driver_error": "allocfail",
+        "later_source_message": true,
+        "ordinary_input_loop_retries_head": true,
+        "accepted_extreme_reports_in_order": [
+          "0081ff7ffdff0000",
+          "007f0080fdff0000"
+        ],
+        "native_messages_released": 2,
+        "physical_transmission_unmeasured": true
+      },
+      {
+        "initial_driver_error": "enqueuefail",
+        "later_source_message": false,
+        "ordinary_worker_enters_existing_empty_fifo_wait": true,
+        "report_ring_pending": 1,
+        "hardware_descriptor_pending": 0,
+        "actual_context_switch_not_executed": true
+      },
+      {
+        "initial_driver_error": "enqueuefail",
+        "later_source_message": true,
+        "ordinary_input_loop_retries_head": true,
+        "accepted_extreme_reports_in_order": [
+          "0081ff7ffdff0000",
+          "007f0080fdff0000"
+        ],
+        "native_messages_released": 2,
+        "physical_transmission_unmeasured": true
+      }
+    ],
+    "native_suspend_resume": [
+      {
+        "kind": "waiting_source_owner",
+        "native_thread_state": [
+          2,
+          18,
+          2
+        ],
+        "report_ring_depth": [
+          3,
+          3,
+          0
+        ],
+        "source_fifo_waiter_preserved": true,
+        "report_space_reset_did_not_wake": true
+      },
+      {
+        "kind": "ordinary_dequeued_owner_and_fifo_backlog",
+        "native_report_ring_reset_dropped_prior_record_in_fixture": true,
+        "pre_suspend_dequeued_pointer_survived": true,
+        "remaining_source_fifo_survived": true,
+        "modeled_report_order_after_resume": [
+          2,
+          3,
+          4
+        ],
+        "ordinary_owner_resumed_at_actual_native_boundary": true,
+        "supplied_schedule_not_measured": true,
+        "stock_backlog_policy_unknown": true
+      }
+    ]
+  },
+  "W134": {
+    "isolated_heap": {
+      "original_shared_heap_bytes": 8192,
+      "isolated_initial_message_capacity": 254,
+      "ordinary_alloc_failure_at": 255,
+      "user_message_allocation_bytes": 24,
+      "raw_allocator_requested_bytes": 28,
+      "intrusive_append_wrapper_allocations": 0,
+      "held_message_uses_allocator_slot": true,
+      "after_release_new_message_reused_same_address": true,
+      "peek_does_not_unlink": true,
+      "native_fifo_order_verified": true,
+      "exact_release_pointer_and_heap_verified": true,
+      "isolated_refill_capacity": 254,
+      "not_live_available_headroom_or_dedicated_queue_limit": true
+    },
+    "peek_append": {
+      "peek_held_oldest_while_new_appends": true,
+      "actual_order": [
+        "0081ff7ffdff0000",
+        "007f0080fdff0000",
+        "00000000fdff0000",
+        "00fffefffdff0000"
+      ],
+      "no_new_heap_wrapper": true,
+      "peek_no_notification_contract": true
+    },
+    "actual_ordinary_message_waiter_delivery": [
+      {
+        "wheel": -127,
+        "native_delivery_to_waiting_tcb": true,
+        "head_fifo_stays_empty": true,
+        "current_higher_priority_motion_remains_ready": true,
+        "actual_context_switch": false
+      },
+      {
+        "wheel": 127,
+        "native_delivery_to_waiting_tcb": true,
+        "head_fifo_stays_empty": true,
+        "current_higher_priority_motion_remains_ready": true,
+        "actual_context_switch": false
+      }
+    ],
+    "native_usb_completion": [
+      {
+        "ordinary_ring_before": 1,
+        "ring_after": 0,
+        "next_submit_status": "ok",
+        "pending_driver_transfer": 0,
+        "source_fifo_waiter_unchanged": true,
+        "source_fifo_append_or_wake_calls": 0
+      },
+      {
+        "ordinary_ring_before": 3,
+        "ring_after": 2,
+        "next_submit_status": "ok",
+        "pending_driver_transfer": 1,
+        "source_fifo_waiter_unchanged": true,
+        "source_fifo_append_or_wake_calls": 0
+      },
+      {
+        "ordinary_ring_before": 3,
+        "ring_after": 2,
+        "next_submit_status": "allocfail",
+        "pending_driver_transfer": 0,
+        "source_fifo_waiter_unchanged": true,
+        "source_fifo_append_or_wake_calls": 0
+      },
+      {
+        "ordinary_ring_before": 3,
+        "ring_after": 2,
+        "next_submit_status": "enqueuefail",
+        "pending_driver_transfer": 0,
+        "source_fifo_waiter_unchanged": true,
+        "source_fifo_append_or_wake_calls": 0
+      }
+    ],
+    "initial_driver_failure_and_optional_later_input": [
+      {
+        "initial_driver_error": "allocfail",
+        "later_source_message": false,
+        "ordinary_worker_enters_existing_empty_fifo_wait": true,
+        "report_ring_pending": 1,
+        "hardware_descriptor_pending": 0,
+        "actual_context_switch_not_executed": true
+      },
+      {
+        "initial_driver_error": "allocfail",
+        "later_source_message": true,
+        "ordinary_input_loop_retries_head": true,
+        "accepted_extreme_reports_in_order": [
+          "0081ff7ffdff0000",
+          "007f0080fdff0000"
+        ],
+        "native_messages_released": 2,
+        "physical_transmission_unmeasured": true
+      },
+      {
+        "initial_driver_error": "enqueuefail",
+        "later_source_message": false,
+        "ordinary_worker_enters_existing_empty_fifo_wait": true,
+        "report_ring_pending": 1,
+        "hardware_descriptor_pending": 0,
+        "actual_context_switch_not_executed": true
+      },
+      {
+        "initial_driver_error": "enqueuefail",
+        "later_source_message": true,
+        "ordinary_input_loop_retries_head": true,
+        "accepted_extreme_reports_in_order": [
+          "0081ff7ffdff0000",
+          "007f0080fdff0000"
+        ],
+        "native_messages_released": 2,
+        "physical_transmission_unmeasured": true
+      }
+    ],
+    "native_suspend_resume": [
+      {
+        "kind": "waiting_source_owner",
+        "native_thread_state": [
+          2,
+          18,
+          2
+        ],
+        "report_ring_depth": [
+          3,
+          3,
+          0
+        ],
+        "source_fifo_waiter_preserved": true,
+        "report_space_reset_did_not_wake": true
+      },
+      {
+        "kind": "ordinary_dequeued_owner_and_fifo_backlog",
+        "native_report_ring_reset_dropped_prior_record_in_fixture": true,
+        "pre_suspend_dequeued_pointer_survived": true,
+        "remaining_source_fifo_survived": true,
+        "modeled_report_order_after_resume": [
+          2,
+          3,
+          4
+        ],
+        "ordinary_owner_resumed_at_actual_native_boundary": true,
+        "supplied_schedule_not_measured": true,
+        "stock_backlog_policy_unknown": true
+      }
+    ]
+  },
+  "conclusion": [
+    "Original intrusive FIFO has a non-destructive peek and nonblocking get.",
+    "Existing append wakes only a waiter on the ordinary event FIFO; a completion frees report-ring capacity but does not notify this waiter.",
+    "Original failed USB submit leaves head retained; next ordinary input worker iteration can retry. With no future input, existing path reaches empty event FIFO wait and no driver completion is possible.",
+    "Original resume resets report rings and resumes thread, but keeps existing FIFO wait state/queued messages/previously dequeued owner; not a flush-or-epoch contract.",
+    "Native shared heap bounds isolated fresh case; retaining a message consumes allocation even when unlinked.",
+    "No complete existing capacity-wake + ownership + epoch contract proved: do not integrate W150 arithmetic or change 115us or produce firmware."
+  ]
+}

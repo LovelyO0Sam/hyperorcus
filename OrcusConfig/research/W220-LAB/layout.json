@@ -1,0 +1,509 @@
+{
+  "physical_tested": false,
+  "source": "1fc5cfc8803edb9d79aa001f13b43ff52ffb90067386a07d0c4fd5468a972244",
+  "changed_bytes": 7048,
+  "boot_copies": [
+    [
+      235447904,
+      587209816,
+      19848
+    ],
+    [
+      235467752,
+      587229664,
+      11160
+    ]
+  ],
+  "preimages": {
+    "0xe07e648": "0xe08a660",
+    "0xe07e63c": "0xe08f3e8",
+    "0xe0676c8": "0xe06dd0d",
+    "0xe0676d4": "0xe06d7c5",
+    "0xe0897e4": "0xe080603",
+    "0xe06dcf4": "0x2300e1ec",
+    "0xe06dcfc": "0x2300e1eb",
+    "0xe06dd04": "0x23006d04",
+    "0xe07ef90": "0x2300e048",
+    "0xe07efc8": "0x2300e048",
+    "0xe07ef98": "0x2300de70",
+    "0xe06fff8": "0x2300e707",
+    "0xe070718": "0x2300e70e",
+    "0xe06de30": "0x2300e1ee",
+    "0xe06dd94": "0x2300e1ef",
+    "0xe07ef80": "0x2300f37d",
+    "0xe08f70c": "0x5f9a5000"
+  },
+  "symbols": {
+    "write_delta": "0xe085f64",
+    "headA": "0xe085f90",
+    "delta_0": "0xe086014",
+    "delta_1": "0xe086015",
+    "headB": "0xe086034",
+    "delta_2": "0xe0860b8",
+    "delta_3": "0xe0860b9",
+    "delta_4": "0xe0860bd",
+    "delta_5": "0xe0860d9",
+    "delta_rmw": "0xe0860ec",
+    "stock_fallback": "0xe0860f0",
+    "tailA": "0xe086174",
+    "delta_0xe085f3a": "0xe0860f8",
+    "delta_0xe086392": "0xe0860f9",
+    "tailB": "0xe0861f4",
+    "delta_0xe0867ea": "0xe086109",
+    "identity161": "0xe0863bc",
+    "putXY": "0xe086814",
+    "getXY": "0xe086908",
+    "dispatch": "0xe086954",
+    "block": "0xe086980",
+    "clear": "0xe086990",
+    "boot": "0xe0869a0",
+    "forward16": "0xe086c6c",
+    "delta_0xe086c42": "0xe08610a",
+    "delta_0xe08709a": "0xe086111",
+    "delta_0xe08794e": "0xe086127",
+    "motion_completion": "0xe086274",
+    "motion_hard": "0xe0865cc",
+    "motion_watch": "0xe086a24",
+    "spi_start_clear": "0xe086128",
+    "delta_rmw_tail": "0xe086140",
+    "forward8_private": "0xe0862f0",
+    "hw_sync_enter": "0xe0864f8",
+    "stock_end": "0xe08668c",
+    "snapshot_words": "0xe08631a",
+    "diag4": "0xe0866d8",
+    "diag5": "0xe0866f0",
+    "diag6": "0xe086708",
+    "diag7": "0xe086764",
+    "hw_page2": "0xe08677c",
+    "hw_init": "0xe0869b0",
+    "ref208": "0xe086cc0",
+    "sof208": "0xe0869dc",
+    "ack208": "0xe086d60",
+    "stamp210": "0xe086dc4",
+    "slew208": "0xe086e7c",
+    "stall208": "0xe086f9c",
+    "hw_deferred": "0xe086ddc",
+    "hw_cc_offsets": "0xe086144",
+    "hw_advance": "0xe0870c4",
+    "hw_realign": "0xe087164",
+    "hw_isr_p3": "0xe0871dc",
+    "hw_wrap": "0xe0872d4",
+    "hw_isr": "0xe087340",
+    "hw_arm_a": "0xe087540",
+    "hw_arm_a2": "0xe087424",
+    "hw_arm_b": "0xe087748",
+    "quiesce": "0xe087696",
+    "hw_stop_a": "0xe087978",
+    "hw_stop_b2": "0xe0876d8",
+    "hw_stop_b": "0xe087a10",
+    "hw_stop_c": "0xe087a80",
+    "hw_stats": "0xe087ad8",
+    "hw_start": "0xe0878d8",
+    "hw_cancel": "0xe087280",
+    "hw_auto_worker": "0xe087b88",
+    "hw_sensor_reinit": "0xe087c28",
+    "hw167_reply": "0xe08633c",
+    "hw167_okget": "0xe08658e",
+    "hw167_okctrl": "0xe086e44",
+    "hw167_fail": "0xe086344",
+    "hw167_pass": "0xe08659c",
+    "hw167_run": "0xe087ca0",
+    "hw167_feedarm": "0xe08703c",
+    "hw167_b2": "0xe087708",
+    "hw167_body": "0xe087b24",
+    "hw167_get": "0xe087d34"
+  },
+  "allocations": [
+    {
+      "name": "write_delta",
+      "address": "0x0E085F64",
+      "bytes": 44
+    },
+    {
+      "name": "headA",
+      "address": "0x0E085F90",
+      "bytes": 132
+    },
+    {
+      "name": "delta_0",
+      "address": "0x0E086014",
+      "bytes": 1
+    },
+    {
+      "name": "delta_1",
+      "address": "0x0E086015",
+      "bytes": 28
+    },
+    {
+      "name": "headB",
+      "address": "0x0E086034",
+      "bytes": 132
+    },
+    {
+      "name": "delta_2",
+      "address": "0x0E0860B8",
+      "bytes": 1
+    },
+    {
+      "name": "delta_3",
+      "address": "0x0E0860B9",
+      "bytes": 4
+    },
+    {
+      "name": "delta_4",
+      "address": "0x0E0860BD",
+      "bytes": 28
+    },
+    {
+      "name": "delta_5",
+      "address": "0x0E0860D9",
+      "bytes": 19
+    },
+    {
+      "name": "delta_rmw",
+      "address": "0x0E0860EC",
+      "bytes": 4
+    },
+    {
+      "name": "stock_fallback",
+      "address": "0x0E0860F0",
+      "bytes": 8
+    },
+    {
+      "name": "tailA",
+      "address": "0x0E086174",
+      "bytes": 128
+    },
+    {
+      "name": "delta_0xe085f3a",
+      "address": "0x0E0860F8",
+      "bytes": 1
+    },
+    {
+      "name": "delta_0xe086392",
+      "address": "0x0E0860F9",
+      "bytes": 16
+    },
+    {
+      "name": "tailB",
+      "address": "0x0E0861F4",
+      "bytes": 128
+    },
+    {
+      "name": "delta_0xe0867ea",
+      "address": "0x0E086109",
+      "bytes": 1
+    },
+    {
+      "name": "identity161",
+      "address": "0x0E0863BC",
+      "bytes": 316
+    },
+    {
+      "name": "putXY",
+      "address": "0x0E086814",
+      "bytes": 244
+    },
+    {
+      "name": "getXY",
+      "address": "0x0E086908",
+      "bytes": 76
+    },
+    {
+      "name": "dispatch",
+      "address": "0x0E086954",
+      "bytes": 44
+    },
+    {
+      "name": "block",
+      "address": "0x0E086980",
+      "bytes": 16
+    },
+    {
+      "name": "clear",
+      "address": "0x0E086990",
+      "bytes": 16
+    },
+    {
+      "name": "boot",
+      "address": "0x0E0869A0",
+      "bytes": 16
+    },
+    {
+      "name": "forward16",
+      "address": "0x0E086C6C",
+      "bytes": 84
+    },
+    {
+      "name": "delta_0xe086c42",
+      "address": "0x0E08610A",
+      "bytes": 7
+    },
+    {
+      "name": "delta_0xe08709a",
+      "address": "0x0E086111",
+      "bytes": 22
+    },
+    {
+      "name": "delta_0xe08794e",
+      "address": "0x0E086127",
+      "bytes": 1
+    },
+    {
+      "name": "motion_completion",
+      "address": "0x0E086274",
+      "bytes": 124
+    },
+    {
+      "name": "motion_hard",
+      "address": "0x0E0865CC",
+      "bytes": 192
+    },
+    {
+      "name": "motion_watch",
+      "address": "0x0E086A24",
+      "bytes": 472
+    },
+    {
+      "name": "spi_start_clear",
+      "address": "0x0E086128",
+      "bytes": 24
+    },
+    {
+      "name": "delta_rmw_tail",
+      "address": "0x0E086140",
+      "bytes": 1
+    },
+    {
+      "name": "forward8_private",
+      "address": "0x0E0862F0",
+      "bytes": 42
+    },
+    {
+      "name": "hw_sync_enter",
+      "address": "0x0E0864F8",
+      "bytes": 149
+    },
+    {
+      "name": "stock_end",
+      "address": "0x0E08668C",
+      "bytes": 76
+    },
+    {
+      "name": "snapshot_words",
+      "address": "0x0E08631A",
+      "bytes": 34
+    },
+    {
+      "name": "diag4",
+      "address": "0x0E0866D8",
+      "bytes": 24
+    },
+    {
+      "name": "diag5",
+      "address": "0x0E0866F0",
+      "bytes": 24
+    },
+    {
+      "name": "diag6",
+      "address": "0x0E086708",
+      "bytes": 92
+    },
+    {
+      "name": "diag7",
+      "address": "0x0E086764",
+      "bytes": 24
+    },
+    {
+      "name": "hw_page2",
+      "address": "0x0E08677C",
+      "bytes": 32
+    },
+    {
+      "name": "hw_init",
+      "address": "0x0E0869B0",
+      "bytes": 44
+    },
+    {
+      "name": "ref208",
+      "address": "0x0E086CC0",
+      "bytes": 160
+    },
+    {
+      "name": "sof208",
+      "address": "0x0E0869DC",
+      "bytes": 30
+    },
+    {
+      "name": "ack208",
+      "address": "0x0E086D60",
+      "bytes": 100
+    },
+    {
+      "name": "stamp210",
+      "address": "0x0E086DC4",
+      "bytes": 24
+    },
+    {
+      "name": "slew208",
+      "address": "0x0E086E7C",
+      "bytes": 288
+    },
+    {
+      "name": "stall208",
+      "address": "0x0E086F9C",
+      "bytes": 160
+    },
+    {
+      "name": "hw_deferred",
+      "address": "0x0E086DDC",
+      "bytes": 104
+    },
+    {
+      "name": "hw_cc_offsets",
+      "address": "0x0E086144",
+      "bytes": 8
+    },
+    {
+      "name": "hw_advance",
+      "address": "0x0E0870C4",
+      "bytes": 160
+    },
+    {
+      "name": "hw_realign",
+      "address": "0x0E087164",
+      "bytes": 120
+    },
+    {
+      "name": "hw_isr_p3",
+      "address": "0x0E0871DC",
+      "bytes": 164
+    },
+    {
+      "name": "hw_wrap",
+      "address": "0x0E0872D4",
+      "bytes": 108
+    },
+    {
+      "name": "hw_isr",
+      "address": "0x0E087340",
+      "bytes": 228
+    },
+    {
+      "name": "hw_arm_a",
+      "address": "0x0E087540",
+      "bytes": 341
+    },
+    {
+      "name": "hw_arm_a2",
+      "address": "0x0E087424",
+      "bytes": 128
+    },
+    {
+      "name": "hw_arm_b",
+      "address": "0x0E087748",
+      "bytes": 400
+    },
+    {
+      "name": "quiesce",
+      "address": "0x0E087696",
+      "bytes": 66
+    },
+    {
+      "name": "hw_stop_a",
+      "address": "0x0E087978",
+      "bytes": 152
+    },
+    {
+      "name": "hw_stop_b2",
+      "address": "0x0E0876D8",
+      "bytes": 48
+    },
+    {
+      "name": "hw_stop_b",
+      "address": "0x0E087A10",
+      "bytes": 112
+    },
+    {
+      "name": "hw_stop_c",
+      "address": "0x0E087A80",
+      "bytes": 88
+    },
+    {
+      "name": "hw_stats",
+      "address": "0x0E087AD8",
+      "bytes": 76
+    },
+    {
+      "name": "hw_start",
+      "address": "0x0E0878D8",
+      "bytes": 48
+    },
+    {
+      "name": "hw_cancel",
+      "address": "0x0E087280",
+      "bytes": 28
+    },
+    {
+      "name": "hw_auto_worker",
+      "address": "0x0E087B88",
+      "bytes": 160
+    },
+    {
+      "name": "hw_sensor_reinit",
+      "address": "0x0E087C28",
+      "bytes": 120
+    },
+    {
+      "name": "hw167_reply",
+      "address": "0x0E08633C",
+      "bytes": 8
+    },
+    {
+      "name": "hw167_okget",
+      "address": "0x0E08658E",
+      "bytes": 14
+    },
+    {
+      "name": "hw167_okctrl",
+      "address": "0x0E086E44",
+      "bytes": 14
+    },
+    {
+      "name": "hw167_fail",
+      "address": "0x0E086344",
+      "bytes": 8
+    },
+    {
+      "name": "hw167_pass",
+      "address": "0x0E08659C",
+      "bytes": 8
+    },
+    {
+      "name": "hw167_run",
+      "address": "0x0E087CA0",
+      "bytes": 148
+    },
+    {
+      "name": "hw167_feedarm",
+      "address": "0x0E08703C",
+      "bytes": 20
+    },
+    {
+      "name": "hw167_b2",
+      "address": "0x0E087708",
+      "bytes": 24
+    },
+    {
+      "name": "hw167_body",
+      "address": "0x0E087B24",
+      "bytes": 56
+    },
+    {
+      "name": "hw167_get",
+      "address": "0x0E087D34",
+      "bytes": 36
+    }
+  ],
+  "remaining_bytes": 88
+}

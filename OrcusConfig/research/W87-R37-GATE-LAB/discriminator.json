@@ -1,0 +1,544 @@
+{
+  "synthetic_only": true,
+  "cases": [
+    {
+      "period": 50,
+      "latch": true,
+      "result": {
+        "events": {
+          "exposure_end": 10002,
+          "motion_fall": 4001,
+          "spi_start": 4002,
+          "spi_end": 0,
+          "sof": 4002,
+          "rf_slot": 0
+        },
+        "optical_period_us": 50.0,
+        "excluded_gap_cells": 0,
+        "motion_edges_per_cell": {
+          "0": 6000,
+          "1": 4000
+        },
+        "motion_one_per_cell_10k": false,
+        "unique_offset_us": {
+          "motion_fall": {
+            "n": 4000,
+            "min": 2.0,
+            "median": 2.0,
+            "p99": 2.0,
+            "max": 2.0
+          },
+          "spi_start": {
+            "n": 4000,
+            "min": -10.0,
+            "median": 2.5,
+            "p99": 15.0,
+            "max": 15.0
+          },
+          "spi_end": null,
+          "sof": {
+            "n": 4000,
+            "min": -10.0,
+            "median": 2.5,
+            "p99": 15.0,
+            "max": 15.0
+          },
+          "rf_slot": null
+        },
+        "phase_vs_8k_sof": {
+          "exposure_end": {
+            "n": 10002,
+            "concentration": 6.179104066679955e-05,
+            "mean_cycle": 0.27999999999999864
+          },
+          "spi_start": {
+            "n": 4001,
+            "concentration": 1.0,
+            "mean_cycle": 0.0
+          }
+        },
+        "actuator_verified": false,
+        "sensorlock_verified": false,
+        "exposures_per_sof": {
+          "3": 2000,
+          "2": 2001
+        },
+        "motion_per_sof": {
+          "1": 4001
+        },
+        "nearest_spi_distance_us": {
+          "n": 4001,
+          "min": 12.0,
+          "median": 12.0,
+          "p99": 37.0,
+          "max": 37.0
+        },
+        "nearest_optical_distance_us": {
+          "n": 4001,
+          "min": 2.0,
+          "median": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        }
+      }
+    },
+    {
+      "period": 50,
+      "latch": false,
+      "result": {
+        "events": {
+          "exposure_end": 10002,
+          "motion_fall": 10002,
+          "spi_start": 4002,
+          "spi_end": 0,
+          "sof": 4002,
+          "rf_slot": 0
+        },
+        "optical_period_us": 50.0,
+        "excluded_gap_cells": 0,
+        "motion_edges_per_cell": {
+          "1": 10000
+        },
+        "motion_one_per_cell_10k": true,
+        "unique_offset_us": {
+          "motion_fall": {
+            "n": 10000,
+            "min": 2.0,
+            "median": 2.0,
+            "p99": 2.0,
+            "max": 2.0
+          },
+          "spi_start": {
+            "n": 4000,
+            "min": -10.0,
+            "median": 2.5,
+            "p99": 15.0,
+            "max": 15.0
+          },
+          "spi_end": null,
+          "sof": {
+            "n": 4000,
+            "min": -10.0,
+            "median": 2.5,
+            "p99": 15.0,
+            "max": 15.0
+          },
+          "rf_slot": null
+        },
+        "phase_vs_8k_sof": {
+          "exposure_end": {
+            "n": 10002,
+            "concentration": 6.179104066679955e-05,
+            "mean_cycle": 0.27999999999999864
+          },
+          "spi_start": {
+            "n": 4001,
+            "concentration": 1.0,
+            "mean_cycle": 0.0
+          }
+        },
+        "actuator_verified": false,
+        "sensorlock_verified": false,
+        "exposures_per_sof": {
+          "3": 2000,
+          "2": 2001
+        },
+        "motion_per_sof": {
+          "3": 2000,
+          "2": 2001
+        },
+        "nearest_spi_distance_us": {
+          "n": 10002,
+          "min": 12.0,
+          "median": 37.0,
+          "p99": 62.0,
+          "max": 62.0
+        },
+        "nearest_optical_distance_us": {
+          "n": 10001,
+          "min": 2.0,
+          "median": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        }
+      }
+    },
+    {
+      "period": 93.75,
+      "latch": true,
+      "result": {
+        "events": {
+          "exposure_end": 10002,
+          "motion_fall": 7501,
+          "spi_start": 7502,
+          "spi_end": 0,
+          "sof": 7502,
+          "rf_slot": 0
+        },
+        "optical_period_us": 93.75,
+        "excluded_gap_cells": 0,
+        "motion_edges_per_cell": {
+          "0": 2500,
+          "1": 7500
+        },
+        "motion_one_per_cell_10k": false,
+        "unique_offset_us": {
+          "motion_fall": {
+            "n": 7500,
+            "min": 2.0,
+            "median": 2.0,
+            "p99": 2.0,
+            "max": 2.0
+          },
+          "spi_start": {
+            "n": 7500,
+            "min": -41.25,
+            "median": -10.0,
+            "p99": 21.25,
+            "max": 21.25
+          },
+          "spi_end": null,
+          "sof": {
+            "n": 7500,
+            "min": -41.25,
+            "median": -10.0,
+            "p99": 21.25,
+            "max": 21.25
+          },
+          "rf_slot": null
+        },
+        "phase_vs_8k_sof": {
+          "exposure_end": {
+            "n": 10002,
+            "concentration": 0.00014139307762163855,
+            "mean_cycle": 0.954999999999952
+          },
+          "spi_start": {
+            "n": 7501,
+            "concentration": 1.0,
+            "mean_cycle": 0.0
+          }
+        },
+        "actuator_verified": false,
+        "sensorlock_verified": false,
+        "exposures_per_sof": {
+          "2": 2501,
+          "1": 5000
+        },
+        "motion_per_sof": {
+          "1": 7501
+        },
+        "nearest_spi_distance_us": {
+          "n": 7501,
+          "min": 12.0,
+          "median": 43.25,
+          "p99": 50.5,
+          "max": 50.5
+        },
+        "nearest_optical_distance_us": {
+          "n": 7501,
+          "min": 2.0,
+          "median": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        }
+      }
+    },
+    {
+      "period": 93.75,
+      "latch": false,
+      "result": {
+        "events": {
+          "exposure_end": 10002,
+          "motion_fall": 10002,
+          "spi_start": 7502,
+          "spi_end": 0,
+          "sof": 7502,
+          "rf_slot": 0
+        },
+        "optical_period_us": 93.75,
+        "excluded_gap_cells": 0,
+        "motion_edges_per_cell": {
+          "1": 10000
+        },
+        "motion_one_per_cell_10k": true,
+        "unique_offset_us": {
+          "motion_fall": {
+            "n": 10000,
+            "min": 2.0,
+            "median": 2.0,
+            "p99": 2.0,
+            "max": 2.0
+          },
+          "spi_start": {
+            "n": 7500,
+            "min": -41.25,
+            "median": -10.0,
+            "p99": 21.25,
+            "max": 21.25
+          },
+          "spi_end": null,
+          "sof": {
+            "n": 7500,
+            "min": -41.25,
+            "median": -10.0,
+            "p99": 21.25,
+            "max": 21.25
+          },
+          "rf_slot": null
+        },
+        "phase_vs_8k_sof": {
+          "exposure_end": {
+            "n": 10002,
+            "concentration": 0.00014139307762163855,
+            "mean_cycle": 0.954999999999952
+          },
+          "spi_start": {
+            "n": 7501,
+            "concentration": 1.0,
+            "mean_cycle": 0.0
+          }
+        },
+        "actuator_verified": false,
+        "sensorlock_verified": false,
+        "exposures_per_sof": {
+          "2": 2501,
+          "1": 5000
+        },
+        "motion_per_sof": {
+          "2": 2501,
+          "1": 5000
+        },
+        "nearest_spi_distance_us": {
+          "n": 10002,
+          "min": 12.0,
+          "median": 19.25,
+          "p99": 50.5,
+          "max": 50.5
+        },
+        "nearest_optical_distance_us": {
+          "n": 10001,
+          "min": 2.0,
+          "median": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        }
+      }
+    },
+    {
+      "period": 125,
+      "latch": true,
+      "result": {
+        "events": {
+          "exposure_end": 10002,
+          "motion_fall": 10002,
+          "spi_start": 10003,
+          "spi_end": 0,
+          "sof": 10003,
+          "rf_slot": 0
+        },
+        "optical_period_us": 125.0,
+        "excluded_gap_cells": 0,
+        "motion_edges_per_cell": {
+          "1": 10000
+        },
+        "motion_one_per_cell_10k": true,
+        "unique_offset_us": {
+          "motion_fall": {
+            "n": 10000,
+            "min": 2.0,
+            "median": 2.0,
+            "p99": 2.0,
+            "max": 2.0
+          },
+          "spi_start": {
+            "n": 10000,
+            "min": -10.0,
+            "median": -10.0,
+            "p99": -10.0,
+            "max": -10.0
+          },
+          "spi_end": null,
+          "sof": {
+            "n": 10000,
+            "min": -10.0,
+            "median": -10.0,
+            "p99": -10.0,
+            "max": -10.0
+          },
+          "rf_slot": null
+        },
+        "phase_vs_8k_sof": {
+          "exposure_end": {
+            "n": 10002,
+            "concentration": 1.0,
+            "mean_cycle": 0.08000000000000003
+          },
+          "spi_start": {
+            "n": 10002,
+            "concentration": 1.0,
+            "mean_cycle": 0.0
+          }
+        },
+        "actuator_verified": false,
+        "sensorlock_verified": false,
+        "exposures_per_sof": {
+          "1": 10002
+        },
+        "motion_per_sof": {
+          "1": 10002
+        },
+        "nearest_spi_distance_us": {
+          "n": 10002,
+          "min": 12.0,
+          "median": 12.0,
+          "p99": 12.0,
+          "max": 12.0
+        },
+        "nearest_optical_distance_us": {
+          "n": 10001,
+          "min": 2.0,
+          "median": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        }
+      }
+    },
+    {
+      "period": 125,
+      "latch": false,
+      "result": {
+        "events": {
+          "exposure_end": 10002,
+          "motion_fall": 10002,
+          "spi_start": 10003,
+          "spi_end": 0,
+          "sof": 10003,
+          "rf_slot": 0
+        },
+        "optical_period_us": 125.0,
+        "excluded_gap_cells": 0,
+        "motion_edges_per_cell": {
+          "1": 10000
+        },
+        "motion_one_per_cell_10k": true,
+        "unique_offset_us": {
+          "motion_fall": {
+            "n": 10000,
+            "min": 2.0,
+            "median": 2.0,
+            "p99": 2.0,
+            "max": 2.0
+          },
+          "spi_start": {
+            "n": 10000,
+            "min": -10.0,
+            "median": -10.0,
+            "p99": -10.0,
+            "max": -10.0
+          },
+          "spi_end": null,
+          "sof": {
+            "n": 10000,
+            "min": -10.0,
+            "median": -10.0,
+            "p99": -10.0,
+            "max": -10.0
+          },
+          "rf_slot": null
+        },
+        "phase_vs_8k_sof": {
+          "exposure_end": {
+            "n": 10002,
+            "concentration": 1.0,
+            "mean_cycle": 0.08000000000000003
+          },
+          "spi_start": {
+            "n": 10002,
+            "concentration": 1.0,
+            "mean_cycle": 0.0
+          }
+        },
+        "actuator_verified": false,
+        "sensorlock_verified": false,
+        "exposures_per_sof": {
+          "1": 10002
+        },
+        "motion_per_sof": {
+          "1": 10002
+        },
+        "nearest_spi_distance_us": {
+          "n": 10002,
+          "min": 12.0,
+          "median": 12.0,
+          "p99": 12.0,
+          "max": 12.0
+        },
+        "nearest_optical_distance_us": {
+          "n": 10001,
+          "min": 2.0,
+          "median": 2.0,
+          "p99": 2.0,
+          "max": 2.0
+        }
+      }
+    },
+    {
+      "pre_us": {
+        "n": 32,
+        "min": 50.0,
+        "median": 50.0,
+        "p99": 50.0,
+        "max": 50.0
+      },
+      "post_us": {
+        "n": 32,
+        "min": 46.25,
+        "median": 46.25,
+        "p99": 46.25,
+        "max": 46.25
+      },
+      "period_change_us": -3.75,
+      "crossing_residual_us": 0.0,
+      "actuator_verified": false
+    },
+    {
+      "pre_us": {
+        "n": 32,
+        "min": 50.0,
+        "median": 50.0,
+        "p99": 50.0,
+        "max": 50.0
+      },
+      "post_us": {
+        "n": 32,
+        "min": 50.0,
+        "median": 50.0,
+        "p99": 50.0,
+        "max": 50.0
+      },
+      "period_change_us": 0.0,
+      "crossing_residual_us": 4.0,
+      "actuator_verified": false
+    },
+    {
+      "pre_us": {
+        "n": 32,
+        "min": 50.0,
+        "median": 50.0,
+        "p99": 50.0,
+        "max": 50.0
+      },
+      "post_us": {
+        "n": 32,
+        "min": 50.0,
+        "median": 50.0,
+        "p99": 50.0,
+        "max": 50.0
+      },
+      "period_change_us": 0.0,
+      "crossing_residual_us": 0.0,
+      "actuator_verified": false
+    }
+  ]
+}

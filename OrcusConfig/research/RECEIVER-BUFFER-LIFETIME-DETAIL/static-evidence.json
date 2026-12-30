@@ -1,0 +1,125 @@
+{
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "ordinary_instruction_anchors": [
+    {
+      "address": "0xe0be988",
+      "mnemonic": "bl",
+      "operands": "#0xe0bef9a"
+    },
+    {
+      "address": "0xe0be98e",
+      "mnemonic": "bl",
+      "operands": "#0xe0bfe9a"
+    },
+    {
+      "address": "0xe0be996",
+      "mnemonic": "mov",
+      "operands": "r5, r0"
+    },
+    {
+      "address": "0xe0be998",
+      "mnemonic": "bfc",
+      "operands": "r3, #1, #1"
+    },
+    {
+      "address": "0xe0be9a6",
+      "mnemonic": "mov",
+      "operands": "r0, r5"
+    },
+    {
+      "address": "0xe0beffa",
+      "mnemonic": "bl",
+      "operands": "#0xe0bf36c"
+    },
+    {
+      "address": "0xe0bf000",
+      "mnemonic": "mov",
+      "operands": "r5, r0"
+    },
+    {
+      "address": "0xe0bf00e",
+      "mnemonic": "strb.w",
+      "operands": "r3, [r4, #0x3c]"
+    },
+    {
+      "address": "0xe0bf020",
+      "mnemonic": "ldr",
+      "operands": "r3, [r3, #0x24]"
+    },
+    {
+      "address": "0xe0bf3b6",
+      "mnemonic": "bl",
+      "operands": "#0xe0bf4dc"
+    },
+    {
+      "address": "0xe0bf4e4",
+      "mnemonic": "bl",
+      "operands": "#0xe0bfc7e"
+    },
+    {
+      "address": "0xe0bf4f0",
+      "mnemonic": "bl",
+      "operands": "#0xe0bf488"
+    },
+    {
+      "address": "0xe0bf4f8",
+      "mnemonic": "bl",
+      "operands": "#0xe0bfdba"
+    },
+    {
+      "address": "0xe0bf500",
+      "mnemonic": "bl",
+      "operands": "#0xe0bc150"
+    },
+    {
+      "address": "0xe0bfddc",
+      "mnemonic": "cbz",
+      "operands": "r4, #0xe0bfde6"
+    },
+    {
+      "address": "0xe0bfde2",
+      "mnemonic": "blx",
+      "operands": "r3"
+    },
+    {
+      "address": "0xe0bcfea",
+      "mnemonic": "bl",
+      "operands": "#0xe0b351c"
+    },
+    {
+      "address": "0xe0bcff6",
+      "mnemonic": "strb.w",
+      "operands": "r4, [r0, #0x5a]"
+    },
+    {
+      "address": "0xe0bcffe",
+      "mnemonic": "strb.w",
+      "operands": "r3, [r0, #0x58]"
+    },
+    {
+      "address": "0xe0bd002",
+      "mnemonic": "pop",
+      "operands": "{r4, pc}"
+    }
+  ],
+  "confirmed_normal_interfaces": 13,
+  "new_native_groups": 2,
+  "pinned_inputs": {
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0be974.c": "8486e08621be4f767d443fbbeac03f997ec7ce41d1dac273099d94b7ded112ab",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bef9a.c": "de83fa853f565999e4efa523235d2646ed5751cfff68bd6f32785992a15a8a70",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bf36c.c": "cb5e1a2e55f0194eff2a2f820abd0163a46cf76187ebc9a96bc69f83a57c9265",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bf4dc.c": "76924c54befbff9fa59470d8e03945a79f0beae3fcb259c7b3f690206ac9b80b",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bef40.c": "44cfa0ef455fdcd5f725cbc9c11d4e067abeab0aeb395bf80b1af512e7fb95f3",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bef68.c": "6951c52f8ec19fee917ac6f0fd1b3c292ea739e04dbca4d35127873435aae532",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bf488.c": "f8748b46bca6fbfcfe48be6a4eacf94bf3d157527c8774993979012233f4fdc3",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bfdba.c": "087422041524d9e17cfd2a5365872900374618a85072dff68b0da4dd3abb8d0b",
+    "research/DEEPSEEK-STOCK-LAB/whole-firmware/ghidra-output/receiver_cpurad/functions/0x0e0bcfe6.c": "b2d3ab006743d21607d8892f61817406228e226c66f87581e78cfae125bc1174",
+    "research/DOT-POST-DEEPSEEK-RECEIVER/native-evidence.json": "4e58925301e9a2fea5dc552554b87f2fc0440d40748f451afe64189770243658",
+    "research/DOT-POST-DEEPSEEK-RECEIVER/scope-evidence.json": "c9412a311b6c24c41da4c4a9420edfe3a6e426b7eac3a2eb74bf3d5ccb85098a",
+    "research/RECEIVER-LIFECYCLE-DETAIL/native-evidence.json": "9208691d124e761a039da63e284cae79db8a530aa5b4f2e563275ba151ebbc26",
+    "research/STOCK-FUNCTION-MAP-RECEIVER/rate_lifecycle_native.py": "a5c49ae0f6082625e8ae61debddcadb7e55a3736f077b9a36a774baff4b7568b",
+    "research/STOCK-FUNCTION-MAP-RECEIVER/native-evidence.json": "ccc4d458512b9fc26651fe3610cb70633b0faefd1256c9ece4abe8057ed18777",
+    "research/RECEIVER-VERSION-CHECK/retry-evidence.json": "2811eac03539f74e562b3a761185b40b4937dc17611907a0595ba10abf84a33f"
+  },
+  "physical_tested": false
+}

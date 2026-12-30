@@ -1,0 +1,158 @@
+{
+  "factory": 192,
+  "guards": 11,
+  "not_ready": true,
+  "op0_scan": [
+    99,
+    88,
+    99,
+    88,
+    99,
+    88,
+    99,
+    88
+  ],
+  "inflight_aborted": true,
+  "op1_hold_first_edge_after_release": [
+    377,
+    397
+  ],
+  "op1_hold_bank0": [
+    0,
+    377,
+    397,
+    29
+  ],
+  "op1_sync_hold": [
+    377,
+    397
+  ],
+  "op2_pulse": {
+    "trigger": [
+      [
+        97,
+        153
+      ],
+      [
+        97,
+        183
+      ]
+    ],
+    "none": [
+      [
+        42,
+        98
+      ],
+      [
+        119,
+        205
+      ]
+    ]
+  },
+  "op2_no_edge": true,
+  "op2_sync_cfg": true,
+  "op3_u100_diffs": [
+    132,
+    121,
+    121,
+    132,
+    121,
+    121
+  ],
+  "op3_period_by_slowfast": {
+    "1": [
+      132,
+      121,
+      121,
+      132,
+      121,
+      121,
+      132,
+      121,
+      121,
+      132,
+      121
+    ],
+    "4": [
+      506,
+      495
+    ]
+  },
+  "op3_sync_cfg": true,
+  "op3_w233_order": true,
+  "op4_sweep": [
+    [
+      7,
+      2
+    ],
+    [
+      8,
+      2
+    ]
+  ],
+  "spi_timeout_cleanup": true,
+  "bank0_fail_no_replay": true,
+  "replay_fail_status6": true,
+  "reinit_and_page8": true,
+  "op5_burst_pair": {
+    "clears_True": {
+      "p3": [
+        255,
+        164,
+        191
+      ],
+      "p7": [
+        255,
+        36,
+        191,
+        4,
+        0,
+        254,
+        255
+      ],
+      "t1": 2,
+      "t2": 13
+    },
+    "clears_False": {
+      "p3": [
+        255,
+        164,
+        191
+      ],
+      "p7": [
+        255,
+        164,
+        191,
+        4,
+        0,
+        254,
+        255
+      ],
+      "t1": 2,
+      "t2": 13
+    }
+  },
+  "op6_burst_scan": [
+    56,
+    56,
+    56,
+    42,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56
+  ],
+  "op7_write_window": {
+    "safe_edges": 6,
+    "stall_changes": 0,
+    "no_edge": true
+  },
+  "hex_sha256": "786583742f051579156ed3f4bdb96474a1917cbb58bd96cc156eac11a3175639"
+}

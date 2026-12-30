@@ -1,0 +1,361 @@
+{
+  "model_only": true,
+  "device_adapter_present": false,
+  "one_owner_queue": true,
+  "event_api_only": true,
+  "case_count": 3,
+  "cases": [
+    {
+      "name": "idle-wheel-rate-change-rejection-retry-raw-button-order-bounded-ingress",
+      "end": {
+        "epoch": 1,
+        "active": true,
+        "closing": false,
+        "buttons": 0,
+        "source_next": 6,
+        "source_refusal_ordinal": null,
+        "queued_report_ids": [],
+        "inflight": null,
+        "inflight_attempt": null,
+        "terminal_unknown": false,
+        "seen_ready": 11,
+        "attempts": [
+          [
+            2,
+            0,
+            0,
+            "definitely-not-accepted",
+            null
+          ],
+          [
+            13,
+            0,
+            1,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            17,
+            0,
+            2,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            21,
+            1,
+            3,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            25,
+            2,
+            4,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            29,
+            3,
+            5,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            32767,
+            -32768,
+            -128
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            -1
+          ]
+        ],
+        "rate_hz": 4000,
+        "rate_generation": 2,
+        "partial_slot_count": 0,
+        "last_service_serial": 11,
+        "ready_credit": false,
+        "queued_payloads": [],
+        "attempt_trace": [
+          {
+            "epoch": 1,
+            "report": 0,
+            "attempt": 0,
+            "payload": "0001000000000000",
+            "time": 2,
+            "outcome": "definitely-not-accepted"
+          },
+          {
+            "epoch": 1,
+            "report": 0,
+            "attempt": 1,
+            "payload": "0001000000000000",
+            "time": 13,
+            "outcome": "accepted-by-adapter"
+          },
+          {
+            "epoch": 1,
+            "report": 0,
+            "attempt": 2,
+            "payload": "0001000000000000",
+            "time": 17,
+            "outcome": "accepted-by-adapter"
+          },
+          {
+            "epoch": 1,
+            "report": 1,
+            "attempt": 3,
+            "payload": "0180ff7f00800203",
+            "time": 21,
+            "outcome": "accepted-by-adapter"
+          },
+          {
+            "epoch": 1,
+            "report": 2,
+            "attempt": 4,
+            "payload": "0000000000000000",
+            "time": 25,
+            "outcome": "accepted-by-adapter"
+          },
+          {
+            "epoch": 1,
+            "report": 3,
+            "attempt": 5,
+            "payload": "00ff000000000000",
+            "time": 29,
+            "outcome": "accepted-by-adapter"
+          }
+        ],
+        "attempt_total": 6,
+        "delivered_total": 4,
+        "delivered_trace_payloads": [
+          "0001000000000000",
+          "0180ff7f00800203",
+          "0000000000000000",
+          "00ff000000000000"
+        ],
+        "diagnostic_limit": 32,
+        "owner_capacity": 3
+      },
+      "expected_deliveries": [
+        "0001000000000000",
+        "0180ff7f00800203",
+        "0000000000000000",
+        "00ff000000000000"
+      ]
+    },
+    {
+      "name": "clean-lifecycle-old-epoch-terminal-and-direct-credit-revocation",
+      "end": {
+        "epoch": 2,
+        "active": true,
+        "closing": false,
+        "buttons": 0,
+        "source_next": 2,
+        "source_refusal_ordinal": null,
+        "queued_report_ids": [],
+        "inflight": null,
+        "inflight_attempt": null,
+        "terminal_unknown": false,
+        "seen_ready": 3,
+        "attempts": [
+          [
+            2,
+            0,
+            0,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            9,
+            1,
+            1,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            16,
+            2,
+            2,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "rate_hz": 8000,
+        "rate_generation": 2,
+        "partial_slot_count": 0,
+        "last_service_serial": 3,
+        "ready_credit": false,
+        "queued_payloads": [],
+        "attempt_trace": [
+          {
+            "epoch": 1,
+            "report": 0,
+            "attempt": 0,
+            "payload": "0000000000000000",
+            "time": 2,
+            "outcome": "accepted-by-adapter"
+          },
+          {
+            "epoch": 2,
+            "report": 1,
+            "attempt": 1,
+            "payload": "0000000000000000",
+            "time": 9,
+            "outcome": "accepted-by-adapter"
+          },
+          {
+            "epoch": 2,
+            "report": 2,
+            "attempt": 2,
+            "payload": "0001000000000000",
+            "time": 16,
+            "outcome": "accepted-by-adapter"
+          }
+        ],
+        "attempt_total": 3,
+        "delivered_total": 3,
+        "delivered_trace_payloads": [
+          "0000000000000000",
+          "0000000000000000",
+          "0001000000000000"
+        ],
+        "diagnostic_limit": 32,
+        "owner_capacity": 2
+      }
+    },
+    {
+      "name": "ambiguous-acceptance-rate-generation-recovery-abrupt-refusal-bounded-trace",
+      "end": {
+        "epoch": 1,
+        "active": false,
+        "closing": true,
+        "buttons": 0,
+        "source_next": 3,
+        "source_refusal_ordinal": null,
+        "queued_report_ids": [
+          2
+        ],
+        "inflight": null,
+        "inflight_attempt": null,
+        "terminal_unknown": false,
+        "seen_ready": 2,
+        "attempts": [
+          [
+            13,
+            0,
+            1,
+            "accepted-by-adapter",
+            null
+          ],
+          [
+            17,
+            1,
+            2,
+            "accepted-by-adapter",
+            null
+          ]
+        ],
+        "completed": [
+          [
+            0,
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "rate_hz": 8000,
+        "rate_generation": 2,
+        "partial_slot_count": 0,
+        "last_service_serial": 2,
+        "ready_credit": false,
+        "queued_payloads": [
+          "00ff000000000000"
+        ],
+        "attempt_trace": [
+          {
+            "epoch": 1,
+            "report": 0,
+            "attempt": 1,
+            "payload": "00ff000000000000",
+            "time": 13,
+            "outcome": "accepted-by-adapter"
+          },
+          {
+            "epoch": 1,
+            "report": 1,
+            "attempt": 2,
+            "payload": "0001000000000000",
+            "time": 17,
+            "outcome": "accepted-by-adapter"
+          }
+        ],
+        "attempt_total": 3,
+        "delivered_total": 2,
+        "delivered_trace_payloads": [
+          "00ff000000000000",
+          "0001000000000000"
+        ],
+        "diagnostic_limit": 2,
+        "owner_capacity": 2
+      },
+      "retained_unresolved_source": "one old queued report; no automatic abandonment/replay"
+    }
+  ],
+  "small_independent_cadence_check": true,
+  "hardware_latency_measured": false
+}

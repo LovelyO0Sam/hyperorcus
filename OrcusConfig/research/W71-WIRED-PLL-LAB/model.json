@@ -1,0 +1,9 @@
+{
+  "model_only": true,
+  "phase_cases": 625,
+  "fault_cases": 256,
+  "max_error_after_40_us": 3.200000000000557,
+  "target": 75,
+  "lease_ticks": 16384,
+  "physical_tested": false
+}

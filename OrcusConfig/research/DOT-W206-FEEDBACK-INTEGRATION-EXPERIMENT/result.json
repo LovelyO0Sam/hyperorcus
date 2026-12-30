@@ -1,0 +1,1 @@
+{"attempt":"existing install() on W206 isolated copy","status":"BUILD_BLOCKED","conflict":"init65 tap / W168 boot state init","old_loop_edited_bytes":880,"old_loop_symbols":7,"w206_free_bytes":228,"w206_free_fragments":14,"w206_largest_fragment":96,"w166_free_bytes":400,"w166_free_fragments":6,"w166_largest_fragment":106,"hardware_tested":false,"artifact_written":false}

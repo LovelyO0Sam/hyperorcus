@@ -1,0 +1,17 @@
+{
+  "simulation": true,
+  "output_ch5_assumed": true,
+  "handle": 31,
+  "record": "d49d080ea49d080e02ffff00",
+  "route": [
+    [
+      "0x5f9b21c8",
+      "0x80000002"
+    ],
+    [
+      "0x5f934094",
+      "0x80000002"
+    ]
+  ],
+  "grant_verified": false
+}

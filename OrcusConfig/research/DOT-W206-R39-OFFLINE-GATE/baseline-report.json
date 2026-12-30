@@ -1,0 +1,117 @@
+{
+  "timestamp_utc": "2026-12-28T19:40:17.778936+00:00",
+  "baseline_only": true,
+  "hardware_verified_by_this_run": false,
+  "elapsed_seconds": 7.766,
+  "checks": [
+    {
+      "name": "base_mouse",
+      "entrypoint": "W206-LAB/test206.py",
+      "exit_code": 0,
+      "output_sha256": "e8e0e23a5356262f73358b7e36ab1e283c879dfe52c3e731dee2ec3db6a14d70",
+      "status": "PASS",
+      "comment": null,
+      "seconds": 1.986
+    },
+    {
+      "name": "base_receiver",
+      "entrypoint": "W207-R39-LAB/test39.py",
+      "exit_code": 0,
+      "output_sha256": "5b7a8b499827b5078dca87384bf6975d86e0681f501229a44e72c0091835b715",
+      "status": "PASS",
+      "comment": null,
+      "seconds": 3.671
+    },
+    {
+      "name": "host_diagnostic",
+      "entrypoint": "DOT-W206-HOST-CHECK/test_host.py",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS",
+      "comment": null,
+      "seconds": 0.097
+    },
+    {
+      "name": "release_integrity",
+      "entrypoint": "DOT-W206-R39-RELEASE-CHECK/verify_release.py",
+      "exit_code": 0,
+      "output_sha256": "cc72f9f17823e7bee0478d06a46507841a84c8994d2c1751201334ac80cc742a",
+      "status": "PASS",
+      "comment": "Integrity checker passed; recovery documentation known incomplete (see separate corrected inventory)",
+      "seconds": 0.079
+    },
+    {
+      "name": "release_tests",
+      "entrypoint": "DOT-W206-R39-RELEASE-CHECK/test_release.py",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS",
+      "comment": null,
+      "seconds": 0.119
+    },
+    {
+      "name": "integration_link",
+      "entrypoint": "DOT-W206-INTEGRATION-CHECK/check_integration.py",
+      "exit_code": 0,
+      "output_sha256": "fc7d2a7257ad9aec036ab234661947161b784d183fb23cada90a6a74291f52c2",
+      "status": "KNOWN_LIMIT",
+      "comment": "Old feedback hook absent; wireless closure unverified",
+      "seconds": 0.049
+    },
+    {
+      "name": "integration_tests",
+      "entrypoint": "DOT-W206-INTEGRATION-CHECK/test_integration.py",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS",
+      "comment": null,
+      "seconds": 0.063
+    },
+    {
+      "name": "queue_native",
+      "entrypoint": "DOT-W206-QUEUE-LOSS-CHECK/audit.py",
+      "exit_code": 0,
+      "output_sha256": "cb3cbccee4277b9ecd80b614e19030a6f6db69062b0f91e122c4fb6357883d8c",
+      "status": "KNOWN_LIMIT",
+      "comment": "48 forced-burst loss cases across 3 versions; no real frequency established",
+      "seconds": 1.296
+    },
+    {
+      "name": "queue_reference",
+      "entrypoint": "DOT-W206-QUEUE-LOSS-CHECK/test_queue_reference.py",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS",
+      "comment": null,
+      "seconds": 0.059
+    },
+    {
+      "name": "capture_model",
+      "entrypoint": "DOT-R39-CAPTURE-FRESHNESS/audit.py",
+      "exit_code": 0,
+      "output_sha256": "964ec9d195f5a8edc19a52460f2c7ec9a28b157e0736e47d432d9dfa2248cc05",
+      "status": "KNOWN_LIMIT",
+      "comment": "Conditional timestamp attribution model counters; real reachability unknown",
+      "seconds": 0.033
+    },
+    {
+      "name": "capture_tests",
+      "entrypoint": "DOT-R39-CAPTURE-FRESHNESS/test_audit.py",
+      "exit_code": 0,
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS",
+      "comment": null,
+      "seconds": 0.056
+    },
+    {
+      "name": "profiles",
+      "entrypoint": "DOT-W206-ACTIVE-PROFILE-CHECK/audit.py",
+      "exit_code": 0,
+      "output_sha256": "9bf8e5ba1a5e8be48fb591cffaa7aba315196f4bf065ba48a008131e440090a5",
+      "status": "PASS",
+      "comment": "Physical application remains untested",
+      "seconds": 0.256
+    }
+  ],
+  "eligible_for_hardware_or_flash": false
+}

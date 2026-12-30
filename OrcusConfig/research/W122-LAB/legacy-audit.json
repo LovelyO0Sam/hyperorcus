@@ -1,0 +1,186 @@
+{
+  "analysis": "legacy host batches only",
+  "captures": [
+    {
+      "folder": "trace-20261226T011027561Z-wired-8000",
+      "qualified_for_count_alias_test": false,
+      "reasons": [
+        "host batch dispatch/drain times are not USB report timestamps",
+        "absolute aggregated counts lack signed per-report displacement",
+        "no independently calibrated constant-speed trajectory or matching reference",
+        "capture status is not complete",
+        "no recorded events"
+      ],
+      "sensorlock_verified": false,
+      "capture_status": "invalid: raw input device topology changed",
+      "mode": "wired",
+      "nominal_rate": "8000",
+      "foreground": "unknown",
+      "timing": "host_message_dispatch_and_batch_drain_not_physical_USB_or_exposure",
+      "rows": 0,
+      "reported_events": 0,
+      "nonzero_motion_events": 0,
+      "multiple_event_batches": 0,
+      "largest_batch": 0,
+      "rows_match_metadata": true
+    },
+    {
+      "folder": "trace-20261226T011047391Z-wired-8000",
+      "qualified_for_count_alias_test": false,
+      "reasons": [
+        "host batch dispatch/drain times are not USB report timestamps",
+        "absolute aggregated counts lack signed per-report displacement",
+        "no independently calibrated constant-speed trajectory or matching reference",
+        "multiple events share a host batch; loss of individual timestamps"
+      ],
+      "sensorlock_verified": false,
+      "capture_status": "complete",
+      "mode": "wired",
+      "nominal_rate": "8000",
+      "foreground": "unknown",
+      "timing": "host_message_dispatch_and_batch_drain_not_physical_USB_or_exposure",
+      "rows": 1305,
+      "reported_events": 1370,
+      "nonzero_motion_events": 1370,
+      "multiple_event_batches": 65,
+      "largest_batch": 2,
+      "rows_match_metadata": true
+    },
+    {
+      "folder": "trace-20261226T011118785Z-wired-8000",
+      "qualified_for_count_alias_test": false,
+      "reasons": [
+        "host batch dispatch/drain times are not USB report timestamps",
+        "absolute aggregated counts lack signed per-report displacement",
+        "no independently calibrated constant-speed trajectory or matching reference",
+        "multiple events share a host batch; loss of individual timestamps"
+      ],
+      "sensorlock_verified": false,
+      "capture_status": "complete",
+      "mode": "wired",
+      "nominal_rate": "8000",
+      "foreground": "unknown",
+      "timing": "host_message_dispatch_and_batch_drain_not_physical_USB_or_exposure",
+      "rows": 1311,
+      "reported_events": 1389,
+      "nonzero_motion_events": 1389,
+      "multiple_event_batches": 78,
+      "largest_batch": 2,
+      "rows_match_metadata": true
+    },
+    {
+      "folder": "trace-20261226T011230080Z-wired-8000",
+      "qualified_for_count_alias_test": false,
+      "reasons": [
+        "host batch dispatch/drain times are not USB report timestamps",
+        "absolute aggregated counts lack signed per-report displacement",
+        "no independently calibrated constant-speed trajectory or matching reference",
+        "capture status is not complete",
+        "multiple events share a host batch; loss of individual timestamps"
+      ],
+      "sensorlock_verified": false,
+      "capture_status": "invalid: target mouse removed",
+      "mode": "wired",
+      "nominal_rate": "8000",
+      "foreground": "True",
+      "timing": "host_message_dispatch_and_batch_drain_not_physical_USB_or_exposure",
+      "rows": 50641,
+      "reported_events": 51657,
+      "nonzero_motion_events": 51657,
+      "multiple_event_batches": 343,
+      "largest_batch": 10,
+      "rows_match_metadata": true
+    },
+    {
+      "folder": "trace-20261226T011310978Z-wired-8000",
+      "qualified_for_count_alias_test": false,
+      "reasons": [
+        "host batch dispatch/drain times are not USB report timestamps",
+        "absolute aggregated counts lack signed per-report displacement",
+        "no independently calibrated constant-speed trajectory or matching reference",
+        "no recorded events"
+      ],
+      "sensorlock_verified": false,
+      "capture_status": "complete",
+      "mode": "wired",
+      "nominal_rate": "8000",
+      "foreground": "True",
+      "timing": "host_message_dispatch_and_batch_drain_not_physical_USB_or_exposure",
+      "rows": 0,
+      "reported_events": 0,
+      "nonzero_motion_events": 0,
+      "multiple_event_batches": 0,
+      "largest_batch": 0,
+      "rows_match_metadata": true
+    },
+    {
+      "folder": "trace-20261226T011437593Z-wireless-8000",
+      "qualified_for_count_alias_test": false,
+      "reasons": [
+        "host batch dispatch/drain times are not USB report timestamps",
+        "absolute aggregated counts lack signed per-report displacement",
+        "no independently calibrated constant-speed trajectory or matching reference",
+        "multiple events share a host batch; loss of individual timestamps"
+      ],
+      "sensorlock_verified": false,
+      "capture_status": "complete",
+      "mode": "wireless",
+      "nominal_rate": "8000",
+      "foreground": "True",
+      "timing": "host_message_dispatch_and_batch_drain_not_physical_USB_or_exposure",
+      "rows": 47925,
+      "reported_events": 49192,
+      "nonzero_motion_events": 49192,
+      "multiple_event_batches": 511,
+      "largest_batch": 10,
+      "rows_match_metadata": true
+    },
+    {
+      "folder": "trace-20261226T011735960Z-wired-8000",
+      "qualified_for_count_alias_test": false,
+      "reasons": [
+        "host batch dispatch/drain times are not USB report timestamps",
+        "absolute aggregated counts lack signed per-report displacement",
+        "no independently calibrated constant-speed trajectory or matching reference",
+        "capture status is not complete",
+        "multiple events share a host batch; loss of individual timestamps"
+      ],
+      "sensorlock_verified": false,
+      "capture_status": "invalid: target mouse removed",
+      "mode": "wired",
+      "nominal_rate": "8000",
+      "foreground": "True",
+      "timing": "host_message_dispatch_and_batch_drain_not_physical_USB_or_exposure",
+      "rows": 1177,
+      "reported_events": 1211,
+      "nonzero_motion_events": 1211,
+      "multiple_event_batches": 7,
+      "largest_batch": 12,
+      "rows_match_metadata": true
+    },
+    {
+      "folder": "trace-20261226T012406155Z-wired-8000",
+      "qualified_for_count_alias_test": false,
+      "reasons": [
+        "host batch dispatch/drain times are not USB report timestamps",
+        "absolute aggregated counts lack signed per-report displacement",
+        "no independently calibrated constant-speed trajectory or matching reference",
+        "capture status is not complete",
+        "no recorded events"
+      ],
+      "sensorlock_verified": false,
+      "capture_status": "invalid: insufficient target events",
+      "mode": "wired",
+      "nominal_rate": "8000",
+      "foreground": "False",
+      "timing": "host_message_dispatch_and_batch_drain_not_physical_USB_or_exposure",
+      "rows": 0,
+      "reported_events": 0,
+      "nonzero_motion_events": 0,
+      "multiple_event_batches": 0,
+      "largest_batch": 0,
+      "rows_match_metadata": true
+    }
+  ],
+  "qualified_count_alias_captures": 0
+}

@@ -1,0 +1,23 @@
+{
+  "start": {
+    "frames": 50,
+    "callbacks": 50,
+    "decoded": 50,
+    "errors": 0,
+    "pending": 0,
+    "mode": 3
+  },
+  "finish": {
+    "frames": 8050,
+    "callbacks": 8050,
+    "decoded": 8050,
+    "errors": 0,
+    "pending": 0,
+    "mode": 3
+  },
+  "interval": {
+    "seconds": 1,
+    "estimated_frame_hz": 8000
+  },
+  "fixture": "synthetic; not measured"
+}

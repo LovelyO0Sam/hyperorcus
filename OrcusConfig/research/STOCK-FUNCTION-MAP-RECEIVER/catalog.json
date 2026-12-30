@@ -1,0 +1,578 @@
+{
+  "schema_version": 1,
+  "scope": "stock Crystal 8K 0.0.1.9 plain ordinary accepted HID input, class and report lifecycle only",
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "coverage_meaning": {
+    "N": "native ordinary execution with explicit virtual fixtures, not physical",
+    "S": "localized static stock function evidence",
+    "P": "previous recorded project ordinary source/replay inheritance, not direct R38 bytes",
+    "B": "boundary explicitly stubbed, only caller ownership/arguments tested; underlying body not established"
+  },
+  "anchors": [
+    {
+      "name": "actual motion app callback table",
+      "address": "0x0e0c30f0",
+      "known_slots": {
+        "+0x00": "0x0e0bcfe7 readiness",
+        "+0x18": "0x0e0bd041 ordinary completion",
+        "+0x20": "0x0e0b35a9 software SOF"
+      }
+    },
+    {
+      "name": "known generic class handler table slots",
+      "slots": {
+        "0x0e0c62ec": "0x0e0bf6ab ordinary class completion",
+        "0x0e0c62fc": "0x0e0bf763 ordinary class enable",
+        "0x0e0c6300": "0x0e0bf741 ordinary class disable"
+      }
+    },
+    {
+      "name": "ordinary worker startup pointer",
+      "address": "0x0e0b2878",
+      "value": "0x230019bd"
+    }
+  ],
+  "functions": [
+    {
+      "id": "ordinary_worker_start",
+      "entry": "0x0e0b27f8",
+      "role": "普通消息工作线程启动与环初始化",
+      "evidence": [
+        "S"
+      ],
+      "input": "已进入原厂普通启动路径",
+      "output": "先调用六环初始化，再走普通线程创建；普通 worker 入口作为已知启动指针",
+      "calls": [
+        "reset_six_rings",
+        "worker"
+      ],
+      "limit": "仅局部启动源码；未执行完整启动/硬件路径"
+    },
+    {
+      "id": "reset_six_rings",
+      "entry": "0x0e0bcf8a",
+      "role": "清六组普通报告环元数据",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "已知六环数组",
+      "output": "循环调用 ring_init 0..5；元数据为空、读写位置归零；不证明清空底层 payload",
+      "calls": [
+        "ring_init"
+      ],
+      "limit": "只证明明确调用时的效果；不自动等同断连或休眠"
+    },
+    {
+      "id": "ring_init",
+      "entry": "0x0e0b2b28",
+      "role": "单组普通报告环初始化",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "ring编号（正常0..5）",
+      "output": "640B stride 的环元数据：full=0,empty=1,wr=rd=0,容量25；不清整块数据",
+      "calls": [],
+      "limit": "只针对已知正常环"
+    },
+    {
+      "id": "worker",
+      "entry": "0x230019bc",
+      "role": "普通已接收输入消费线程",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "已接收的本地普通消息; 8B HID",
+      "output": "按 rate helper 选择8K ring2或替代低率环；调用释放源消息，再考虑待发队列",
+      "calls": [
+        "fifo_get",
+        "rate_mode",
+        "adapter",
+        "alternate_push",
+        "source_release",
+        "first_ring_service"
+      ],
+      "limit": "源消息产生/真正 OS 时序未完全映射，仅已接收普通类型；其他类型不在范围"
+    },
+    {
+      "id": "fifo_get",
+      "entry": "0x0e0bb67c",
+      "role": "普通消息 FIFO get",
+      "evidence": [
+        "S"
+      ],
+      "input": "FIFO及等待参数；worker传无限等待",
+      "output": "非空时取并返回消息所有权；空时进等待分支",
+      "calls": [],
+      "limit": "实际调度/取消/线程唤醒关系未验证；0x23003960是对应普通 veneer"
+    },
+    {
+      "id": "source_release",
+      "entry": "0x0e0c27ea",
+      "role": "已消费普通源消息释放边界",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "原普通消息指针",
+      "output": "非空时交既有分配器释放；worker 在普通8K适配失败后仍调用释放",
+      "calls": [],
+      "limit": "回放对释放为桩；无合法 defer/retention 证明；0x23003970为普通 veneer"
+    },
+    {
+      "id": "notify_after_admission",
+      "entry": "0x0e0b270c",
+      "role": "成功环入队后的普通通知门控",
+      "evidence": [
+        "S"
+      ],
+      "input": "原有可用状态/通知位",
+      "output": "普通条件满足且未挂起通知时设置门控并调用既有事件投递 helper",
+      "calls": [
+        "notify_event"
+      ],
+      "limit": "真正接收方、失败后的独立重试未确认；0x23003980 veneer"
+    },
+    {
+      "id": "notify_event",
+      "entry": "0x0e0b26f4",
+      "role": "普通已有事件投递 helper",
+      "evidence": [
+        "S"
+      ],
+      "input": "原厂内部普通事件参数",
+      "output": "调用已有软件队列投递",
+      "calls": [],
+      "limit": "不推断消息类型或未知消费者，不宣称直接唤醒 ring2 worker"
+    },
+    {
+      "id": "rate_divisor",
+      "entry": "0x0e0b2b78",
+      "role": "普通配置比例查询",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "当前合法普通 rate 配置码",
+      "output": "返回该软件调度分频；原生回放 16→8,32→4,64→2,128→0",
+      "calls": [],
+      "limit": "仅软件分频，不是实测报告率；其他码见证据，不作为配置建议"
+    },
+    {
+      "id": "rate_mode",
+      "entry": "0x23001cd4",
+      "role": "普通 worker 路线选择辅助函数",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "当前 rate helper",
+      "output": "返回分频非零布尔值；8K已知配置128返回0",
+      "calls": [
+        "rate_divisor"
+      ],
+      "limit": "不是传感器帧率判定"
+    },
+    {
+      "id": "adapter",
+      "entry": "0x230018bc",
+      "role": "普通8B report转换成内部记录",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "正常 motion 通道和8B payload",
+      "output": "构造16B内部记录，尝试进入 ring2；1=接纳，0=未接纳；成功普通通知",
+      "calls": [
+        "ring_push",
+        "notify_after_admission"
+      ],
+      "limit": "不分析其它报告类别或控制数据"
+    },
+    {
+      "id": "ring_push",
+      "entry": "0x23001bc0",
+      "role": "普通 ring 写入",
+      "evidence": [
+        "N",
+        "S",
+        "P"
+      ],
+      "input": "已知正常ring和16B内部记录",
+      "output": "有空间时复制并发布元数据；满则返回0，不接管来源",
+      "calls": [],
+      "limit": "旧R15源码保持满拒绝；具体R38发布明文未直接复现"
+    },
+    {
+      "id": "ring_peek",
+      "entry": "0x23001c50",
+      "role": "普通 ring 无破坏头记录读取",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "ring编号、目标缓冲",
+      "output": "空则0，否则复制头记录返回1，未退休",
+      "calls": [],
+      "limit": "真实抢占可达性另需调度证明"
+    },
+    {
+      "id": "ring_pop",
+      "entry": "0x23001c98",
+      "role": "普通 ring 退休头",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "正常 ring编号",
+      "output": "若非空则读索引按容量回绕、清满、更新空状态",
+      "calls": [],
+      "limit": "无独立提交身份验证；依赖正确调用者"
+    },
+    {
+      "id": "first_ring_service",
+      "entry": "0x23001a0c",
+      "role": "普通 ring2首发路径",
+      "evidence": [
+        "N",
+        "S",
+        "P"
+      ],
+      "input": "普通 worker 已服务的队列",
+      "output": "原厂先peek后查busy；复制8B到持久缓冲后调用提交",
+      "calls": [
+        "ring_peek",
+        "submit"
+      ],
+      "limit": "R27源码已重排busy/peek修重复头；本轮不重复; R38字节未知"
+    },
+    {
+      "id": "submit",
+      "entry": "0x23001e9c",
+      "role": "普通持久8B报告提交包装",
+      "evidence": [
+        "N",
+        "S",
+        "P"
+      ],
+      "input": "持久payload、长度、busy状态",
+      "output": "获取普通busy后进入 HID API；未接受返回错误并释放busy，不弹头；接受并非实际主机交付",
+      "calls": [
+        "submit_dispatch",
+        "assign_busy"
+      ],
+      "limit": "成功后的真实端点完成/身份合同不由此函数保证"
+    },
+    {
+      "id": "clear_busy",
+      "entry": "0x0e0bcf52",
+      "role": "普通busy清除helper",
+      "evidence": [
+        "S",
+        "N"
+      ],
+      "input": "已知普通busy地址",
+      "output": "原生原子清0",
+      "calls": [],
+      "limit": "仅已知普通地址；0x23003950 veneer"
+    },
+    {
+      "id": "assign_busy",
+      "entry": "0x0e0bcf9c",
+      "role": "普通busy值写入helper",
+      "evidence": [
+        "S",
+        "N"
+      ],
+      "input": "已知普通busy地址和合法值",
+      "output": "原生原子更新",
+      "calls": [],
+      "limit": "仅普通软件busy；0x23003940 veneer"
+    },
+    {
+      "id": "submit_dispatch",
+      "entry": "0x0e0bf8d6",
+      "role": "普通HID class submit分派",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "已注册class、长度、buffer",
+      "output": "vtable +4走对应普通 submit target",
+      "calls": [
+        "class_submit"
+      ],
+      "limit": "已知普通 class 已匹配；0x230039a0 veneer"
+    },
+    {
+      "id": "class_submit",
+      "entry": "0x0e0bf842",
+      "role": "真实原厂普通HID提交实现",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "class、长度、buffer",
+      "output": "inactive拒绝；申请descriptor；enqueue；明确拒绝free；成功返回0",
+      "calls": [
+        "descriptor_allocate",
+        "driver_enqueue",
+        "descriptor_reject_free"
+      ],
+      "limit": "物理发送未模拟；完成状态与普通报告身份分离"
+    },
+    {
+      "id": "descriptor_allocate",
+      "entry": "0x0e0be668",
+      "role": "普通descriptor分配边界",
+      "evidence": [
+        "B"
+      ],
+      "input": "普通pool、payload、len",
+      "output": "回放桩明确返回空或分配结果",
+      "calls": [],
+      "limit": "本体、真实 pool/资源未反编译"
+    },
+    {
+      "id": "driver_enqueue",
+      "entry": "0x0e0bf584",
+      "role": "普通USB enqueue边界",
+      "evidence": [
+        "B",
+        "S"
+      ],
+      "input": "普通 class context、descriptor",
+      "output": "回放桩返回明确拒绝或接收；调用者负责相应分配归属",
+      "calls": [],
+      "limit": "底层驱动、包传输和实际状态未模拟"
+    },
+    {
+      "id": "descriptor_reject_free",
+      "entry": "0x0e0b5e40",
+      "role": "普通拒绝时释放descriptor边界",
+      "evidence": [
+        "B"
+      ],
+      "input": "尚未交给驱动的descriptor",
+      "output": "回放桩释放一次",
+      "calls": [],
+      "limit": "不推断实际总线状态"
+    },
+    {
+      "id": "class_init_register",
+      "entry": "0x0e0b3794",
+      "role": "已知普通motion class注册起点",
+      "evidence": [
+        "S"
+      ],
+      "input": "初始ordinary class及原descriptor、回调表",
+      "output": "调用原register dispatch，绑定长度0x5b和callback表",
+      "calls": [
+        "register_dispatch"
+      ],
+      "limit": "只追踪首个普通 motion class；不分析其它接口或控制"
+    },
+    {
+      "id": "register_dispatch",
+      "entry": "0x0e0bf8dc",
+      "role": "普通HID注册分派",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "class、descriptor、长度、callbacks",
+      "output": "到已知 native register vtable+8",
+      "calls": [
+        "register_native"
+      ],
+      "limit": "仅已知普通类"
+    },
+    {
+      "id": "register_native",
+      "entry": "0x0e0bf7a6",
+      "role": "普通class callback和descriptor注册",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "已知class、原descriptor、0x5b、原callback表",
+      "output": "非active并合法表时保存表、descriptor地址/长度；active拒绝",
+      "calls": [],
+      "limit": "不能认为注册=硬件ready"
+    },
+    {
+      "id": "class_enable",
+      "entry": "0x0e0bf762",
+      "role": "普通class逻辑可用状态置位",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "普通USB class context",
+      "output": "设置active并经已注册readiness回调传递1",
+      "calls": [
+        "readiness"
+      ],
+      "limit": "本回调不清ring和busy；不表示实际USB物理连接; 可能的外部调度为桩"
+    },
+    {
+      "id": "class_disable",
+      "entry": "0x0e0bf740",
+      "role": "普通class逻辑可用状态清除",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "普通USB class context",
+      "output": "清active并经已注册readiness回调传递0",
+      "calls": [
+        "readiness"
+      ],
+      "limit": "本回调不清ring或busy；底层取消/完整断开未知"
+    },
+    {
+      "id": "readiness",
+      "entry": "0x0e0bcfe6",
+      "role": "应用普通接口ready回调",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "class和0/1可用状态",
+      "output": "按普通class记录更新ready状态；enable时更新既有字段",
+      "calls": [
+        "class_lookup"
+      ],
+      "limit": "未证明跨连接世代清理"
+    },
+    {
+      "id": "class_lookup",
+      "entry": "0x0e0b351c",
+      "role": "普通class应用记录定位",
+      "evidence": [
+        "S",
+        "N"
+      ],
+      "input": "已知正常class对象",
+      "output": "匹配原厂已登记对象得到该记录",
+      "calls": [],
+      "limit": "仅验证普通motion实例，其他接口不解读"
+    },
+    {
+      "id": "generic_in_complete",
+      "entry": "0x0e0bf6aa",
+      "role": "普通class IN完成分派",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "普通context、已完成descriptor、状态",
+      "output": "识别普通IN endpoint后调用callback+0x18，传class和buffer；status 0/-5/-1回放均调用相同应用路径，随后进入完成释放边界",
+      "calls": [
+        "app_complete_veneer",
+        "complete_free"
+      ],
+      "limit": "不推断物理是否交付；仅 ordinary IN"
+    },
+    {
+      "id": "complete_free",
+      "entry": "0x0e0bf5b4",
+      "role": "普通class完成后驱动释放边界",
+      "evidence": [
+        "B",
+        "S"
+      ],
+      "input": "普通context与完成descriptor",
+      "output": "调用既有下层完成所有权释放（回放桩）",
+      "calls": [],
+      "limit": "真机取消、旧连接描述符、释放时序未证实"
+    },
+    {
+      "id": "app_complete_veneer",
+      "entry": "0x0e0bd040",
+      "role": "已注册普通运动完成回调跳板",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "普通class、buffer",
+      "output": "经0x0e0c2940 veneer进入0x23001838",
+      "calls": [
+        "complete_ring"
+      ],
+      "limit": "没有现成可证的独立 report ID/epoch 合同"
+    },
+    {
+      "id": "complete_ring",
+      "entry": "0x23001838",
+      "role": "普通运动/direct发送完成维护",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "普通busy和direct flag，应用参数未用于来源判定",
+      "output": "direct flag时只清标志/busy，不弹ring2；普通busy时退休旧头并尝试发后续",
+      "calls": [
+        "clear_busy",
+        "ring_pop",
+        "ring_peek",
+        "submit"
+      ],
+      "limit": "负完成状态未证明没送达；不能盲目重试"
+    },
+    {
+      "id": "alternate_push",
+      "entry": "0x23001ce2",
+      "role": "非8K普通8B替代环入队",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "已接收8B普通report",
+      "output": "容量16；满时推进旧头并加普通丢弃计数，后写新项",
+      "calls": [],
+      "limit": "本轮实际第17项回放；实际过载频率未知"
+    },
+    {
+      "id": "alternate_service",
+      "entry": "0x23001d5c",
+      "role": "普通SOF分频与低率direct发送",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "原rate divisor、另一个普通环和busy",
+      "output": "分频tick达阈值才取头；成功接受直接弹替代头，并标direct完成；rate divisor=0清替代环积压和tick",
+      "calls": [
+        "rate_divisor",
+        "assign_busy",
+        "submit_dispatch"
+      ],
+      "limit": "普通ring2保持；虚拟模式切换不等同物理配置时序"
+    },
+    {
+      "id": "sof_wrapper",
+      "entry": "0x0e0b35a8",
+      "role": "已注册普通软件SOF服务的可证前缀",
+      "evidence": [
+        "N",
+        "S"
+      ],
+      "input": "普通SOF调用",
+      "output": "先经已有前置callback（本轮明确桩，不研究），再经0x0e0c2938 veneer执行alternate_service",
+      "calls": [
+        "alternate_service"
+      ],
+      "limit": "回放停在普通服务返回点；无总线实测或曝光控制证明"
+    }
+  ],
+  "unverified": [
+    "R38 plain published image absent in prior narrow search; not relabel this stock map as R38",
+    "Get/allocate/free end-to-end source ownership and independent waking",
+    "Actual host IN/DATA ACK, complete identity and cancellation status",
+    "Full normal suspend/resume and reconnect ordering; readiness callbacks alone do not cover physical lifecycle",
+    "Other report classes, sensors, hardware and excluded firmware layers; no full firmware disassembly claim"
+  ]
+}

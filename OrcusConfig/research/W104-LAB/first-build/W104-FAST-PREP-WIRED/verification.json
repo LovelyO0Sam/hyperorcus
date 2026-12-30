@@ -1,0 +1,70 @@
+{
+  "native": {
+    "fault_cases": 5,
+    "injected_context_and_clock": true,
+    "maximum_stack": 32,
+    "model_only": true,
+    "native_calls": 192,
+    "no_extra_stack": true,
+    "physical_tested": false,
+    "unchanged_mmio_and_all_return_registers": true,
+    "wrap_cases": 60
+  },
+  "nested": {
+    "extra_stack": 0,
+    "model_only": true,
+    "nested_native_entry_and_exit": true,
+    "normal_mmio_replayed": true,
+    "outer_stale_anchor_rejected": true,
+    "physical_tested": false
+  },
+  "normal": {
+    "callback_bytes_unchanged": true,
+    "callback_cases": 64,
+    "fallback_cases": 509,
+    "invalid_control_cases": 32,
+    "lifecycle_cases": 2,
+    "model_only": true,
+    "native_rate": [
+      {
+        "compare": 43947,
+        "request_us": 0,
+        "ticks": 154
+      },
+      {
+        "compare": 115,
+        "request_us": 125,
+        "ticks": 8
+      },
+      {
+        "compare": 250,
+        "request_us": 250,
+        "ticks": 4
+      },
+      {
+        "compare": 500,
+        "request_us": 500,
+        "ticks": 2
+      },
+      {
+        "compare": 1000,
+        "request_us": 1000,
+        "ticks": 1
+      }
+    ],
+    "physical_tested": false,
+    "recipes": {
+      "changed_recipe_abi_cases": 18,
+      "stock_0742_values_sorted": [
+        20,
+        37,
+        40
+      ],
+      "stock_spi_traces": 96
+    },
+    "ring": [
+      208,
+      208
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "host_only": true,
+  "hardware_accessed": false,
+  "firmware_changed": false,
+  "physical_latency_measured": false,
+  "sensorlock_verified": false,
+  "legacy_prompt_boundary_fixture_cases": 5,
+  "W137_synthetic_checks": 3155,
+  "W144_synthetic_checks": 11439,
+  "shared_label_text_test": true,
+  "offscreen_standalone_label_onpaint_test": true,
+  "actual_foreground_input_run": false,
+  "old_file_sha256": "30a05076736ec0af1be85d3cf0ad41abf48a75f53484a37fa53c540328dce68a",
+  "new_file_sha256": "d3ca3bdcb9b7852ada02f9cbbf1a27ccee4e404e592653f4b8c768e39f2c3a77",
+  "unchanged_file_sha256": {
+    "Protocol.cs": "85e50c4c85c5a883bb71fe7542ace8bfe3d05da592a3d8c40142ee41cbc643b5",
+    "WiredGetTransport.cs": "1485ae826352681d0e9c1c4d0c8f784a9f4522c52b76323cd069334795b17faa",
+    "Recovery.cs": "66ffff82e9e86dffc1499b66de16476e1aba8fea50af796c5927a2a1671000d5"
+  }
+}

@@ -1,0 +1,1323 @@
+{
+  "offline_only": true,
+  "physical_device_access": false,
+  "firmware_generated": false,
+  "actual_measured_irq_timing": false,
+  "native_priorities": [
+    {
+      "name": "wheel/button event",
+      "tcb": "0x2300a400",
+      "entry": "0xe06b18d",
+      "priority": 2
+    },
+    {
+      "name": "macro",
+      "tcb": "0x2300a7f8",
+      "entry": "0xe06fea5",
+      "priority": 6
+    },
+    {
+      "name": "motion",
+      "tcb": "0x2300b808",
+      "entry": "0xe07ef65",
+      "priority": 6
+    }
+  ],
+  "wheel_cases": [
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 2,
+      "accepted_total": 1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0001050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe073042"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": true,
+      "expected": 2,
+      "accepted_total": 2,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0002050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe07301c"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        1,
+        1
+      ],
+      "failed_first_report": true,
+      "before_snapshot": false,
+      "expected": 2,
+      "accepted_total": 2,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0002050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          false
+        ],
+        [
+          "timer",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe073042"
+    },
+    {
+      "report": false,
+      "wireless": false,
+      "delta": [
+        1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 2,
+      "accepted_total": 3,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0001000000000000"
+        ],
+        [
+          3,
+          "0002000000000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "timer",
+          true
+        ],
+        [
+          "timer",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe06b22e"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": 1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0001050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe073042"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": true,
+      "expected": 0,
+      "accepted_total": 0,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0000050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe07301c"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        1,
+        -1
+      ],
+      "failed_first_report": true,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": 0,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0000050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          false
+        ],
+        [
+          "timer",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe073042"
+    },
+    {
+      "report": false,
+      "wireless": false,
+      "delta": [
+        1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": 1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0001000000000000"
+        ],
+        [
+          3,
+          "0000000000000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "timer",
+          true
+        ],
+        [
+          "timer",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe06b24e"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        -1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": -2,
+      "accepted_total": -1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "00ff050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe073042"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        -1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": true,
+      "expected": -2,
+      "accepted_total": -2,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "00fe050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe07301c"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        -1,
+        -1
+      ],
+      "failed_first_report": true,
+      "before_snapshot": false,
+      "expected": -2,
+      "accepted_total": -2,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "00fe050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          false
+        ],
+        [
+          "timer",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe073042"
+    },
+    {
+      "report": false,
+      "wireless": false,
+      "delta": [
+        -1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": -2,
+      "accepted_total": -3,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "00ff000000000000"
+        ],
+        [
+          3,
+          "00fe000000000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "timer",
+          true
+        ],
+        [
+          "timer",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe06b24e"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        -1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": -1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "00ff050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe073042"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        -1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": true,
+      "expected": 0,
+      "accepted_total": 0,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0000050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe07301c"
+    },
+    {
+      "report": true,
+      "wireless": false,
+      "delta": [
+        -1,
+        1
+      ],
+      "failed_first_report": true,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": 0,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "0000050007000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          false
+        ],
+        [
+          "timer",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe073042"
+    },
+    {
+      "report": false,
+      "wireless": false,
+      "delta": [
+        -1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": -1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          3,
+          "00ff000000000000"
+        ],
+        [
+          3,
+          "0000000000000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "timer",
+          true
+        ],
+        [
+          "timer",
+          true
+        ]
+      ],
+      "synthetic_point": "0xe06b22e"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 2,
+      "accepted_total": 1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "0700000105000700"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f6e"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": true,
+      "expected": 2,
+      "accepted_total": 2,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "0700000205000700"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f5c"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        1,
+        1
+      ],
+      "failed_first_report": true,
+      "before_snapshot": false,
+      "expected": 2,
+      "accepted_total": 2,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "0000000200000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          false
+        ],
+        [
+          "timer",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f6e"
+    },
+    {
+      "report": false,
+      "wireless": true,
+      "delta": [
+        1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 2,
+      "accepted_total": 3,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          8,
+          "0000000100000000"
+        ],
+        [
+          8,
+          "0000000200000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "timer",
+          8,
+          true
+        ],
+        [
+          "timer",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe06b22e"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": 1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "0700000105000700"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f6e"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": true,
+      "expected": 0,
+      "accepted_total": 0,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "0700000005000700"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f5c"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        1,
+        -1
+      ],
+      "failed_first_report": true,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": 0,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "0000000000000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          false
+        ],
+        [
+          "timer",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f6e"
+    },
+    {
+      "report": false,
+      "wireless": true,
+      "delta": [
+        1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": 1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          8,
+          "0000000100000000"
+        ],
+        [
+          8,
+          "0000000000000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "timer",
+          8,
+          true
+        ],
+        [
+          "timer",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe06b24e"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        -1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": -2,
+      "accepted_total": -1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "070000ff05000700"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f6e"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        -1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": true,
+      "expected": -2,
+      "accepted_total": -2,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "070000fe05000700"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f5c"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        -1,
+        -1
+      ],
+      "failed_first_report": true,
+      "before_snapshot": false,
+      "expected": -2,
+      "accepted_total": -2,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "000000fe00000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          false
+        ],
+        [
+          "timer",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f6e"
+    },
+    {
+      "report": false,
+      "wireless": true,
+      "delta": [
+        -1,
+        -1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": -2,
+      "accepted_total": -3,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          8,
+          "000000ff00000000"
+        ],
+        [
+          8,
+          "000000fe00000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "timer",
+          8,
+          true
+        ],
+        [
+          "timer",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe06b24e"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        -1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": -1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "070000ff05000700"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f6e"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        -1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": true,
+      "expected": 0,
+      "accepted_total": 0,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "0700000005000700"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f5c"
+    },
+    {
+      "report": true,
+      "wireless": true,
+      "delta": [
+        -1,
+        1
+      ],
+      "failed_first_report": true,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": 0,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          9,
+          "0700000005000700"
+        ],
+        [
+          8,
+          "0000000000000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "motion",
+          9,
+          true
+        ],
+        [
+          "motion",
+          8,
+          false
+        ],
+        [
+          "timer",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe072f6e"
+    },
+    {
+      "report": false,
+      "wireless": true,
+      "delta": [
+        -1,
+        1
+      ],
+      "failed_first_report": false,
+      "before_snapshot": false,
+      "expected": 0,
+      "accepted_total": -1,
+      "pending": 0,
+      "flags": 0,
+      "published_records": [
+        [
+          8,
+          "000000ff00000000"
+        ],
+        [
+          8,
+          "0000000000000000"
+        ]
+      ],
+      "accepted_attempts": [
+        [
+          "timer",
+          8,
+          true
+        ],
+        [
+          "timer",
+          8,
+          true
+        ]
+      ],
+      "synthetic_point": "0xe06b22e"
+    }
+  ],
+  "button_dispatch": [
+    {
+      "wireless": false,
+      "key": 1,
+      "pressed": true,
+      "native_state": 1,
+      "path": "direct",
+      "report_kind": 8
+    },
+    {
+      "wireless": false,
+      "key": 1,
+      "pressed": false,
+      "native_state": 0,
+      "path": "queued",
+      "report_kind": 2
+    },
+    {
+      "wireless": false,
+      "key": 2,
+      "pressed": true,
+      "native_state": 2,
+      "path": "direct",
+      "report_kind": 8
+    },
+    {
+      "wireless": false,
+      "key": 2,
+      "pressed": false,
+      "native_state": 0,
+      "path": "queued",
+      "report_kind": 2
+    },
+    {
+      "wireless": false,
+      "key": 3,
+      "pressed": true,
+      "native_state": 4,
+      "path": "direct",
+      "report_kind": 8
+    },
+    {
+      "wireless": false,
+      "key": 3,
+      "pressed": false,
+      "native_state": 0,
+      "path": "queued",
+      "report_kind": 2
+    },
+    {
+      "wireless": false,
+      "key": 4,
+      "pressed": true,
+      "native_state": 8,
+      "path": "direct",
+      "report_kind": 8
+    },
+    {
+      "wireless": false,
+      "key": 4,
+      "pressed": false,
+      "native_state": 0,
+      "path": "queued",
+      "report_kind": 2
+    },
+    {
+      "wireless": false,
+      "key": 5,
+      "pressed": true,
+      "native_state": 16,
+      "path": "direct",
+      "report_kind": 8
+    },
+    {
+      "wireless": false,
+      "key": 5,
+      "pressed": false,
+      "native_state": 0,
+      "path": "queued",
+      "report_kind": 2
+    },
+    {
+      "wireless": true,
+      "key": 1,
+      "pressed": true,
+      "native_state": 1,
+      "path": "direct",
+      "report_kind": 7
+    },
+    {
+      "wireless": true,
+      "key": 1,
+      "pressed": false,
+      "native_state": 0,
+      "path": "direct",
+      "report_kind": 7
+    },
+    {
+      "wireless": true,
+      "key": 2,
+      "pressed": true,
+      "native_state": 2,
+      "path": "direct",
+      "report_kind": 7
+    },
+    {
+      "wireless": true,
+      "key": 2,
+      "pressed": false,
+      "native_state": 0,
+      "path": "direct",
+      "report_kind": 7
+    },
+    {
+      "wireless": true,
+      "key": 3,
+      "pressed": true,
+      "native_state": 4,
+      "path": "direct",
+      "report_kind": 7
+    },
+    {
+      "wireless": true,
+      "key": 3,
+      "pressed": false,
+      "native_state": 0,
+      "path": "direct",
+      "report_kind": 7
+    },
+    {
+      "wireless": true,
+      "key": 4,
+      "pressed": true,
+      "native_state": 8,
+      "path": "direct",
+      "report_kind": 7
+    },
+    {
+      "wireless": true,
+      "key": 4,
+      "pressed": false,
+      "native_state": 0,
+      "path": "direct",
+      "report_kind": 7
+    },
+    {
+      "wireless": true,
+      "key": 5,
+      "pressed": true,
+      "native_state": 16,
+      "path": "direct",
+      "report_kind": 7
+    },
+    {
+      "wireless": true,
+      "key": 5,
+      "pressed": false,
+      "native_state": 0,
+      "path": "direct",
+      "report_kind": 7
+    }
+  ],
+  "token_reset": [
+    {
+      "existing_reset_hook": "0xe07f1aa",
+      "before": 68,
+      "after": 128,
+      "adjacent_byte_unchanged": true
+    },
+    {
+      "existing_reset_hook": "0xe07f212",
+      "before": 68,
+      "after": 0,
+      "adjacent_byte_unchanged": true
+    },
+    {
+      "existing_reset_hook": "0xe07f7fc",
+      "before": 68,
+      "after": 128,
+      "adjacent_byte_unchanged": true
+    },
+    {
+      "existing_reset_hook": "0xe07f87a",
+      "before": 68,
+      "after": 0,
+      "adjacent_byte_unchanged": true
+    }
+  ],
+  "counts": {
+    "native_wheel_cases": 32,
+    "lost_after_snapshot": 8,
+    "stale_increment_duplicate": 8,
+    "other_success_controls": 16,
+    "native_button_transitions": 20,
+    "token_reset_paths": 4
+  },
+  "limitations": [
+    "synthetic event mapping, no physical encoder sampling",
+    "forced nested IRQ and preemption, not measured incidence",
+    "wired alloc/FIFO and direct USB submit mocked; actual normal packet creation and wheel event queue native",
+    "wireless accept mocked; receiver/host/ACK not measured",
+    "token high bit test does not assert reset can preempt worker"
+  ]
+}

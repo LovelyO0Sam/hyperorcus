@@ -1,0 +1,17 @@
+{
+  "offline": true,
+  "late_end_only": 48,
+  "duplicate_if_worker_delayed": 96,
+  "purge_on_ninth": 48,
+  "cases": 192,
+  "callbacks_and_hardware_stubbed": true,
+  "example": [
+    0,
+    1,
+    2,
+    8,
+    8,
+    2,
+    "01010800f8ff"
+  ]
+}

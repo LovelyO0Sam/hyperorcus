@@ -1,0 +1,362 @@
+{
+  "W108": {
+    "csv_sha256": "7b156030fafd11e16358c7c14f5299c5774b88b8f71d370b2b3d442188c8bca7",
+    "page2_attempts": 32,
+    "windows": {
+      "partial": 26,
+      "complete": 6
+    },
+    "valid": 354,
+    "full_window_policy_valid_on_same_run": 72,
+    "recovered_on_same_run": 282,
+    "reason": {
+      "wide": 30
+    },
+    "miss_count_by_zero_based_slot": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      3,
+      6,
+      5,
+      8,
+      4
+    ],
+    "sampled_level": {
+      "1": 354
+    },
+    "aperture_us": {
+      "1": 212,
+      "2": 142
+    },
+    "valid_run_lengths": {
+      "9": 5,
+      "2": 6,
+      "10": 7,
+      "1": 9,
+      "8": 7,
+      "3": 6,
+      "7": 3,
+      "4": 3,
+      "11": 1,
+      "12": 6,
+      "6": 3,
+      "5": 2
+    },
+    "adjacent_valid_pairs": 296,
+    "worst_case_transition_bracket_us_hist": {
+      "4": 71,
+      "5": 207,
+      "6": 1,
+      "16": 2,
+      "17": 1,
+      "18": 1,
+      "20": 1,
+      "21": 1,
+      "31": 2,
+      "32": 2,
+      "33": 3,
+      "47": 1,
+      "49": 1,
+      "53": 1,
+      "62": 1
+    },
+    "level_changes": 0,
+    "pair_bounds_at_most_2us": 0,
+    "hardware_edges_measured": false,
+    "optical_frames_measured": false
+  },
+  "references": {
+    "reg_0153_p60": {
+      "path": "out/rig/reg_0153_p60.json",
+      "sha256": "4d65c1a990c213d5bc5298627757fbb9e94259319deca2b0fd863f0ffa5ffbf7",
+      "runs": 6,
+      "train_changes": 120,
+      "test_changes": 120,
+      "test_hits": 114,
+      "per_run": [
+        {
+          "train_hits": 19,
+          "train_changes": 20,
+          "test_hits": 18,
+          "test_changes": 19,
+          "phase_from_reference_grid_us": 44.6,
+          "period_us": 73.048,
+          "reference_clock_fit_fraction": 0.9921875
+        },
+        {
+          "train_hits": 20,
+          "train_changes": 20,
+          "test_hits": 20,
+          "test_changes": 20,
+          "phase_from_reference_grid_us": 46.1,
+          "period_us": 73.025,
+          "reference_clock_fit_fraction": 0.9921875
+        },
+        {
+          "train_hits": 19,
+          "train_changes": 20,
+          "test_hits": 20,
+          "test_changes": 20,
+          "phase_from_reference_grid_us": 46.0,
+          "period_us": 73.027,
+          "reference_clock_fit_fraction": 0.984375
+        },
+        {
+          "train_hits": 20,
+          "train_changes": 20,
+          "test_hits": 19,
+          "test_changes": 20,
+          "phase_from_reference_grid_us": 44.4,
+          "period_us": 73.053,
+          "reference_clock_fit_fraction": 0.9921875
+        },
+        {
+          "train_hits": 21,
+          "train_changes": 21,
+          "test_hits": 19,
+          "test_changes": 20,
+          "phase_from_reference_grid_us": 45.7,
+          "period_us": 73.041,
+          "reference_clock_fit_fraction": 1.0
+        },
+        {
+          "train_hits": 19,
+          "train_changes": 19,
+          "test_hits": 18,
+          "test_changes": 21,
+          "phase_from_reference_grid_us": 44.3,
+          "period_us": 72.987,
+          "reference_clock_fit_fraction": 0.9609375
+        }
+      ]
+    },
+    "reg_0153_vs_light_c": {
+      "path": "out/rig/reg_0153_vs_light_c.json",
+      "sha256": "2da11ee4d46fdb366f792f197991ad7a46abdcaf0f07d6c27c462f45f3031988",
+      "runs": 9,
+      "train_changes": 165,
+      "test_changes": 165,
+      "test_hits": 153,
+      "per_run": [
+        {
+          "train_hits": 17,
+          "train_changes": 19,
+          "test_hits": 15,
+          "test_changes": 18,
+          "phase_from_reference_grid_us": 45.3,
+          "period_us": 81.551,
+          "reference_clock_fit_fraction": 0.9765625
+        },
+        {
+          "train_hits": 17,
+          "train_changes": 19,
+          "test_hits": 17,
+          "test_changes": 18,
+          "phase_from_reference_grid_us": 47.8,
+          "period_us": 81.502,
+          "reference_clock_fit_fraction": 1.0
+        },
+        {
+          "train_hits": 17,
+          "train_changes": 18,
+          "test_hits": 19,
+          "test_changes": 19,
+          "phase_from_reference_grid_us": 46.3,
+          "period_us": 81.564,
+          "reference_clock_fit_fraction": 0.9765625
+        },
+        {
+          "train_hits": 18,
+          "train_changes": 19,
+          "test_hits": 16,
+          "test_changes": 18,
+          "phase_from_reference_grid_us": 48.3,
+          "period_us": 81.504,
+          "reference_clock_fit_fraction": 0.96875
+        },
+        {
+          "train_hits": 17,
+          "train_changes": 18,
+          "test_hits": 16,
+          "test_changes": 18,
+          "phase_from_reference_grid_us": 43.6,
+          "period_us": 81.563,
+          "reference_clock_fit_fraction": 0.984375
+        },
+        {
+          "train_hits": 17,
+          "train_changes": 18,
+          "test_hits": 17,
+          "test_changes": 19,
+          "phase_from_reference_grid_us": 47.2,
+          "period_us": 81.528,
+          "reference_clock_fit_fraction": 0.9921875
+        },
+        {
+          "train_hits": 18,
+          "train_changes": 18,
+          "test_hits": 17,
+          "test_changes": 19,
+          "phase_from_reference_grid_us": 49.5,
+          "period_us": 81.556,
+          "reference_clock_fit_fraction": 0.984375
+        },
+        {
+          "train_hits": 18,
+          "train_changes": 18,
+          "test_hits": 18,
+          "test_changes": 18,
+          "phase_from_reference_grid_us": 48.9,
+          "period_us": 81.506,
+          "reference_clock_fit_fraction": 0.984375
+        },
+        {
+          "train_hits": 17,
+          "train_changes": 18,
+          "test_hits": 18,
+          "test_changes": 18,
+          "phase_from_reference_grid_us": 41.4,
+          "period_us": 81.509,
+          "reference_clock_fit_fraction": 1.0
+        }
+      ]
+    },
+    "reg_0153_p75": {
+      "path": "out/rig/reg_0153_p75.json",
+      "sha256": "403167671c9082e0ca2579c3664109ba01d391f9773fc58c1ee2ec3eef34f734",
+      "runs": 4,
+      "train_changes": 66,
+      "test_changes": 65,
+      "test_hits": 64,
+      "per_run": [
+        {
+          "train_hits": 16,
+          "train_changes": 16,
+          "test_hits": 17,
+          "test_changes": 17,
+          "phase_from_reference_grid_us": 47.5,
+          "period_us": 91.251,
+          "reference_clock_fit_fraction": 1.0
+        },
+        {
+          "train_hits": 17,
+          "train_changes": 17,
+          "test_hits": 16,
+          "test_changes": 16,
+          "phase_from_reference_grid_us": 52.3,
+          "period_us": 91.23,
+          "reference_clock_fit_fraction": 0.9921875
+        },
+        {
+          "train_hits": 17,
+          "train_changes": 17,
+          "test_hits": 16,
+          "test_changes": 16,
+          "phase_from_reference_grid_us": 45.7,
+          "period_us": 91.251,
+          "reference_clock_fit_fraction": 0.984375
+        },
+        {
+          "train_hits": 16,
+          "train_changes": 16,
+          "test_hits": 15,
+          "test_changes": 16,
+          "phase_from_reference_grid_us": 49.1,
+          "period_us": 91.294,
+          "reference_clock_fit_fraction": 1.0
+        }
+      ]
+    },
+    "reg_0007_vs_light": {
+      "path": "out/rig/reg_0007_vs_light.json",
+      "sha256": "0015aaccb1aa26341859a136bd27946d4c584d183ff530ccca80fc0a602c629f",
+      "runs": 6,
+      "train_changes": 98,
+      "test_changes": 98,
+      "test_hits": 84,
+      "per_run": [
+        {
+          "train_hits": 16,
+          "train_changes": 16,
+          "test_hits": 14,
+          "test_changes": 16,
+          "phase_from_reference_grid_us": 50.0,
+          "period_us": 81.524,
+          "reference_clock_fit_fraction": 1.0
+        },
+        {
+          "train_hits": 16,
+          "train_changes": 17,
+          "test_hits": 17,
+          "test_changes": 18,
+          "phase_from_reference_grid_us": 50.2,
+          "period_us": 81.519,
+          "reference_clock_fit_fraction": 0.9921875
+        },
+        {
+          "train_hits": 17,
+          "train_changes": 17,
+          "test_hits": 14,
+          "test_changes": 16,
+          "phase_from_reference_grid_us": 48.7,
+          "period_us": 81.518,
+          "reference_clock_fit_fraction": 1.0
+        },
+        {
+          "train_hits": 15,
+          "train_changes": 16,
+          "test_hits": 15,
+          "test_changes": 15,
+          "phase_from_reference_grid_us": 49.6,
+          "period_us": 81.537,
+          "reference_clock_fit_fraction": 0.9921875
+        },
+        {
+          "train_hits": 16,
+          "train_changes": 16,
+          "test_hits": 12,
+          "test_changes": 16,
+          "phase_from_reference_grid_us": 52.7,
+          "period_us": 81.586,
+          "reference_clock_fit_fraction": 0.9765625
+        },
+        {
+          "train_hits": 15,
+          "train_changes": 16,
+          "test_hits": 12,
+          "test_changes": 17,
+          "phase_from_reference_grid_us": 51.7,
+          "period_us": 81.547,
+          "reference_clock_fit_fraction": 1.0
+        }
+      ]
+    }
+  },
+  "stock_and_sdk": {
+    "stock_image_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+    "synthetic_stock_cases": 84,
+    "synthetic_0153_read_events": 0,
+    "stock_scope": "Only existing startup/recipe/dispatch traces with stub reads; not proof of absence on other paths.",
+    "reference_only_grtc_nonsecure_CC": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "W107_free_CC": [
+      7,
+      13,
+      14
+    ],
+    "intersection": [],
+    "ORCUS_runtime_authorization_verified": false
+  },
+  "source_commit": "54d2896430812595195869ed84557678c38374e3",
+  "device_access": false
+}

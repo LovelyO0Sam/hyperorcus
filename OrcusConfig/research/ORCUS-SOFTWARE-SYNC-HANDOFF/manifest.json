@@ -1,0 +1,736 @@
+{
+  "base_directory": "same research directory as handoff",
+  "component_file_pins": {
+    "DOT-HARDWARE-SYNC-EVIDENCE/README.md": {
+      "bytes": 9769,
+      "sha256": "fbc16f74e637ac88112a503f9232f8c61d861ff9eb79756683e4836e804a07ff"
+    },
+    "DOT-HARDWARE-SYNC-EVIDENCE/SHA256SUMS.txt": {
+      "bytes": 327,
+      "sha256": "938dccabdf8d080706a7b3c266d294e4bcc18e06db4f7c4d2517bedc2dc840fa"
+    },
+    "DOT-HARDWARE-SYNC-EVIDENCE/evidence.json": {
+      "bytes": 12746,
+      "sha256": "b23651767810f0ce23aaf7d27c131b94d5e079bc6c949f213a54a8b84442fb27"
+    },
+    "DOT-HARDWARE-SYNC-EVIDENCE/verify.log": {
+      "bytes": 392,
+      "sha256": "b8ec767ded95c44a8a4e0d36384b84320888dfa7fc7eba341b2d996b4d4e7094"
+    },
+    "DOT-HARDWARE-SYNC-EVIDENCE/verify_sync_evidence.py": {
+      "bytes": 13392,
+      "sha256": "eb2fd2b92355ea2da75a823e87c67cdc273a3faf49a671d8e6e124d7042aaf69"
+    },
+    "DOT-SAMPLE-REPORT-ATTRIBUTION/REPORT.md": {
+      "bytes": 6041,
+      "sha256": "b4e79072195c868f3f787e5b443fd6f77aa73c125b9158fe5e52149225784b03"
+    },
+    "DOT-SAMPLE-REPORT-ATTRIBUTION/SHA256SUMS.txt": {
+      "bytes": 325,
+      "sha256": "e5f1d1335f528cb65f0d358115283684bfc9a206a76c495124595742b103a9c7"
+    },
+    "DOT-SAMPLE-REPORT-ATTRIBUTION/evidence.json": {
+      "bytes": 11457,
+      "sha256": "638b880139b627f6e32749965e73ad5bebb9ebafbcac87ac7a06ae631eec1f23"
+    },
+    "DOT-SAMPLE-REPORT-ATTRIBUTION/verify.log": {
+      "bytes": 155,
+      "sha256": "c31a9f53e6f57700472788d6eaed7034a411b425e824632089d825f8cc5c86db"
+    },
+    "DOT-SAMPLE-REPORT-ATTRIBUTION/verify_attribution.py": {
+      "bytes": 8771,
+      "sha256": "d3d2e16083c2b1a13ca1992a86da0d872c075ea43fb985349789588eed6cb8fc"
+    },
+    "ORDINARY-INPUT-SERVICE-REFERENCE/REPORT.md": {
+      "bytes": 4654,
+      "sha256": "a3107bd075ebdea9c81f9ffc0ebbbe67763debea8f8a351ac5d3764246f27408"
+    },
+    "ORDINARY-INPUT-SERVICE-REFERENCE/evidence.json": {
+      "bytes": 8417,
+      "sha256": "fcf8e6ecdf3bf203628258b5eca0810274548c5d5cac22d52888e6f5219adc2f"
+    },
+    "ORDINARY-INPUT-SERVICE-REFERENCE/service_reference.py": {
+      "bytes": 14229,
+      "sha256": "1dca907191eb325943128cfa91c33908fd389dbb4e8d06a9567468527f2487f9"
+    },
+    "ORDINARY-INPUT-SERVICE-REFERENCE/verify.log": {
+      "bytes": 372,
+      "sha256": "f1efc00690b2304839eb53afe2f88ecb46f2e60603a4930e5d4ab1f096c0ac30"
+    },
+    "ORDINARY-INPUT-SERVICE-REFERENCE/verify_service_reference.py": {
+      "bytes": 9348,
+      "sha256": "9efb16631ee565456aec18aa9d1035f509867432709d69ffc9291ef269121e1b"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/PUBLIC-API-PROVENANCE.json": {
+      "bytes": 3417,
+      "sha256": "b28b38b174235a9db167d929dbe19dc5145a36382e3ac3ce8318c872fd99ed88"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/REPORT.md": {
+      "bytes": 10785,
+      "sha256": "ab8aa7b845342943cd2376208768e9ceec0cf2bb8075a38c5c0cc86e7e22edf9"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/SHA256SUMS.txt": {
+      "bytes": 500,
+      "sha256": "40ca4a41488300bdedc1789465427dd71ce55593a457218005664c156aa3f414"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/evidence.json": {
+      "bytes": 3468,
+      "sha256": "456b4f263a5867f4bc93d7238570b5f4402c17e9cd03abe9052d63313b2f809a"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/public_adapter.py": {
+      "bytes": 11562,
+      "sha256": "1adc105d45b7a8d9c6c3e06a71564a9063612faa0da4150de83a0dcca6f07741"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/verify.log": {
+      "bytes": 202,
+      "sha256": "627b600939a9672bd738152f877cfdf790049ebf012316ad1a46547008e337d1"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/verify_adapter.py": {
+      "bytes": 7954,
+      "sha256": "c217e2d0b10c4f507e32a10ccb392d0e70486e3594fbd0c0a1d6b1b581d94375"
+    },
+    "RECEIVER-SOFTWARE-SYNC-EVIDENCE/README.md": {
+      "bytes": 8404,
+      "sha256": "572315cefa701a2427ab0a7f9648d2e49836d4deb5b796b870aeb2ec439ec03b"
+    },
+    "RECEIVER-SOFTWARE-SYNC-EVIDENCE/SHA256SUMS.txt": {
+      "bytes": 508,
+      "sha256": "c8e3abd5a7e4302db4d83cfaf9f4fc58d2b70cd049db52cdd730add7a44a82b3"
+    },
+    "RECEIVER-SOFTWARE-SYNC-EVIDENCE/native-evidence.json": {
+      "bytes": 1683,
+      "sha256": "29f287d53748513ac8a0dbdcb1b8e4f9578c00fbc73cee60c2554f1b24e0594f"
+    },
+    "RECEIVER-SOFTWARE-SYNC-EVIDENCE/scope.json": {
+      "bytes": 2993,
+      "sha256": "991f27627fec6536fdd7847394b79b9ae0f03fd34057a1cf7b0e537dd0ac29b0"
+    },
+    "RECEIVER-SOFTWARE-SYNC-EVIDENCE/software_sync_native.py": {
+      "bytes": 5518,
+      "sha256": "099f688db93db29c090214863b54fe6a6c40d20018d7f6b05c4fd2c678441999"
+    },
+    "RECEIVER-SOFTWARE-SYNC-EVIDENCE/static-evidence.json": {
+      "bytes": 3540,
+      "sha256": "f678654bbd2c1294f6f2572c38a91a8db6170f0b491f61f7fa533b267195da97"
+    },
+    "RECEIVER-SOFTWARE-SYNC-EVIDENCE/verify_evidence.py": {
+      "bytes": 3630,
+      "sha256": "ed4819ad605b7d7ba3085b184fe612e2e8a68ab62a4e1c60e137649c1b8168f6"
+    },
+    "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/PUBLIC-TIMER-API.json": {
+      "bytes": 1322,
+      "sha256": "c8093d2c11d826cb10d48afcedec601b7bfa365d96be5b410a129c5f09314c04"
+    },
+    "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/REPORT.md": {
+      "bytes": 9452,
+      "sha256": "a3b72f1b2b578e5fab6d098f0417d0dfd51790e8ed064b6a24295548b2099340"
+    },
+    "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/SHA256SUMS.txt": {
+      "bytes": 498,
+      "sha256": "b7b0d2df369ea8d3a448a8935c87ec81919bce728e23e7f75bfd58299be85b0c"
+    },
+    "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/evidence.json": {
+      "bytes": 1549,
+      "sha256": "7727d8f7611fccc7e9b816fb9b1eab1d0748685d4b56f86ce24d4d1da313e1da"
+    },
+    "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/single_timer.py": {
+      "bytes": 13015,
+      "sha256": "b306b76d691c8980e01652178dc4cb2c3722183b02ba3826436b0a00ac76467a"
+    },
+    "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/verify.log": {
+      "bytes": 177,
+      "sha256": "4a71077d2a859eb9154b853f7224a46ec03b3e23c1f9f3ff963455ad606d92de"
+    },
+    "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/verify_single_timer.py": {
+      "bytes": 9645,
+      "sha256": "b4030617b07beda8875ee90df74385d768f18ee23b335c62ad8448dd18d3d37f"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/PUBLIC-CLOCK-API.json": {
+      "bytes": 1280,
+      "sha256": "d80908da58e3186810beff985ab0b9be544cd41da7f2d21661324f6a033cacdf"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/REPORT.md": {
+      "bytes": 9988,
+      "sha256": "f8e6397769bf64a76850cdea857d062ce74416861b1f5780a0883d2504278c94"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/SHA256SUMS.txt": {
+      "bytes": 500,
+      "sha256": "69f74991112121a3fc158fece911ffa4fe5ee372cf0d1fe9efe8de1b99b697a6"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py": {
+      "bytes": 14030,
+      "sha256": "f8bf1c724fc7d300e1ea39d32bd11e1a2f0abbe56efd690f0eae1f543cb81438"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/evidence.json": {
+      "bytes": 1559,
+      "sha256": "1015cc036acb63222e6c5bdce7523e31af4cccaf381da58547aa5b4d66b981d5"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/verify.log": {
+      "bytes": 132,
+      "sha256": "e7792be11e7817530efad0fce86c12cdd181aeafac6421bea7bd9dfcd78fad03"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/verify_deadline.py": {
+      "bytes": 9308,
+      "sha256": "2daa42dbcf51b82585ee047dd91069be632349e89dd7a9ca7489dcd76c439694"
+    }
+  },
+  "component_files_count": 43,
+  "component_prior_manifests": {
+    "DOT-HARDWARE-SYNC-EVIDENCE": {
+      "manifest_sha256": "938dccabdf8d080706a7b3c266d294e4bcc18e06db4f7c4d2517bedc2dc840fa",
+      "verified_rows": 4
+    },
+    "DOT-SAMPLE-REPORT-ATTRIBUTION": {
+      "manifest_sha256": "e5f1d1335f528cb65f0d358115283684bfc9a206a76c495124595742b103a9c7",
+      "verified_rows": 4
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE": {
+      "manifest_sha256": "40ca4a41488300bdedc1789465427dd71ce55593a457218005664c156aa3f414",
+      "verified_rows": 6
+    },
+    "RECEIVER-SOFTWARE-SYNC-EVIDENCE": {
+      "manifest_sha256": "c8e3abd5a7e4302db4d83cfaf9f4fc58d2b70cd049db52cdd730add7a44a82b3",
+      "verified_rows": 6
+    },
+    "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE": {
+      "manifest_sha256": "b7b0d2df369ea8d3a448a8935c87ec81919bce728e23e7f75bfd58299be85b0c",
+      "verified_rows": 6
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE": {
+      "manifest_sha256": "69f74991112121a3fc158fece911ffa4fe5ee372cf0d1fe9efe8de1b99b697a6",
+      "verified_rows": 6
+    }
+  },
+  "components": [
+    {
+      "api": {
+        "AcceptedEightByte": [],
+        "Opportunity": [],
+        "OrdinaryInputService": [
+          "intake",
+          "service",
+          "terminal",
+          "change_rate",
+          "tick",
+          "phase_hint",
+          "begin_transition",
+          "cancel_transition",
+          "interrupt",
+          "finish_transition",
+          "snapshot"
+        ],
+        "Token": [],
+        "UnifiedOwner": [
+          "intake"
+        ]
+      },
+      "commands": [
+        "python -B verify_service_reference.py"
+      ],
+      "component": "I",
+      "dependencies": "One actual logical owner; sibling W160, wheel owner, receiver rate divisors and owner contract; do not create a second receiver queue. Pure Python 3.13.16 reference.",
+      "evidence": "evidence.json",
+      "evidence_assertions": {
+        "case_count": 3,
+        "device_adapter_present": false,
+        "hardware_latency_measured": false,
+        "model_only": true,
+        "one_owner_queue": true
+      },
+      "files": [
+        "service_reference.py",
+        "verify_service_reference.py",
+        "REPORT.md",
+        "evidence.json",
+        "verify.log"
+      ],
+      "kind": "pure host ordinary report owner reference",
+      "log": "verify.log",
+      "path": "ORDINARY-INPUT-SERVICE-REFERENCE",
+      "recorded_outcome": "3 integrated deterministic groups; reuses prior W160 8, wheel idle owner 10, receiver rate transition 5 (not new independent tests)",
+      "report": "REPORT.md",
+      "source": "service_reference.py"
+    },
+    {
+      "api": {
+        "Lease": [],
+        "LinkResult": [],
+        "OwnerBridge": [
+          "intake",
+          "pump",
+          "handle",
+          "accept_copied_event",
+          "capacity_event",
+          "stop",
+          "restart_drained",
+          "snapshot"
+        ],
+        "PublicClassAdapter": [
+          "start_epoch",
+          "close",
+          "capacity_event",
+          "eligible",
+          "offer",
+          "request",
+          "take",
+          "settled"
+        ],
+        "ReleasedEvent": []
+      },
+      "commands": [
+        "python -B verify_adapter.py"
+      ],
+      "component": "II",
+      "dependencies": "OwnerBridge internally constructs one OrdinaryInputService at 8000. Requires actual own standard class/endpoint and public port alloc-copy/enqueue/free, legitimate exact request callback and release semantics. No second service owner.",
+      "evidence": "evidence.json",
+      "evidence_assertions": {
+        "case_count": 6,
+        "compiled_C": false,
+        "fixture_clock_not_physical": true,
+        "host_delivery_not_measured": true,
+        "no_device": true,
+        "no_firmware": true
+      },
+      "files": [
+        "public_adapter.py",
+        "verify_adapter.py",
+        "REPORT.md",
+        "evidence.json",
+        "PUBLIC-API-PROVENANCE.json",
+        "verify.log",
+        "SHA256SUMS.txt"
+      ],
+      "kind": "pure host public standard USB class ownership adapter reference, direct 8K only",
+      "log": "verify.log",
+      "path": "PUBLIC-USB-INPUT-ADAPTER-REFERENCE",
+      "recorded_outcome": "6/6 adapter cases and 3 repeated existing unified owner groups; C not compiled",
+      "report": "REPORT.md",
+      "source": "public_adapter.py"
+    },
+    {
+      "api": {
+        "ClockBudget": [],
+        "Decision": [],
+        "Opportunity": [],
+        "Plan": [],
+        "SampleReady": [],
+        "Scheduler": [
+          "consider",
+          "alarm",
+          "baseline_due",
+          "sample_ready",
+          "change_mode",
+          "cancel"
+        ],
+        "Slot": [],
+        "StartPermit": []
+      },
+      "commands": [
+        "python -B verify_deadline.py"
+      ],
+      "component": "III",
+      "dependencies": "Caller owns actual source slot and permission, same monotonic clock and actual service deadline. SampleReady is opaque bytes, not automatic HID acceptance; delegate to existing owner once.",
+      "evidence": "evidence.json",
+      "evidence_assertions": {
+        "case_count": 9,
+        "firmware_generated": false,
+        "physical_latency_observed": false,
+        "qualified_source_and_service_deadline_fixture_only": true,
+        "real_device_access": false,
+        "same_clock_fixture": true
+      },
+      "files": [
+        "deadline_reference.py",
+        "verify_deadline.py",
+        "REPORT.md",
+        "evidence.json",
+        "PUBLIC-CLOCK-API.json",
+        "verify.log",
+        "SHA256SUMS.txt"
+      ],
+      "kind": "pure host optional advance-only sample scheduling reference",
+      "log": "verify.log",
+      "path": "SOFTWARE-SAMPLE-DEADLINE-REFERENCE",
+      "recorded_outcome": "9/9 groups including seven ordinary cancellation contrasts; no physical timing",
+      "report": "REPORT.md",
+      "source": "deadline_reference.py"
+    },
+    {
+      "api": {
+        "Arm": [],
+        "Cadence": [
+          "wheel_every",
+          "due"
+        ],
+        "SingleTimerMux": [
+          "slot",
+          "offer_plan",
+          "wake",
+          "sample_ready",
+          "mode_change"
+        ],
+        "TimerContract": [
+          "supported"
+        ]
+      },
+      "commands": [
+        "python -B verify_single_timer.py"
+      ],
+      "component": "IV",
+      "dependencies": "Own software timer and exact original cadence; SingleTimerMux already owns Scheduler, do not run independent III in parallel. Source adapter methods motion/maintenance/wheel/advance/handoff. Wake hint only, real worker time.",
+      "evidence": "evidence.json",
+      "evidence_assertions": {
+        "actual_device_access": false,
+        "case_count": 9,
+        "firmware_generated": false,
+        "ordinary_source_same_clock_fixture_only": true,
+        "physical_latency_observed": false
+      },
+      "files": [
+        "single_timer.py",
+        "verify_single_timer.py",
+        "REPORT.md",
+        "evidence.json",
+        "PUBLIC-TIMER-API.json",
+        "verify.log",
+        "SHA256SUMS.txt"
+      ],
+      "kind": "pure host alternative single-timer scheduler adapter wrapping III",
+      "log": "verify.log",
+      "path": "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE",
+      "recorded_outcome": "9/9 groups incl. 3\u00d724 cadence comparisons and 5 cancellation controls (included)",
+      "report": "REPORT.md",
+      "source": "single_timer.py"
+    },
+    {
+      "api": {},
+      "commands": [
+        "python -B verify_sync_evidence.py"
+      ],
+      "component": "E1",
+      "dependencies": "Existing scoped ordinary stock auto-C, known published ordinary evidence; no device or new native simulation.",
+      "evidence": "evidence.json",
+      "evidence_assertions": {
+        "actual_physical_latency_measured": false,
+        "firmware_generated": false,
+        "hard_sensorlock_or_framesync_verified": false,
+        "new_hardware_per_frame_source_proved": false,
+        "new_supported_sensor_phase_actuator_proved": false,
+        "real_device_access": false
+      },
+      "files": [
+        "verify_sync_evidence.py",
+        "README.md",
+        "evidence.json",
+        "verify.log",
+        "SHA256SUMS.txt"
+      ],
+      "kind": "previous bounded ordinary code/evidence audit, no hardware control",
+      "log": "verify.log",
+      "path": "DOT-HARDWARE-SYNC-EVIDENCE",
+      "recorded_outcome": "8 known ordinary C roots, 23 scoped markers, 25 source pins, repeated metadata output; no new hardware source/control",
+      "report": "README.md",
+      "source": "verify_sync_evidence.py"
+    },
+    {
+      "api": {},
+      "commands": [
+        "python -B verify_attribution.py"
+      ],
+      "component": "E2",
+      "dependencies": "Pinned existing stock/W134 ordinary native fixture/approved local code, Capstone/Unicorn and already available exact files; no device, no physical timing. Review before running.",
+      "evidence": "evidence.json",
+      "evidence_assertions": {
+        "firmware_generated": false,
+        "physical_SOF_or_latency_or_sensor_exposure_proven": false,
+        "real_device_access": false,
+        "total_native_W134_cases": 2,
+        "total_native_init_controls": 2,
+        "unique_token_per_sample": false
+      },
+      "files": [
+        "verify_attribution.py",
+        "REPORT.md",
+        "evidence.json",
+        "verify.log",
+        "SHA256SUMS.txt"
+      ],
+      "kind": "previous bounded ordinary stock/W134 native attribution fixture",
+      "log": "verify.log",
+      "path": "DOT-SAMPLE-REPORT-ATTRIBUTION",
+      "recorded_outcome": "2 native init controls and 2 W134 two-sample cases; repeated status token is not unique sample ID; native fixture only",
+      "report": "REPORT.md",
+      "source": "verify_attribution.py"
+    },
+    {
+      "api": {},
+      "commands": [
+        "python -B software_sync_native.py",
+        "python -B verify_evidence.py"
+      ],
+      "component": "E3",
+      "dependencies": "Exact known original Crystal CPURAD image and pinned local ordinary native fixture, already-available Capstone/Unicorn; R38 exact image not verified. Use prior report commands only in reviewed environment.",
+      "evidence": "native-evidence.json",
+      "evidence_assertions": {
+        "device_access": false,
+        "model_only": true,
+        "native_groups": 2,
+        "physical_tested": false
+      },
+      "files": [
+        "software_sync_native.py",
+        "verify_evidence.py",
+        "README.md",
+        "native-evidence.json",
+        "static-evidence.json",
+        "scope.json",
+        "SHA256SUMS.txt"
+      ],
+      "kind": "previous bounded ordinary stock receiver CPURAD native software evidence",
+      "log": null,
+      "path": "RECEIVER-SOFTWARE-SYNC-EVIDENCE",
+      "recorded_outcome": "2 native fixture groups: actual allocator/unref + ordinary successor; generic software SOF lower-rate saturating credit, no physical transport",
+      "report": "README.md",
+      "source": "software_sync_native.py"
+    }
+  ],
+  "current_status": {
+    "actual_software_sync_deployed": false,
+    "complete_ORCUS_adapter_exists": false,
+    "device_access": false,
+    "firmware_generated": false,
+    "hardware_sensorlock_or_framesync_verified": false,
+    "physical_latency_or_lowest_latency_verified": false,
+    "reference_C_compiled": false,
+    "software_reference_code_exists": true
+  },
+  "distinct_direct_declared_dependencies": 18,
+  "evidence_required": [
+    {
+      "actual_ORCUS_proven": false,
+      "fallback": "No deployment of reference into opaque or unverified image.",
+      "id": "ordinary_owned_build_and_API",
+      "required": "Complete legally owned ordinary application/driver source and supported API for target, actual class endpoint and one owner, conformance and rebuild/recovery contract"
+    },
+    {
+      "actual_ORCUS_proven": false,
+      "fallback": "Keep existing cadence and normal input; no fabricated event, no extra/read/skip from phase hint.",
+      "id": "sample_identity_and_ingress",
+      "required": "Same-epoch accepted acquisition identity, actual callback, source ownership retained on refusal; distinct common event ordinal and exact one report representation"
+    },
+    {
+      "actual_ORCUS_proven": false,
+      "fallback": "Retain unaccepted or uncertain owner; no automatic retry, no old buffer reuse or new epoch on unknown.",
+      "id": "transport_accept_release_terminal",
+      "required": "Definitive submission status, unique report/attempt/connection identity, true matching completion and independent exact buffer release; genuine next local capacity event; no host-consumption inference"
+    },
+    {
+      "actual_ORCUS_proven": false,
+      "fallback": "No optional advance; keep nominal115 and immediate normal source handoff.",
+      "id": "measured_deadline_and_clock",
+      "required": "Actual same-monotonic-clock service opportunity, timestamp uncertainty and validated worst path+jitter+safety bounds; actual worker now, not nominal interrupt timestamp"
+    },
+    {
+      "actual_ORCUS_proven": false,
+      "fallback": "Do not enable mux or replace timer. 32us tick-only source cannot represent original115 exactly.",
+      "id": "independent_advance_and_timer",
+      "required": "Supported same-slot advance permit with atomic accepted/rejected result, valid minimum intervals, exact normal115 grid and ordinary lane order, proven rearm/dispatch bound"
+    },
+    {
+      "actual_ORCUS_proven": false,
+      "fallback": "Cancel only uncommitted optional plans, preserve existing source/owner, prevent unproved transition.",
+      "id": "recovery_generation",
+      "required": "Known source quiescence/neutral state, logical and storage settlement of old attempt, exact old callback/cancel outcome, no stale token or descriptor reuse before release"
+    },
+    {
+      "actual_ORCUS_proven": false,
+      "fallback": "Label as ordinary software timing only; no hardware lock claims.",
+      "id": "physical_sensorlock",
+      "required": "Independent calibrated actual exposure identity incl low/zero movement, same actual USB/wireless timebase and supported measured phase control/recovery"
+    },
+    {
+      "actual_ORCUS_proven": false,
+      "fallback": "Keep known stock ordinary successful path; no new 8K retry-ready assumption, no arbitrary lower-rate grid.",
+      "id": "receiver_real_branch_and_benchmark",
+      "required": "Actual receiver version and active legal mode, real ordinary source/accept/completion and host transaction timing together; preserve earliest legal credit, compare actual current receiver"
+    },
+    {
+      "actual_ORCUS_proven": false,
+      "fallback": "No new flashable package or automatic update from reference.",
+      "id": "validated_deployment",
+      "required": "Compile actual authorized application source, bounded timing, no loss/duplication, controlled recovery and acceptance on actual target, validated safe release and rollback before any deployment"
+    }
+  ],
+  "existing_regressions_read_not_rerun": true,
+  "fallback_policy": "Preserve existing native ordinary baseline and safe ownership; no fabricated ready, sample, timing, forced retry, phase-gating of actual data, duplicate owner, guessed hardware/resource configuration or unsafe deployment.",
+  "four_runtime_reference_modules_only": true,
+  "interface_integration_cautions": [
+    "Use exactly one OrdinaryInputService instance or OwnerBridge (latter internally constructs it for direct 8K). No parallel owner/FIFO.",
+    "Scheduler is optional; SingleTimerMux already wraps it, not a second independent planner.",
+    "Transport Opportunity and deadline Opportunity are distinct types/serial namespaces, not interchangeable.",
+    "Slot.ordinal is not the common button/wheel/motion owner ordinal; map only actual accepted source input, once, with intact payload. SampleReady payload is opaque until validated by normal source handling.",
+    "Scheduler ordinary_handoff expects a definitive literal bool ownership acknowledgment; do not use Intake enum truthiness as acceptance. Duplicate success only after verified exact same event already owned.",
+    "Receiver native stock 4K saturated service credit is not equivalent to no-bank low-rate reference; preserve existing earliest-eligible behavior absent evidence and compare separately.",
+    "Current W134 ordinary motion queue is 8x4-byte signed XY with per-slot 4-bit state plus short-lived handoff token, not older 8x10-byte candidate and not a unique timestamp/frame ID."
+  ],
+  "links_point_to_existing_sibling_sources": true,
+  "result_scope": "Unified documentation and manifest of previously verified references, not a new code integration, test rerun, compiled firmware, physical measurement or proof of lowest latency.",
+  "schema": "ORCUS-ordinary-software-sync-handoff-v1",
+  "source_module_declared_pins": {
+    "DOT-SAMPLE-REPORT-ATTRIBUTION/evidence.json": {
+      "referenced_by": [
+        "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py"
+      ],
+      "sha256": "638b880139b627f6e32749965e73ad5bebb9ebafbcac87ac7a06ae631eec1f23"
+    },
+    "ORDINARY-INPUT-SERVICE-REFERENCE/evidence.json": {
+      "referenced_by": [
+        "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/public_adapter.py"
+      ],
+      "sha256": "fcf8e6ecdf3bf203628258b5eca0810274548c5d5cac22d52888e6f5219adc2f"
+    },
+    "ORDINARY-INPUT-SERVICE-REFERENCE/service_reference.py": {
+      "referenced_by": [
+        "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/public_adapter.py",
+        "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py"
+      ],
+      "sha256": "1dca907191eb325943128cfa91c33908fd389dbb4e8d06a9567468527f2487f9"
+    },
+    "ORDINARY-REPORT-LAB/owner_contract.py": {
+      "referenced_by": [
+        "ORDINARY-INPUT-SERVICE-REFERENCE/service_reference.py"
+      ],
+      "sha256": "4a1b42315c5915c88ff903d52527f4a74f86ec0662f9423c82d5fe4af100e3bc"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/REPORT.md": {
+      "referenced_by": [
+        "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py"
+      ],
+      "sha256": "ab8aa7b845342943cd2376208768e9ceec0cf2bb8075a38c5c0cc86e7e22edf9"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/evidence.json": {
+      "referenced_by": [
+        "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py"
+      ],
+      "sha256": "456b4f263a5867f4bc93d7238570b5f4402c17e9cd03abe9052d63313b2f809a"
+    },
+    "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/public_adapter.py": {
+      "referenced_by": [
+        "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py"
+      ],
+      "sha256": "1adc105d45b7a8d9c6c3e06a71564a9063612faa0da4150de83a0dcca6f07741"
+    },
+    "RECEIVER-BUFFER-LIFETIME-DETAIL/README.md": {
+      "referenced_by": [
+        "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/public_adapter.py"
+      ],
+      "sha256": "a7a0d955a0dba722d1ca1a224067e780aa2c8226b1915661a507190ed2f543ee"
+    },
+    "RECEIVER-BUFFER-LIFETIME-DETAIL/native-evidence.json": {
+      "referenced_by": [
+        "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/public_adapter.py"
+      ],
+      "sha256": "3e82c8217df204979da6c3784f2344f9124f27068493e43af2dea39f14a66ded"
+    },
+    "RECEIVER-RATE-TRANSITION-REFERENCE/rate_transition.py": {
+      "referenced_by": [
+        "ORDINARY-INPUT-SERVICE-REFERENCE/service_reference.py"
+      ],
+      "sha256": "2d568876317bd51ff05bbba24117fe384cbe934c8c767a340a13ee0f7b1355e2"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/REPORT.md": {
+      "referenced_by": [
+        "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/single_timer.py"
+      ],
+      "sha256": "f8e6397769bf64a76850cdea857d062ce74416861b1f5780a0883d2504278c94"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py": {
+      "referenced_by": [
+        "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/single_timer.py"
+      ],
+      "sha256": "f8bf1c724fc7d300e1ea39d32bd11e1a2f0abbe56efd690f0eae1f543cb81438"
+    },
+    "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/evidence.json": {
+      "referenced_by": [
+        "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/single_timer.py"
+      ],
+      "sha256": "1015cc036acb63222e6c5bdce7523e31af4cccaf381da58547aa5b4d66b981d5"
+    },
+    "STOCK-ORDINARY-USB-PROVENANCE/REPORT.md": {
+      "referenced_by": [
+        "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/public_adapter.py"
+      ],
+      "sha256": "2959002b3cf01b3597350c6ba633baea26a51e896fd011018432ae746c2d0bf1"
+    },
+    "W159-LAB/REPORT.md": {
+      "referenced_by": [
+        "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py"
+      ],
+      "sha256": "34ac14d89d07f6f22f487f36d8b6905eb4162bb3741c283899895397883fcf70"
+    },
+    "W159-LAB/evidence.json": {
+      "referenced_by": [
+        "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py",
+        "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/single_timer.py"
+      ],
+      "sha256": "06d56be5017ec93b626754ddcf7f65ed5a1ac2c2b173d40ab63f1e45bc4a0de4"
+    },
+    "W160-LAB/event_reference.py": {
+      "referenced_by": [
+        "ORDINARY-INPUT-SERVICE-REFERENCE/service_reference.py",
+        "PUBLIC-USB-INPUT-ADAPTER-REFERENCE/public_adapter.py",
+        "SOFTWARE-SAMPLE-DEADLINE-REFERENCE/deadline_reference.py",
+        "SINGLE-TIMER-SOFTWARE-SYNC-REFERENCE/single_timer.py"
+      ],
+      "sha256": "03da4c0ad0c607709fce28273fddc2355c94ce14cb791b60370fa1a8cf687a2b"
+    },
+    "WHEEL-IDLE-OWNER-REFERENCE/owner_reference.py": {
+      "referenced_by": [
+        "ORDINARY-INPUT-SERVICE-REFERENCE/service_reference.py"
+      ],
+      "sha256": "43f1ea200d68a6ba169c232bb67b4a561aa5491f1ac9710adf486433a5a4eb99"
+    }
+  },
+  "trace_contract": {
+    "correctness_and_latency": "Separate actual sample age and software queue delay from physical sensor exposure and USB delivery; quantify P50/P95/P99/max only on same identity/verified clock data with sample count, missed slots, loss/duplication; compare same ordinary load. Do not infer host app consumption from link success.",
+    "identities": [
+      "device_role_and_active_link",
+      "firmware_identity",
+      "connection_epoch",
+      "applied_configuration_generation",
+      "sample_slot_ordinal",
+      "ordinary_source_event_ordinal",
+      "logical_report_id",
+      "attempt_id",
+      "buffer_lease_identity",
+      "transport_opportunity_serial",
+      "sample_deadline_opportunity_serial"
+    ],
+    "owner_status_fields": [
+      "accepted/rejected/unknown at source",
+      "retained source on refusal",
+      "queue_depth_and_age",
+      "dropped/purged_or_merged_count_with_reason",
+      "accepted/rejected/unknown at transport",
+      "link_success_or_unknown_error",
+      "storage_release_true_or_not_confirmed",
+      "source_quiescence_and_neutral_status",
+      "old_epoch_terminal_and_cancel_proof"
+    ],
+    "schematic_only_not_device_collector": true,
+    "time_fields": [
+      "verified_clock_domain",
+      "actual_monotonic_timestamp",
+      "timestamp_uncertainty",
+      "nominal_sample_due",
+      "actual_source_start_if_accepted",
+      "actual_data_ready",
+      "ordinary_source_admission",
+      "actual_owner_submit_attempt",
+      "driver_accept_result",
+      "actual_link_request_terminal",
+      "exact_buffer_release",
+      "actual_bus_IN_ACK_if_independently_observed"
+    ]
+  }
+}

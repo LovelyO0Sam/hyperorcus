@@ -1,0 +1,574 @@
+{
+  "purpose": "HY41-FRAME-LAB reproducible offline evidence (not firmware, not hardware SensorLock)",
+  "native_w134": {
+    "images": {
+      "stock": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+      "w134": "345e7f4c8359bb689df257109a282a0c5b4edbb2323d905c3e79ef5aeb606620"
+    },
+    "all_regions_identical": true,
+    "all_sensor_traces_identical": true,
+    "native_runs": 240,
+    "w134_0742_values": [
+      "0x14",
+      "0x25",
+      "0x28"
+    ],
+    "native_0153_reads": 0,
+    "bracket_0740": "0x41 -> 0x40 (07:42 written inside bracket)"
+  },
+  "F0_calibration_gate_closed": {
+    "calibration": {
+      "k_us_per_p": null,
+      "b_us": null,
+      "step_uncertainty_us": null,
+      "exposure_mapping_verified": false,
+      "mapping_device": "unknown",
+      "mapping_marker": "unknown",
+      "same_clock_verified": false,
+      "optical_uncertainty_ns": null,
+      "p_nominal": 37,
+      "allowed_p": [
+        20,
+        37,
+        40
+      ]
+    },
+    "block_reasons": [
+      "ORCUS k_us_per_p_unmeasured",
+      "ORCUS frame_offset_unmeasured",
+      "step_uncertainty_above_0.5us",
+      "exposure_mapping_unverified_for_ORCUS",
+      "optical_usb_rf_clock_domain_unverified",
+      "optical_uncertainty_above_500ns"
+    ],
+    "actuator_allowed": false,
+    "results": {
+      "HY41-SAFE": {
+        "policy": "HY41-SAFE",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": null,
+        "p99_abs_err_us": null,
+        "mean_abs_err_us": null,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 30,
+        "reacquire": 30,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "calibration_gate:ORCUS k_us_per_p_unmeasured,ORCUS frame_offset_unmeasured,step_uncertainty_above_0.5us,exposure_mapping_unverified_for_ORCUS,optical_usb_rf_clock_domain_unverified,optical_uncertainty_above_500ns": 970
+        },
+        "reject_counts": {
+          "calibration_gate:ORCUS k_us_per_p_unmeasured,ORCUS frame_offset_unmeasured,step_uncertainty_above_0.5us,exposure_mapping_unverified_for_ORCUS,optical_usb_rf_clock_domain_unverified,optical_uncertainty_above_500ns": 970
+        }
+      },
+      "HY41-UNSAFE-NOGUARD": {
+        "policy": "HY41-UNSAFE-NOGUARD",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": null,
+        "p99_abs_err_us": null,
+        "mean_abs_err_us": null,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 30,
+        "reacquire": 30,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "calibration_gate:ORCUS k_us_per_p_unmeasured,ORCUS frame_offset_unmeasured,step_uncertainty_above_0.5us,exposure_mapping_unverified_for_ORCUS,optical_usb_rf_clock_domain_unverified,optical_uncertainty_above_500ns": 970
+        },
+        "reject_counts": {
+          "calibration_gate:ORCUS k_us_per_p_unmeasured,ORCUS frame_offset_unmeasured,step_uncertainty_above_0.5us,exposure_mapping_unverified_for_ORCUS,optical_usb_rf_clock_domain_unverified,optical_uncertainty_above_500ns": 970
+        }
+      },
+      "HY41-UNSAFE-PAUSE-PROBE": {
+        "policy": "HY41-UNSAFE-PAUSE-PROBE",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": null,
+        "p99_abs_err_us": null,
+        "mean_abs_err_us": null,
+        "long_frame_fault": true,
+        "double_reports": 0,
+        "stop_handled": 30,
+        "reacquire": 30,
+        "bank1_probe_events": 73,
+        "reason_counts": {
+          "calibration_gate:ORCUS k_us_per_p_unmeasured,ORCUS frame_offset_unmeasured,step_uncertainty_above_0.5us,exposure_mapping_unverified_for_ORCUS,optical_usb_rf_clock_domain_unverified,optical_uncertainty_above_500ns": 897,
+          "unsafe_pause_bank1_probe": 73
+        },
+        "reject_counts": {
+          "calibration_gate:ORCUS k_us_per_p_unmeasured,ORCUS frame_offset_unmeasured,step_uncertainty_above_0.5us,exposure_mapping_unverified_for_ORCUS,optical_usb_rf_clock_domain_unverified,optical_uncertainty_above_500ns": 970
+        }
+      },
+      "HY41-UNSAFE-REGRID": {
+        "policy": "HY41-UNSAFE-REGRID",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": null,
+        "p99_abs_err_us": null,
+        "mean_abs_err_us": null,
+        "long_frame_fault": false,
+        "double_reports": 255,
+        "stop_handled": 30,
+        "reacquire": 30,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "calibration_gate:ORCUS k_us_per_p_unmeasured,ORCUS frame_offset_unmeasured,step_uncertainty_above_0.5us,exposure_mapping_unverified_for_ORCUS,optical_usb_rf_clock_domain_unverified,optical_uncertainty_above_500ns": 969,
+          "unsafe_regrid": 1
+        },
+        "reject_counts": {
+          "calibration_gate:ORCUS k_us_per_p_unmeasured,ORCUS frame_offset_unmeasured,step_uncertainty_above_0.5us,exposure_mapping_unverified_for_ORCUS,optical_usb_rf_clock_domain_unverified,optical_uncertainty_above_500ns": 970
+        }
+      }
+    }
+  },
+  "F1_native_p_envelope_transplanted_k": {
+    "k_us_per_p": 1.24888,
+    "b_us": -0.156,
+    "allowed_p": [
+      20,
+      37,
+      40
+    ],
+    "integer_divisor_feasibility": {
+      "evaluable": true,
+      "poll_us": 125.0,
+      "k_us_per_p": 1.24888,
+      "b_us": -0.156,
+      "per_native_p": [
+        {
+          "P": "0x14",
+          "frame_us": 24.8216,
+          "frames_per_poll": 5.03594,
+          "step_envelope": [
+            "0x13",
+            "0x14",
+            "0x15"
+          ],
+          "envelope_frame_us": [
+            23.5727,
+            24.8216,
+            26.0705
+          ]
+        },
+        {
+          "P": "0x25",
+          "frame_us": 46.0526,
+          "frames_per_poll": 2.71429,
+          "step_envelope": [
+            "0x24",
+            "0x25",
+            "0x26"
+          ],
+          "envelope_frame_us": [
+            44.8037,
+            46.0526,
+            47.3014
+          ]
+        },
+        {
+          "P": "0x28",
+          "frame_us": 49.7992,
+          "frames_per_poll": 2.51008,
+          "step_envelope": [
+            "0x27",
+            "0x28",
+            "0x29"
+          ],
+          "envelope_frame_us": [
+            48.5503,
+            49.7992,
+            51.0481
+          ]
+        }
+      ],
+      "best_integer_fit": {
+        "P": "0x14",
+        "frames_per_poll": 5,
+        "frame_us": 24.8216,
+        "abs_error_vs_exact_divisor_us": 0.1784
+      },
+      "note": "Transplanted REF_HD_V k/b shown only as a falsification example, NOT ORCUS measured."
+    },
+    "steady_results": {
+      "HY41-SAFE": {
+        "policy": "HY41-SAFE",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": 18.31618604673713,
+        "p99_abs_err_us": 18.782475300191436,
+        "mean_abs_err_us": 10.869,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 0,
+        "reacquire": 0,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "same_p": 203,
+          "outside_native_p_envelope": 702,
+          "edge_outlier_gate": 95
+        },
+        "reject_counts": {}
+      },
+      "HY41-UNSAFE-NOGUARD": {
+        "policy": "HY41-UNSAFE-NOGUARD",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": 18.31618604673713,
+        "p99_abs_err_us": 18.782475300191436,
+        "mean_abs_err_us": 10.869,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 0,
+        "reacquire": 0,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "same_p": 203,
+          "outside_native_p_envelope": 702,
+          "edge_outlier_gate": 95
+        },
+        "reject_counts": {}
+      },
+      "HY41-UNSAFE-PAUSE-PROBE": {
+        "policy": "HY41-UNSAFE-PAUSE-PROBE",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": 18.31618604673713,
+        "p99_abs_err_us": 18.782475300191436,
+        "mean_abs_err_us": 10.869,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 0,
+        "reacquire": 0,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "same_p": 203,
+          "outside_native_p_envelope": 702,
+          "edge_outlier_gate": 95
+        },
+        "reject_counts": {}
+      },
+      "HY41-UNSAFE-REGRID": {
+        "policy": "HY41-UNSAFE-REGRID",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": 15.56941410666824,
+        "p99_abs_err_us": 15.56941410666824,
+        "mean_abs_err_us": 11.326,
+        "long_frame_fault": false,
+        "double_reports": 277,
+        "stop_handled": 0,
+        "reacquire": 0,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "unretimed_regrid_forbidden": 143,
+          "same_p": 3,
+          "outside_native_p_envelope": 3,
+          "microframe_gap": 851
+        },
+        "reject_counts": {
+          "unretimed_regrid_forbidden": 143,
+          "microframe_gap": 851
+        }
+      }
+    }
+  },
+  "F2_synthetic_safe_envelope": {
+    "k_us_per_p": 1.693405,
+    "b_us": -0.156,
+    "note": "Synthetic calibration/envelope ONLY; demonstrates controller mechanics, NOT ORCUS coefficients.",
+    "steady_50ppm": {
+      "HY41-SAFE": {
+        "policy": "HY41-SAFE",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 626,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": true,
+        "p95_abs_err_us": 1.819405722504598,
+        "p99_abs_err_us": 2.0770793922711164,
+        "mean_abs_err_us": 0.901,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 0,
+        "reacquire": 0,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "actuator_locked_no_qualification": 7,
+          "bounded_step": 626,
+          "same_p": 367
+        },
+        "reject_counts": {}
+      },
+      "HY41-UNSAFE-NOGUARD": {
+        "policy": "HY41-UNSAFE-NOGUARD",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 626,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": true,
+        "p95_abs_err_us": 1.819405722504598,
+        "p99_abs_err_us": 2.0770793922711164,
+        "mean_abs_err_us": 0.901,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 0,
+        "reacquire": 0,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "actuator_locked_no_qualification": 7,
+          "bounded_step": 626,
+          "same_p": 367
+        },
+        "reject_counts": {}
+      },
+      "HY41-UNSAFE-PAUSE-PROBE": {
+        "policy": "HY41-UNSAFE-PAUSE-PROBE",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 626,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": true,
+        "p95_abs_err_us": 1.819405722504598,
+        "p99_abs_err_us": 2.0770793922711164,
+        "mean_abs_err_us": 0.901,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 0,
+        "reacquire": 0,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "actuator_locked_no_qualification": 7,
+          "bounded_step": 626,
+          "same_p": 367
+        },
+        "reject_counts": {}
+      },
+      "HY41-UNSAFE-REGRID": {
+        "policy": "HY41-UNSAFE-REGRID",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": 19.981250000000273,
+        "p99_abs_err_us": 19.981250000000273,
+        "mean_abs_err_us": 19.972,
+        "long_frame_fault": false,
+        "double_reports": 277,
+        "stop_handled": 0,
+        "reacquire": 0,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "unretimed_regrid_forbidden": 143,
+          "actuator_locked_no_qualification": 6,
+          "microframe_gap": 851
+        },
+        "reject_counts": {
+          "unretimed_regrid_forbidden": 143,
+          "microframe_gap": 851
+        }
+      }
+    },
+    "stress_pause_stop_rf": {
+      "HY41-SAFE": {
+        "policy": "HY41-SAFE",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 136,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": true,
+        "p95_abs_err_us": 14.010284735135883,
+        "p99_abs_err_us": 25.025000000023283,
+        "mean_abs_err_us": 4.754,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 30,
+        "reacquire": 30,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "actuator_locked_no_qualification": 14,
+          "bounded_step": 136,
+          "same_p": 250,
+          "rf_slot_slip": 2,
+          "microframe_gap": 568
+        },
+        "reject_counts": {
+          "rf_slot_slip": 2,
+          "microframe_gap": 568
+        }
+      },
+      "HY41-UNSAFE-NOGUARD": {
+        "policy": "HY41-UNSAFE-NOGUARD",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 136,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": true,
+        "p95_abs_err_us": 14.010284735135883,
+        "p99_abs_err_us": 25.025000000023283,
+        "mean_abs_err_us": 4.754,
+        "long_frame_fault": false,
+        "double_reports": 0,
+        "stop_handled": 30,
+        "reacquire": 30,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "actuator_locked_no_qualification": 14,
+          "bounded_step": 136,
+          "same_p": 250,
+          "rf_slot_slip": 2,
+          "microframe_gap": 568
+        },
+        "reject_counts": {
+          "rf_slot_slip": 2,
+          "microframe_gap": 568
+        }
+      },
+      "HY41-UNSAFE-PAUSE-PROBE": {
+        "policy": "HY41-UNSAFE-PAUSE-PROBE",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 23,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": 19.950000000000728,
+        "p99_abs_err_us": 19.981250000000273,
+        "mean_abs_err_us": 5.986,
+        "long_frame_fault": true,
+        "double_reports": 0,
+        "stop_handled": 30,
+        "reacquire": 30,
+        "bank1_probe_events": 73,
+        "reason_counts": {
+          "actuator_locked_no_qualification": 7,
+          "bounded_step": 23,
+          "same_p": 100,
+          "rf_slot_slip": 1,
+          "microframe_gap": 176,
+          "unsafe_pause_bank1_probe": 73,
+          "bank1_dwell_forbidden": 590
+        },
+        "reject_counts": {
+          "rf_slot_slip": 1,
+          "microframe_gap": 177,
+          "bank1_dwell_forbidden": 662
+        }
+      },
+      "HY41-UNSAFE-REGRID": {
+        "policy": "HY41-UNSAFE-REGRID",
+        "steps": 1000,
+        "poll_code": 1,
+        "drift_ppm": 50,
+        "writes": 0,
+        "guard_defers": 0,
+        "bus_busy_skips": 0,
+        "locked_tail": false,
+        "p95_abs_err_us": 25.025000000023283,
+        "p99_abs_err_us": 25.025000000023283,
+        "mean_abs_err_us": 22.266,
+        "long_frame_fault": false,
+        "double_reports": 237,
+        "stop_handled": 30,
+        "reacquire": 30,
+        "bank1_probe_events": 0,
+        "reason_counts": {
+          "unretimed_regrid_forbidden": 138,
+          "actuator_locked_no_qualification": 11,
+          "microframe_gap": 820,
+          "unsafe_regrid": 1
+        },
+        "reject_counts": {
+          "unretimed_regrid_forbidden": 138,
+          "microframe_gap": 821
+        }
+      }
+    }
+  },
+  "fit_frame_model_selftest": {
+    "insufficient": {
+      "fitted": false,
+      "reason": "need_at_least_two_distinct_P_values",
+      "k_us_per_p": null,
+      "b_us": null,
+      "actuator_allowed": false
+    },
+    "two_points": {
+      "fitted": true,
+      "n": 2,
+      "p_values": [
+        20,
+        40
+      ],
+      "k_us_per_p": 1.249,
+      "b_us": -0.16,
+      "residual_rms_us": 0.0,
+      "actuator_allowed": false,
+      "note": "k/b only; exposure mapping, same-clock and <=500ns uncertainty still required"
+    }
+  },
+  "hardware_status": {
+    "sensorlock_verified": false,
+    "frame_sync_verified": false,
+    "orcus_hardware_verified": false,
+    "physical_latency_measured": false,
+    "firmware_emitted": false,
+    "device_accessed": false,
+    "hardware_protection_bypassed": false
+  }
+}

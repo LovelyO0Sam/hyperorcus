@@ -1,0 +1,38 @@
+{
+  "scope": "HyperDrako reference board only, not ORCUS, not W121 common-clock USB input",
+  "commit": "54d2896430812595195869ed84557678c38374e3",
+  "source_paths": [
+    "plan/66-sensor-timing-lab.md",
+    "plan/67-pause-phase-hold.md",
+    "tools/teensy/ko1_swdboot/ko1_swdboot.ino",
+    "work/reg_vs_light.py",
+    "out/rig/reg_0153_p60.json",
+    "out/rig/reg_0153_vs_light_c.json",
+    "out/rig/reg_0153_p75.json"
+  ],
+  "ADC_sample_interval_us_approx": 5.6,
+  "existing_reference_runs": [
+    {
+      "file": "out/rig/reg_0153_p60.json",
+      "runs": 6,
+      "median_fitted_period_us": 73.03366313322,
+      "median_light_fit_residual_us": 1.84122265504
+    },
+    {
+      "file": "out/rig/reg_0153_vs_light_c.json",
+      "runs": 9,
+      "median_fitted_period_us": 81.52786816342,
+      "median_light_fit_residual_us": 1.78749179611
+    },
+    {
+      "file": "out/rig/reg_0153_p75.json",
+      "runs": 4,
+      "median_fitted_period_us": 91.25120484947,
+      "median_light_fit_residual_us": 1.80692220613
+    }
+  ],
+  "W121_compatible_input": false,
+  "reason": "existing derived light+CS reference logs and fits, not a complete externally calibrated ORCUS hardware USB SOF stream. Light ADC sample spacing exceeds W121 timing gate; no authentic source timestamps were reconstructed from predicted/fitted grids.",
+  "SensorLock_verified": false,
+  "ORCUS_hardware_verified": false
+}

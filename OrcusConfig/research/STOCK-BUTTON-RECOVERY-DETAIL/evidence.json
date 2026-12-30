@@ -1,0 +1,1980 @@
+{
+  "both_images_identical": true,
+  "full_resume_or_across_epoch_ownership_proven": false,
+  "native_per_image": {
+    "cleanup": {
+      "actual_linked_timers_or_running_work_not_executed": true,
+      "after": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "before": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "final_hardware_teardown_not_executed": true,
+      "fresh_virtual_edge_after_cleanup": {
+        "mapped": [],
+        "native_calls": [
+          [
+            "edge",
+            0
+          ]
+        ],
+        "ordinary_reads": [],
+        "ordinary_record": [
+          0,
+          0,
+          0
+        ],
+        "timeout_ticks": [
+          157
+        ]
+      },
+      "idle_native_work_objects_cancelled": true,
+      "original_cancel_calls": [
+        "0x2300a0b0",
+        "0x2300a0e0",
+        "0x2300a110",
+        "0x2300a140",
+        "0x2300a1d0",
+        "0x2300a200",
+        "0x2300a230",
+        "0x2300a260"
+      ]
+    },
+    "indistinguishable_observation": [
+      {
+        "same_level_at_expiry": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            0,
+            1,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 2,
+        "unobservable_intermediate_transitions_not_reconstructed": true
+      },
+      {
+        "same_level_at_expiry": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            0,
+            1,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 3,
+        "unobservable_intermediate_transitions_not_reconstructed": true
+      },
+      {
+        "same_level_at_expiry": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [
+            0
+          ],
+          "ordinary_record": [
+            0,
+            1,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 4,
+        "unobservable_intermediate_transitions_not_reconstructed": true
+      },
+      {
+        "same_level_at_expiry": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [
+            0
+          ],
+          "ordinary_record": [
+            0,
+            1,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 5,
+        "unobservable_intermediate_transitions_not_reconstructed": true
+      },
+      {
+        "same_level_at_expiry": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [
+            0
+          ],
+          "ordinary_record": [
+            0,
+            1,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 6,
+        "unobservable_intermediate_transitions_not_reconstructed": true
+      },
+      {
+        "same_level_at_expiry": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [
+            0
+          ],
+          "ordinary_record": [
+            0,
+            1,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 7,
+        "unobservable_intermediate_transitions_not_reconstructed": true
+      }
+    ],
+    "normal_recovery_sequences": [
+      {
+        "no_new_external_edge_during_two_pending_windows": true,
+        "observations": [
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ],
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              1,
+              1,
+              0
+            ],
+            "timeout_ticks": [
+              219
+            ]
+          },
+          {
+            "mapped": [
+              0
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              1,
+              0,
+              1
+            ],
+            "timeout_ticks": [
+              94
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ],
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              0
+            ],
+            "timeout_ticks": []
+          }
+        ],
+        "rapid": false,
+        "slot": 2
+      },
+      {
+        "no_new_external_edge_during_two_pending_windows": true,
+        "observations": [
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ],
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              1,
+              1,
+              0
+            ],
+            "timeout_ticks": [
+              219
+            ]
+          },
+          {
+            "mapped": [
+              0
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              1,
+              0,
+              1
+            ],
+            "timeout_ticks": [
+              94
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ],
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              0
+            ],
+            "timeout_ticks": []
+          }
+        ],
+        "rapid": false,
+        "slot": 3
+      },
+      {
+        "no_new_external_edge_during_two_pending_windows": true,
+        "observations": [
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ],
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [
+              1
+            ],
+            "ordinary_record": [
+              1,
+              1,
+              0
+            ],
+            "timeout_ticks": [
+              219
+            ]
+          },
+          {
+            "mapped": [
+              0
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [
+              1
+            ],
+            "ordinary_record": [
+              1,
+              0,
+              1
+            ],
+            "timeout_ticks": [
+              94
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ],
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0,
+              0
+            ],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              0
+            ],
+            "timeout_ticks": []
+          }
+        ],
+        "rapid": false,
+        "slot": 4
+      },
+      {
+        "no_new_external_edge_during_two_pending_windows": true,
+        "observations": [
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ],
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [
+              1
+            ],
+            "ordinary_record": [
+              1,
+              1,
+              0
+            ],
+            "timeout_ticks": [
+              219
+            ]
+          },
+          {
+            "mapped": [
+              0
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [
+              1
+            ],
+            "ordinary_record": [
+              1,
+              0,
+              1
+            ],
+            "timeout_ticks": [
+              94
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ],
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0,
+              0
+            ],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              0
+            ],
+            "timeout_ticks": []
+          }
+        ],
+        "rapid": false,
+        "slot": 5
+      },
+      {
+        "no_new_external_edge_during_two_pending_windows": true,
+        "observations": [
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ],
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [
+              1
+            ],
+            "ordinary_record": [
+              1,
+              1,
+              0
+            ],
+            "timeout_ticks": [
+              219
+            ]
+          },
+          {
+            "mapped": [
+              0
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [
+              1
+            ],
+            "ordinary_record": [
+              1,
+              0,
+              1
+            ],
+            "timeout_ticks": [
+              94
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ],
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0,
+              0
+            ],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              0
+            ],
+            "timeout_ticks": []
+          }
+        ],
+        "rapid": false,
+        "slot": 6
+      },
+      {
+        "no_new_external_edge_during_two_pending_windows": true,
+        "observations": [
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ],
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [
+              1
+            ],
+            "ordinary_record": [
+              1,
+              1,
+              0
+            ],
+            "timeout_ticks": [
+              219
+            ]
+          },
+          {
+            "mapped": [
+              0
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [
+              1
+            ],
+            "ordinary_record": [
+              1,
+              0,
+              1
+            ],
+            "timeout_ticks": [
+              94
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ],
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0,
+              0
+            ],
+            "ordinary_record": [
+              0,
+              0,
+              0
+            ],
+            "timeout_ticks": [
+              157
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [
+              0
+            ],
+            "ordinary_record": [
+              0,
+              1,
+              0
+            ],
+            "timeout_ticks": []
+          }
+        ],
+        "rapid": false,
+        "slot": 7
+      },
+      {
+        "no_new_external_edge_during_two_pending_windows": true,
+        "observations": [
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [
+              0
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ],
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              1,
+              0,
+              1
+            ],
+            "timeout_ticks": [
+              94
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ],
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              0
+            ],
+            "timeout_ticks": []
+          }
+        ],
+        "rapid": true,
+        "slot": 2
+      },
+      {
+        "no_new_external_edge_during_two_pending_windows": true,
+        "observations": [
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [
+              0
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                1
+              ],
+              [
+                "continuation",
+                1
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              1,
+              0,
+              1
+            ],
+            "timeout_ticks": [
+              94
+            ]
+          },
+          {
+            "mapped": [
+              1
+            ],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ],
+              [
+                "edge",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              1
+            ],
+            "timeout_ticks": [
+              63
+            ]
+          },
+          {
+            "mapped": [],
+            "native_calls": [
+              [
+                "continuation",
+                0
+              ]
+            ],
+            "ordinary_reads": [],
+            "ordinary_record": [
+              0,
+              1,
+              0
+            ],
+            "timeout_ticks": []
+          }
+        ],
+        "rapid": true,
+        "slot": 3
+      }
+    ],
+    "profile_pending": [
+      {
+        "cache_apply": false,
+        "intended_mapping_generation_and_real_interleavings_unknown": true,
+        "pending_preserved_after_profile_select": true,
+        "release_mapped": {
+          "mapped": [
+            0
+          ],
+          "native_calls": [
+            [
+              "continuation",
+              1
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            1,
+            0,
+            1
+          ],
+          "timeout_ticks": [
+            94
+          ]
+        },
+        "release_recovery": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              1
+            ],
+            [
+              "continuation",
+              1
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            1,
+            1,
+            0
+          ],
+          "timeout_ticks": [
+            219
+          ]
+        }
+      },
+      {
+        "cache_apply": true,
+        "intended_mapping_generation_and_real_interleavings_unknown": true,
+        "pending_preserved_after_profile_select": true,
+        "release_mapped": {
+          "mapped": [
+            0
+          ],
+          "native_calls": [
+            [
+              "continuation",
+              1
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            1,
+            0,
+            1
+          ],
+          "timeout_ticks": [
+            188
+          ]
+        },
+        "release_recovery": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              1
+            ],
+            [
+              "continuation",
+              1
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            1,
+            1,
+            0
+          ],
+          "timeout_ticks": [
+            407
+          ]
+        }
+      }
+    ],
+    "reread_guard": [
+      {
+        "first_read_press_second_read_release": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [
+            0,
+            1
+          ],
+          "ordinary_record": [
+            1,
+            0,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 4,
+        "subsequent_normal_press": {
+          "mapped": [
+            1
+          ],
+          "native_calls": [
+            [
+              "edge",
+              0
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            0,
+            1,
+            1
+          ],
+          "timeout_ticks": [
+            63
+          ]
+        }
+      },
+      {
+        "first_read_press_second_read_release": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [
+            0,
+            1
+          ],
+          "ordinary_record": [
+            1,
+            0,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 5,
+        "subsequent_normal_press": {
+          "mapped": [
+            1
+          ],
+          "native_calls": [
+            [
+              "edge",
+              0
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            0,
+            1,
+            1
+          ],
+          "timeout_ticks": [
+            63
+          ]
+        }
+      },
+      {
+        "first_read_press_second_read_release": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [
+            0,
+            1
+          ],
+          "ordinary_record": [
+            1,
+            0,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 6,
+        "subsequent_normal_press": {
+          "mapped": [
+            1
+          ],
+          "native_calls": [
+            [
+              "edge",
+              0
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            0,
+            1,
+            1
+          ],
+          "timeout_ticks": [
+            63
+          ]
+        }
+      },
+      {
+        "first_read_press_second_read_release": {
+          "mapped": [],
+          "native_calls": [
+            [
+              "continuation",
+              0
+            ]
+          ],
+          "ordinary_reads": [
+            0,
+            1
+          ],
+          "ordinary_record": [
+            1,
+            0,
+            0
+          ],
+          "timeout_ticks": []
+        },
+        "slot": 7,
+        "subsequent_normal_press": {
+          "mapped": [
+            1
+          ],
+          "native_calls": [
+            [
+              "edge",
+              0
+            ]
+          ],
+          "ordinary_reads": [],
+          "ordinary_record": [
+            0,
+            1,
+            1
+          ],
+          "timeout_ticks": [
+            63
+          ]
+        }
+      }
+    ],
+    "timeout_marker_cancellation": {
+      "flags_and_records_after": [
+        [
+          2,
+          256,
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          256,
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      ],
+      "native_cancel_unlink_requests": [
+        587243808,
+        587244000
+      ],
+      "native_positive_work_submit": true,
+      "native_timeout_pending_flags_before": [
+        [
+          2,
+          264,
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        [
+          4,
+          264,
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "physical_timer_and_running_cancel_not_proven": true,
+      "recorded_timeout_insert_requests": [
+        [
+          587243808,
+          63,
+          0
+        ],
+        [
+          587244000,
+          157,
+          0
+        ]
+      ],
+      "timeout_list_never_linked": true
+    },
+    "work_initializers": [
+      [
+        "0x2300a0b0",
+        "0xe06a105"
+      ],
+      [
+        "0x2300a0e0",
+        "0xe06a225"
+      ],
+      [
+        "0x2300a110",
+        "0xe06a359"
+      ],
+      [
+        "0x2300a140",
+        "0xe06a3a9"
+      ],
+      [
+        "0x2300a1d0",
+        "0xe06a3f9"
+      ],
+      [
+        "0x2300a200",
+        "0xe06a451"
+      ],
+      [
+        "0x2300a230",
+        "0xe06a4a9"
+      ],
+      [
+        "0x2300a260",
+        "0xe06a501"
+      ]
+    ]
+  },
+  "physical_callback_delivery_or_switch_timing_proven": false,
+  "pins": {
+    "STOCK-BUTTON-TIMING-DETAIL/evidence.json": "2e564a72e58df7820ca54d779c02a1c46229945c22721c24f9d3365c1d98e35c",
+    "STOCK-BUTTON-TIMING-DETAIL/verify_button_timing.py": "d9fb9c336522c7921a5132bd5fc871c87f1c114d398cda1980141f70c31ad3c6",
+    "W135-LAB/native_differential.py": "16aea710cf61a9f43581bb5c361a0f2fc38665c60f7748137721e0ac5a752ca5",
+    "W146-LAB/check146.py": "0e123bb2b67525dc47d0a3ef1a1e11012a434e4a20c331fa73ff73de4d1be691"
+  },
+  "scope": "known ordinary native CPU; no device, peripheral or firmware write",
+  "static": {
+    "entries": [
+      {
+        "address": "0xe069ca4",
+        "comparison_span_not_function_length": 16,
+        "grade": "N",
+        "meaning": "initialize existing ordinary work object with original callback",
+        "name": "ordinary_button_work_init_0",
+        "sha256": "22dcf79cf535304e9b35f292a5ebd82915703636dfc7e23c9cd01e2f9a0a0e22",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06a104",
+        "comparison_span_not_function_length": 20,
+        "grade": "B",
+        "meaning": "other original rearm operations not executed",
+        "name": "ordinary_button_alternate_wrapper_0",
+        "sha256": "9e2a25646f8ec8d095ea06cf21084a88aea3dc98b1c875430ae915499e815603",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe069cb4",
+        "comparison_span_not_function_length": 16,
+        "grade": "N",
+        "meaning": "initialize existing ordinary work object with original callback",
+        "name": "ordinary_button_work_init_1",
+        "sha256": "fe97253bc75c50852c5078131dbfafbb4c5509542f4b684deaebf29975622fc9",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06a224",
+        "comparison_span_not_function_length": 20,
+        "grade": "B",
+        "meaning": "other original rearm operations not executed",
+        "name": "ordinary_button_alternate_wrapper_1",
+        "sha256": "cce2243598be44c28a3c356fa309469077e2b4d71cfb95a8315f49d149a46738",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe069cc4",
+        "comparison_span_not_function_length": 16,
+        "grade": "N",
+        "meaning": "initialize existing ordinary work object with original callback",
+        "name": "ordinary_button_work_init_2",
+        "sha256": "511acebccbf0e275b9a8334ddb5ce1fb7d9fca3f7629dea77776fbdd15119f65",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06a358",
+        "comparison_span_not_function_length": 64,
+        "grade": "N+",
+        "meaning": "cached logical observation and compensation",
+        "name": "ordinary_button_continuation_wrapper_2",
+        "sha256": "c2298c7def7255f30be665c17c83d580cac58ab2016bdb785152217eedd3ae39",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe069cd4",
+        "comparison_span_not_function_length": 16,
+        "grade": "N",
+        "meaning": "initialize existing ordinary work object with original callback",
+        "name": "ordinary_button_work_init_3",
+        "sha256": "35c581331e133ed0b7700761a8eea475a95377277db5244e0bc5feaceec42878",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06a3a8",
+        "comparison_span_not_function_length": 64,
+        "grade": "N+",
+        "meaning": "cached logical observation and compensation",
+        "name": "ordinary_button_continuation_wrapper_3",
+        "sha256": "c2298c7def7255f30be665c17c83d580cac58ab2016bdb785152217eedd3ae39",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe069ce4",
+        "comparison_span_not_function_length": 16,
+        "grade": "N",
+        "meaning": "initialize existing ordinary work object with original callback",
+        "name": "ordinary_button_work_init_4",
+        "sha256": "fa940905b61db642fd20eb431f629f258593fb649007036108307659c620831d",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06a3f8",
+        "comparison_span_not_function_length": 76,
+        "grade": "N+",
+        "meaning": "ordinary read boundary, compensation and second-read guard",
+        "name": "ordinary_button_continuation_wrapper_4",
+        "sha256": "5808b548a9b6e32b3802f5984c2451221dfcb5835fa75c713451c4a67c69ce4c",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe069d78",
+        "comparison_span_not_function_length": 16,
+        "grade": "N",
+        "meaning": "initialize existing ordinary work object with original callback",
+        "name": "ordinary_button_work_init_5",
+        "sha256": "b9338c4c44d89e8aed8d0297d2ba25782c684cc50cfdae74f8d4f8bb85a01e9b",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06a450",
+        "comparison_span_not_function_length": 76,
+        "grade": "N+",
+        "meaning": "ordinary read boundary, compensation and second-read guard",
+        "name": "ordinary_button_continuation_wrapper_5",
+        "sha256": "21c3c2d7c29dbf897f919b9850dd9af3f9af28c38030483f1914b1e5fef7bc22",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe069d88",
+        "comparison_span_not_function_length": 16,
+        "grade": "N",
+        "meaning": "initialize existing ordinary work object with original callback",
+        "name": "ordinary_button_work_init_6",
+        "sha256": "7fd763c8f14015700dba00e6724d4b08564bc7fcbd6e8209bb0fd61fd66d6b0d",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06a4a8",
+        "comparison_span_not_function_length": 76,
+        "grade": "N+",
+        "meaning": "ordinary read boundary, compensation and second-read guard",
+        "name": "ordinary_button_continuation_wrapper_6",
+        "sha256": "23c1eb6fefd739cb2ceea2c45896e21d9f74245b5402a75f09fe978af784abcb",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe069e88",
+        "comparison_span_not_function_length": 16,
+        "grade": "N",
+        "meaning": "initialize existing ordinary work object with original callback",
+        "name": "ordinary_button_work_init_7",
+        "sha256": "c2bbf4bcc23b923b3682eea7797672e65ecabf1282c80dc0870256078fa5d4e7",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06a500",
+        "comparison_span_not_function_length": 76,
+        "grade": "N+",
+        "meaning": "ordinary read boundary, compensation and second-read guard",
+        "name": "ordinary_button_continuation_wrapper_7",
+        "sha256": "1b8a4671c4eb46d75a295c1d80aa62f2cef7db55027a8f78186f5fe2acc090f7",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06ab28",
+        "comparison_span_not_function_length": 70,
+        "grade": "S",
+        "meaning": "normal workqueue setup calls all eight original work initializers",
+        "name": "ordinary_button_workqueue_setup",
+        "sha256": "bb125f18745334fbd833af13159424d8c05f77ea6b065afc1d21cad5a24faa64",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe08599e",
+        "comparison_span_not_function_length": 24,
+        "grade": "N+",
+        "meaning": "clear original software work object, store callback and initial flags",
+        "name": "ordinary_work_init",
+        "sha256": "b8ef076ab202b5e7ed74d2266bfb6fd2abec7f4d8d1167596544f5c6ecf5a0b8",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06abe8",
+        "comparison_span_not_function_length": 80,
+        "grade": "N+",
+        "meaning": "cancel eight ordinary work items then clear six normal records",
+        "name": "ordinary_button_stop_cleanup_prefix",
+        "sha256": "791526bdd3ec647f8057b19117588ae3836b5c3767a30aa6f973fa16da48899b",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe0859ba",
+        "comparison_span_not_function_length": 38,
+        "grade": "N+",
+        "meaning": "ordinary timeout cancellation then pending work cancellation; no synchronous join shown",
+        "name": "ordinary_work_cancel",
+        "sha256": "d00e3dc7af275bb4c3962b8b37bf18d814840a732be7c576c6298aa96bebfd84",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe085830",
+        "comparison_span_not_function_length": 30,
+        "grade": "S",
+        "meaning": "clear native timeout-pending marker and request unlink if set",
+        "name": "ordinary_timeout_cancel_prefix",
+        "sha256": "4877bee9573c951aa876e29fe182fe4cb475e811cb52a276b88492b84e677ee9",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe085c28",
+        "comparison_span_not_function_length": 22,
+        "grade": "N+",
+        "meaning": "ordinary timeout cancellation no-link branch exercised; linked timer not executed",
+        "name": "ordinary_timeout_unlink_no_link_boundary",
+        "sha256": "b198b730d410711bbcb17f9ec8675df492fb44b8666718c6b0cc48d035a10582",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe08585c",
+        "comparison_span_not_function_length": 78,
+        "grade": "S",
+        "meaning": "existing queued/running state consulted; cancellation status returned, no join proved",
+        "name": "ordinary_queued_work_cancel_prefix",
+        "sha256": "edb892bb5cbd1c97008fd7605835b4300cf64d03bb843c383fef154caa20ad22",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06d5dc",
+        "comparison_span_not_function_length": 4,
+        "grade": "S",
+        "meaning": "normal shutdown directly calls ordinary button cleanup",
+        "name": "ordinary_shutdown_button_cleanup_call",
+        "sha256": "03aae4763802d065209dd0aac0cb94a9bf37183884d972c16e1b458297ac20d7",
+        "stock_W134_equal": true
+      },
+      {
+        "address": "0xe06ad60",
+        "comparison_span_not_function_length": 54,
+        "grade": "S",
+        "meaning": "eight startup latch/pending bytes initialized; not proof of resume invocation",
+        "name": "ordinary_button_start_init_prefix",
+        "sha256": "192e70b820dc89e052c54570e4d8fc80d950c0d3c64eefda66d90cf973297821",
+        "stock_W134_equal": true
+      }
+    ],
+    "normal_callbacks_native": 6,
+    "normal_stop_callsite_verified": true,
+    "normal_work_cancel_no_synchronous_join_proved": true,
+    "registration_and_cleanup_same_eight_objects": true,
+    "special_callbacks_static_only": 2,
+    "startup_prefix_not_proven_resume_path": true
+  }
+}
+

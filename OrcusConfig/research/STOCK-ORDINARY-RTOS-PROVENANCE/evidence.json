@@ -1,0 +1,443 @@
+{
+  "no_device": true,
+  "no_MMIO": true,
+  "no_firmware_generation": true,
+  "no_unknown_resource_protection_analysis": true,
+  "source_pin_count": 17,
+  "public_source_review": {
+    "commit": "1612683d4010",
+    "files": [
+      {
+        "name": "msgq",
+        "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/msg_q.c",
+        "reviewed_line_regions": "39-62,120-177,206-268,355-380"
+      },
+      {
+        "name": "queue",
+        "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/queue.c",
+        "reviewed_line_regions": "123-191,313-350,378-385"
+      },
+      {
+        "name": "mutex",
+        "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/mutex.c",
+        "reviewed_line_regions": "98-157,198-265"
+      },
+      {
+        "name": "sem",
+        "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/sem.c",
+        "reviewed_line_regions": "85-110,120-151"
+      },
+      {
+        "name": "work",
+        "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/work.c",
+        "reviewed_line_regions": "856-871,910-1026,1038-1051"
+      },
+      {
+        "name": "header",
+        "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/include/zephyr/kernel.h",
+        "reviewed_line_regions": "1343-1363,2443-2460,2524-2547,2946-2988,3585-3677,3771-3825"
+      },
+      {
+        "name": "time",
+        "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/include/zephyr/sys/time_units.h",
+        "reviewed_line_regions": "671-684"
+      },
+      {
+        "name": "libc",
+        "url": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/lib/libc/minimal/source/string/string.c",
+        "reviewed_line_regions": "264-311,319-343"
+      }
+    ],
+    "no_upstream_poll": true,
+    "source_bodies_not_saved_and_no_claim_of_full_source_hash": true
+  },
+  "static": {
+    "spans": [
+      {
+        "alias": "msgq_init",
+        "public_correspondence": "k_msgq_init",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/msg_q.c",
+        "start": "0xe0855fc",
+        "end_exclusive": "0xe08561a",
+        "comparison_span_not_exact_function_size": 30,
+        "sha256": "e45604af2a3b3ccb5c6a5739b5d003bd1ef80dcdcb6b358ed514d279127fa25d",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "msgq_put",
+        "public_correspondence": "z_impl_k_msgq_put",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/msg_q.c",
+        "start": "0xe07d3e0",
+        "end_exclusive": "0xe07d48e",
+        "comparison_span_not_exact_function_size": 174,
+        "sha256": "d854a5f9e4c5c657863b5dea295b054caca1ac86cabddf838e8bb31f65efd3e3",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "msgq_get",
+        "public_correspondence": "z_impl_k_msgq_get",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/msg_q.c",
+        "start": "0xe07d494",
+        "end_exclusive": "0xe07d554",
+        "comparison_span_not_exact_function_size": 192,
+        "sha256": "2163bf9793b6c7762f49895c0835873b2c510485669c30b64efaec6f459b9491",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "msgq_purge",
+        "public_correspondence": "z_impl_k_msgq_purge",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/msg_q.c",
+        "start": "0xe08561a",
+        "end_exclusive": "0xe0856a0",
+        "comparison_span_not_exact_function_size": 134,
+        "sha256": "7de2cfafb767bcd6ae8081f13df4273d0d174d3731975456bd00c48cf1c69ad5",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "source_queue_append",
+        "public_correspondence": "k_queue_append",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/queue.c",
+        "start": "0xe0857d0",
+        "end_exclusive": "0xe0857e6",
+        "comparison_span_not_exact_function_size": 22,
+        "sha256": "9b4d78f0d6900f552f44b4dbe6e915d9f8459481e0ec70dacad61ca7536ead35",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "source_queue_get",
+        "public_correspondence": "z_impl_k_queue_get",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/queue.c",
+        "start": "0xe07d6ec",
+        "end_exclusive": "0xe07d74c",
+        "comparison_span_not_exact_function_size": 96,
+        "sha256": "36454e87aa0a2482083c9ef35738f4eb6afc9b29283a93db6fb61a49027ba151",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "source_queue_peek",
+        "public_correspondence": "z_impl_k_queue_peek_head",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/queue.c",
+        "start": "0xe0857fa",
+        "end_exclusive": "0xe085802",
+        "comparison_span_not_exact_function_size": 8,
+        "sha256": "01c9c48a88c69d5696eca6ca32ff72162c57cb5ff9b158e5a20021f643f90daa",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_USB_mutex_lock",
+        "public_correspondence": "z_impl_k_mutex_lock",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/mutex.c",
+        "start": "0xe07d55c",
+        "end_exclusive": "0xe07d64c",
+        "comparison_span_not_exact_function_size": 240,
+        "sha256": "55b3ba8b08b701c35195f08d544c3f6ce33f7ae144c297439e61691ba0ae0db8",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_USB_mutex_unlock",
+        "public_correspondence": "z_impl_k_mutex_unlock",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/mutex.c",
+        "start": "0xe07d64c",
+        "end_exclusive": "0xe07d6dc",
+        "comparison_span_not_exact_function_size": 144,
+        "sha256": "372bec3a422b862240c450122ef7579b66191777fd7f2b6b9574deb06eeaf0d3",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_SPI_completion_sem_give",
+        "public_correspondence": "z_impl_k_sem_give",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/sem.c",
+        "start": "0xe07d750",
+        "end_exclusive": "0xe07d7b4",
+        "comparison_span_not_exact_function_size": 100,
+        "sha256": "5373fefc2d581e22bcbe9638703da058e5dfc48f3fbb169062c79e49c6703cdd",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_delayable_work_init",
+        "public_correspondence": "k_work_init_delayable",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/work.c",
+        "start": "0xe08599e",
+        "end_exclusive": "0xe0859b6",
+        "comparison_span_not_exact_function_size": 24,
+        "sha256": "b8ef076ab202b5e7ed74d2266bfb6fd2abec7f4d8d1167596544f5c6ecf5a0b8",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_delayable_work_reschedule",
+        "public_correspondence": "k_work_reschedule_for_queue",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/work.c",
+        "start": "0xe07db68",
+        "end_exclusive": "0xe07dbbe",
+        "comparison_span_not_exact_function_size": 86,
+        "sha256": "c743d6b238778d03f4060e7800861bcfe0a0d2e00bf61746327980f1a96d24e8",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_unschedule_helper",
+        "public_correspondence": "unschedule_locked semantic helper",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/work.c",
+        "start": "0xe085830",
+        "end_exclusive": "0xe08584e",
+        "comparison_span_not_exact_function_size": 30,
+        "sha256": "4877bee9573c951aa876e29fe182fe4cb475e811cb52a276b88492b84e677ee9",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_async_delayable_cancel",
+        "public_correspondence": "k_work_cancel_delayable",
+        "grade": "strong",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/kernel/work.c",
+        "start": "0xe0859ba",
+        "end_exclusive": "0xe0859e0",
+        "comparison_span_not_exact_function_size": 38,
+        "sha256": "d00e3dc7af275bb4c3962b8b37bf18d814840a732be7c576c6298aa96bebfd84",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_forward_byte_copy",
+        "public_correspondence": "memcpy-compatible byte fallback",
+        "grade": "compatible",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/lib/libc/minimal/source/string/string.c",
+        "start": "0xe0885fc",
+        "end_exclusive": "0xe088616",
+        "comparison_span_not_exact_function_size": 26,
+        "sha256": "0d5c4b465e140f90dbb75f744244d741b359fc0816fd7970d6c7c850c7dd38ae",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_byte_fill",
+        "public_correspondence": "memset-compatible byte fallback",
+        "grade": "compatible",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/lib/libc/minimal/source/string/string.c",
+        "start": "0xe08864a",
+        "end_exclusive": "0xe08865a",
+        "comparison_span_not_exact_function_size": 16,
+        "sha256": "9b992ee6e518ade6aeccbcc2f9595e3383491ddd472d229742a9aba1ea9f673f",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_rate_timeout_conversion",
+        "public_correspondence": "K_MSEC-like rounding",
+        "grade": "compatible",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/include/zephyr/sys/time_units.h",
+        "start": "0xe06ff10",
+        "end_exclusive": "0xe06ff3a",
+        "comparison_span_not_exact_function_size": 42,
+        "sha256": "b23d9cd81af6572773bf6dbefbb264b5fa6a426ae1e5f41982b359ac6d301526",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_idle_timeout_conversion",
+        "public_correspondence": "K_SECONDS-like rounding",
+        "grade": "compatible",
+        "source": "https://raw.githubusercontent.com/nrfconnect/sdk-zephyr/1612683d4010/include/zephyr/sys/time_units.h",
+        "start": "0xe06d1a0",
+        "end_exclusive": "0xe06d1d4",
+        "comparison_span_not_exact_function_size": 52,
+        "sha256": "ed5a4ffe71e1349f43b4ba0179bfb1f42af54b9334944a13b240921138a97075",
+        "stock_W134_equal": true
+      },
+      {
+        "alias": "ordinary_unsigned_divide_helper",
+        "public_correspondence": "64-bit unsigned division helper; exact toolchain symbol unknown",
+        "grade": "arithmetic_only",
+        "source": null,
+        "start": "0xe0682a8",
+        "end_exclusive": "0xe0682d8",
+        "comparison_span_not_exact_function_size": 48,
+        "sha256": "e7c2d751d9046925354477f754e9329057d9178d47d4d759e34db80df6939efc",
+        "stock_W134_equal": true
+      }
+    ],
+    "distinctive_instruction_checks": 52,
+    "direct_caller_anchors": [
+      {
+        "stock_caller": "0xe07f20e",
+        "target": "0xe0855fc",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe07ef34",
+        "target": "0xe087d84",
+        "W134_same_anchor": false
+      },
+      {
+        "stock_caller": "0xe07ef40",
+        "target": "0xe087d66",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe087d84",
+        "target": "0xe07d3e0",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe087d66",
+        "target": "0xe08561a",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe07ef78",
+        "target": "0xe07d494",
+        "W134_same_anchor": false
+      },
+      {
+        "stock_caller": "0xe06b1a2",
+        "target": "0xe07d494",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe0772f2",
+        "target": "0xe07d494",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe06e010",
+        "target": "0xe0885fc",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe06e018",
+        "target": "0xe0857d0",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0x23002cca",
+        "target": "0x23006880",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe06d7fe",
+        "target": "0xe07d750",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe08304c",
+        "target": "0xe07d55c",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe083168",
+        "target": "0xe07d64c",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe06ff36",
+        "target": "0xe07db68",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe073594",
+        "target": "0xe07db68",
+        "W134_same_anchor": true
+      },
+      {
+        "stock_caller": "0xe06d1d0",
+        "target": "0xe07db68",
+        "W134_same_anchor": true
+      }
+    ],
+    "queue_get_RAM_veneer_confirmed": true,
+    "known_normal_USB_enqueue_lock_unlock_API_slots_and_K_FOREVER_confirmed": true,
+    "public_names_semantic_correspondences_not_elf_symbols": true,
+    "build_config_not_proved": true,
+    "ordinary_msgq_field_offsets": {
+      "msg_size": 8,
+      "max_msgs": 12,
+      "buffer_start": 16,
+      "buffer_end": 20,
+      "read_ptr": 24,
+      "write_ptr": 28,
+      "used_msgs": 32
+    },
+    "ordinary_mutex_offsets": {
+      "owner": 8,
+      "lock_count": 12,
+      "owner_original_priority": 16
+    },
+    "ordinary_sem_offsets": {
+      "count": 8,
+      "limit": 12
+    },
+    "ordinary_delayable_offsets": {
+      "handler": 4,
+      "flags": 12,
+      "timeout_subobject": 16,
+      "scheduled_queue": 40
+    }
+  },
+  "native_stock_W134_equal": true,
+  "small_replay": {
+    "ordinary_sem_give_no_waiter_cases": [
+      {
+        "initial_count": 0,
+        "limit": 1,
+        "new_count": 1,
+        "virtual_no_waiters": true
+      },
+      {
+        "initial_count": 1,
+        "limit": 1,
+        "new_count": 1,
+        "virtual_no_waiters": true
+      },
+      {
+        "initial_count": 1,
+        "limit": 2,
+        "new_count": 2,
+        "virtual_no_waiters": true
+      },
+      {
+        "initial_count": 2,
+        "limit": 2,
+        "new_count": 2,
+        "virtual_no_waiters": true
+      }
+    ],
+    "known_idle_reschedule": {
+      "native_stored_queue_equals_first_argument": true,
+      "native_dwork_equals_second_argument": true,
+      "delayable_flag_after_init": 256,
+      "flags_after_schedule": 264,
+      "positive_timeout_insert_requests": [
+        1875000,
+        9375000
+      ],
+      "prior_timeout_abort_request_count": 1,
+      "flags_after_async_cancel": 256,
+      "actual_callback_and_linked_timeout_not_executed": true
+    }
+  },
+  "previous_role_erratum": {
+    "note": "Prior variables named Rate KNOWN_WORK / KNOWN_QUEUE and Save WORK / QUEUE were reversed in the separate prior fixture naming. Argument observation and requested ticks remain correct; correct roles from public API + native queue store verification.",
+    "rate_queue": "0x2300a8a8",
+    "rate_dwork": "0x2300a958",
+    "rate_ticks": 157,
+    "save_queue": "0x2300ad28",
+    "save_dwork": "0x2300ae08",
+    "save_ticks": 18750,
+    "idle_labels_previously_correct": true
+  },
+  "conclusions": [
+    "Strong ordinary source correspondence, not exact binary-symbol proof or a full source decompile. No CONFIG assumptions beyond observed branches.",
+    "Fixed-message queue copies record into receiver buffer; intrusive source queue moves existing item pointer and does not own payload free by virtue of dequeue.",
+    "Delayed reschedule cancels earlier still-delayed timeout before new scheduling, not a synchronous completion barrier. Cannot prove actual save worker persistence or timing.",
+    "Known ordinary USB enqueue lock uses recursive mutex / infinite timeout thread API; not an ISR-safe shortcut. No change to firmware.",
+    "Direct semaphore take/init ordinary callers not established in scoped evidence; no guesses/extra scan.",
+    "Timeout unit conversion matches K_MSEC/K_SECONDS rounding for supported values; actual running clock and latency unknown; unsigned divide exact compiler source not identified."
+  ]
+}

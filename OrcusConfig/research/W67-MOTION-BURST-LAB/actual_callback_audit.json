@@ -1,0 +1,1162 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "cases": 128,
+  "max_stock_stack": 32,
+  "max_sample_stack": 72,
+  "max_normal_stack": 32,
+  "results": [
+    {
+      "w": 0,
+      "n": 6,
+      "status": 0,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 0,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 0,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 0,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 0,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 0,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 0,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 0,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 1,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 1,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 1,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 1,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 1,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 1,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 1,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 1,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 128,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 128,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 128,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 128,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 128,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 128,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 128,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 128,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 255,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 255,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 255,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 255,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 255,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 255,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 255,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 6,
+      "status": 255,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 0,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 0,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 0,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 0,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 0,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 0,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 0,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 0,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 1,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 1,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 1,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 1,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 1,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 1,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 1,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 1,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 128,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 128,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 128,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 128,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 128,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 128,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 128,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 128,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 255,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 255,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 255,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 255,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 255,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 255,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 255,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 0,
+      "n": 8,
+      "status": 255,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 0,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 0,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 0,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 0,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 0,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 0,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 0,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 0,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 1,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 1,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 1,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 1,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 1,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 1,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 1,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 1,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 128,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 128,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 128,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 128,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 128,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 128,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 128,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 128,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 255,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 255,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 255,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 255,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 255,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 255,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 255,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 6,
+      "status": 255,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 0,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 0,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 0,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 0,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 0,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 0,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 0,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 0,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 1,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 1,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 1,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 1,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 1,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 1,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 1,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 1,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 128,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 128,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 128,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 128,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 128,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 128,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 128,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 128,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 255,
+      "seed": 0,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 255,
+      "seed": 0,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 255,
+      "seed": 1,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 255,
+      "seed": 1,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 255,
+      "seed": 127,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 255,
+      "seed": 127,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 255,
+      "seed": 255,
+      "profile": 0,
+      "stock": 32,
+      "w66": 32
+    },
+    {
+      "w": 1,
+      "n": 8,
+      "status": 255,
+      "seed": 255,
+      "profile": 1,
+      "stock": 32,
+      "w66": 72
+    }
+  ]
+}

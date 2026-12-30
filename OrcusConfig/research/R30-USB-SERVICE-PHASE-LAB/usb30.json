@@ -1,0 +1,398 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "usb_cases": 48,
+  "submit_cases": 144,
+  "rows": [
+    {
+      "mode": 1,
+      "offset": 0,
+      "rc": 0,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 1,
+      "offset": 0,
+      "rc": 0,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 1,
+      "offset": 0,
+      "rc": 1,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 0,
+      "rc": 1,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 3,
+      "rc": 0,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 1,
+      "offset": 3,
+      "rc": 0,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 1,
+      "offset": 3,
+      "rc": 1,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 3,
+      "rc": 1,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 64,
+      "rc": 0,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 1,
+      "offset": 64,
+      "rc": 0,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 1,
+      "offset": 64,
+      "rc": 1,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 64,
+      "rc": 1,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 124,
+      "rc": 0,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 1,
+      "offset": 124,
+      "rc": 0,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 1,
+      "offset": 124,
+      "rc": 1,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 124,
+      "rc": 1,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 125,
+      "rc": 0,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 125,
+      "rc": 0,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 125,
+      "rc": 1,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 125,
+      "rc": 1,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 250,
+      "rc": 0,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 250,
+      "rc": 0,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 250,
+      "rc": 1,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 1,
+      "offset": 250,
+      "rc": 1,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 3,
+      "offset": 0,
+      "rc": 0,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 0,
+      "rc": 0,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 0,
+      "rc": 1,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 0,
+      "rc": 1,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 3,
+      "rc": 0,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 3,
+      "rc": 0,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 3,
+      "rc": 1,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 3,
+      "rc": 1,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 64,
+      "rc": 0,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 64,
+      "rc": 0,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 64,
+      "rc": 1,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 64,
+      "rc": 1,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 124,
+      "rc": 0,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 124,
+      "rc": 0,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 124,
+      "rc": 1,
+      "mask": 0,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 124,
+      "rc": 1,
+      "mask": 1,
+      "accepted": true
+    },
+    {
+      "mode": 3,
+      "offset": 125,
+      "rc": 0,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 3,
+      "offset": 125,
+      "rc": 0,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 3,
+      "offset": 125,
+      "rc": 1,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 3,
+      "offset": 125,
+      "rc": 1,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 3,
+      "offset": 250,
+      "rc": 0,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 3,
+      "offset": 250,
+      "rc": 0,
+      "mask": 1,
+      "accepted": false
+    },
+    {
+      "mode": 3,
+      "offset": 250,
+      "rc": 1,
+      "mask": 0,
+      "accepted": false
+    },
+    {
+      "mode": 3,
+      "offset": 250,
+      "rc": 1,
+      "mask": 1,
+      "accepted": false
+    }
+  ],
+  "receiver_ack_ordinary": 208,
+  "endpoint_cases": 150,
+  "extra_instructions_to_endpoint": [
+    0,
+    17
+  ],
+  "layout": {
+    "edits": [
+      [
+        "0xe0c5754",
+        8
+      ],
+      [
+        "0xe0c575c",
+        116
+      ],
+      [
+        "0xe0b2f72",
+        4
+      ],
+      [
+        "0xe0c5a38",
+        84
+      ],
+      [
+        "0xe0c5b36",
+        52
+      ],
+      [
+        "0xe0c5b6a",
+        20
+      ],
+      [
+        "0xe0c57d0",
+        24
+      ],
+      [
+        "0xe0c41ee",
+        4
+      ],
+      [
+        "0xe0c3b7c",
+        4
+      ]
+    ],
+    "host": 235689820,
+    "submit": 587216974,
+    "completion": 587216052,
+    "head": 84,
+    "tail": 52,
+    "no_rf_tags": true
+  },
+  "no_rf_tags": true,
+  "peripheral_writes": 0
+}

@@ -1,0 +1,11 @@
+{
+  "mock_mmio": true,
+  "pin_mapping_assumed": true,
+  "channel2": [
+    "0x4",
+    "0x4",
+    "0x80000002",
+    "0x80000002"
+  ],
+  "hardware_access": false
+}

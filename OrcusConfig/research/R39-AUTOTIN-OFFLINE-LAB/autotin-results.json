@@ -1,0 +1,202 @@
+{
+  "model_only": true,
+  "results": {
+    "m22": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 22,
+      "n": 24000,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 22.0,
+      "min_lead": 22.0,
+      "slips": {},
+      "faults": {},
+      "zero_slip_95_upper_iid": 0.00012481438810085788,
+      "passed": true
+    },
+    "m16": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 16,
+      "n": 24000,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 16.0,
+      "min_lead": 16.0,
+      "slips": {},
+      "faults": {},
+      "zero_slip_95_upper_iid": 0.00012481438810085788,
+      "passed": true
+    },
+    "m12": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 12,
+      "n": 24000,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 12.0,
+      "min_lead": 12.0,
+      "slips": {},
+      "faults": {},
+      "zero_slip_95_upper_iid": 0.00012481438810085788,
+      "passed": true
+    },
+    "m10": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 10,
+      "n": 24000,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 10.0,
+      "min_lead": 10.0,
+      "slips": {},
+      "faults": {},
+      "zero_slip_95_upper_iid": 0.00012481438810085788,
+      "passed": true
+    },
+    "missing": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 10,
+      "n": 23999,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 10.0,
+      "min_lead": 10.0,
+      "slips": {},
+      "faults": {
+        "missing_or_multiple_motion_in": 1,
+        "target_outside_closed_trace": 1
+      },
+      "zero_slip_95_upper_iid": null,
+      "passed": false
+    },
+    "duplicate": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 10,
+      "n": 24000,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 4.0,
+      "observed_median_lead": 10.0,
+      "min_lead": 10.0,
+      "slips": {},
+      "faults": {
+        "missing_or_multiple_motion_in": 1,
+        "uncovered_token": 1
+      },
+      "zero_slip_95_upper_iid": null,
+      "passed": false
+    },
+    "deadline": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 10,
+      "n": 24000,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 10.0,
+      "min_lead": -1.0,
+      "slips": {
+        "ready_at_or_after_deadline": 1
+      },
+      "faults": {},
+      "zero_slip_95_upper_iid": null,
+      "passed": false
+    },
+    "identity": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 10,
+      "n": 23999,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 10.0,
+      "min_lead": 10.0,
+      "slips": {},
+      "faults": {
+        "target_outside_closed_trace": 1,
+        "uncovered_token": 1
+      },
+      "zero_slip_95_upper_iid": null,
+      "passed": false
+    },
+    "no_ack": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 10,
+      "n": 24000,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 10.0,
+      "min_lead": 10.0,
+      "slips": {
+        "no_ack": 1
+      },
+      "faults": {},
+      "zero_slip_95_upper_iid": null,
+      "passed": false
+    },
+    "skip": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 10,
+      "n": 24000,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 10.0,
+      "min_lead": 10.0,
+      "slips": {
+        "wrong_token": 1
+      },
+      "faults": {},
+      "zero_slip_95_upper_iid": null,
+      "passed": false
+    },
+    "gap": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 10,
+      "n": 24000,
+      "tin_phase_us": 3.0,
+      "max_phase_deviation_us": 0.0,
+      "observed_median_lead": 10.0,
+      "min_lead": 10.0,
+      "slips": {},
+      "faults": {
+        "capture_gap": 1
+      },
+      "zero_slip_95_upper_iid": null,
+      "passed": false
+    },
+    "jitter": {
+      "sensorlock_verified": false,
+      "model_only": true,
+      "port": "synthetic-port",
+      "margin": 10,
+      "n": 24000,
+      "tin_phase_us": 4.5,
+      "max_phase_deviation_us": 1.5,
+      "observed_median_lead": 10.0,
+      "min_lead": 10.0,
+      "slips": {},
+      "faults": {},
+      "zero_slip_95_upper_iid": 0.00012481438810085788,
+      "passed": true
+    }
+  }
+}

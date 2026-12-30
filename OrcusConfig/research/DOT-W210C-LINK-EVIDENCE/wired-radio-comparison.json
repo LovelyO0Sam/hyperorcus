@@ -1,0 +1,89 @@
+{
+  "results": {
+    "radio": {
+      "file": "host-radio-20261229-041615-289.json",
+      "sha256": "cb33b1a0f80a6274fe67beb4c9106a1f2c554d182ee44874d671a4131093c6af",
+      "summary": {
+        "status": "observed_host_arrivals",
+        "events": 98972,
+        "seconds": 14.983,
+        "host_event_rate_hz": 6605.562,
+        "gap_p50_us": 109.5,
+        "gap_p95_us": 340.8,
+        "gap_p99_us": 444.4,
+        "gap_max_us": 68133.1,
+        "gaps_over_250us": 19105,
+        "gaps_over_1000us": 18,
+        "same_tick_intervals": 0,
+        "physical_latency_measured": false,
+        "usb_bus_rate_measured": false
+      },
+      "whole_second_counts": [
+        5741,
+        7655,
+        7672,
+        7651,
+        7126,
+        4006,
+        6275,
+        6501,
+        6129,
+        7152,
+        7657,
+        7613,
+        7670,
+        5962
+      ],
+      "median_whole_second": 7139.0,
+      "min_whole_second": 4006,
+      "max_whole_second": 7672,
+      "percent_gt_250us": 19.303634397954955
+    },
+    "wired": {
+      "file": "host-wired-20261229-041903-882.json",
+      "sha256": "5fa7434415f78399dde1e59d560bda30c8ed35dc618516aa7936d2c85b223765",
+      "summary": {
+        "status": "observed_host_arrivals",
+        "events": 114690,
+        "seconds": 14.966,
+        "host_event_rate_hz": 7663.096,
+        "gap_p50_us": 93.2,
+        "gap_p95_us": 289.8,
+        "gap_p99_us": 351.4,
+        "gap_max_us": 87128.7,
+        "gaps_over_250us": 14099,
+        "gaps_over_1000us": 10,
+        "same_tick_intervals": 0,
+        "physical_latency_measured": false,
+        "usb_bus_rate_measured": false
+      },
+      "whole_second_counts": [
+        6966,
+        7767,
+        7637,
+        7732,
+        7686,
+        7748,
+        7694,
+        7677,
+        7728,
+        7697,
+        7721,
+        7669,
+        7710,
+        7776
+      ],
+      "median_whole_second": 7703.5,
+      "min_whole_second": 6966,
+      "max_whole_second": 7776,
+      "percent_gt_250us": 12.29324521096182
+    }
+  },
+  "wireless_rate_relative_to_wired": 0.8619965089827923,
+  "wireless_p99_extra_us": 93.0,
+  "same_control_conditions_user_reported": true,
+  "physical_latency_measured": false,
+  "usb_bus_rate_measured": false,
+  "release_ready": false,
+  "reason": "wireless host arrival unstable and no measured exposure-to-USB latency; one manual motion window per link"
+}

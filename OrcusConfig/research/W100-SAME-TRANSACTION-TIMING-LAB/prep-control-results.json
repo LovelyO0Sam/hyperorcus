@@ -1,0 +1,7 @@
+{
+  "model_only": true,
+  "valid_lifecycle_cases": 2,
+  "invalid_control_cases": 32,
+  "fallback": 509,
+  "no_control_mmio": true
+}

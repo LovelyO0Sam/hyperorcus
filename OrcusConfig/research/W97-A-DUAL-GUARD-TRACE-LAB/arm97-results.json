@@ -1,0 +1,37 @@
+{
+  "model_only": true,
+  "arm_cases": [
+    {
+      "captured": 0,
+      "armed": true
+    },
+    {
+      "captured": 36,
+      "armed": true
+    },
+    {
+      "captured": 37,
+      "armed": true
+    },
+    {
+      "captured": 38,
+      "armed": false
+    },
+    {
+      "captured": 39,
+      "armed": false
+    },
+    {
+      "captured": 40,
+      "armed": false
+    },
+    {
+      "captured": 41,
+      "armed": false
+    }
+  ],
+  "rollover_compare": [
+    41,
+    41
+  ]
+}

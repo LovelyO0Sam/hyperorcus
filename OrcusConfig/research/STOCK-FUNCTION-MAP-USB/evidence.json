@@ -1,0 +1,597 @@
+{
+  "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "W134_sha256": "345e7f4c8359bb689df257109a282a0c5b4edbb2323d905c3e79ef5aeb606620",
+  "class_maps": [
+    {
+      "name": "mouse",
+      "class_object": "0x23006ff4",
+      "hid_config": "0xe08993c",
+      "report_descriptor_address": "0xe08a09f",
+      "known_registration_descriptor_length": 91,
+      "report_descriptor_sha256": "2508913dd864cf6cfb2132a25fdca1d7e3a5b0e4cef9652698801cb96d937f98",
+      "static_tables": [
+        {
+          "speed_selector": 0,
+          "list_address": "0x2300701c",
+          "interface_template": "0x230079dd",
+          "template_interface": 0,
+          "class_code": 3,
+          "subclass": 1,
+          "protocol": 2,
+          "hid_template_report_length": 0,
+          "endpoint_template_address": "0x230079ef",
+          "template_address_value": "0x81",
+          "max_packet": 8,
+          "interval": 1
+        },
+        {
+          "speed_selector": 1,
+          "list_address": "0x23007008",
+          "interface_template": "0x230079dd",
+          "template_interface": 0,
+          "class_code": 3,
+          "subclass": 1,
+          "protocol": 2,
+          "hid_template_report_length": 0,
+          "endpoint_template_address": "0x230079f6",
+          "template_address_value": "0x81",
+          "max_packet": 8,
+          "interval": 1
+        }
+      ],
+      "report_layout": {
+        "fields": [
+          {
+            "kind": "input",
+            "report_id": 0,
+            "payload_bit_offset": 0,
+            "size_bits": 1,
+            "count": 5,
+            "page": "button",
+            "usage_labels": [],
+            "usage_range": [
+              1,
+              5
+            ],
+            "application": "mouse",
+            "constant": false,
+            "variable": true,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 1
+          },
+          {
+            "kind": "input",
+            "report_id": 0,
+            "payload_bit_offset": 5,
+            "size_bits": 1,
+            "count": 3,
+            "page": "button",
+            "usage_labels": [],
+            "usage_range": null,
+            "application": "mouse",
+            "constant": true,
+            "variable": true,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 1
+          },
+          {
+            "kind": "input",
+            "report_id": 0,
+            "payload_bit_offset": 8,
+            "size_bits": 8,
+            "count": 1,
+            "page": "generic desktop",
+            "usage_labels": [
+              "vertical wheel"
+            ],
+            "usage_range": null,
+            "application": "mouse",
+            "constant": false,
+            "variable": true,
+            "relative": true,
+            "logical_min": -127,
+            "logical_max": 127
+          },
+          {
+            "kind": "input",
+            "report_id": 0,
+            "payload_bit_offset": 16,
+            "size_bits": 16,
+            "count": 2,
+            "page": "generic desktop",
+            "usage_labels": [
+              "X",
+              "Y"
+            ],
+            "usage_range": null,
+            "application": "mouse",
+            "constant": false,
+            "variable": true,
+            "relative": true,
+            "logical_min": -32768,
+            "logical_max": 32767
+          },
+          {
+            "kind": "input",
+            "report_id": 0,
+            "payload_bit_offset": 48,
+            "size_bits": 8,
+            "count": 1,
+            "page": "consumer",
+            "usage_labels": [
+              "horizontal pan"
+            ],
+            "usage_range": null,
+            "application": "mouse",
+            "constant": false,
+            "variable": true,
+            "relative": true,
+            "logical_min": -127,
+            "logical_max": 127
+          },
+          {
+            "kind": "input",
+            "report_id": 0,
+            "payload_bit_offset": 56,
+            "size_bits": 8,
+            "count": 1,
+            "page": "consumer",
+            "usage_labels": [
+              "undefined"
+            ],
+            "usage_range": null,
+            "application": "mouse",
+            "constant": false,
+            "variable": true,
+            "relative": true,
+            "logical_min": 0,
+            "logical_max": 1
+          }
+        ],
+        "reports": [
+          {
+            "kind": "input",
+            "report_id": 0,
+            "payload_bits": 64,
+            "usb_report_bytes": 8
+          }
+        ]
+      }
+    },
+    {
+      "name": "auxiliary",
+      "class_object": "0x23006fb8",
+      "hid_config": "0xe089910",
+      "report_descriptor_address": "0xe089ffc",
+      "known_registration_descriptor_length": 163,
+      "report_descriptor_sha256": "d4f54cea263ec1bbc89d4a65d831e50bc664cce64a6aee89a378e645bc0b8b9c",
+      "static_tables": [
+        {
+          "speed_selector": 0,
+          "list_address": "0x23006fe0",
+          "interface_template": "0x23007998",
+          "template_interface": 0,
+          "class_code": 3,
+          "subclass": 1,
+          "protocol": 1,
+          "hid_template_report_length": 0,
+          "endpoint_template_address": "0x230079aa",
+          "template_address_value": "0x81",
+          "max_packet": 64,
+          "interval": 1
+        },
+        {
+          "speed_selector": 1,
+          "list_address": "0x23006fcc",
+          "interface_template": "0x23007998",
+          "template_interface": 0,
+          "class_code": 3,
+          "subclass": 1,
+          "protocol": 1,
+          "hid_template_report_length": 0,
+          "endpoint_template_address": "0x230079b1",
+          "template_address_value": "0x81",
+          "max_packet": 64,
+          "interval": 1
+        }
+      ],
+      "report_layout": {
+        "fields": [
+          {
+            "kind": "input",
+            "report_id": 1,
+            "payload_bit_offset": 0,
+            "size_bits": 16,
+            "count": 1,
+            "page": "consumer",
+            "usage_labels": [],
+            "usage_range": [
+              0,
+              572
+            ],
+            "application": "consumer controls",
+            "constant": false,
+            "variable": false,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 572
+          },
+          {
+            "kind": "input",
+            "report_id": 2,
+            "payload_bit_offset": 0,
+            "size_bits": 1,
+            "count": 3,
+            "page": "generic desktop",
+            "usage_labels": [],
+            "usage_range": [
+              129,
+              131
+            ],
+            "application": "system controls",
+            "constant": false,
+            "variable": true,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 1
+          },
+          {
+            "kind": "input",
+            "report_id": 2,
+            "payload_bit_offset": 3,
+            "size_bits": 1,
+            "count": 5,
+            "page": "generic desktop",
+            "usage_labels": [],
+            "usage_range": null,
+            "application": "system controls",
+            "constant": true,
+            "variable": false,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 1
+          },
+          {
+            "kind": "input",
+            "report_id": 3,
+            "payload_bit_offset": 0,
+            "size_bits": 1,
+            "count": 8,
+            "page": "keyboard/keypad",
+            "usage_labels": [],
+            "usage_range": [
+              224,
+              231
+            ],
+            "application": "keyboard",
+            "constant": false,
+            "variable": true,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 1
+          },
+          {
+            "kind": "input",
+            "report_id": 3,
+            "payload_bit_offset": 8,
+            "size_bits": 8,
+            "count": 1,
+            "page": "keyboard/keypad",
+            "usage_labels": [],
+            "usage_range": null,
+            "application": "keyboard",
+            "constant": true,
+            "variable": true,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 1
+          },
+          {
+            "kind": "output",
+            "report_id": 3,
+            "payload_bit_offset": 0,
+            "size_bits": 1,
+            "count": 5,
+            "page": "LED",
+            "usage_labels": [],
+            "usage_range": [
+              1,
+              5
+            ],
+            "application": "keyboard",
+            "constant": false,
+            "variable": true,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 1
+          },
+          {
+            "kind": "output",
+            "report_id": 3,
+            "payload_bit_offset": 5,
+            "size_bits": 3,
+            "count": 1,
+            "page": "LED",
+            "usage_labels": [],
+            "usage_range": null,
+            "application": "keyboard",
+            "constant": true,
+            "variable": true,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 1
+          },
+          {
+            "kind": "input",
+            "report_id": 3,
+            "payload_bit_offset": 16,
+            "size_bits": 8,
+            "count": 6,
+            "page": "keyboard/keypad",
+            "usage_labels": [],
+            "usage_range": [
+              0,
+              101
+            ],
+            "application": "keyboard",
+            "constant": false,
+            "variable": false,
+            "relative": false,
+            "logical_min": 0,
+            "logical_max": 101
+          },
+          {
+            "kind": "input",
+            "report_id": 4,
+            "payload_bit_offset": 0,
+            "size_bits": 8,
+            "count": 8,
+            "page": "opaque-vendor",
+            "interpretation": "opaque"
+          },
+          {
+            "kind": "input",
+            "report_id": 5,
+            "payload_bit_offset": 0,
+            "size_bits": 8,
+            "count": 8,
+            "page": "opaque-vendor",
+            "interpretation": "opaque"
+          }
+        ],
+        "reports": [
+          {
+            "kind": "input",
+            "report_id": 1,
+            "payload_bits": 16,
+            "usb_report_bytes": 3
+          },
+          {
+            "kind": "input",
+            "report_id": 2,
+            "payload_bits": 8,
+            "usb_report_bytes": 2
+          },
+          {
+            "kind": "input",
+            "report_id": 3,
+            "payload_bits": 64,
+            "usb_report_bytes": 9
+          },
+          {
+            "kind": "input",
+            "report_id": 4,
+            "payload_bits": 64,
+            "usb_report_bytes": 9
+          },
+          {
+            "kind": "input",
+            "report_id": 5,
+            "payload_bits": 64,
+            "usb_report_bytes": 9
+          },
+          {
+            "kind": "output",
+            "report_id": 3,
+            "payload_bits": 8,
+            "usb_report_bytes": 2
+          }
+        ]
+      }
+    },
+    {
+      "name": "configuration-envelope-only",
+      "class_object": "0x23006f7c",
+      "hid_config": "0xe0898e4",
+      "report_descriptor_address": "0xe089fe8",
+      "known_registration_descriptor_length": 20,
+      "report_descriptor_sha256": "1ab2f968acdb5e963424ad3cc7dd088d3555ece84842f6ae44299f0a4672ce26",
+      "static_tables": [
+        {
+          "speed_selector": 0,
+          "list_address": "0x23006fa4",
+          "interface_template": "0x23007953",
+          "template_interface": 0,
+          "class_code": 3,
+          "subclass": 0,
+          "protocol": 0,
+          "hid_template_report_length": 0,
+          "endpoint_template_address": "0x23007965",
+          "template_address_value": "0x81",
+          "max_packet": 64,
+          "interval": 1
+        },
+        {
+          "speed_selector": 1,
+          "list_address": "0x23006f90",
+          "interface_template": "0x23007953",
+          "template_interface": 0,
+          "class_code": 3,
+          "subclass": 0,
+          "protocol": 0,
+          "hid_template_report_length": 0,
+          "endpoint_template_address": "0x2300796c",
+          "template_address_value": "0x81",
+          "max_packet": 64,
+          "interval": 1
+        }
+      ],
+      "report_layout": {
+        "fields": [
+          {
+            "kind": "feature",
+            "report_id": 0,
+            "payload_bit_offset": 0,
+            "size_bits": 8,
+            "count": 64,
+            "page": "opaque-vendor",
+            "interpretation": "opaque"
+          }
+        ],
+        "reports": [
+          {
+            "kind": "feature",
+            "report_id": 0,
+            "payload_bits": 512,
+            "usb_report_bytes": 64
+          }
+        ]
+      }
+    }
+  ],
+  "bounded_code_span_hashes": [
+    {
+      "address": "0xe0824b6",
+      "size": 16,
+      "sha256": "89ac524cd3fa6e49eb7dcd123f564c2b4fcec4951528fccccbb99e92756f8776"
+    },
+    {
+      "address": "0xe082d1c",
+      "size": 78,
+      "sha256": "eb0f4032a6f4b725ae3be081b3bfc42c82c7e7bd23b2e31ca2750d18ef7aa098"
+    },
+    {
+      "address": "0xe077504",
+      "size": 44,
+      "sha256": "7822fa562b8ecbd026a04c60691415270e49948dfbd5a2ed9b9c78bcd56a65bd"
+    },
+    {
+      "address": "0xe07835c",
+      "size": 52,
+      "sha256": "e673226b29fba48d766525ef3c237c96be9589a61e375fc16d8f625e5054557f"
+    },
+    {
+      "address": "0xe077294",
+      "size": 72,
+      "sha256": "3d30aea0335b2871ecac76796017f60f9ef7653214a84f81b3867a6727d705ec"
+    },
+    {
+      "address": "0xe0772dc",
+      "size": 398,
+      "sha256": "c135a2edef4d7ca2b3b5f84a4f011e99bdbdda4a2d9af94be303954cb4da8cbc"
+    },
+    {
+      "address": "0xe081a80",
+      "size": 68,
+      "sha256": "4e34d7c636ebfa95882dc3ad92bd34701ad232330322992b8c31123e68405546"
+    },
+    {
+      "address": "0xe0824a6",
+      "size": 16,
+      "sha256": "4c732f9ddf2d6005273db658a6d831bba62e6ee6a9d8cdb51ea63780c8e42f7e"
+    },
+    {
+      "address": "0xe080596",
+      "size": 2,
+      "sha256": "c7dfbb7d02759eacb64dbc916c1bb6f21eabaff1c1032ea5c9176abf7fd28df8"
+    },
+    {
+      "address": "0xe082684",
+      "size": 148,
+      "sha256": "007fb70ad5a2fb2ef6ea1542bcc59044ab02ea199da77b800477157b876e3a09"
+    },
+    {
+      "address": "0xe082bac",
+      "size": 80,
+      "sha256": "b1dc631b1cd99e325dfaf83c7d865c0757e4b0d30a07f364aa320d7c2768b29a"
+    },
+    {
+      "address": "0xe08326a",
+      "size": 64,
+      "sha256": "0bbfd8d5b43be2f2a97e6fe340fd3921b5b539e3e91f040f48bda0d8f2c5b4e0"
+    },
+    {
+      "address": "0xe082000",
+      "size": 18,
+      "sha256": "506d419ef5c50ef261a40db1fecde43a269f2694778e4e9bdb6f5a4bff6ce427"
+    },
+    {
+      "address": "0xe0824ec",
+      "size": 160,
+      "sha256": "c3cd0e3bc259ceec587039905840e849db65b2cdd77a4e81c51c849a943449b4"
+    },
+    {
+      "address": "0xe075f94",
+      "size": 52,
+      "sha256": "f3977bf5d21f99ef78128c78d8b76172ba4d7052c7a09570b9a3416ae37a03ba"
+    },
+    {
+      "address": "0x23004ea8",
+      "size": 4,
+      "sha256": "f59addb024cb1a9a24ec80ab9f6b86244fc6f8ca07b192a1e239aa8271d5c68c"
+    },
+    {
+      "address": "0x23002c5c",
+      "size": 88,
+      "sha256": "e0ca4aca2d951c4d665798634fa2d5b7c616b59321658c42eafb905713cbfa0b"
+    },
+    {
+      "address": "0xe06dee8",
+      "size": 18,
+      "sha256": "1f4a6a384ba530e7c526424112fdc119540b431e864a3b38bd39ad787ab567a0"
+    },
+    {
+      "address": "0xe06defc",
+      "size": 20,
+      "sha256": "54597ee41fb008811f8f889a4409d2362cd5b00bed40920819ca2d813fa7f8f3"
+    },
+    {
+      "address": "0xe08048a",
+      "size": 18,
+      "sha256": "a2277cc77c488ae05c2f9e59aa3ac3546462039c3150019db2a9c8699d9118e7"
+    },
+    {
+      "address": "0xe0734d4",
+      "size": 32,
+      "sha256": "185edfdf25623986a7a1611ec8bdd24f3c75276b19ef35f3d5c35932915c9bcc"
+    },
+    {
+      "address": "0xe06df14",
+      "size": 44,
+      "sha256": "7ed771c89035d7d0726ab526b922068f5a18f973df7adbb9e4c3f71465ac65df"
+    }
+  ],
+  "metrics": {
+    "catalogued_entry_points": 32,
+    "explicit_bounded_code_spans_equal": 22,
+    "distinct_source_bytes_in_those_spans": 1492,
+    "entry_points_without_bounded_bytes_verified": 10,
+    "scoped_descriptor_classes": 3,
+    "scoped_speed_template_arrays": 6,
+    "public_descriptor_lengths": [
+      91,
+      163,
+      20
+    ],
+    "prior_w140_supported_setting_families": 14,
+    "prior_w140_saved_transaction_cases": 192,
+    "prior_w140_operation_variants": 29,
+    "physical_device_access": false,
+    "whole_firmware_function_denominator": null,
+    "whole_firmware_coverage_percentage": null
+  },
+  "vendor_contents": "opaque/excluded; only standard HID descriptor envelopes",
+  "checks_new": "fixed descriptor tables, public report item parsing, bounded code bytes; existing native replay counts are cited not rerun"
+}

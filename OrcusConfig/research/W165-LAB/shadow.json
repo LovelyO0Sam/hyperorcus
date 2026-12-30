@@ -1,0 +1,13 @@
+{
+  "thumb_bytes": 268,
+  "synthetic_cases": 224,
+  "accepted": 5,
+  "stale_rejections": 10,
+  "hardware": false,
+  "linked_to_W165": false,
+  "delay_limits": [
+    12,
+    108
+  ],
+  "route": "synthetic RAM flag only"
+}

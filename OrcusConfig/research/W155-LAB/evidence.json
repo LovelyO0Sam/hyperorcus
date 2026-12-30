@@ -1,0 +1,870 @@
+{
+  "model_only": true,
+  "no_device": true,
+  "no_MMIO": true,
+  "no_firmware_or_original_modified": true,
+  "no_release_or_executable": true,
+  "stock": {
+    "instruction_audit": [
+      {
+        "speed_fixture": 0,
+        "payload": "0100000000000000",
+        "reference": false,
+        "native_virtual_calls": 455,
+        "producer_calls": 0,
+        "submit_calls": 455,
+        "ring_depth": 0,
+        "busy": true,
+        "accepted_in_original_software_endpoint": true,
+        "immediate_attempt_without_extra_service_event": true
+      },
+      {
+        "speed_fixture": 0,
+        "payload": "0100000000000000",
+        "reference": true,
+        "native_virtual_calls": 792,
+        "producer_calls": 221,
+        "submit_calls": 571,
+        "ring_depth": 1,
+        "busy": true,
+        "accepted_in_original_software_endpoint": true,
+        "immediate_attempt_without_extra_service_event": true
+      },
+      {
+        "speed_fixture": 1,
+        "payload": "0100000000000000",
+        "reference": false,
+        "native_virtual_calls": 455,
+        "producer_calls": 0,
+        "submit_calls": 455,
+        "ring_depth": 0,
+        "busy": true,
+        "accepted_in_original_software_endpoint": true,
+        "immediate_attempt_without_extra_service_event": true
+      },
+      {
+        "speed_fixture": 1,
+        "payload": "0100000000000000",
+        "reference": true,
+        "native_virtual_calls": 792,
+        "producer_calls": 221,
+        "submit_calls": 571,
+        "ring_depth": 1,
+        "busy": true,
+        "accepted_in_original_software_endpoint": true,
+        "immediate_attempt_without_extra_service_event": true
+      }
+    ],
+    "isolated_same_epoch": [
+      {
+        "speed_fixture": 0,
+        "start": 0,
+        "motion_after_press": 0,
+        "submitted_sequence": [
+          "0100000000000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 0,
+        "motion_after_press": 1,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 0,
+        "motion_after_press": 2,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 24,
+        "motion_after_press": 0,
+        "submitted_sequence": [
+          "0100000000000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 24,
+        "motion_after_press": 1,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 24,
+        "motion_after_press": 2,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 0,
+        "motion_after_press": 0,
+        "submitted_sequence": [
+          "0100000000000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 0,
+        "motion_after_press": 1,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 0,
+        "motion_after_press": 2,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 24,
+        "motion_after_press": 0,
+        "submitted_sequence": [
+          "0100000000000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 24,
+        "motion_after_press": 1,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 24,
+        "motion_after_press": 2,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      }
+    ],
+    "early_release": [
+      {
+        "reference": false,
+        "ring_head_after_early_release": "0000000000000000",
+        "only_completed_payload": "0100000000000000",
+        "no_pending_release_afterwards": true,
+        "no_future_motion_supplied": true,
+        "release_not_accepted_as_separate_ring_item": false
+      },
+      {
+        "reference": true,
+        "ring_head_after_early_release": "0100000000000000",
+        "only_completed_payload": "0100000000000000",
+        "no_pending_release_afterwards": true,
+        "no_future_motion_supplied": true,
+        "release_not_accepted_as_separate_ring_item": true
+      },
+      {
+        "existing_nonempty_motion_then_click_no_separate_edges": true,
+        "only_completed_payload": "00010500fdff0000"
+      }
+    ],
+    "failure": [
+      {
+        "initial_failure": "allocfail",
+        "retained_press_no_inflight": true,
+        "new_input_triggers_existing_retry": true,
+        "ordered_completion": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "0100000000000000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "01010500fdff0000"
+          }
+        ]
+      },
+      {
+        "initial_failure": "native_endpoint_inactive",
+        "retained_press_no_inflight": true,
+        "new_input_triggers_existing_retry": true,
+        "ordered_completion": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "0100000000000000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "01010500fdff0000"
+          }
+        ]
+      }
+    ],
+    "earlier_source_order": {
+      "older_motion_source_accepted_first": true,
+      "synchronous_press_accepted_before_worker": true,
+      "supplied_earlier_source_payload": "00010500fdff0000",
+      "actual_report_boundary_order": [
+        "0100000000000000",
+        "01010500fdff0000"
+      ],
+      "earlier_motion_inherits_later_cached_button_state": true,
+      "source_fifo_and_report_ring_not_same_owner_order": true
+    },
+    "full_and_preemption": [
+      {
+        "start": 0,
+        "actual_native_full_push_rejected": true,
+        "ring_unchanged": true,
+        "ordinary_button_record": "03000000000000000000000000000a00",
+        "if_caller_consumes_source_on_rejection_edge_not_retained": true
+      },
+      {
+        "start": 0,
+        "conditional_second_producer_fills_last_slot_after_old_full_check": true,
+        "old_full_check_basepri_zero": true,
+        "pre_ring_flags_indices": [
+          0,
+          0,
+          24,
+          0,
+          25,
+          25
+        ],
+        "after_second_producer": [
+          1,
+          0,
+          0,
+          0,
+          25,
+          25
+        ],
+        "after_paused_producer_resumes": [
+          1,
+          0,
+          1,
+          0,
+          25,
+          25
+        ],
+        "old_inflight_head_original": "00010100ffff0000",
+        "overwritten_ring_head": "00feb9ff51000000",
+        "existing_accepted_stable_unchanged": "00010100ffff0000",
+        "full_flag_conflicts_with_indices": true,
+        "source_worker_consumed_message": true,
+        "not_stock_second_producer_or_physical_occurrence": true
+      },
+      {
+        "start": 24,
+        "actual_native_full_push_rejected": true,
+        "ring_unchanged": true,
+        "ordinary_button_record": "03000000000000000000000000000a00",
+        "if_caller_consumes_source_on_rejection_edge_not_retained": true
+      },
+      {
+        "start": 24,
+        "conditional_second_producer_fills_last_slot_after_old_full_check": true,
+        "old_full_check_basepri_zero": true,
+        "pre_ring_flags_indices": [
+          0,
+          0,
+          23,
+          24,
+          25,
+          25
+        ],
+        "after_second_producer": [
+          1,
+          0,
+          24,
+          24,
+          25,
+          25
+        ],
+        "after_paused_producer_resumes": [
+          1,
+          0,
+          0,
+          24,
+          25,
+          25
+        ],
+        "old_inflight_head_original": "00010100ffff0000",
+        "overwritten_ring_head": "00feb9ff51000000",
+        "existing_accepted_stable_unchanged": "00010100ffff0000",
+        "full_flag_conflicts_with_indices": true,
+        "source_worker_consumed_message": true,
+        "not_stock_second_producer_or_physical_occurrence": true
+      }
+    ],
+    "reconnect": {
+      "ordinary_lifecycle_states": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "old_press_report_retained_across_configuration": true,
+      "original_submits_retained_press_on_later_motion_after_reconnect": true,
+      "new_desc_distinct_from_old_fixture": true,
+      "physical_cancel_delivery_and_old_report_policy_unverified": true
+    }
+  },
+  "W134": {
+    "instruction_audit": [
+      {
+        "speed_fixture": 0,
+        "payload": "0100000000000000",
+        "reference": false,
+        "native_virtual_calls": 455,
+        "producer_calls": 0,
+        "submit_calls": 455,
+        "ring_depth": 0,
+        "busy": true,
+        "accepted_in_original_software_endpoint": true,
+        "immediate_attempt_without_extra_service_event": true
+      },
+      {
+        "speed_fixture": 0,
+        "payload": "0100000000000000",
+        "reference": true,
+        "native_virtual_calls": 664,
+        "producer_calls": 126,
+        "submit_calls": 538,
+        "ring_depth": 1,
+        "busy": true,
+        "accepted_in_original_software_endpoint": true,
+        "immediate_attempt_without_extra_service_event": true
+      },
+      {
+        "speed_fixture": 1,
+        "payload": "0100000000000000",
+        "reference": false,
+        "native_virtual_calls": 455,
+        "producer_calls": 0,
+        "submit_calls": 455,
+        "ring_depth": 0,
+        "busy": true,
+        "accepted_in_original_software_endpoint": true,
+        "immediate_attempt_without_extra_service_event": true
+      },
+      {
+        "speed_fixture": 1,
+        "payload": "0100000000000000",
+        "reference": true,
+        "native_virtual_calls": 664,
+        "producer_calls": 126,
+        "submit_calls": 538,
+        "ring_depth": 1,
+        "busy": true,
+        "accepted_in_original_software_endpoint": true,
+        "immediate_attempt_without_extra_service_event": true
+      }
+    ],
+    "isolated_same_epoch": [
+      {
+        "speed_fixture": 0,
+        "start": 0,
+        "motion_after_press": 0,
+        "submitted_sequence": [
+          "0100000000000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 0,
+        "motion_after_press": 1,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 0,
+        "motion_after_press": 2,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 24,
+        "motion_after_press": 0,
+        "submitted_sequence": [
+          "0100000000000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 24,
+        "motion_after_press": 1,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 0,
+        "start": 24,
+        "motion_after_press": 2,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 0,
+        "motion_after_press": 0,
+        "submitted_sequence": [
+          "0100000000000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 0,
+        "motion_after_press": 1,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 0,
+        "motion_after_press": 2,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 24,
+        "motion_after_press": 0,
+        "submitted_sequence": [
+          "0100000000000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 24,
+        "motion_after_press": 1,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      },
+      {
+        "speed_fixture": 1,
+        "start": 24,
+        "motion_after_press": 2,
+        "submitted_sequence": [
+          "0100000000000000",
+          "01010500fdff0000",
+          "01fef9ff09000000"
+        ],
+        "completed_press_then_release": "0000000000000000",
+        "ordinary_one_pop_per_accepted_report": true,
+        "modeled_same_epoch_serial_order": true
+      }
+    ],
+    "early_release": [
+      {
+        "reference": false,
+        "ring_head_after_early_release": "0000000000000000",
+        "only_completed_payload": "0100000000000000",
+        "no_pending_release_afterwards": true,
+        "no_future_motion_supplied": true,
+        "release_not_accepted_as_separate_ring_item": false
+      },
+      {
+        "reference": true,
+        "ring_head_after_early_release": "0100000000000000",
+        "only_completed_payload": "0100000000000000",
+        "no_pending_release_afterwards": true,
+        "no_future_motion_supplied": true,
+        "release_not_accepted_as_separate_ring_item": true
+      },
+      {
+        "existing_nonempty_motion_then_click_no_separate_edges": true,
+        "only_completed_payload": "00010500fdff0000"
+      }
+    ],
+    "failure": [
+      {
+        "initial_failure": "allocfail",
+        "retained_press_no_inflight": true,
+        "new_input_triggers_existing_retry": true,
+        "ordered_completion": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "0100000000000000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "01010500fdff0000"
+          }
+        ]
+      },
+      {
+        "initial_failure": "native_endpoint_inactive",
+        "retained_press_no_inflight": true,
+        "new_input_triggers_existing_retry": true,
+        "ordered_completion": [
+          {
+            "driver_status": 0,
+            "descriptor": "0x23020080",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 1,
+            "busy_after": 1,
+            "payload_at_completion_boundary": "0100000000000000"
+          },
+          {
+            "driver_status": 0,
+            "descriptor": "0x230200c0",
+            "callback_args": [
+              "0xe088e98",
+              "0x2300e221"
+            ],
+            "native_pop_count": 1,
+            "native_chain": [
+              "0xe082000",
+              "0xe0824ec",
+              "0x23004ea8",
+              "0x23002c5c"
+            ],
+            "ring_depth_after": 0,
+            "busy_after": 0,
+            "payload_at_completion_boundary": "01010500fdff0000"
+          }
+        ]
+      }
+    ],
+    "earlier_source_order": {
+      "older_motion_source_accepted_first": true,
+      "synchronous_press_accepted_before_worker": true,
+      "supplied_earlier_source_payload": "00010500fdff0000",
+      "actual_report_boundary_order": [
+        "0100000000000000",
+        "01010500fdff0000"
+      ],
+      "earlier_motion_inherits_later_cached_button_state": true,
+      "source_fifo_and_report_ring_not_same_owner_order": true
+    },
+    "full_and_preemption": [
+      {
+        "start": 0,
+        "actual_native_full_push_rejected": true,
+        "ring_unchanged": true,
+        "ordinary_button_record": "03000000000000000000000000000a00",
+        "if_caller_consumes_source_on_rejection_edge_not_retained": true
+      },
+      {
+        "start": 0,
+        "conditional_second_producer_fills_last_slot_after_old_full_check": true,
+        "old_full_check_basepri_zero": true,
+        "pre_ring_flags_indices": [
+          0,
+          0,
+          24,
+          0,
+          25,
+          25
+        ],
+        "after_second_producer": [
+          1,
+          0,
+          0,
+          0,
+          25,
+          25
+        ],
+        "after_paused_producer_resumes": [
+          1,
+          0,
+          1,
+          0,
+          25,
+          25
+        ],
+        "old_inflight_head_original": "00010100ffff0000",
+        "overwritten_ring_head": "00feb9ff51000000",
+        "existing_accepted_stable_unchanged": "00010100ffff0000",
+        "full_flag_conflicts_with_indices": true,
+        "source_worker_consumed_message": true,
+        "not_stock_second_producer_or_physical_occurrence": true
+      },
+      {
+        "start": 24,
+        "actual_native_full_push_rejected": true,
+        "ring_unchanged": true,
+        "ordinary_button_record": "03000000000000000000000000000a00",
+        "if_caller_consumes_source_on_rejection_edge_not_retained": true
+      },
+      {
+        "start": 24,
+        "conditional_second_producer_fills_last_slot_after_old_full_check": true,
+        "old_full_check_basepri_zero": true,
+        "pre_ring_flags_indices": [
+          0,
+          0,
+          23,
+          24,
+          25,
+          25
+        ],
+        "after_second_producer": [
+          1,
+          0,
+          24,
+          24,
+          25,
+          25
+        ],
+        "after_paused_producer_resumes": [
+          1,
+          0,
+          0,
+          24,
+          25,
+          25
+        ],
+        "old_inflight_head_original": "00010100ffff0000",
+        "overwritten_ring_head": "00feb9ff51000000",
+        "existing_accepted_stable_unchanged": "00010100ffff0000",
+        "full_flag_conflicts_with_indices": true,
+        "source_worker_consumed_message": true,
+        "not_stock_second_producer_or_physical_occurrence": true
+      }
+    ],
+    "reconnect": {
+      "ordinary_lifecycle_states": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1
+        ]
+      ],
+      "old_press_report_retained_across_configuration": true,
+      "original_submits_retained_press_on_later_motion_after_reconnect": true,
+      "new_desc_distinct_from_old_fixture": true,
+      "physical_cancel_delivery_and_old_report_policy_unverified": true
+    }
+  },
+  "conclusion": "Isolated empty-ring type2 plus existing FIRST submits immediately and preserves later motion, but original early release semantics, older source ordering, capacity/full-check concurrency and lifecycle prevent safe deployment. No new production candidate."
+}

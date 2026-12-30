@@ -1,0 +1,186 @@
+{
+  "results": [
+    {
+      "file": "radio-1798516632548640700.json",
+      "sha256": "b02b8bd07ce69ce74a2f1f306703e37e46a3a08c88b1abdd98e531769ea4bc4f",
+      "page7_samples": 92,
+      "duration_s": 13.885316049971152,
+      "logical_frame_rate_hz": 7071.283047979595,
+      "stage_wrap_lower_bound": [
+        5728,
+        1188,
+        570,
+        0
+      ],
+      "conflict_observed_values": [
+        0
+      ],
+      "page4_service_minus_raw_ticks_min_median_max": [
+        31,
+        43.0,
+        131
+      ],
+      "phase_in_30_34us_samples": 0,
+      "page4_wrap_delta": 12866,
+      "page4_not_same_time": true
+    },
+    {
+      "file": "radio-1798516664792703000.json",
+      "sha256": "0068d040a6e14026d859d82cd7e70717ad633192a6d31c8c1d908e90690f28c0",
+      "page7_samples": 39,
+      "duration_s": 9.780469699995592,
+      "logical_frame_rate_hz": 6840.775755384238,
+      "stage_wrap_lower_bound": [
+        2919,
+        47,
+        348,
+        0
+      ],
+      "conflict_observed_values": [
+        0
+      ],
+      "page4_service_minus_raw_ticks_min_median_max": [
+        32,
+        46,
+        212
+      ],
+      "phase_in_30_34us_samples": 11,
+      "page4_wrap_delta": 11977,
+      "page4_not_same_time": true
+    },
+    {
+      "file": "radio-1798516674854316100.json",
+      "sha256": "eee125b19e0bfbf8371336d7e8aa5994c42e50396170bd624a87ad2752855bae",
+      "page7_samples": 28,
+      "duration_s": 9.701368350011762,
+      "logical_frame_rate_hz": 6748.944853735053,
+      "stage_wrap_lower_bound": [
+        2773,
+        647,
+        208,
+        0
+      ],
+      "conflict_observed_values": [
+        0
+      ],
+      "page4_service_minus_raw_ticks_min_median_max": [
+        32,
+        43.0,
+        105
+      ],
+      "phase_in_30_34us_samples": 4,
+      "page4_wrap_delta": 12049,
+      "page4_not_same_time": true
+    },
+    {
+      "file": "radio-1798516684922293200.json",
+      "sha256": "e31cba154ca4aacff7bf67af519ed49389d76394bfebe411831b5563fd2249a1",
+      "page7_samples": 28,
+      "duration_s": 9.706714800006012,
+      "logical_frame_rate_hz": 6924.793958091606,
+      "stage_wrap_lower_bound": [
+        1897,
+        518,
+        85,
+        0
+      ],
+      "conflict_observed_values": [
+        0
+      ],
+      "page4_service_minus_raw_ticks_min_median_max": [
+        38,
+        44.0,
+        142
+      ],
+      "phase_in_30_34us_samples": 18,
+      "page4_wrap_delta": 10436,
+      "page4_not_same_time": true
+    },
+    {
+      "file": "radio-1798516694989191000.json",
+      "sha256": "8472b1534957f0efae53d94089b5dd4e802c6202f62345ee0f139a060d063790",
+      "page7_samples": 28,
+      "duration_s": 9.706437849992653,
+      "logical_frame_rate_hz": 6941.06334797693,
+      "stage_wrap_lower_bound": [
+        1795,
+        510,
+        551,
+        0
+      ],
+      "conflict_observed_values": [
+        0
+      ],
+      "page4_service_minus_raw_ticks_min_median_max": [
+        31,
+        42.0,
+        152
+      ],
+      "phase_in_30_34us_samples": 8,
+      "page4_wrap_delta": 10276,
+      "page4_not_same_time": true
+    },
+    {
+      "file": "radio-1798516705057736800.json",
+      "sha256": "3c10a7bd7b992cf0ecc20926cc313e6556761081caba86b9ef6a88d4f88c9775",
+      "page7_samples": 28,
+      "duration_s": 9.708087299979525,
+      "logical_frame_rate_hz": 6125.099431288119,
+      "stage_wrap_lower_bound": [
+        2788,
+        800,
+        596,
+        0
+      ],
+      "conflict_observed_values": [
+        0
+      ],
+      "page4_service_minus_raw_ticks_min_median_max": [
+        31,
+        64.0,
+        160
+      ],
+      "phase_in_30_34us_samples": 1,
+      "page4_wrap_delta": 17768,
+      "page4_not_same_time": true
+    },
+    {
+      "file": "radio-1798516715130648300.json",
+      "sha256": "14c7803bd8579ee364b0f8326a5df6cc31596f8a7d1d59307b8ef4fb0dbc2a14",
+      "page7_samples": 28,
+      "duration_s": 9.711708849994466,
+      "logical_frame_rate_hz": 6999.695012483693,
+      "stage_wrap_lower_bound": [
+        2077,
+        262,
+        233,
+        0
+      ],
+      "conflict_observed_values": [
+        0
+      ],
+      "page4_service_minus_raw_ticks_min_median_max": [
+        31,
+        43.5,
+        137
+      ],
+      "phase_in_30_34us_samples": 2,
+      "page4_wrap_delta": 9747,
+      "page4_not_same_time": true
+    }
+  ],
+  "stage_wrap_lower_bound_total": [
+    19977,
+    3972,
+    2591,
+    0
+  ],
+  "phase_count_fields_not_exact": true,
+  "logical_frame_rate_range_hz": [
+    6125.099431288119,
+    7071.283047979595
+  ],
+  "host_usb_event_rate_measured": false,
+  "physical_exposure_to_usb_measured": false,
+  "final_firmware_ready": false
+}

@@ -1,0 +1,42 @@
+﻿[
+    {
+        "step":  "open",
+        "time":  "2026-12-30T12:17:10.3256054+08:00",
+        "data":  {
+                     "receiver":  true,
+                     "path":  "\\\\?\\hid#vid_37b0\u0026pid_0036\u0026mi_02#8\u002615c5e24d\u00260\u00260000#{4d1e55b2-f16f-11cf-88cb-001111000030}"
+                 }
+    },
+    {
+        "step":  "initial",
+        "time":  "2026-12-30T12:17:10.3759425+08:00",
+        "data":  {
+                     "supported":  true,
+                     "schema":  "0x0232",
+                     "mode":  3,
+                     "status":  "0x11",
+                     "phase":  20,
+                     "period":  90,
+                     "gain":  1,
+                     "run":  40,
+                     "r1":  true,
+                     "lockState":  "SPI 接管中"
+                 }
+    },
+    {
+        "step":  "motion",
+        "time":  "2026-12-30T12:17:30.5534902+08:00",
+        "data":  {
+                     "motion":  false,
+                     "waitSeconds":  20
+                 }
+    },
+    {
+        "step":  "error",
+        "time":  "2026-12-30T12:17:30.5580409+08:00",
+        "data":  {
+                     "message":  "no sustained motion within wait",
+                     "stack":  "at \u003cScriptBlock\u003e, D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\h20-driver\\wireless_sample.ps1: line 53"
+                 }
+    }
+]

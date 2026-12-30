@@ -1,0 +1,72 @@
+"""W208 phase reference producer and TIMER131 slew. All offsets in existing HW state.
+14 previous event, 18 reference, 24 sequence,25 source+1,26 valid,27 phase,
+28 short count,2a long count,2c last frame count,78 stalled ticks,7c recoveries.
+"""
+from pair import M,assemble
+import phase_obs_firmware as e
+import struct
+
+def install(b):
+    # Producer runs under PRIMASK. r0=transport, r1=sequence, r2=reported phase.
+    ref=b.code('ref208',[
+      'ldr r3,=0x23024000','ldr r5,[r3,#0x30]','ldr r6,=0x57313637','cmp r5,r6','bne out',
+      'ldrb r5,[r3]','cmp r5,#3','bne out',
+      f'ldr r5,={e.TRANSPORT:#x}','ldrb r5,[r5]','cmp r5,r0','bne out',
+      f'ldr r5,={M.TICKS:#x}','ldrb r5,[r5]','cmp r5,#8','bne bad',
+      f'ldr r5,={M.DIVIDER:#x}','ldrb r5,[r5]','cmp r5,#1','bne bad',
+      f'ldr r5,={e.GRTC:#x}','ldrd r5,r6,[r5]','lsrs r6,#20','bne bad',
+      'ldr r6,[r3,#20]','str r5,[r3,#20]','subs r6,r5,r6',
+      'ldrh r7,[r3,#36]','adds r0,#1','strb r0,[r3,#37]','strb r1,[r3,#36]',
+      'lsrs r4,r7,#8','cmp r4,r0','bne seed','cmp r0,#1','beq wired',
+      'uxtb r7,r7','subs r1,r1,r7','cmp r1,#4','bne seed',
+      'subs r6,#255','subs r6,#195','cmp r6,#100','bhi seed','b publish',
+      'wired:','subs r6,#120','cmp r6,#10','bhi seed',
+      'publish:','subs r5,r5,r2','str r5,[r3,#24]','strb r0,[r3,#38]','bx lr',
+      'bad:','movs r0,#0','strh r0,[r3,#36]','seed:','movs r0,#0','strb r0,[r3,#38]',
+      'out:','bx lr','.ltorg'])
+    enter=['push.w {r0-r7,r12,lr}','.hword 0xf3ef,0x8c10','cpsid i']
+    leave=['.hword 0xf38c,0x8810','pop.w {r0-r7,r12,lr}']
+    sof=b.code('sof208',enter+['movs r0,#0','movs r1,#0','movs r2,#0',f'bl #{ref:#x}']+leave+['bx lr'])
+    assert b.image.u32(0xe089774)==0xe080597
+    b.edit(0xe089774,struct.pack('<I',sof|1),'W208 ordinary SOF callback')
+    ack=b.code('ack208',[
+      'ldrb.w r3,[r4,#0x148]','cmp r3,#0xa8','bne ordinary',
+      'ldrb.w r3,[r4,#0x146]','cmp r3,#5','bne plain',
+      'ldrb.w r3,[r4,#0x149]','cmp r3,#0xe0','bne plain',
+      *enter,'ldrb.w r1,[r4,#0x14b]','cbz r1,drop','tst r1,#3','bne drop',
+      'ldrb.w r2,[r4,#0x14a]','cmp r2,#124','bhi drop',
+      f'ldr r0,={M.RADIO_STATE:#x}','ldrb r3,[r0,#1]','cbz r3,drop','ldrb r3,[r0,#2]','cbz r3,drop',
+      'movs r0,#1',f'bl #{ref:#x}','drop:',*leave,
+      'plain:','movs r3,#0xa8','cmp r3,#0xa8','ldr.w pc,=0x230038af',
+      'ordinary:','ldr.w pc,=0x230039a1','.ltorg'])
+    M._veneer(b,0x23003998,ack,'94f84831a82b86d0','R40 ACK observer')
+    # Consume at phase 0 END, well before CLEAR. Never change radio timing.
+    # Experimental END target 32 us after reference. RF turnaround is uncalibrated.
+    return b.code('slew208',[
+      'push {r1-r3,lr}','.hword 0xf3ef,0x8310','cpsid i','movw r2,#2000','ldrb r0,[r4,#38]','cbz r0,commit',
+      'movs r1,#0','strb r1,[r4,#38]','ldrb r1,[r4,#0x6a]','cbnz r1,commit',
+      f'ldr r1,={e.TRANSPORT:#x}','ldrb r1,[r1]','adds r1,#1','cmp r1,r0','bne commit',
+      f'ldr r1,={e.GRTC:#x}','ldrd r0,r1,[r1]','lsrs r1,#20','bne commit',
+      'ldr r1,[r4,#24]','subs r0,r0,r1','cmp r0,#249','bhi commit',
+      'cmp r0,#125','it hs','subhs r0,#125','strb r0,[r4,#39]',
+      'cmp r0,#30','blo later','cmp r0,#34','bls commit','cmp r0,#94','bhi later',
+      'subs r2,#1','ldrh r0,[r4,#40]','adds r0,#1','strh r0,[r4,#40]','b commit',
+      'later:','adds r2,#1','ldrh r0,[r4,#42]','adds r0,#1','strh r0,[r4,#42]',
+      'commit:','ldr r1,=0x5f9a3548','str r2,[r1]','.hword 0xf383,0x8810','pop {r1-r3,pc}','.ltorg'])
+
+def watchdog(b):
+    # IRQ418 opportunities, including real TIMER130 ticks. Check again masked.
+    return b.code('stall208',[
+      'push {r0-r4,lr}','mov r4,r2','.hword 0xf3ef,0x8310','cpsid i',
+      'ldrb r0,[r4]','cmp r0,#3','bne out','ldr r0,[r4,#4]','ldr r1,[r4,#44]',
+      'str r0,[r4,#44]','cmp r0,r1','bne progress','ldrb r0,[r4,#120]','adds r0,#1',
+      'strb r0,[r4,#120]','cmp r0,#16','blo out',
+      'ldr r1,=0x5f9a5000','ldr.w r0,[r1,#0x108]','cbnz r0,pend',
+      'ldr.w r0,[r1,#0x104]','cbnz r0,pend',
+      # START is idempotent while counting. No forced DMA or bank change.
+      'ldr r1,=0x5f9a3000','ldr.w r0,[r1,#0x200]','cmp r0,#4','bne reset',
+      'movs r0,#1','str r0,[r1]','b record',
+      'pend:','ldr r1,=0xe000e234','movs r0,#32','str r0,[r1]',
+      'record:','ldr r0,[r4,#124]','adds r0,#1','str r0,[r4,#124]',
+      'reset:','movs r0,#0','strb r0,[r4,#38]','progress:','movs r0,#0','strb r0,[r4,#120]',
+      'out:','.hword 0xf383,0x8810','pop {r0-r4,pc}','.ltorg'])

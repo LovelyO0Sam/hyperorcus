@@ -1,0 +1,97 @@
+{
+  "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "model_only": false,
+  "offline_static_only": true,
+  "mmio_accesses": 0,
+  "records": {
+    "DPPIC130": {
+      "rom_addr": "0xe089da4",
+      "dppic": "0x5f922000",
+      "alloc_mask_ram": "0x230074e4",
+      "dppi_pub_channels_mask": "0xff",
+      "dppi_sub_channels_mask": "0xff",
+      "ppib": null,
+      "size": "0x20000"
+    },
+    "DPPIC132": {
+      "rom_addr": "0xe089dbc",
+      "dppic": "0x5f991000",
+      "alloc_mask_ram": "0x230074e0",
+      "dppi_pub_channels_mask": "0x5",
+      "dppi_sub_channels_mask": "0x8",
+      "ppib": null,
+      "size": "0x10000"
+    },
+    "DPPIC134": {
+      "rom_addr": "0xe089dd4",
+      "dppic": "0x5f9b1000",
+      "alloc_mask_ram": "0x230074dc",
+      "dppi_pub_channels_mask": "0x5",
+      "dppi_sub_channels_mask": "0x8",
+      "ppib": null,
+      "size": "0x10000"
+    }
+  },
+  "e2_live_masks": {
+    "DPPIC130": 251,
+    "DPPIC132": 13,
+    "DPPIC134": 9,
+    "GRTC_FREE": 24704,
+    "P0_08_PIN_META": 0,
+    "GPIO_DIR": 188,
+    "PIN_CNF8": 12
+  },
+  "checks": {
+    "dppic134_sub_mask_allows_ch3": true,
+    "dppic134_pub_mask_is_0x05": true,
+    "dppic134_sw_mask_bit3_free": true,
+    "dppic130_sw_mask_bit3_free": true,
+    "dppic132_sw_mask_bit3_free": true,
+    "grtc_free_has_cc7_13_14": true
+  },
+  "literal_hits": {
+    "timer133_base_0x5F9B3000": [],
+    "timer132_base_0x5F9B2000": [
+      "0xe06a744",
+      "0xe06a7f8",
+      "0xe06a854",
+      "0xe06a86c",
+      "0xe08b0e4"
+    ],
+    "dppic134_base_0x5F9B1000": [
+      "0xe089dd4"
+    ],
+    "note": "Aligned literal hits only; absence does not prove TIMER133 unused (dynamic/pointer/other-core use not excluded)."
+  },
+  "timer133_dtsi": {
+    "reg": "0x9b3000 0x1000",
+    "cc_num": "6",
+    "interrupts": "435 NRF_DEFAULT_IRQ_PRIORITY",
+    "max_bit_width": "32"
+  },
+  "register_offsets": {
+    "TIMER_TASKS_COUNT": "0x00000008",
+    "TIMER_TASKS_CLEAR": "0x0000000C",
+    "TIMER_TASKS_CAPTURE": "0x00000040",
+    "TIMER_SUBSCRIBE_COUNT": "0x00000088",
+    "TIMER_MODE": "0x00000504",
+    "TIMER_BITMODE": "0x00000508",
+    "TIMER_PRESCALER": "0x00000510",
+    "TIMER_CC": "0x00000540",
+    "DPPIC_CHEN": "0x00000500",
+    "DPPIC_CHENSET": "0x00000504",
+    "GRTC_SUBSCRIBE_CAPTURE": "0x00000080"
+  },
+  "live_gates_still_U": [
+    "DPPIC134 CHEN bit3 current value and CPURAD write permission",
+    "PPIB 130->134 direction/channel authorization in UICR.PERIPHCONF/SPU",
+    "TIMER133 SPU ownership, clock/power and idle state",
+    "DPPIC134 channel 3 SPU permission",
+    "P0.08 MOTION electrical identity and per-frame semantics"
+  ],
+  "precedent": {
+    "source": "Hyperdrako dev mouse_motion.c hc_wire()",
+    "topology": "GPIOTE130 PUBLISH_IN ch3 -> DPPIC130 CHENSET 8 -> PPIB -> DPPIC134 CHENSET 8 -> TIMER132 SUBSCRIBE_CAPTURE[4]=0x80000003",
+    "note": "Same MCU family, different board; PPIB channel numbers are board-specific."
+  }
+}

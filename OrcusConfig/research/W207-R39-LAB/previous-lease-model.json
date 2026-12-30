@@ -1,0 +1,10 @@
+{
+  "model_only": true,
+  "cases": 629,
+  "nominal_max_us": 31875,
+  "max_valid_sof_interval_us": 130,
+  "maximum_us_for_contiguous_sof": 33150,
+  "maximum_marker_count": 63,
+  "no_physical_test": true,
+  "count_means": "elapsed SOF slots not valid observations"
+}

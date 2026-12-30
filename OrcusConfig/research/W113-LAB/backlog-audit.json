@@ -1,0 +1,121 @@
+{
+  "stock": {
+    "known_tail_start": "0x2300edfc",
+    "end_exclusive": "0x2300ee2c",
+    "ring2_capacity": 8,
+    "ring2_stride": 298,
+    "historical_state_bytes": 124,
+    "queue_base_references": [
+      "0xe074600",
+      "0xe074680",
+      "0xe08d5dc",
+      "0xe08d630",
+      "0xe08d69c",
+      "0xe08d6d0"
+    ],
+    "known_direct_queue_callers": [
+      [
+        "0xe0805ea",
+        "0xe0745bc"
+      ],
+      [
+        "0x23003fb6",
+        "0x23006888"
+      ],
+      [
+        "0x23003ff6",
+        "0x23004c54"
+      ],
+      [
+        "0x2300400e",
+        "0x23004c54"
+      ],
+      [
+        "0x23004050",
+        "0x23004d88"
+      ],
+      [
+        "0x23004288",
+        "0x23004d1c"
+      ],
+      [
+        "0x230042c6",
+        "0x23004cc8"
+      ],
+      [
+        "0x230042e8",
+        "0x23004cc8"
+      ],
+      [
+        "0x23004306",
+        "0x23004cc8"
+      ],
+      [
+        "0x2300431e",
+        "0x23004cc8"
+      ],
+      [
+        "0x23004584",
+        "0x23004d88"
+      ],
+      [
+        "0x230045aa",
+        "0x23004d88"
+      ],
+      [
+        "0x2300478a",
+        "0x23004d88"
+      ],
+      [
+        "0x23004796",
+        "0x23004d88"
+      ],
+      [
+        "0x230047a4",
+        "0x23004d88"
+      ],
+      [
+        "0x230047b0",
+        "0x23004d88"
+      ]
+    ],
+    "tail_direct_references": 0,
+    "producer_pointer": "0xe08a555",
+    "native_callback_literals": [
+      "0xe07ef5c",
+      "0xe07ef8c",
+      "0xe07f2a8",
+      "0xe07f894"
+    ],
+    "dynamic_configuration": true
+  },
+  "native_ring_bounds": {
+    "stock_ring_init_selectors": 7,
+    "stock_ring2_length_coded_cases": 6,
+    "raw_ring2_4_byte_wrap": true
+  },
+  "stock_backlog": {
+    "cases": 64,
+    "missing": 224,
+    "duplicated": 224,
+    "ninth_purges": true
+  },
+  "shadow_backlog": {
+    "cases": 64,
+    "missing": 0,
+    "duplicated": 0,
+    "ninth_purges": true
+  },
+  "stock_after_purge": [
+    "01011300e3ff",
+    "01011300e3ff"
+  ],
+  "hypothetical_after_purge": [
+    "01010b00ebff",
+    "01011300e3ff"
+  ],
+  "blocker": "complete snapshot already dequeued from prior lifecycle remains on private worker stack after native purge; no proven generation fence preventing dispatch into new configuration. The dynamic callback pointer is loaded immediately before dispatch. Do not ship or claim complete lifecycle invariants.",
+  "model_only": true,
+  "firmware_generated": false,
+  "hardware_tested": false
+}

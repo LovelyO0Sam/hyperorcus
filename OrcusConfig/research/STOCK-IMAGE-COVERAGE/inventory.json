@@ -1,0 +1,220 @@
+{
+  "scope": "three documented ordinary-readable app HEX inputs; metadata only",
+  "source_manifest": "bin/source/ORCUS/target.py",
+  "source_manifest_sha256": "70037285f14174becc4f4fbff49f80a188033165397d25491057a94513037588",
+  "images": [
+    {
+      "role": "mouse_cpurad",
+      "device": "ORCUS mouse",
+      "core": "CPURAD",
+      "normal_app_pid": "37B0:0042",
+      "version": "0.0.1.9",
+      "path": "bin/source/firmware/ORCUS/mouse/DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "format": "documented ASCII Intel HEX",
+      "file_bytes": 494603,
+      "sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+      "address_begin": "0xe067000",
+      "address_end_exclusive": "0xe091ea4",
+      "address_span_bytes": 175780,
+      "defined_record_bytes": 175770,
+      "inter_record_gap_bytes": 10,
+      "interval_count": 4,
+      "contiguous_record_intervals": [
+        {
+          "begin": "0xe067000",
+          "end_exclusive": "0xe068204",
+          "bytes": 4612
+        },
+        {
+          "begin": "0xe068208",
+          "end_exclusive": "0xe0890e2",
+          "bytes": 134874
+        },
+        {
+          "begin": "0xe0890e4",
+          "end_exclusive": "0xe08923c",
+          "bytes": 344
+        },
+        {
+          "begin": "0xe089240",
+          "end_exclusive": "0xe091ea4",
+          "bytes": 35940
+        }
+      ],
+      "record_type_counts": {
+        "0": 10997,
+        "1": 1,
+        "4": 4,
+        "5": 1
+      },
+      "interpretation": "layout only; data contents not interpreted"
+    },
+    {
+      "role": "receiver_cpuapp",
+      "device": "Crystal 8K receiver",
+      "core": "CPUAPP",
+      "normal_app_pid": "37B0:0036",
+      "version": "0.0.1.9",
+      "path": "bin/source/firmware/ORCUS/receiver/DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "format": "documented ASCII Intel HEX",
+      "file_bytes": 121267,
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "address_begin": "0xe03a800",
+      "address_end_exclusive": "0xe045044",
+      "address_span_bytes": 43076,
+      "defined_record_bytes": 43056,
+      "inter_record_gap_bytes": 20,
+      "interval_count": 5,
+      "contiguous_record_intervals": [
+        {
+          "begin": "0xe03a800",
+          "end_exclusive": "0xe0443b4",
+          "bytes": 39860
+        },
+        {
+          "begin": "0xe0443b8",
+          "end_exclusive": "0xe04446c",
+          "bytes": 180
+        },
+        {
+          "begin": "0xe044470",
+          "end_exclusive": "0xe044c30",
+          "bytes": 1984
+        },
+        {
+          "begin": "0xe044c38",
+          "end_exclusive": "0xe044ebc",
+          "bytes": 644
+        },
+        {
+          "begin": "0xe044ec0",
+          "end_exclusive": "0xe045044",
+          "bytes": 388
+        }
+      ],
+      "record_type_counts": {
+        "0": 2699,
+        "1": 1,
+        "4": 2,
+        "5": 1
+      },
+      "interpretation": "layout only; data contents not interpreted"
+    },
+    {
+      "role": "receiver_cpurad",
+      "device": "Crystal 8K receiver",
+      "core": "CPURAD",
+      "normal_app_pid": "37B0:0036",
+      "version": "0.0.1.9",
+      "path": "bin/source/firmware/ORCUS/receiver/DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "format": "documented ASCII Intel HEX",
+      "file_bytes": 263337,
+      "sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+      "address_begin": "0xe0b1000",
+      "address_end_exclusive": "0xe0c7d84",
+      "address_span_bytes": 93572,
+      "defined_record_bytes": 93564,
+      "inter_record_gap_bytes": 8,
+      "interval_count": 2,
+      "contiguous_record_intervals": [
+        {
+          "begin": "0xe0b1000",
+          "end_exclusive": "0xe0c3008",
+          "bytes": 73736
+        },
+        {
+          "begin": "0xe0c3010",
+          "end_exclusive": "0xe0c7d84",
+          "bytes": 19828
+        }
+      ],
+      "record_type_counts": {
+        "0": 5857,
+        "1": 1,
+        "4": 2,
+        "5": 1
+      },
+      "interpretation": "layout only; data contents not interpreted"
+    }
+  ],
+  "aggregate": {
+    "known_readable_hex_files": 3,
+    "file_bytes": 879207,
+    "defined_record_bytes": 312390,
+    "note": "separate logical image roles; neither board flash size nor code coverage"
+  },
+  "missing_roles": [
+    {
+      "role": "mouse_cpuapp",
+      "status": "not listed in local target.py image set and no separate file in documented stock mouse directory",
+      "inference": "no conclusion about board content, availability elsewhere, rights, or protections"
+    }
+  ],
+  "directory_listing_names_only": {
+    "mouse": [
+      "Config.ini",
+      "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex"
+    ],
+    "receiver": [
+      "Config.ini",
+      "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex"
+    ]
+  },
+  "opaque_original_updater_containers": [
+    {
+      "name": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+      "file_bytes": 1544469,
+      "inspection": "filename and size only; not opened"
+    },
+    {
+      "name": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+      "file_bytes": 1589082,
+      "inspection": "filename and size only; not opened"
+    }
+  ],
+  "documented_release": {
+    "path": "release/W134-FIFO-WIRED/manifest.json",
+    "manifest_sha256": "be2e17bf2c064f3644e4bd5b53c29923c2a0b3cf49608c23febabe5c475951d8",
+    "artifact_role": "mouse_cpurad",
+    "artifact_sha256": "345e7f4c8359bb689df257109a282a0c5b4edbb2323d905c3e79ef5aeb606620",
+    "receiver_changed": false,
+    "sensorlock_claim": false
+  },
+  "ordinary_mouse_map": {
+    "ordinary_mouse_map_entries": 80,
+    "ordinary_usb_map_entries": 32,
+    "duplicated_entry_labels_by_address": 15,
+    "unique_catalogued_entry_addresses": 97,
+    "distinct_bytes_in_existing_selected_span_unions": 6856,
+    "span_measurement_note": "Union of already catalogued bounded spans mapped to source address. Not whole function bodies or decompiled bytes.",
+    "ordinary_config_families": 14,
+    "public_hid_template_classes": 3,
+    "speed_template_arrays": 6,
+    "sources": [
+      {
+        "path": "research/STOCK-FUNCTION-MAP-MOUSE/functions.json",
+        "sha256": "5c3e4124dd13c3c7623a2cffbbbb26deafbb39351156b5cd3f41daae15f941aa"
+      },
+      {
+        "path": "research/STOCK-FUNCTION-MAP-USB/evidence.json",
+        "sha256": "543da03b9d16d56c0932bdfe4e8858bd8e97f4e1982e3ed1e72cb4d12188774f"
+      },
+      {
+        "path": "research/STOCK-FUNCTION-MAP-USB/catalog.json",
+        "sha256": "16e175fed69ac43abf3736a77dfebdbef8b782be7f4b4436f88a1af80e7c6c37"
+      }
+    ]
+  },
+  "ordinary_map_directories_seen": [
+    "STOCK-FUNCTION-MAP-MOUSE",
+    "STOCK-FUNCTION-MAP-USB"
+  ],
+  "receiver_map_status": "pending or not integrated in this snapshot; do not assume any receiver coverage or absence from whole project",
+  "whole_firmware_function_count": null,
+  "complete_vendor_source_confirmed": false,
+  "whole_firmware_decompilation_percent": null,
+  "no_device_io": true,
+  "no_firmware_output": true,
+  "no_container_content_access": true
+}

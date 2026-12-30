@@ -1,0 +1,21 @@
+{
+  "W82": {
+    "cases": 60,
+    "idle_timer_instructions": 16,
+    "aborts_on_reused_or_skipped_epoch": false
+  },
+  "W83": {
+    "cases": 60,
+    "idle_timer_instructions": 8,
+    "aborts_on_reused_or_skipped_epoch": true
+  },
+  "R32": {
+    "cases": 12,
+    "samples_from_one_sof": 3
+  },
+  "R33": {
+    "cases": 12,
+    "samples_from_one_sof": 1
+  },
+  "model_only": true
+}

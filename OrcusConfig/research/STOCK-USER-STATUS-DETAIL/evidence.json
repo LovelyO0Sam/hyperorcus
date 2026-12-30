@@ -1,0 +1,793 @@
+{
+  "no_device": true,
+  "no_physical_MMIO": true,
+  "no_firmware_generation": true,
+  "plain_known_ordinary_paths_only": true,
+  "source_pin_count": 8,
+  "static": {
+    "spans": [
+      {
+        "name": "profile_select_auxiliary_state_tail",
+        "start": "0xe0721c4",
+        "end_exclusive": "0xe0721da",
+        "comparison_span_not_full_function_size": 22,
+        "sha256": "ec2b10de4cf9a5791d6b75c735c0ac0e3c06b0203e8e07f3f236988b59f8bbfa",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "dpi_table_inactive_return_gate",
+        "start": "0xe070df4",
+        "end_exclusive": "0xe070dfa",
+        "comparison_span_not_full_function_size": 6,
+        "sha256": "15327fd22e751d8a54f6ac6c60597c6116894f09b7bde8863c8422ffd88405fb",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "dpi_table_active_save_and_common_marker",
+        "start": "0xe070e52",
+        "end_exclusive": "0xe070e6a",
+        "comparison_span_not_full_function_size": 24,
+        "sha256": "864fea70e8368f222039e2efc5a721533fa904e8bdf6920fddfa5d9e4737fba1",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "dpi_stage_save_and_flag",
+        "start": "0xe070fc4",
+        "end_exclusive": "0xe070fd6",
+        "comparison_span_not_full_function_size": 18,
+        "sha256": "d73a2b1ede1a4e32e416a79fae181793f6404225f5dc33f3a6b603a8992dc4a6",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "ordinary_rate_storage_cache_and_notify_tail",
+        "start": "0xe070d24",
+        "end_exclusive": "0xe070d76",
+        "comparison_span_not_full_function_size": 82,
+        "sha256": "8f5e0be3cdec86ae0437e5282d75eb9a842eb92e39a9133f3d51b2eb69c90a6c",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "ordinary_rate_selector_alternate_path",
+        "start": "0xe070d7a",
+        "end_exclusive": "0xe070dae",
+        "comparison_span_not_full_function_size": 52,
+        "sha256": "6b6adea95ab18d5ae9dd4a06985c88ec4776a985555a22ede19733f45a3bed75",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "ordinary_rate_enum_lookup",
+        "start": "0xe06ffa8",
+        "end_exclusive": "0xe06ffc2",
+        "comparison_span_not_full_function_size": 26,
+        "sha256": "520e2fa5293f12611a99f1d0a0b5a9a36c68cec81df87ccaf8f9187ae7dd1549",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "ordinary_rate_delayed_work_wrapper",
+        "start": "0xe06ff90",
+        "end_exclusive": "0xe06ffa4",
+        "comparison_span_not_full_function_size": 20,
+        "sha256": "b84988c171f444aa16e8cf70e00f3fa8f8dcf6c96909cfaf06e8c6f1f350ce5a",
+        "stock_W134_equal": true
+      },
+      {
+        "name": "ordinary_rate_positive_timeout_conversion",
+        "start": "0xe06ff10",
+        "end_exclusive": "0xe06ff3a",
+        "comparison_span_not_full_function_size": 42,
+        "sha256": "b23d9cd81af6572773bf6dbefbb264b5fa6a426ae1e5f41982b359ac6d301526",
+        "stock_W134_equal": true
+      }
+    ],
+    "marker_provenance_distinct": true,
+    "ordinary_rate_legal_enum_map": [
+      {
+        "Hz": 500,
+        "stored_code": 2,
+        "ordinal": 2
+      },
+      {
+        "Hz": 1000,
+        "stored_code": 1,
+        "ordinal": 3
+      },
+      {
+        "Hz": 2000,
+        "stored_code": 32,
+        "ordinal": 4
+      },
+      {
+        "Hz": 4000,
+        "stored_code": 64,
+        "ordinal": 5
+      },
+      {
+        "Hz": 8000,
+        "stored_code": 128,
+        "ordinal": 6
+      }
+    ],
+    "positive_timeout_formula": "ceil(request * 31250 / 1000)",
+    "known_legal_rate_work_request_argument": 5,
+    "derived_ticks": 157,
+    "work_consumer_unknown": true
+  },
+  "stock_W134_native_equal": true,
+  "profile_select_cases_per_image": 4,
+  "active_inactive_DPI_table_cases_per_image": 2,
+  "active_inactive_stage_cases_per_image": 4,
+  "legal_rate_setting_cases_per_image": 10,
+  "selector0_no_store_control_per_image": 1,
+  "evidence": {
+    "profile_cases": [
+      {
+        "old_profile": 1,
+        "requested_profile": 1,
+        "software_events": [],
+        "profile_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 1,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "other_auxiliary_state_unchanged": true,
+        "physical_indication_not_measured": true
+      },
+      {
+        "old_profile": 1,
+        "requested_profile": 2,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_profile_apply_defer",
+            3
+          ]
+        ],
+        "profile_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 2,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "other_auxiliary_state_unchanged": true,
+        "physical_indication_not_measured": true
+      },
+      {
+        "old_profile": 2,
+        "requested_profile": 2,
+        "software_events": [],
+        "profile_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 2,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "other_auxiliary_state_unchanged": true,
+        "physical_indication_not_measured": true
+      },
+      {
+        "old_profile": 2,
+        "requested_profile": 1,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_profile_apply_defer",
+            3
+          ]
+        ],
+        "profile_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 1,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "other_auxiliary_state_unchanged": true,
+        "physical_indication_not_measured": true
+      }
+    ],
+    "dpi_cases": [
+      {
+        "table": {
+          "profile": 1,
+          "selected": true,
+          "legal_DPI_table_readback": true,
+          "ordinary_save_requests": [
+            [
+              "save_request"
+            ]
+          ],
+          "ordinary_DPI_boundary": [
+            [
+              1600,
+              1600
+            ]
+          ],
+          "auxiliary_marker": {
+            "counter_bytes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "selector": 0,
+            "flag7": 1,
+            "flag9": 1
+          },
+          "stage_extra_flag_unchanged": true,
+          "physical_persistence_not_tested": true
+        },
+        "stage_requests_including_same_stage": [
+          {
+            "profile": 1,
+            "selected": true,
+            "legal_stage_readback": 2,
+            "software_events": [
+              [
+                "save_request"
+              ]
+            ],
+            "ordinary_DPI_boundary": [
+              [
+                3200,
+                3200
+              ]
+            ],
+            "auxiliary_marker": {
+              "counter_bytes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "selector": 0,
+              "flag7": 1,
+              "flag9": 1
+            },
+            "ordinary_stage_extra_flag": 1,
+            "physical_indication_not_proven": true
+          },
+          {
+            "profile": 1,
+            "selected": true,
+            "legal_stage_readback": 2,
+            "software_events": [
+              [
+                "save_request"
+              ]
+            ],
+            "ordinary_DPI_boundary": [
+              [
+                3200,
+                3200
+              ]
+            ],
+            "auxiliary_marker": {
+              "counter_bytes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "selector": 0,
+              "flag7": 1,
+              "flag9": 1
+            },
+            "ordinary_stage_extra_flag": 1,
+            "physical_indication_not_proven": true
+          }
+        ]
+      },
+      {
+        "table": {
+          "profile": 2,
+          "selected": false,
+          "legal_DPI_table_readback": true,
+          "ordinary_save_requests": [],
+          "ordinary_DPI_boundary": [],
+          "auxiliary_marker": {
+            "counter_bytes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "selector": 0,
+            "flag7": 0,
+            "flag9": 0
+          },
+          "stage_extra_flag_unchanged": true,
+          "physical_persistence_not_tested": true
+        },
+        "stage_requests_including_same_stage": [
+          {
+            "profile": 2,
+            "selected": false,
+            "legal_stage_readback": 2,
+            "software_events": [
+              [
+                "save_request"
+              ]
+            ],
+            "ordinary_DPI_boundary": [],
+            "auxiliary_marker": {
+              "counter_bytes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "selector": 0,
+              "flag7": 1,
+              "flag9": 1
+            },
+            "ordinary_stage_extra_flag": 1,
+            "physical_indication_not_proven": true
+          },
+          {
+            "profile": 2,
+            "selected": false,
+            "legal_stage_readback": 2,
+            "software_events": [
+              [
+                "save_request"
+              ]
+            ],
+            "ordinary_DPI_boundary": [],
+            "auxiliary_marker": {
+              "counter_bytes": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "selector": 0,
+              "flag7": 1,
+              "flag9": 1
+            },
+            "ordinary_stage_extra_flag": 1,
+            "physical_indication_not_proven": true
+          }
+        ]
+      }
+    ],
+    "rate_cases": [
+      {
+        "profile": 1,
+        "selected": true,
+        "requested_Hz": 500,
+        "readback_code": 2,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          2,
+          1,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 2,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "requested_Hz": 1000,
+        "readback_code": 1,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          3,
+          1,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 3,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "requested_Hz": 2000,
+        "readback_code": 32,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          4,
+          1,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 4,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "requested_Hz": 4000,
+        "readback_code": 64,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          5,
+          1,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 5,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "requested_Hz": 8000,
+        "readback_code": 128,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          6,
+          1,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 6,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "requested_Hz": 500,
+        "readback_code": 2,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          6,
+          2,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 2,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "requested_Hz": 1000,
+        "readback_code": 1,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          6,
+          3,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 3,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "requested_Hz": 2000,
+        "readback_code": 32,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          6,
+          4,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 4,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "requested_Hz": 4000,
+        "readback_code": 64,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          6,
+          5,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 5,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "requested_Hz": 8000,
+        "readback_code": 128,
+        "stored_requested_code": true,
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "existing_rate_delayed_work_request",
+            157,
+            0
+          ]
+        ],
+        "cached_ordinals": [
+          6,
+          6,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 6,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "requested_Hz": 500,
+        "readback_code": 128,
+        "stored_requested_code": false,
+        "software_events": [],
+        "cached_ordinals": [
+          6,
+          6,
+          1
+        ],
+        "rate_auxiliary_marker": {
+          "counter_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "selector": 6,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_only_no_work_callback_executed": true
+      }
+    ]
+  },
+  "limitations": [
+    "Auxiliary RAM markers/flags are distinct, but their consumer, LED, host notification meaning and physical timing unknown.",
+    "Actual ordinary positive rate timeout conversion confirmed; lower scheduling request stubbed. 157 requested RTOS ticks is not mouse input delay, actual worker latency, LED duration or evidence of frequency change.",
+    "Inactive DPI table setter lacks immediate save request in tested path; active panel only reads/edits selected profile, no physical persistence or real bug occurrence proved.",
+    "No downstream work callback or unknown resource accessed; no actual user device or firmware changes."
+  ]
+}

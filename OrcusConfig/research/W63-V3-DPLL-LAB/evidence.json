@@ -1,0 +1,35 @@
+{
+  "request_guard_and_sof_cases": 126,
+  "actual_native_ack_samples": 255,
+  "ordinary_acknowledged": 208,
+  "stock_group0_reads": 6,
+  "mmio_accesses_actual": 0,
+  "physical_tested": false,
+  "layout": {
+    "host": 235689856,
+    "tag": 587215928,
+    "rec": 587216716,
+    "edits": [
+      [
+        "0xe0c5718",
+        208
+      ],
+      [
+        "0xe0c5a38",
+        88
+      ],
+      [
+        "0xe0c5b36",
+        62
+      ],
+      [
+        "0xe0c4b8c",
+        80
+      ],
+      [
+        "0xe0b2f72",
+        4
+      ]
+    ]
+  }
+}

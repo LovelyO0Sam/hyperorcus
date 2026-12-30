@@ -1,0 +1,19 @@
+{
+  "model_only": true,
+  "hardware_tested": false,
+  "results": {
+    "plain_no_gpio_reads": 8,
+    "11-invalid_before_A": true,
+    "11-profile_mismatch": true,
+    "11-invalid_at_B": true,
+    "11-missing_A_END": true,
+    "11-late_B": true,
+    "11-late_read": true,
+    "13-invalid_before_A": true,
+    "13-profile_mismatch": true,
+    "13-invalid_at_B": true,
+    "13-missing_A_END": true,
+    "13-late_B": true,
+    "13-late_read": true
+  }
+}

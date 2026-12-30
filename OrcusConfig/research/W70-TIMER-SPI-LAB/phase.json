@@ -1,0 +1,7 @@
+{
+  "timer_cases": 96,
+  "phase_cases": 864,
+  "accepted": 12,
+  "model_only": true,
+  "hardware_tested": false
+}

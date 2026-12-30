@@ -1,0 +1,76 @@
+[
+  {
+    "file": "route.csv",
+    "grants_verified": false,
+    "exposure_verified": false,
+    "accepted": {
+      "0": 1,
+      "1": 1
+    },
+    "rejected": 0,
+    "resources": [
+      [
+        "0xbc",
+        "0xc",
+        "0xfb",
+        "0xd",
+        "0x6080",
+        "0x10000",
+        "0x1f",
+        "0x7fffffff",
+        "0x9"
+      ]
+    ],
+    "hardware": [
+      {
+        "raw": [
+          "0x4",
+          "0x4",
+          "0x80000002",
+          "0x80000002",
+          "0x10473",
+          "0x20481",
+          "0x20421",
+          "0xe089dd4",
+          "0xe089da4",
+          "0xffff02",
+          "0xa023",
+          "0xbf"
+        ],
+        "enable_bit3": [
+          0,
+          0
+        ],
+        "channel2_both_enabled": true,
+        "endpoints_match": true,
+        "gpiote": [
+          {
+            "channel": 5,
+            "mode": 3,
+            "port": 2,
+            "pin": 7,
+            "polarity": 1
+          },
+          {
+            "channel": 6,
+            "mode": 1,
+            "port": 2,
+            "pin": 8,
+            "polarity": 2
+          },
+          {
+            "channel": 7,
+            "mode": 1,
+            "port": 2,
+            "pin": 2,
+            "polarity": 2
+          }
+        ]
+      }
+    ],
+    "aperture_us": {},
+    "windows": [],
+    "low_samples": 0,
+    "sample_changes": 0
+  }
+]

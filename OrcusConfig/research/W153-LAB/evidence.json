@@ -1,0 +1,711 @@
+{
+  "no_device_access": true,
+  "firmware_modified": false,
+  "source_reference_deployable": false,
+  "stock": {
+    "registered_driver_thread": {
+      "priority": -8,
+      "original_declared_stack_bytes": 1024,
+      "initial_scheduler_lock": 0,
+      "same_normal_driver_entry": true
+    },
+    "controlled_epoch_trylock_retry": [
+      {
+        "speed_fixture": 0,
+        "initial_driver_error": "allocfail",
+        "allocation_failure_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 112
+        },
+        "later_ready_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 192
+        },
+        "busy_skip": {
+          "decision": "busy",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "empty_skip": {
+          "decision": "empty",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "original_recursion_depth_on_software_enqueue": 2,
+        "no_wait_scheduler_entry": true,
+        "recognized_reference_epoch_only": true,
+        "actual_endpoint_software_queue_accepted_once": true,
+        "measured_physical_transfer": false
+      },
+      {
+        "speed_fixture": 0,
+        "initial_driver_error": "enqueuefail",
+        "allocation_failure_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 112
+        },
+        "later_ready_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 192
+        },
+        "busy_skip": {
+          "decision": "busy",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "empty_skip": {
+          "decision": "empty",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "original_recursion_depth_on_software_enqueue": 2,
+        "no_wait_scheduler_entry": true,
+        "recognized_reference_epoch_only": true,
+        "actual_endpoint_software_queue_accepted_once": true,
+        "measured_physical_transfer": false
+      },
+      {
+        "speed_fixture": 1,
+        "initial_driver_error": "allocfail",
+        "allocation_failure_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 112
+        },
+        "later_ready_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 192
+        },
+        "busy_skip": {
+          "decision": "busy",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "empty_skip": {
+          "decision": "empty",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "original_recursion_depth_on_software_enqueue": 2,
+        "no_wait_scheduler_entry": true,
+        "recognized_reference_epoch_only": true,
+        "actual_endpoint_software_queue_accepted_once": true,
+        "measured_physical_transfer": false
+      },
+      {
+        "speed_fixture": 1,
+        "initial_driver_error": "enqueuefail",
+        "allocation_failure_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 112
+        },
+        "later_ready_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 192
+        },
+        "busy_skip": {
+          "decision": "busy",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "empty_skip": {
+          "decision": "empty",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "original_recursion_depth_on_software_enqueue": 2,
+        "no_wait_scheduler_entry": true,
+        "recognized_reference_epoch_only": true,
+        "actual_endpoint_software_queue_accepted_once": true,
+        "measured_physical_transfer": false
+      }
+    ],
+    "gates": [
+      {
+        "case": "unknown_epoch",
+        "result": {
+          "decision": "identity_epoch_unknown",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "active_owner",
+        "result": {
+          "decision": "owner_active",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "other_mutex_owner",
+        "result": {
+          "decision": "mutex_contended",
+          "attempt_count": 0,
+          "trylock_return": 4294967280,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 32
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "same_mutex_owner",
+        "result": {
+          "decision": "already_owned",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "stopped_mode",
+        "result": {
+          "decision": "mode",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "driver_stopped",
+        "result": {
+          "decision": "driver_not_ready",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      }
+    ],
+    "cross_epoch_gate_indistinguishable": {
+      "application_events": [
+        1,
+        0,
+        5
+      ],
+      "state_mode_connected_busy_ring_waiter": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          2
+        ]
+      ],
+      "all_known_reference_software_gates_match_initial_failure": true,
+      "verified_epoch_external_only": true,
+      "refuse_after_transition": true,
+      "device_cancel_delivery_unmeasured": true
+    },
+    "unguarded_active_consumer_interleave": {
+      "unguarded_retry_can_duplicate_stale_head": true,
+      "accepted_payloads": [
+        "00010500fdff0000",
+        "00010500fdff0000"
+      ],
+      "ordinary_source_owner_active_not_waiting": true,
+      "physical_interleave_timing_not_measured": true
+    },
+    "normal_direct_button_owner": [
+      {
+        "order": "button_then_completion",
+        "actual_driver_boundary_reports": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "source_motion_message_was_accepted": true,
+        "expected_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "simulated_completed_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "ordinary_completion_unconditionally_popped_other_head": false,
+        "conditional_software_ordering_not_physical_reachability_measurement": true
+      },
+      {
+        "order": "button_then_motion_before_completion",
+        "actual_driver_boundary_reports": [
+          "0100000000000000"
+        ],
+        "source_motion_message_was_accepted": true,
+        "expected_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "simulated_completed_wheel_xy": [
+          0,
+          0,
+          0
+        ],
+        "ordinary_completion_unconditionally_popped_other_head": true,
+        "conditional_software_ordering_not_physical_reachability_measurement": true
+      },
+      {
+        "order": "button_then_two_motion_before_completion",
+        "actual_driver_boundary_reports": [
+          "0100000000000000",
+          "01fef9ff09000000"
+        ],
+        "source_motion_message_was_accepted": true,
+        "expected_wheel_xy": [
+          -1,
+          -2,
+          6
+        ],
+        "simulated_completed_wheel_xy": [
+          -2,
+          -7,
+          9
+        ],
+        "ordinary_completion_unconditionally_popped_other_head": true,
+        "conditional_software_ordering_not_physical_reachability_measurement": true
+      },
+      {
+        "order": "motion_then_button",
+        "actual_driver_boundary_reports": [
+          "00010500fdff0000"
+        ],
+        "source_motion_message_was_accepted": true,
+        "expected_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "simulated_completed_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "ordinary_completion_unconditionally_popped_other_head": false,
+        "conditional_software_ordering_not_physical_reachability_measurement": true
+      }
+    ]
+  },
+  "W134": {
+    "registered_driver_thread": {
+      "priority": -8,
+      "original_declared_stack_bytes": 1024,
+      "initial_scheduler_lock": 0,
+      "same_normal_driver_entry": true
+    },
+    "controlled_epoch_trylock_retry": [
+      {
+        "speed_fixture": 0,
+        "initial_driver_error": "allocfail",
+        "allocation_failure_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 112
+        },
+        "later_ready_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 192
+        },
+        "busy_skip": {
+          "decision": "busy",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "empty_skip": {
+          "decision": "empty",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "original_recursion_depth_on_software_enqueue": 2,
+        "no_wait_scheduler_entry": true,
+        "recognized_reference_epoch_only": true,
+        "actual_endpoint_software_queue_accepted_once": true,
+        "measured_physical_transfer": false
+      },
+      {
+        "speed_fixture": 0,
+        "initial_driver_error": "enqueuefail",
+        "allocation_failure_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 112
+        },
+        "later_ready_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 192
+        },
+        "busy_skip": {
+          "decision": "busy",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "empty_skip": {
+          "decision": "empty",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "original_recursion_depth_on_software_enqueue": 2,
+        "no_wait_scheduler_entry": true,
+        "recognized_reference_epoch_only": true,
+        "actual_endpoint_software_queue_accepted_once": true,
+        "measured_physical_transfer": false
+      },
+      {
+        "speed_fixture": 1,
+        "initial_driver_error": "allocfail",
+        "allocation_failure_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 112
+        },
+        "later_ready_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 192
+        },
+        "busy_skip": {
+          "decision": "busy",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "empty_skip": {
+          "decision": "empty",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "original_recursion_depth_on_software_enqueue": 2,
+        "no_wait_scheduler_entry": true,
+        "recognized_reference_epoch_only": true,
+        "actual_endpoint_software_queue_accepted_once": true,
+        "measured_physical_transfer": false
+      },
+      {
+        "speed_fixture": 1,
+        "initial_driver_error": "enqueuefail",
+        "allocation_failure_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 112
+        },
+        "later_ready_attempt": {
+          "decision": "attempted_once",
+          "attempt_count": 1,
+          "trylock_return": 0,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 192
+        },
+        "busy_skip": {
+          "decision": "busy",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "empty_skip": {
+          "decision": "empty",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "original_recursion_depth_on_software_enqueue": 2,
+        "no_wait_scheduler_entry": true,
+        "recognized_reference_epoch_only": true,
+        "actual_endpoint_software_queue_accepted_once": true,
+        "measured_physical_transfer": false
+      }
+    ],
+    "gates": [
+      {
+        "case": "unknown_epoch",
+        "result": {
+          "decision": "identity_epoch_unknown",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "active_owner",
+        "result": {
+          "decision": "owner_active",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "other_mutex_owner",
+        "result": {
+          "decision": "mutex_contended",
+          "attempt_count": 0,
+          "trylock_return": 4294967280,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 32
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "same_mutex_owner",
+        "result": {
+          "decision": "already_owned",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "stopped_mode",
+        "result": {
+          "decision": "mode",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      },
+      {
+        "case": "driver_stopped",
+        "result": {
+          "decision": "driver_not_ready",
+          "attempt_count": 0,
+          "trylock_return": null,
+          "parent_stack_bytes_at_callback": 64,
+          "deepest_nested_virtual_stack_bytes": 0
+        },
+        "no_ordinary_submit_or_scheduler_wait": true
+      }
+    ],
+    "cross_epoch_gate_indistinguishable": {
+      "application_events": [
+        1,
+        0,
+        5
+      ],
+      "state_mode_connected_busy_ring_waiter": [
+        [
+          0,
+          0,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          2
+        ]
+      ],
+      "all_known_reference_software_gates_match_initial_failure": true,
+      "verified_epoch_external_only": true,
+      "refuse_after_transition": true,
+      "device_cancel_delivery_unmeasured": true
+    },
+    "unguarded_active_consumer_interleave": {
+      "unguarded_retry_can_duplicate_stale_head": true,
+      "accepted_payloads": [
+        "00010500fdff0000",
+        "00010500fdff0000"
+      ],
+      "ordinary_source_owner_active_not_waiting": true,
+      "physical_interleave_timing_not_measured": true
+    },
+    "normal_direct_button_owner": [
+      {
+        "order": "button_then_completion",
+        "actual_driver_boundary_reports": [
+          "0100000000000000",
+          "01010500fdff0000"
+        ],
+        "source_motion_message_was_accepted": true,
+        "expected_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "simulated_completed_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "ordinary_completion_unconditionally_popped_other_head": false,
+        "conditional_software_ordering_not_physical_reachability_measurement": true
+      },
+      {
+        "order": "button_then_motion_before_completion",
+        "actual_driver_boundary_reports": [
+          "0100000000000000"
+        ],
+        "source_motion_message_was_accepted": true,
+        "expected_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "simulated_completed_wheel_xy": [
+          0,
+          0,
+          0
+        ],
+        "ordinary_completion_unconditionally_popped_other_head": true,
+        "conditional_software_ordering_not_physical_reachability_measurement": true
+      },
+      {
+        "order": "button_then_two_motion_before_completion",
+        "actual_driver_boundary_reports": [
+          "0100000000000000",
+          "01fef9ff09000000"
+        ],
+        "source_motion_message_was_accepted": true,
+        "expected_wheel_xy": [
+          -1,
+          -2,
+          6
+        ],
+        "simulated_completed_wheel_xy": [
+          -2,
+          -7,
+          9
+        ],
+        "ordinary_completion_unconditionally_popped_other_head": true,
+        "conditional_software_ordering_not_physical_reachability_measurement": true
+      },
+      {
+        "order": "motion_then_button",
+        "actual_driver_boundary_reports": [
+          "00010500fdff0000"
+        ],
+        "source_motion_message_was_accepted": true,
+        "expected_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "simulated_completed_wheel_xy": [
+          1,
+          5,
+          -3
+        ],
+        "ordinary_completion_unconditionally_popped_other_head": false,
+        "conditional_software_ordering_not_physical_reachability_measurement": true
+      }
+    ]
+  },
+  "conclusion": [
+    "Native USB SOF driver thread priority -8; source consumer priority9; driver native enqueue lock has K_FOREVER path with recursive ownership.",
+    "Reference-only same-epoch waiting-owner + no-wait pre-acquire permits native endpoint software enqueue once per event under supplied bounded conditions.",
+    "Busy/empty/mode/active-owner/contended-lock/unknown-epoch defer; no extra normal submit (constant guard would still cost cycles).",
+    "Unguarded SOF FIRST can duplicate stale paused source snapshot given ordinary accepted-completion interleave.",
+    "Original direct button report completion can pop unrelated newly queued motion head. Busy is not descriptor-to-head identity; W134 same.",
+    "Actual old completion/cancellation identity and verified failure epoch absent; physical driver and full stack bound unmeasured. Do NOT integrate retry or W150; no executable firmware."
+  ]
+}

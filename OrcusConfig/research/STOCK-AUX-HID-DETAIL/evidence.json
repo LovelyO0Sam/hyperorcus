@@ -1,0 +1,340 @@
+{
+  "ordinary_static": {
+    "known_ordinary_class_pair": [
+      {
+        "name": "mouse",
+        "class_object": "0xe088e98",
+        "hid_config": "0xe08993c",
+        "hid_data": "0x2300d5c8",
+        "class_api": "0xe089968",
+        "descriptor_allocation_context": "0x230093dc",
+        "known_ordinary_completion_pointer": "0x23004ea9",
+        "sof_callback_pointer": "0xe080597"
+      },
+      {
+        "name": "auxiliary",
+        "class_object": "0xe088e70",
+        "hid_config": "0xe089910",
+        "hid_data": "0x2300d590",
+        "class_api": "0xe089968",
+        "descriptor_allocation_context": "0x23009400",
+        "known_ordinary_completion_pointer": "0xe08059b",
+        "sof_callback_pointer": "0x0"
+      }
+    ],
+    "verified_stock_W134_ordinary_submit_and_lock_spans": [
+      {
+        "address": "0xe082684",
+        "size": 148
+      },
+      {
+        "address": "0xe0823c6",
+        "size": 54
+      },
+      {
+        "address": "0xe082bac",
+        "size": 80
+      },
+      {
+        "address": "0xe08326a",
+        "size": 64
+      },
+      {
+        "address": "0xe083034",
+        "size": 28
+      },
+      {
+        "address": "0xe083162",
+        "size": 18
+      }
+    ],
+    "opaque_vendor_payload_not_examined": true
+  },
+  "stock": [
+    {
+      "speed_fixture": 0,
+      "auxiliary_first": true,
+      "ordinary_submissions": [
+        {
+          "class_role": "auxiliary-standard",
+          "input_report_bytes": 3,
+          "allocation_context": "0x23009400",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d640",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        },
+        {
+          "class_role": "mouse",
+          "input_report_bytes": 8,
+          "allocation_context": "0x230093dc",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d620",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        }
+      ],
+      "both_queued_without_completion": true,
+      "distinct_software_endpoint_queues": true,
+      "same_software_controller_and_mutex": true,
+      "single_caller_context_fixture": true,
+      "active_endpoint_assignment_fixture": true,
+      "no_physical_usb_or_completion_callback": true
+    },
+    {
+      "speed_fixture": 0,
+      "auxiliary_first": false,
+      "ordinary_submissions": [
+        {
+          "class_role": "mouse",
+          "input_report_bytes": 8,
+          "allocation_context": "0x230093dc",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d620",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        },
+        {
+          "class_role": "auxiliary-standard",
+          "input_report_bytes": 9,
+          "allocation_context": "0x23009400",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d640",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        }
+      ],
+      "both_queued_without_completion": true,
+      "distinct_software_endpoint_queues": true,
+      "same_software_controller_and_mutex": true,
+      "single_caller_context_fixture": true,
+      "active_endpoint_assignment_fixture": true,
+      "no_physical_usb_or_completion_callback": true
+    },
+    {
+      "speed_fixture": 1,
+      "auxiliary_first": true,
+      "ordinary_submissions": [
+        {
+          "class_role": "auxiliary-standard",
+          "input_report_bytes": 3,
+          "allocation_context": "0x23009400",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d640",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        },
+        {
+          "class_role": "mouse",
+          "input_report_bytes": 8,
+          "allocation_context": "0x230093dc",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d620",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        }
+      ],
+      "both_queued_without_completion": true,
+      "distinct_software_endpoint_queues": true,
+      "same_software_controller_and_mutex": true,
+      "single_caller_context_fixture": true,
+      "active_endpoint_assignment_fixture": true,
+      "no_physical_usb_or_completion_callback": true
+    },
+    {
+      "speed_fixture": 1,
+      "auxiliary_first": false,
+      "ordinary_submissions": [
+        {
+          "class_role": "mouse",
+          "input_report_bytes": 8,
+          "allocation_context": "0x230093dc",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d620",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        },
+        {
+          "class_role": "auxiliary-standard",
+          "input_report_bytes": 9,
+          "allocation_context": "0x23009400",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d640",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        }
+      ],
+      "both_queued_without_completion": true,
+      "distinct_software_endpoint_queues": true,
+      "same_software_controller_and_mutex": true,
+      "single_caller_context_fixture": true,
+      "active_endpoint_assignment_fixture": true,
+      "no_physical_usb_or_completion_callback": true
+    }
+  ],
+  "W134": [
+    {
+      "speed_fixture": 0,
+      "auxiliary_first": true,
+      "ordinary_submissions": [
+        {
+          "class_role": "auxiliary-standard",
+          "input_report_bytes": 3,
+          "allocation_context": "0x23009400",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d640",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        },
+        {
+          "class_role": "mouse",
+          "input_report_bytes": 8,
+          "allocation_context": "0x230093dc",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d620",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        }
+      ],
+      "both_queued_without_completion": true,
+      "distinct_software_endpoint_queues": true,
+      "same_software_controller_and_mutex": true,
+      "single_caller_context_fixture": true,
+      "active_endpoint_assignment_fixture": true,
+      "no_physical_usb_or_completion_callback": true
+    },
+    {
+      "speed_fixture": 0,
+      "auxiliary_first": false,
+      "ordinary_submissions": [
+        {
+          "class_role": "mouse",
+          "input_report_bytes": 8,
+          "allocation_context": "0x230093dc",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d620",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        },
+        {
+          "class_role": "auxiliary-standard",
+          "input_report_bytes": 9,
+          "allocation_context": "0x23009400",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d640",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        }
+      ],
+      "both_queued_without_completion": true,
+      "distinct_software_endpoint_queues": true,
+      "same_software_controller_and_mutex": true,
+      "single_caller_context_fixture": true,
+      "active_endpoint_assignment_fixture": true,
+      "no_physical_usb_or_completion_callback": true
+    },
+    {
+      "speed_fixture": 1,
+      "auxiliary_first": true,
+      "ordinary_submissions": [
+        {
+          "class_role": "auxiliary-standard",
+          "input_report_bytes": 3,
+          "allocation_context": "0x23009400",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d640",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        },
+        {
+          "class_role": "mouse",
+          "input_report_bytes": 8,
+          "allocation_context": "0x230093dc",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d620",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        }
+      ],
+      "both_queued_without_completion": true,
+      "distinct_software_endpoint_queues": true,
+      "same_software_controller_and_mutex": true,
+      "single_caller_context_fixture": true,
+      "active_endpoint_assignment_fixture": true,
+      "no_physical_usb_or_completion_callback": true
+    },
+    {
+      "speed_fixture": 1,
+      "auxiliary_first": false,
+      "ordinary_submissions": [
+        {
+          "class_role": "mouse",
+          "input_report_bytes": 8,
+          "allocation_context": "0x230093dc",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d620",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        },
+        {
+          "class_role": "auxiliary-standard",
+          "input_report_bytes": 9,
+          "allocation_context": "0x23009400",
+          "native_mutex_address": "0x230070e8",
+          "native_mutex_wait_argument": "K_FOREVER (original ABI)",
+          "controller": "0xe088ec0",
+          "endpoint_queue": "0x2300d640",
+          "other_accepted_queue_preserved": true,
+          "lock_returned_to_unowned": true
+        }
+      ],
+      "both_queued_without_completion": true,
+      "distinct_software_endpoint_queues": true,
+      "same_software_controller_and_mutex": true,
+      "single_caller_context_fixture": true,
+      "active_endpoint_assignment_fixture": true,
+      "no_physical_usb_or_completion_callback": true
+    }
+  ],
+  "ordinary_cases": 8,
+  "source_pins": {
+    "research/W153-LAB/audit153.py": "05661f2fa5beeea67b8cd41db1881a4cbe6036da9dd7db0f69643c98820ceba2",
+    "research/W152-LAB/audit152.py": "4bfdbbce8e54f16e1b42847361277a177984a0256c98cc4309d8cec7c9d9d13e",
+    "phase_usb_submit_lifecycle.py": "a5b959c83bf6f7e8e752ff02fb6c0d4c8ff1fcc6f1364936378f9775e426f554",
+    "research/STOCK-FUNCTION-MAP-USB/catalog.json": "16e175fed69ac43abf3736a77dfebdbef8b782be7f4b4436f88a1af80e7c6c37"
+  },
+  "conclusion": "Both ordinary classes can enqueue independent endpoint queues while another is pending, with the same serialized native controller mutex. Conditional mutex wait is possible for concurrent callers, but producer identity/priority, physical endpoint arbitration, actual contention and latency are unknown.",
+  "no_device_io": true,
+  "no_firmware_output": true,
+  "no_vendor_reports": true
+}

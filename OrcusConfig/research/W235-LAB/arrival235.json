@@ -1,0 +1,46 @@
+{
+  "host-wired-20261230-032917-117.json": {
+    "summary": {
+      "status": "observed_host_arrivals",
+      "events": 87332,
+      "seconds": 14.996,
+      "host_event_rate_hz": 5823.647,
+      "gap_p50_us": 137.8,
+      "gap_p95_us": 319.9,
+      "gap_p99_us": 416.5,
+      "gap_max_us": 3630.6,
+      "gaps_over_250us": 21912,
+      "gaps_over_1000us": 27,
+      "same_tick_intervals": 0,
+      "physical_latency_measured": false,
+      "usb_bus_rate_measured": false
+    },
+    "p10_hz": 5340,
+    "median_hz": 5800,
+    "p90_hz": 6350,
+    "peak_hz": 6740,
+    "bins_above_7800": 0
+  },
+  "host-wired-20261230-033259-101.json": {
+    "summary": {
+      "status": "observed_host_arrivals",
+      "events": 88293,
+      "seconds": 14.995,
+      "host_event_rate_hz": 5888.171,
+      "gap_p50_us": 140.2,
+      "gap_p95_us": 313.3,
+      "gap_p99_us": 406.9,
+      "gap_max_us": 1597.9,
+      "gaps_over_250us": 21156,
+      "gaps_over_1000us": 34,
+      "same_tick_intervals": 0,
+      "physical_latency_measured": false,
+      "usb_bus_rate_measured": false
+    },
+    "p10_hz": 5420,
+    "median_hz": 5890,
+    "p90_hz": 6380,
+    "peak_hz": 6790,
+    "bins_above_7800": 0
+  }
+}

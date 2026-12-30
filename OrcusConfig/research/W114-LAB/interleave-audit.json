@@ -1,0 +1,198 @@
+{
+  "native_ring_bounds": {
+    "stock_ring_init_selectors": 7,
+    "stock_ring2_length_coded_cases": 6,
+    "raw_ring2_4_byte_wrap": true
+  },
+  "native_queue_pointer_wrap": {
+    "queue_pointer_cycle": 8,
+    "observable_fields_equal": true
+  },
+  "normal_backlog_stock": {
+    "cases": 64,
+    "missing": 224,
+    "duplicated": 224,
+    "ninth_purges": true
+  },
+  "normal_backlog_shadow": {
+    "cases": 64,
+    "missing": 0,
+    "duplicated": 0,
+    "ninth_purges": true
+  },
+  "actual_reset_spi_cases": [
+    {
+      "stock": {
+        "kind": "reset",
+        "resets": 1,
+        "callbacks": [
+          [
+            "native",
+            "01011300e3ff"
+          ],
+          [
+            "native",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": false,
+        "boundary_canaries": true
+      },
+      "hypothetical": {
+        "kind": "reset",
+        "resets": 1,
+        "callbacks": [
+          [
+            "native",
+            "01010b00ebff"
+          ],
+          [
+            "native",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": true,
+        "boundary_canaries": true
+      }
+    },
+    {
+      "stock": {
+        "kind": "reset",
+        "resets": 2,
+        "callbacks": [
+          [
+            "native",
+            "01011300e3ff"
+          ],
+          [
+            "native",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": false,
+        "boundary_canaries": true
+      },
+      "hypothetical": {
+        "kind": "reset",
+        "resets": 2,
+        "callbacks": [
+          [
+            "native",
+            "01010b00ebff"
+          ],
+          [
+            "native",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": true,
+        "boundary_canaries": true
+      }
+    },
+    {
+      "stock": {
+        "kind": "reset",
+        "resets": 8,
+        "callbacks": [
+          [
+            "native",
+            "01011300e3ff"
+          ],
+          [
+            "native",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": false,
+        "boundary_canaries": true
+      },
+      "hypothetical": {
+        "kind": "reset",
+        "resets": 8,
+        "callbacks": [
+          [
+            "native",
+            "01010b00ebff"
+          ],
+          [
+            "native",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": true,
+        "boundary_canaries": true
+      }
+    },
+    {
+      "stock": {
+        "kind": "newcallback",
+        "resets": 1,
+        "callbacks": [
+          [
+            "new-config",
+            "01011300e3ff"
+          ],
+          [
+            "new-config",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": false,
+        "boundary_canaries": true
+      },
+      "hypothetical": {
+        "kind": "newcallback",
+        "resets": 1,
+        "callbacks": [
+          [
+            "new-config",
+            "01010b00ebff"
+          ],
+          [
+            "new-config",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": true,
+        "boundary_canaries": true
+      }
+    },
+    {
+      "stock": {
+        "kind": "overflow",
+        "resets": 0,
+        "callbacks": [
+          [
+            "native",
+            "01011300e3ff"
+          ],
+          [
+            "native",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": false,
+        "boundary_canaries": true
+      },
+      "hypothetical": {
+        "kind": "overflow",
+        "resets": 0,
+        "callbacks": [
+          [
+            "native",
+            "01010b00ebff"
+          ],
+          [
+            "native",
+            "01011300e3ff"
+          ]
+        ],
+        "first_pre_reset_sample": true,
+        "boundary_canaries": true
+      }
+    }
+  ],
+  "model_only": true,
+  "hardware_io": false,
+  "candidate_created": false
+}

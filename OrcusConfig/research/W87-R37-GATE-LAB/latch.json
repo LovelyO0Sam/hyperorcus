@@ -1,0 +1,89 @@
+{
+  "synthetic": true,
+  "runs": [
+    {
+      "step": 1,
+      "latch": false,
+      "multi_exposure_windows": 0,
+      "excluded": 0,
+      "patterns": {},
+      "inconclusive": true,
+      "sensorlock_verified": false
+    },
+    {
+      "step": 1,
+      "latch": true,
+      "multi_exposure_windows": 0,
+      "excluded": 0,
+      "patterns": {},
+      "inconclusive": true,
+      "sensorlock_verified": false
+    },
+    {
+      "step": 2,
+      "latch": false,
+      "multi_exposure_windows": 5000,
+      "excluded": 0,
+      "patterns": {
+        "one_per_exposure": 5000
+      },
+      "inconclusive": false,
+      "sensorlock_verified": false
+    },
+    {
+      "step": 2,
+      "latch": true,
+      "multi_exposure_windows": 5000,
+      "excluded": 0,
+      "patterns": {
+        "first_only": 5000
+      },
+      "inconclusive": false,
+      "sensorlock_verified": false
+    },
+    {
+      "step": 3,
+      "latch": false,
+      "multi_exposure_windows": 3333,
+      "excluded": 0,
+      "patterns": {
+        "one_per_exposure": 3333
+      },
+      "inconclusive": false,
+      "sensorlock_verified": false
+    },
+    {
+      "step": 3,
+      "latch": true,
+      "multi_exposure_windows": 3333,
+      "excluded": 0,
+      "patterns": {
+        "first_only": 3333
+      },
+      "inconclusive": false,
+      "sensorlock_verified": false
+    },
+    {
+      "step": 4,
+      "latch": false,
+      "multi_exposure_windows": 2500,
+      "excluded": 0,
+      "patterns": {
+        "one_per_exposure": 2500
+      },
+      "inconclusive": false,
+      "sensorlock_verified": false
+    },
+    {
+      "step": 4,
+      "latch": true,
+      "multi_exposure_windows": 2500,
+      "excluded": 0,
+      "patterns": {
+        "first_only": 2500
+      },
+      "inconclusive": false,
+      "sensorlock_verified": false
+    }
+  ]
+}

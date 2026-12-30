@@ -1,0 +1,21 @@
+{
+  "repository": "nrfconnect/sdk-zephyr",
+  "commit": "1612683d4010b571be79f21d86edf683aac37679",
+  "scope": "One fixed public SDK revision, normal timer API and one-shot event semantics only. No current-branch polling, target access, or private code.",
+  "sources": [
+    {
+      "path": "include/zephyr/kernel.h",
+      "blob_sha": "e7968bd2f85118ea59de0f59f2f516be6aa042f3",
+      "lines": ["1485-1497", "1635-1645", "1678-1724", "1859-1868"],
+      "meaning": "Public absolute timeout, uptime ticks, timer expiry from clock interrupt, ordinary start/restart/stop.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/include/zephyr/kernel.h"
+    },
+    {
+      "path": "kernel/timer.c",
+      "blob_sha": "513d676bf0d2b3ceaffbc0795093914eeccc2fc3",
+      "lines": ["51-75", "139-186", "199-221"],
+      "meaning": "One-shot K_NO_WAIT period does not restart; absolute duration not adjusted by relative timeout convention; re-arm normal pending timeout. In kernel timeout handler uptime can refer to scheduled event, not actual now under the documented configuration. Stop aborts pending timeout but is not evidence old work completed.",
+      "url": "https://github.com/nrfconnect/sdk-zephyr/blob/1612683d4010b571be79f21d86edf683aac37679/kernel/timer.c"
+    }
+  ]
+}

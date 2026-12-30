@@ -1,0 +1,330 @@
+push.w {r4-r8,lr}
+ldr r4,=0x2300edfc
+ldrb r0,[r4,#12]
+cmp r0,#1
+bne.w out
+ldr r5,=0x5f9a2000
+ldr.w r0,[r5,#0x144]
+cmp r0,#1
+bne.w out
+movs r0,#0
+str.w r0,[r5,#0x144]
+ldrb r0,[r4]
+cmp r0,#1
+bne near_stop
+ldrh r0,[r4,#16]
+cmp r0,#256
+bne near_stop
+ldr r0,=0x2300e70c
+ldrb r0,[r0]
+ldrb r1,[r4,#56]
+cmp r0,r1
+bne near_stop
+ldr.w r0,[r5,#0x140]
+cbnz r0,near_stop
+ldr.w r0,[r5,#0x540]
+cmp r0,#124
+blo near_stop
+cmp r0,#126
+bhi near_stop
+ldr.w r0,[r5,#0x200]
+cmp r0,#1
+bne near_stop
+ldr r0,=0x2300e1f3
+ldrb r0,[r0]
+cmp r0,#1
+bne near_stop
+ldrb r6,[r4,#13]
+subs r0,r6,#1
+cmp r0,#7
+bhi near_stop
+adr r2,offsets
+ldrb r2,[r2,r0]
+ldr.w r0,[r5,#0x544]
+cmp r0,r2
+bne near_stop
+bl #0xe08675e
+bhi near_stop
+b after_near_stop
+near_stop:
+b stop
+after_near_stop:
+cmp r6,#4
+beq.w data
+cmp r6,#1
+beq.w first
+ldrh r0,[r4,#14]
+cmp r0,#1
+bne near_stop
+ldr r0,=0x2300e1f1
+ldrb r0,[r0]
+cmp r0,#0
+bne near_stop
+cmp r6,#5
+beq.w wrap
+cmp r6,#2
+beq second
+cmp r6,#6
+blo addr
+ldrb r7,[r4,#86]
+cmp r7,#2
+blo near_stop
+bl read_motion
+ldrb r1,[r4,#88]
+add r0,r0,r1,lsl #1
+strb r0,[r4,#88]
+cmp r6,#6
+bne sample
+movs r7,#74
+ldrb r1,[r4,#91]
+cmp r1,#25
+beq.w rearm
+cmp r1,#129
+beq gate_close
+cmp r1,#133
+bne.w stop
+gate_close:
+movw r0,#0x40c0
+movs r1,#1
+b launch
+sample:
+movs r7,#84
+cmp r6,#7
+beq.w rearm
+movs r6,#2
+movs r7,#91
+b rearm
+addr:
+ldrb r0,[r4,#86]
+cbz r0,no_pre
+ldr r0,=0x5f93800c
+ldr r0,[r0]
+ubfx r0,r0,#8,#1
+strb r0,[r4,#87]
+no_pre:
+movw r0,#0x1616
+movs r1,#8
+movs r7,#96
+b launch
+second:
+ldrb r0,[r4,#86]
+cmp r0,#2
+blo plain
+add.w r7,r4,#64
+mov.w r0,#0
+strb r0,[r7,#24]
+beq probe_close
+ldrb r2,[r7,#27]
+cmp r2,#25
+bne extended_check
+nominal_close:
+movw r0,#0x40c0
+extended_launch:
+movs r1,#1
+movs r7,#56
+movs r6,#5
+b launch
+extended_check:
+cmp r2,#131
+beq restore_u
+cmp r2,#24
+beq pulse
+cmp r2,#26
+bne.w stop
+pulse:
+ldrb r1,[r7,#22]
+cmp r1,#3
+bne no_pulse
+movs r1,#128
+strb r1,[r7,#27]
+ldrb r1,[r7,#26]
+lsrs r1,r1,#5
+cmp r1,#4
+bhs no_pulse
+ldrb r1,[r4,#56]
+cbnz r1,radio_pulse
+ldrb r1,[r4,#35]
+cbnz r1,no_pulse
+ldr.w r1,[r5,#0x540]
+cmp r1,#125
+bne no_pulse
+b allow_pulse
+radio_pulse:
+ldr r0,=0x23007a24
+ldrb r1,[r0,#2]
+cbz r1,rf_lost
+ldrb r1,[r0,#1]
+cbz r1,rf_lost
+ldrb.w r1,[r0,#0x186]
+cmp r1,#8
+bne rf_lost
+ldrb r1,[r7,#13]
+cmp r1,#1
+bne no_pulse
+ldrb r1,[r4,#63]
+cmp r1,#8
+bhi no_pulse
+ldrb r1,[r7,#21]
+cmp r1,#1
+bne no_pulse
+ldrb r1,[r7,#18]
+adds r1,#1
+uxtb r1,r1
+cmp r1,#2
+bhi no_pulse
+ldrb r1,[r4,#62]
+cbnz r1,no_pulse
+ldrb r1,[r7,#12]
+ldrb r0,[r7,#16]
+subs r1,r1,r0
+adds r1,#2
+cmp r1,#4
+bhi no_pulse
+allow_pulse:
+ldrb r1,[r7,#26]
+lsrs r1,r1,#5
+adds r1,#1
+orr r1,r2,r1,lsl #5
+strb r1,[r7,#26]
+mov r0,r2
+b commit
+rf_lost:
+bl #0xe086ac8
+no_pulse:
+b probe_close
+restore_u:
+movs r1,#132
+strb r1,[r7,#27]
+movs r0,#25
+commit:
+lsls r0,r0,#8
+adds r0,#0xc2
+b extended_launch
+probe_close:
+movs r0,#25
+strb r0,[r7,#27]
+b nominal_close
+plain:
+movw r0,#0x40c0
+movs r1,#1
+movs r7,#91
+b launch
+first:
+movw r0,#0x41c0
+movs r1,#1
+movs r7,#54
+launch:
+.hword 0xf3ef,0x8811
+movs r2,#0x80
+.hword 0xf382,0x8812
+isb sy
+ldrb r2,[r4,#12]
+cbz r2,launch_cancel
+ldrb r2,[r4,#16]
+cbnz r2,launch_cancel
+bl #0xe08675e
+bhi launch_cancel
+ldr.w r2,[r5,#0x140]
+cbnz r2,launch_cancel
+movs r2,#0
+strb r2,[r4,#14]
+strb r1,[r4,#15]
+bl #0xe06dc34
+b launch_unlock
+launch_cancel:
+movs r0,#0
+launch_unlock:
+.hword 0xf388,0x8811
+isb sy
+cmp r0,#1
+bne failed_start
+b rearm
+data:
+bl #0xe086824
+cmp r0,#1
+bne stop
+movs r7,#106
+rearm:
+adds r6,#1
+publish:
+.hword 0xf3ef,0x8810
+cpsid i
+bl #0xe086754
+cmp r6,#1
+beq wrap_time
+adds r3,#1
+cmp r3,r7
+bhs rearm_late
+b publish_now
+wrap_time:
+cmp r3,#106
+blo rearm_late
+publish_now:
+bl #0xe086b26
+.hword 0xf388,0x8810
+cbnz r1,stop
+b out
+rearm_late:
+.hword 0xf388,0x8810
+b stop
+failed_start:
+movs r0,#0
+strb r0,[r4,#15]
+b stop
+wrap:
+ldrb r0,[r4,#86]
+cbz r0,no_post
+bl read_motion
+ldrb r1,[r4,#86]
+cmp r1,#2
+blo count
+bl #0xe086be0
+ldrb r0,[r4,#16]
+cmp r0,#0
+bne stop
+b no_post
+count:
+ldrb r1,[r4,#87]
+orr r2,r0,r1
+cmp r2,#1
+bhi no_post
+add r0,r0,r1,lsl #1
+add.w r1,r4,#88
+add r1,r1,r0,lsl #1
+ldrh r0,[r1]
+adds r0,#1
+lsrs r2,r0,#16
+it eq
+strheq r0,[r1]
+no_post:
+ldr r0,[r4,#48]
+adds r0,#1
+str r0,[r4,#48]
+cmp r0,#32
+bhs.w stop
+movs r7,#46
+movs r6,#1
+b publish
+stop:
+bl #0xe086660
+bl #0xe086a70
+out:
+pop.w {r4-r8,pc}
+read_motion:
+push {r1,lr}
+ldr r0,=0x5f93800c
+ldr r0,[r0]
+ubfx r0,r0,#8,#1
+bl #0xe08675e
+bhi bad_observation
+ldr.w r2,[r5,#0x140]
+cbz r2,sample_done
+bad_observation:
+movs r0,#16
+sample_done:
+pop {r1,pc}
+.balign 4
+offsets:
+.byte 46,54,91,96,106,56,74,84
+.balign 4
+.ltorg

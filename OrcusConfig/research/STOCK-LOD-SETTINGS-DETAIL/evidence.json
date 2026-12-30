@@ -1,0 +1,1140 @@
+{
+  "no_device": true,
+  "no_physical_mmio": true,
+  "no_firmware_output": true,
+  "known_plain_ordinary_scoped_only": true,
+  "source_pins": 8,
+  "static": {
+    "spans": [
+      {
+        "name": "ordinary_angle_snap_set_route",
+        "start": "0xe070ff0",
+        "end_exclusive": "0xe071032",
+        "comparison_span_not_function_length": 66,
+        "grade": "N",
+        "stock_W134_equal": true,
+        "sha256": "ad1ccfa406756d7333049d12ca5ac58fc4ea83b466c69c00c69c13ffb5f48843"
+      },
+      {
+        "name": "ordinary_LOD_mode4_set_route",
+        "start": "0xe071106",
+        "end_exclusive": "0xe071186",
+        "comparison_span_not_function_length": 128,
+        "grade": "N",
+        "stock_W134_equal": true,
+        "sha256": "78d0d32aed6178ec66b2e1324ff41782ab24139afda40ad5edf43c34abd3eefd"
+      },
+      {
+        "name": "ordinary_LOD_read_route",
+        "start": "0xe071186",
+        "end_exclusive": "0xe07119e",
+        "comparison_span_not_function_length": 24,
+        "grade": "N",
+        "stock_W134_equal": true,
+        "sha256": "1e480a9f4580ae6310f924db1e3c0fea5cfb784ad33d3e8fc30298046e52d402"
+      },
+      {
+        "name": "ordinary_motion_sync_set_route",
+        "start": "0xe07119e",
+        "end_exclusive": "0xe0711dc",
+        "comparison_span_not_function_length": 62,
+        "grade": "N",
+        "stock_W134_equal": true,
+        "sha256": "04e4391a6ea8abdbcfb99ab3080efebbefb0c6a21e8d0e5a0b780f127612f678"
+      },
+      {
+        "name": "ordinary_ripple_set_route",
+        "start": "0xe071210",
+        "end_exclusive": "0xe07124e",
+        "comparison_span_not_function_length": 62,
+        "grade": "N",
+        "stock_W134_equal": true,
+        "sha256": "5493855e8a034beed4f7b442e0febfd9e75f0976bee2944e69cb2cebaecf9369"
+      },
+      {
+        "name": "ordinary_signed_angle_set_route",
+        "start": "0xe071966",
+        "end_exclusive": "0xe0719b2",
+        "comparison_span_not_function_length": 76,
+        "grade": "N",
+        "stock_W134_equal": true,
+        "sha256": "52f964462aad7ca79e77e373f1cd45967063f6e77b5689c0f694d3558edd4f8d"
+      },
+      {
+        "name": "ordinary_tracking_enable_prefix",
+        "start": "0xe0715f4",
+        "end_exclusive": "0xe071650",
+        "comparison_span_not_function_length": 92,
+        "grade": "N/B",
+        "stock_W134_equal": true,
+        "sha256": "f5defbce66d6c3f15427481869c3e58f7c058ff71807901efcc40e61e6dc44a7"
+      },
+      {
+        "name": "ordinary_tracking_disable_prefix",
+        "start": "0xe071668",
+        "end_exclusive": "0xe0716a4",
+        "comparison_span_not_function_length": 60,
+        "grade": "N/B",
+        "stock_W134_equal": true,
+        "sha256": "c6f850b9d0dfbb4c518586c62fec56fd59e6e49dc60233e846e12ad52a07a356"
+      },
+      {
+        "name": "ordinary_tracking_2k_inactive_return_branch",
+        "start": "0xe0716a4",
+        "end_exclusive": "0xe0716c2",
+        "comparison_span_not_function_length": 30,
+        "grade": "N",
+        "stock_W134_equal": true,
+        "sha256": "a5cada962b51e7680916617c7c32efefb155debe343ece4e43efe86087913e37"
+      },
+      {
+        "name": "selected_profile_feature_apply_prefix_extension",
+        "start": "0xe07093a",
+        "end_exclusive": "0xe0709a6",
+        "comparison_span_not_function_length": 108,
+        "grade": "N/B",
+        "stock_W134_equal": true,
+        "sha256": "dd5abcb091f2bf062e9c2e07a721248695eecad87d595065cf9238b33cb801e5"
+      },
+      {
+        "name": "normal_mode4_init_feature_apply_extension",
+        "start": "0xe07290a",
+        "end_exclusive": "0xe072992",
+        "comparison_span_not_function_length": 136,
+        "grade": "N",
+        "stock_W134_equal": true,
+        "sha256": "9fa017302fd301224e9da921d464a66ad84e969df543b9fe034938496e506178"
+      }
+    ],
+    "known_dispatch_anchors": 6,
+    "known_profile_store_anchors": 7,
+    "known_feature_apply_callback_sites": 10,
+    "ordinary_RAM_marker_records_distinct": true
+  },
+  "stock_W134_native_equal": true,
+  "ordinary_lower_callbacks_all_stubbed": true,
+  "feature_store_readback_cases_per_image": 33,
+  "profile_apply_prefix_cases_per_image": 2,
+  "mode_init_rebind_cases_per_image": 2,
+  "inactive_tracking_completed_cases_per_image": 2,
+  "active_tracking_prefix_not_completed_cases_per_image": 2,
+  "evidence": {
+    "legal_feature_store_readback_cases": [
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "lod",
+        "value": 135,
+        "stored_and_readback": 135,
+        "ordinary_lower_callback_fixture": [
+          [
+            "lod",
+            135
+          ]
+        ],
+        "software_events": [
+          [
+            "lod",
+            135
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "0.7",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 1,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "lod",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [
+          [
+            "lod",
+            1
+          ]
+        ],
+        "software_events": [
+          [
+            "lod",
+            1
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "1.0",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 2,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "lod",
+        "value": 19,
+        "stored_and_readback": 19,
+        "ordinary_lower_callback_fixture": [
+          [
+            "lod",
+            19
+          ]
+        ],
+        "software_events": [
+          [
+            "lod",
+            19
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "1.3",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 4,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "lod",
+        "value": 21,
+        "stored_and_readback": 21,
+        "ordinary_lower_callback_fixture": [
+          [
+            "lod",
+            21
+          ]
+        ],
+        "software_events": [
+          [
+            "lod",
+            21
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "1.5",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 5,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "lod",
+        "value": 23,
+        "stored_and_readback": 23,
+        "ordinary_lower_callback_fixture": [
+          [
+            "lod",
+            23
+          ]
+        ],
+        "software_events": [
+          [
+            "lod",
+            23
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "1.7",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 3,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "snap",
+        "value": 0,
+        "stored_and_readback": 0,
+        "ordinary_lower_callback_fixture": [
+          [
+            "snap",
+            0
+          ]
+        ],
+        "software_events": [
+          [
+            "snap",
+            0
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "snap",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [
+          [
+            "snap",
+            1
+          ]
+        ],
+        "software_events": [
+          [
+            "snap",
+            1
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "motion_sync",
+        "value": 0,
+        "stored_and_readback": 0,
+        "ordinary_lower_callback_fixture": [
+          [
+            "motion_sync",
+            0
+          ]
+        ],
+        "software_events": [
+          [
+            "motion_sync",
+            0
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "motion_sync",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [
+          [
+            "motion_sync",
+            1
+          ]
+        ],
+        "software_events": [
+          [
+            "motion_sync",
+            1
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "ripple",
+        "value": 0,
+        "stored_and_readback": 0,
+        "ordinary_lower_callback_fixture": [
+          [
+            "ripple",
+            0
+          ]
+        ],
+        "software_events": [
+          [
+            "ripple",
+            0
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "ripple",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [
+          [
+            "ripple",
+            1
+          ]
+        ],
+        "software_events": [
+          [
+            "ripple",
+            1
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "angle",
+        "value": 0,
+        "stored_and_readback": 0,
+        "ordinary_lower_callback_fixture": [
+          [
+            "angle",
+            0
+          ]
+        ],
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "angle",
+            0
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "angle",
+        "value": 30,
+        "stored_and_readback": 30,
+        "ordinary_lower_callback_fixture": [
+          [
+            "angle",
+            30
+          ]
+        ],
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "angle",
+            30
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "angle",
+        "value": 226,
+        "stored_and_readback": 226,
+        "ordinary_lower_callback_fixture": [
+          [
+            "angle",
+            226
+          ]
+        ],
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "angle",
+            226
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "lod",
+        "value": 23,
+        "stored_and_readback": 23,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "1.7",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 3,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "lod",
+        "value": 21,
+        "stored_and_readback": 21,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "1.5",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 5,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "lod",
+        "value": 19,
+        "stored_and_readback": 19,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "1.3",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 4,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "lod",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "1.0",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 2,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "lod",
+        "value": 135,
+        "stored_and_readback": 135,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1,
+        "UI_label_mm": "0.7",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 1,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "snap",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "snap",
+        "value": 0,
+        "stored_and_readback": 0,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "motion_sync",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "motion_sync",
+        "value": 0,
+        "stored_and_readback": 0,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "ripple",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "ripple",
+        "value": 0,
+        "stored_and_readback": 0,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "angle",
+        "value": 226,
+        "stored_and_readback": 226,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "angle",
+        "value": 0,
+        "stored_and_readback": 0,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "setting": "angle",
+        "value": 30,
+        "stored_and_readback": 30,
+        "ordinary_lower_callback_fixture": [],
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 1
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "lod",
+        "value": 23,
+        "stored_and_readback": 23,
+        "ordinary_lower_callback_fixture": [
+          [
+            "lod",
+            23
+          ]
+        ],
+        "software_events": [
+          [
+            "lod",
+            23
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 0,
+        "UI_label_mm": "1.7",
+        "ordinary_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 3,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "marker_role_unknown": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "motion_sync",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [
+          [
+            "motion_sync",
+            1
+          ]
+        ],
+        "software_events": [
+          [
+            "motion_sync",
+            1
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 0
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "ripple",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [
+          [
+            "ripple",
+            1
+          ]
+        ],
+        "software_events": [
+          [
+            "ripple",
+            1
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 0
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "snap",
+        "value": 1,
+        "stored_and_readback": 1,
+        "ordinary_lower_callback_fixture": [
+          [
+            "snap",
+            1
+          ]
+        ],
+        "software_events": [
+          [
+            "snap",
+            1
+          ],
+          [
+            "save_request"
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 0
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "setting": "angle",
+        "value": 226,
+        "stored_and_readback": 226,
+        "ordinary_lower_callback_fixture": [
+          [
+            "angle",
+            226
+          ]
+        ],
+        "software_events": [
+          [
+            "save_request"
+          ],
+          [
+            "angle",
+            226
+          ]
+        ],
+        "other_profile_unchanged": true,
+        "descriptor_unchanged": true,
+        "lower_return_fixture": 0
+      }
+    ],
+    "profile_apply_cases": [
+      {
+        "profile": 2,
+        "select_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "selected_profile_prefix_callbacks": [
+          [
+            "motion_sync",
+            0
+          ],
+          [
+            "lod",
+            135
+          ],
+          [
+            "ripple",
+            0
+          ],
+          [
+            "angle",
+            30
+          ],
+          [
+            "snap",
+            0
+          ]
+        ],
+        "DPI_callback": [
+          [
+            3200,
+            3200
+          ]
+        ],
+        "full_apply_not_completed": true
+      },
+      {
+        "profile": 1,
+        "select_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "selected_profile_prefix_callbacks": [
+          [
+            "motion_sync",
+            1
+          ],
+          [
+            "lod",
+            23
+          ],
+          [
+            "ripple",
+            1
+          ],
+          [
+            "angle",
+            226
+          ],
+          [
+            "snap",
+            1
+          ]
+        ],
+        "DPI_callback": [
+          [
+            3200,
+            3200
+          ]
+        ],
+        "full_apply_not_completed": true
+      }
+    ],
+    "mode_init_rebind_cases": [
+      {
+        "profile": 2,
+        "mode4_init_boundary_and_callbacks": [
+          [
+            "ordinary_init_boundary"
+          ],
+          [
+            "motion_sync",
+            0
+          ],
+          [
+            "lod",
+            135
+          ],
+          [
+            "ripple",
+            0
+          ],
+          [
+            "angle",
+            30
+          ],
+          [
+            "snap",
+            0
+          ],
+          [
+            "ordinary_init_tail_boundary"
+          ]
+        ],
+        "mode4_rebind_prefix_boundaries": [
+          [
+            "ordinary_rebind_boundary"
+          ]
+        ],
+        "physical_rebind_callback_stubbed": true
+      },
+      {
+        "profile": 1,
+        "mode4_init_boundary_and_callbacks": [
+          [
+            "ordinary_init_boundary"
+          ],
+          [
+            "motion_sync",
+            1
+          ],
+          [
+            "lod",
+            23
+          ],
+          [
+            "ripple",
+            1
+          ],
+          [
+            "angle",
+            226
+          ],
+          [
+            "snap",
+            1
+          ],
+          [
+            "ordinary_init_tail_boundary"
+          ]
+        ],
+        "mode4_rebind_prefix_boundaries": [
+          [
+            "ordinary_rebind_boundary"
+          ]
+        ],
+        "physical_rebind_callback_stubbed": true
+      }
+    ],
+    "tracking_cases": [
+      {
+        "profile": 2,
+        "selected": false,
+        "tracking": 1,
+        "stored_and_readback": 1,
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "separate_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 3,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "actual_driver_mode_not_executed": true
+      },
+      {
+        "profile": 2,
+        "selected": false,
+        "tracking": 0,
+        "stored_and_readback": 0,
+        "software_events": [
+          [
+            "save_request"
+          ]
+        ],
+        "separate_auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 1,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "actual_driver_mode_not_executed": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "tracking_requested": 1,
+        "stored_before_stop": 1,
+        "stop_before_unknown_mode_service_or_dispatch": "0xe071650",
+        "software_events_before_stop": [],
+        "auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 3,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_not_completed": true,
+        "no_successful_readback_claim": true
+      },
+      {
+        "profile": 1,
+        "selected": true,
+        "tracking_requested": 0,
+        "stored_before_stop": 0,
+        "stop_before_unknown_mode_service_or_dispatch": "0xe0716a4",
+        "software_events_before_stop": [],
+        "auxiliary_marker": {
+          "counters_zero": true,
+          "selector": 1,
+          "flag7": 1,
+          "flag9": 1
+        },
+        "handler_not_completed": true,
+        "no_successful_readback_claim": true
+      }
+    ]
+  },
+  "limitations": [
+    "Five LOD UI labels and legal factory stored values only; no actual millimetres, intermediate 0.1mm support or new register operations.",
+    "Auxiliary RAM markers are separate; their consumption/display/meaning is not assigned.",
+    "Native CPU replay records software callback requests, not actual sensor apply result, internal exposure, tracking mode or physical smoothing.",
+    "Active tracking route stopped before unverified mode service/dispatch; no full mode transition, real HID, hardware validation or full firmware decompilation."
+  ]
+}

@@ -1,0 +1,9 @@
+# W16 native asynchronous completion feasibility, 2026-12-26
+
+This is a real Thumb execution replay of the local W15 reference in Unicorn, no hardware access. Baseline is reconstructed with the existing replay_w15.py and verified release HEX SHA256. The new auxiliary script `W16-NUIT-REFERENCE-R3/short_completion_replay.py` is separate from the earlier R3 ZIP and its checksum manifest; SHA256 55d15354d2acc84e0efb31f4f4e18f232c19894938337a91ed021f8348686267.
+
+The native short transaction was modeled by requesting two DMA bytes and leaving the rest of the RX buffer as old motion data. In eight combinations of Direct/Thread, MotionSync flag, and B7/BF status, native END read bytes 1 through 6 and delivered the residual displacement. This is an incompatibility of reusing the motion callback for the proposed short control writes, not an observed fault in the current W15 ordinary seven-byte path.
+
+A length-check wrapper in emulated RAM at the existing callback boundary was tested across requested lengths 1–8 after the command byte. For 40 shorter cases it suppressed all RX reads and motion callbacks; for 24 regular/extended cases the original behavior was preserved. Existing END acknowledgment, bus release, and duplicate-END suppression remained intact across all 64 guarded cases. The wrapper is 16 bytes in the emulator, not an allocated actual firmware implementation and not a physical sensor test.
+
+For genuine timed two-write/one-read, the control writes must have their own valid completion state rather than be treated as motion. This test establishes that the native end-of-transfer cleanup can be kept independent of motion publication. It does not establish timed transaction ownership, physical chip-select timing, valid register snapshot/restore, or an actual firmware storage location. The next build requires a verified authorized integration boundary for those components; no real firmware was modified.

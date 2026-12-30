@@ -1,0 +1,1 @@
+PASS: six bounded ordinary lifecycle groups, 14 software-event nodes allocated/dispatched/released; no device or physical result claim

@@ -1,0 +1,9 @@
+{
+  "cases": 44,
+  "nominal_restore_cases": 24,
+  "physical_tested": false,
+  "radio_mmio_actual": 0,
+  "sensor_exposure": false,
+  "receiver_feedback_required": true,
+  "bounded_corrections": 8
+}

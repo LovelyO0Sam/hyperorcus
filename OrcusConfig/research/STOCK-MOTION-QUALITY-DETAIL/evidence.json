@@ -1,0 +1,573 @@
+{
+  "no_device": true,
+  "no_firmware_output": true,
+  "no_physical_MMIO": true,
+  "source_pins": 9,
+  "static": {
+    "new_ordinary_entries": [
+      {
+        "name": "optional_gain_transform",
+        "address": "0xe06886c",
+        "checked_span_not_length": 202,
+        "grade": "N+",
+        "inputs": "current signed input and ordinary curve state",
+        "outputs": "signed gain/normalization with carry and clamp, no motion history average",
+        "stock_W134_same": true,
+        "sha256": "70692792724c57053dd9f6f0a2e85bb9f07f54088e050d867af5f85aeb0dc617"
+      },
+      {
+        "name": "periodic_speed_estimator",
+        "address": "0xe06875c",
+        "checked_span_not_length": 268,
+        "grade": "N+",
+        "inputs": "ordinary signed accumulated XY, normalization and nominal interval",
+        "outputs": "integer magnitude then optional Q16 IIR of speed, gain lookup",
+        "stock_W134_same": true,
+        "sha256": "badd5ae67703f242bfa726e3ecea61608129a8d4d5f88e1e97fde0dcdd66f98e"
+      },
+      {
+        "name": "curve_interpolate",
+        "address": "0xe08006a",
+        "checked_span_not_length": 480,
+        "grade": "N+",
+        "inputs": "speed and ordinary points/slopes",
+        "outputs": "Q16 gain interpolation/clamp/round, not synthetic displacement",
+        "stock_W134_same": true,
+        "sha256": "3c709d15ed7438461f6fd9a8db51f5b9bc1f191a4029da30b2c8f994627e5b4c"
+      },
+      {
+        "name": "unsigned_divide64",
+        "address": "0xe0682a8",
+        "checked_span_not_length": 48,
+        "grade": "S",
+        "inputs": "ordinary nonzero denominator math path",
+        "outputs": "used by speed estimate, not standalone full ABI audited",
+        "stock_W134_same": true,
+        "sha256": "e7c2d751d9046925354477f754e9329057d9178d47d4d759e34db80df6939efc"
+      },
+      {
+        "name": "ordinary_button_delay_profile_cache",
+        "address": "0xe06c108",
+        "checked_span_not_length": 38,
+        "grade": "S",
+        "inputs": "selected ordinary profile",
+        "outputs": "copy six ordinary delay/state bytes to cached config",
+        "stock_W134_same": true,
+        "sha256": "7eef2c29b4968b06798c6e9ced30279c9e4ee4d286ff43abc8f90782b4bad82a"
+      },
+      {
+        "name": "ordinary_button_delay_getter_a",
+        "address": "0xe06c150",
+        "checked_span_not_length": 6,
+        "grade": "S",
+        "inputs": "cached ordinary parameter",
+        "outputs": "return byte from ordinary button timing cache",
+        "stock_W134_same": true,
+        "sha256": "063c84c1d925613257789ae8fca4ba2ba1a9f64c3cb8a644b659659b44502c45"
+      },
+      {
+        "name": "ordinary_button_delay_getter_b",
+        "address": "0xe06c15c",
+        "checked_span_not_length": 6,
+        "grade": "S",
+        "inputs": "cached ordinary parameter",
+        "outputs": "return byte from ordinary button timing cache",
+        "stock_W134_same": true,
+        "sha256": "238c1fba69427e1fa08df7e573f2f018d4598b656433123e09fd16bd4b6246c5"
+      },
+      {
+        "name": "ordinary_button_delay_getter_c",
+        "address": "0xe06c168",
+        "checked_span_not_length": 6,
+        "grade": "S",
+        "inputs": "cached ordinary parameter",
+        "outputs": "return byte from ordinary button timing cache",
+        "stock_W134_same": true,
+        "sha256": "b17ae3b994e95e7985770ab9d45757b5d25591bf5fb6a3f18aecb9200a87c111"
+      }
+    ],
+    "shared_known_gain_state_references": true,
+    "maintenance_nominal_argument_us": 1000,
+    "regular_rate_115_physical_not_inferred": true,
+    "ordinary_button_delay_cache_and_getters_proved": true,
+    "ordinary_scheduler_delay_formula_only": [
+      {
+        "input_byte": 0,
+        "integer_delay_argument": 0
+      },
+      {
+        "input_byte": 1,
+        "integer_delay_argument": 32
+      },
+      {
+        "input_byte": 2,
+        "integer_delay_argument": 63
+      },
+      {
+        "input_byte": 5,
+        "integer_delay_argument": 157
+      },
+      {
+        "input_byte": 10,
+        "integer_delay_argument": 313
+      }
+    ],
+    "physical_debounce_duration_unknown": true,
+    "angle_field_not_same_as_X_tune_field": true
+  },
+  "math": {
+    "three_curve_examples": [
+      {
+        "synthetic_slope_q16": 0,
+        "speed_ordinates": [
+          0,
+          1000,
+          1500,
+          2000,
+          2500,
+          3000,
+          3500
+        ],
+        "gain_values": [
+          100,
+          100,
+          116,
+          150,
+          184,
+          200,
+          200
+        ]
+      },
+      {
+        "synthetic_slope_q16": 327680,
+        "speed_ordinates": [
+          0,
+          1000,
+          1500,
+          2000,
+          2500,
+          3000,
+          3500
+        ],
+        "gain_values": [
+          100,
+          100,
+          125,
+          150,
+          175,
+          200,
+          200
+        ]
+      },
+      {
+        "synthetic_slope_q16": 3276800,
+        "speed_ordinates": [
+          0,
+          1000,
+          1500,
+          2000,
+          2500,
+          3000,
+          3500
+        ],
+        "gain_values": [
+          100,
+          100,
+          200,
+          150,
+          100,
+          200,
+          200
+        ]
+      }
+    ],
+    "one_speed_sequence": [
+      {
+        "synthetic_input_xy": [
+          3,
+          4
+        ],
+        "supplied_interval": 1000,
+        "instant_speed_coordinate": 500,
+        "smoothed_speed_coordinate": 500,
+        "gain": 150
+      },
+      {
+        "synthetic_input_xy": [
+          0,
+          0
+        ],
+        "supplied_interval": 1000,
+        "instant_speed_coordinate": 0,
+        "smoothed_speed_coordinate": 250,
+        "gain": 116
+      },
+      {
+        "synthetic_input_xy": [
+          3,
+          4
+        ],
+        "supplied_interval": 1000,
+        "instant_speed_coordinate": 500,
+        "smoothed_speed_coordinate": 375,
+        "gain": 132
+      },
+      {
+        "synthetic_input_xy": [
+          0,
+          0
+        ],
+        "supplied_interval": 1000,
+        "instant_speed_coordinate": 0,
+        "smoothed_speed_coordinate": 187,
+        "gain": 109
+      },
+      {
+        "synthetic_input_xy": [
+          3,
+          4
+        ],
+        "supplied_interval": 20000,
+        "instant_speed_coordinate": 25,
+        "smoothed_speed_coordinate": 25,
+        "gain": 100
+      },
+      {
+        "synthetic_input_xy": [
+          1,
+          1
+        ],
+        "supplied_interval": 1000,
+        "instant_speed_coordinate": 100,
+        "smoothed_speed_coordinate": 62,
+        "gain": 101
+      }
+    ],
+    "one_immediate_gain_sequence": [
+      {
+        "input_xy": [
+          1,
+          -1
+        ],
+        "output_xy": [
+          1,
+          -1
+        ],
+        "signed_residual": [
+          50,
+          -50
+        ]
+      },
+      {
+        "input_xy": [
+          0,
+          0
+        ],
+        "output_xy": [
+          0,
+          0
+        ],
+        "signed_residual": [
+          50,
+          -50
+        ]
+      },
+      {
+        "input_xy": [
+          1,
+          -1
+        ],
+        "output_xy": [
+          2,
+          -2
+        ],
+        "signed_residual": [
+          0,
+          0
+        ]
+      },
+      {
+        "input_xy": [
+          32767,
+          -32768
+        ],
+        "output_xy": [
+          32767,
+          -32768
+        ],
+        "signed_residual": [
+          0,
+          0
+        ]
+      }
+    ],
+    "model_fixture_only": true,
+    "curve_not_physical_sensor_timing": true
+  },
+  "ordinary_storage": {
+    "storage_fixture_only_no_sensor_callback": true,
+    "ordinary_options": [
+      {
+        "ordinary_setting": "Angle snap",
+        "changed_profile_offset": "0x57",
+        "curve_table_unchanged": true,
+        "curve_cached_flag": 0,
+        "prototype_X_extra_adjustment_flag": 0
+      },
+      {
+        "ordinary_setting": "Motion Sync",
+        "changed_profile_offset": "0x56",
+        "curve_table_unchanged": true,
+        "curve_cached_flag": 0,
+        "prototype_X_extra_adjustment_flag": 0
+      },
+      {
+        "ordinary_setting": "Ripple",
+        "changed_profile_offset": "0x58",
+        "curve_table_unchanged": true,
+        "curve_cached_flag": 0,
+        "prototype_X_extra_adjustment_flag": 0
+      },
+      {
+        "ordinary_setting": "Hyper",
+        "changed_profile_offset": "0x59",
+        "curve_table_unchanged": true,
+        "curve_cached_flag": 0,
+        "prototype_X_extra_adjustment_flag": 0
+      },
+      {
+        "ordinary_setting": "Separate XY",
+        "changed_profile_offset": "0x5a",
+        "curve_table_unchanged": true,
+        "curve_cached_flag": 0,
+        "prototype_X_extra_adjustment_flag": 0
+      },
+      {
+        "ordinary_setting": "Tracking",
+        "changed_profile_offset": "0x5d",
+        "curve_table_unchanged": true,
+        "curve_cached_flag": 0,
+        "prototype_X_extra_adjustment_flag": 0
+      },
+      {
+        "ordinary_setting": "Angle +30",
+        "changed_profile_offset": "0x5c",
+        "curve_table_unchanged": true,
+        "curve_cached_flag": 0,
+        "prototype_X_extra_adjustment_flag": 0
+      },
+      {
+        "ordinary_setting": "Angle -30",
+        "changed_profile_offset": "0x5c",
+        "curve_table_unchanged": true,
+        "curve_cached_flag": 0,
+        "prototype_X_extra_adjustment_flag": 0
+      },
+      {
+        "ordinary_setting": "Angle 0",
+        "changed_profile_offset": "0x5c",
+        "curve_table_unchanged": true,
+        "curve_cached_flag": 0,
+        "prototype_X_extra_adjustment_flag": 0
+      }
+    ],
+    "rapid_slot_controls": [
+      {
+        "ordinary_rapid_slot_flags": [
+          0,
+          0
+        ],
+        "profile_fields_17_18_match": true
+      },
+      {
+        "ordinary_rapid_slot_flags": [
+          1,
+          0
+        ],
+        "profile_fields_17_18_match": true
+      },
+      {
+        "ordinary_rapid_slot_flags": [
+          0,
+          1
+        ],
+        "profile_fields_17_18_match": true
+      },
+      {
+        "ordinary_rapid_slot_flags": [
+          1,
+          1
+        ],
+        "profile_fields_17_18_match": true
+      }
+    ]
+  },
+  "ordinary_raw_software_end_to_end": [
+    {
+      "ordinary_raw_sample_tests": [
+        {
+          "decoded_input_xy": [
+            1,
+            -1
+          ],
+          "new_ordinary_reports": 1,
+          "reported_xy": [
+            1,
+            -1
+          ]
+        },
+        {
+          "decoded_input_xy": [
+            0,
+            0
+          ],
+          "new_ordinary_reports": 0,
+          "reported_xy": null
+        },
+        {
+          "decoded_input_xy": [
+            17,
+            -9
+          ],
+          "new_ordinary_reports": 1,
+          "reported_xy": [
+            17,
+            -9
+          ]
+        },
+        {
+          "decoded_input_xy": [
+            0,
+            0
+          ],
+          "new_ordinary_reports": 0,
+          "reported_xy": null
+        },
+        {
+          "decoded_input_xy": [
+            -17,
+            9
+          ],
+          "new_ordinary_reports": 1,
+          "reported_xy": [
+            -17,
+            9
+          ]
+        },
+        {
+          "decoded_input_xy": [
+            32767,
+            -32768
+          ],
+          "new_ordinary_reports": 1,
+          "reported_xy": [
+            32767,
+            -32768
+          ]
+        },
+        {
+          "decoded_input_xy": [
+            0,
+            0
+          ],
+          "new_ordinary_reports": 0,
+          "reported_xy": null
+        }
+      ],
+      "original_function_visits": {
+        "0xe068c0c": 7,
+        "0xe069228": 0,
+        "0xe06886c": 0,
+        "0xe072c60": 7,
+        "0xe06875c": 0
+      },
+      "factory_sensor_option_group": "initial normal ordinary settings",
+      "physical_raw_sensor_effects_not_tested": true
+    },
+    {
+      "ordinary_raw_sample_tests": [
+        {
+          "decoded_input_xy": [
+            1,
+            -1
+          ],
+          "new_ordinary_reports": 1,
+          "reported_xy": [
+            1,
+            -1
+          ]
+        },
+        {
+          "decoded_input_xy": [
+            0,
+            0
+          ],
+          "new_ordinary_reports": 0,
+          "reported_xy": null
+        },
+        {
+          "decoded_input_xy": [
+            17,
+            -9
+          ],
+          "new_ordinary_reports": 1,
+          "reported_xy": [
+            17,
+            -9
+          ]
+        },
+        {
+          "decoded_input_xy": [
+            0,
+            0
+          ],
+          "new_ordinary_reports": 0,
+          "reported_xy": null
+        },
+        {
+          "decoded_input_xy": [
+            -17,
+            9
+          ],
+          "new_ordinary_reports": 1,
+          "reported_xy": [
+            -17,
+            9
+          ]
+        },
+        {
+          "decoded_input_xy": [
+            32767,
+            -32768
+          ],
+          "new_ordinary_reports": 1,
+          "reported_xy": [
+            32767,
+            -32768
+          ]
+        },
+        {
+          "decoded_input_xy": [
+            0,
+            0
+          ],
+          "new_ordinary_reports": 0,
+          "reported_xy": null
+        }
+      ],
+      "original_function_visits": {
+        "0xe068c0c": 7,
+        "0xe069228": 0,
+        "0xe06886c": 0,
+        "0xe072c60": 7,
+        "0xe06875c": 0
+      },
+      "factory_sensor_option_group": "Angle snap/Motion Sync/Ripple/Angle setting enabled",
+      "physical_raw_sensor_effects_not_tested": true
+    }
+  ],
+  "stock_W134_equal_in_tested_scope": true,
+  "physical_motion_smoothing_unknown": true,
+  "current_user_optional_curve_mode_not_read": true,
+  "note": "ordinary feature storage is distinct from actual sensor algorithm; unknown Hyper variant full runtime not executed beyond safe fixture boundary"
+}

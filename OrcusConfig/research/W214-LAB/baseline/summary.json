@@ -1,0 +1,37 @@
+{
+  "input": "host-radio-20261229-084047-289.json",
+  "mouse": "stock 1.10 (owner confirmed)",
+  "receiver": "R41-compatible response, build unknown",
+  "events_per_second": [
+    5929,
+    5971,
+    5969,
+    6276,
+    6136,
+    6271,
+    6224,
+    6121,
+    5869,
+    6318,
+    6068,
+    6426,
+    6158,
+    6285,
+    6295
+  ],
+  "summary": {
+    "status": "observed_host_arrivals",
+    "events": 92316,
+    "seconds": 14.987,
+    "host_event_rate_hz": 6159.629,
+    "gap_p50_us": 132.2,
+    "gap_p95_us": 310.0,
+    "gap_p99_us": 401.5,
+    "gap_max_us": 14702.0,
+    "gaps_over_250us": 17493,
+    "gaps_over_1000us": 8,
+    "same_tick_intervals": 0,
+    "physical_latency_measured": false,
+    "usb_bus_rate_measured": false
+  }
+}

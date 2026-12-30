@@ -1,0 +1,244 @@
+{
+  "phase-move40.json#0": {
+    "run_min": 40,
+    "all": {
+      "reads": 320339,
+      "active_pct": 99.93257143213907,
+      "hit_pct": 97.3435210840833,
+      "busy_pct": 36.97052185341154,
+      "ref_pct": 88.18532866744293,
+      "nonzero_pct": 97.28537580500657,
+      "qualified": 27,
+      "long_gaps": 926,
+      "miss": 8504,
+      "correction_pct": 0.31749764816556914
+    },
+    "filtered": {
+      "reads": 199314,
+      "active_pct": 99.89363516862839,
+      "hit_pct": 97.58867314240942,
+      "busy_pct": 41.66089687628566,
+      "ref_pct": 88.6059182997682,
+      "nonzero_pct": 97.48386967297832,
+      "qualified": 16,
+      "long_gaps": 610,
+      "miss": 4801,
+      "correction_pct": 0.333263903353468
+    },
+    "usable": 5,
+    "windows": 8,
+    "u": [
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90
+    ],
+    "strong_run": [
+      0,
+      0,
+      1,
+      255,
+      46,
+      255,
+      255,
+      255
+    ],
+    "bias": [
+      0.0,
+      0.0,
+      0.0,
+      0.01523,
+      0.00119,
+      0.02756,
+      0.05005,
+      0.02225
+    ],
+    "decoded": 320339,
+    "status": {
+      "errors": 0,
+      "watchdog": 0,
+      "overrun": 0,
+      "wraps": 0
+    }
+  },
+  "phase-move64.json#0": {
+    "run_min": 64,
+    "all": {
+      "reads": 320334,
+      "active_pct": 99.64099970655629,
+      "hit_pct": 97.37674820793022,
+      "busy_pct": 4.542134147483564,
+      "ref_pct": 89.12166676031892,
+      "nonzero_pct": 97.02872626695886,
+      "qualified": 1629,
+      "long_gaps": 1598,
+      "miss": 8373,
+      "correction_pct": 19.45539233249731
+    },
+    "filtered": {
+      "reads": 279991,
+      "active_pct": 99.76034943980342,
+      "hit_pct": 97.37326364026923,
+      "busy_pct": 4.636220449943034,
+      "ref_pct": 89.24715437281913,
+      "nonzero_pct": 97.14455107485598,
+      "qualified": 1443,
+      "long_gaps": 1415,
+      "miss": 7337,
+      "correction_pct": 19.66743900776884
+    },
+    "usable": 7,
+    "windows": 8,
+    "u": [
+      90,
+      90,
+      90,
+      89,
+      90,
+      90,
+      90,
+      90
+    ],
+    "strong_run": [
+      49,
+      71,
+      0,
+      2,
+      62,
+      97,
+      16,
+      1
+    ],
+    "bias": [
+      0.00128,
+      0.00195,
+      0.0,
+      -0.03561,
+      0.00168,
+      0.00275,
+      0.00027,
+      0.0
+    ],
+    "decoded": 320334,
+    "status": {
+      "errors": 0,
+      "watchdog": 0,
+      "overrun": 0,
+      "wraps": 0
+    }
+  },
+  "phase-N40.json#0": {
+    "run_min": 40,
+    "all": {
+      "reads": 320335,
+      "active_pct": 0.0015608659684392902,
+      "hit_pct": 20.0,
+      "busy_pct": 0.000312173193687858,
+      "ref_pct": 98.27555527806827,
+      "nonzero_pct": 0.000312173193687858,
+      "qualified": 0,
+      "long_gaps": 1,
+      "miss": 4,
+      "correction_pct": 0.0
+    },
+    "filtered": null,
+    "usable": 0,
+    "windows": 8,
+    "u": [
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90
+    ],
+    "strong_run": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "bias": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "decoded": 320335,
+    "status": {
+      "errors": 0,
+      "watchdog": 0,
+      "overrun": 0,
+      "wraps": 0
+    }
+  },
+  "phase-N64.json#0": {
+    "run_min": 64,
+    "all": {
+      "reads": 320330,
+      "active_pct": 0.0,
+      "hit_pct": null,
+      "busy_pct": 0.0,
+      "ref_pct": 98.29956607248775,
+      "nonzero_pct": 0.0,
+      "qualified": 0,
+      "long_gaps": 0,
+      "miss": 0,
+      "correction_pct": null
+    },
+    "filtered": null,
+    "usable": 0,
+    "windows": 8,
+    "u": [
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90
+    ],
+    "strong_run": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "bias": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "decoded": 320330,
+    "status": {
+      "errors": 0,
+      "watchdog": 0,
+      "overrun": 0,
+      "wraps": 0
+    }
+  }
+}

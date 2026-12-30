@@ -1,0 +1,23 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+  "device_access": false,
+  "native_groups": 1,
+  "scope": "ordinary accepted local report to normal USB external-buffer descriptor and completion",
+  "allocation_requests_data_size": 0,
+  "external_flag": 1,
+  "view_data_pointer_same_as_app_stable": true,
+  "view_base_pointer_same_as_app_stable": true,
+  "view_length": 8,
+  "view_capacity": 8,
+  "descriptor_enqueued_count": 1,
+  "descriptor_released_count": 1,
+  "ordinary_completion_callback_same_stable_pointer": true,
+  "normal_ring_retired": true,
+  "ordinary_stable_payload_unchanged": true,
+  "allocation_stub": true,
+  "enqueue_stub": true,
+  "completed_descriptor_release_stub": true,
+  "physical_delivery_unknown": true
+}

@@ -1,0 +1,17 @@
+# W113 motion queue cancellation recovery (laboratory candidate)
+Original project Qiye-Theideamaker/ViperV4Pro-OpenConfig, noncommercial personal research. Base: versioned W112 HEX 59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e.
+
+## Defect and bounded correction
+The original worker at 0x0E07EF64 requests a forever-waiting native k_msgq_get at 0x0E07D494. It ignores the return status and invokes the normal motion callback with the previous global six-byte sample, even if native get is canceled. The original sensor reconfiguration routine at 0x0E07F7E8 actually calls the queue purge at 0x0E07F874/876 for the motion queue at 0x2300DE70. Running native purge on a modeled linked waiter yields 0xFFFFFFDD at TCB+0x88 (native scheduler timeout/wake boundary mocked; native unlink, error store and purge executed). This is a source-backed conditional stale-motion defect, not evidence of its real-device frequency.
+
+The W113 worker checks nonzero get status and loops back to wait instead of reading the callback and passing stale motion. Normal successful get continues the stock callback with the same global pointer and status flags. To fit the same 36-byte function, replace redundant -1 setup with a register copy, and load the global sample address immediately before callback rather than retaining it in private worker r4. Stack frame and literal pool unchanged, no new RAM/IRQ/queue capacity/timer/receiver changes; no direct external interior entry, sole native entry pointer at 0x0E07F2E4. Twenty-two actual changed bytes relative to W112.
+
+## Offline verification
+- 512 native ordinary queue comparisons across rates, mode/path settings, 1..8 queued notifications and interrupt mask combinations: sample, callback pointer, stack, masks, NZCV, queue and backing bytes unchanged. Original ninth-notification purge and 24 wrap iterations preserved.
+- 48 modeled blocked-get sequences on each image execute the native k_msgq_get wrapper; native purge result -35 is injected through the scheduler boundary. W112 invokes an old sample in all 48; W113 invokes none and reacquires the first valid delivery in all 48.
+- In normal backlog, original 8x4 notification queue still stores only notification words and reuses the last global sample. W113 intentionally does NOT claim to fix duplicated last motion under backlog, because complete 6B snapshots require different buffer ownership and preservation of full capacity. Separate backlog ownership audit will document that distinction.
+- Repeated W112 native SPI regression: 320 differential cases, 96 motion/IRQ lifecycles, 36 interleavings. USB queue producer 2304 cases, eight alternative control routes and 32 alloc/enqueue/retry/disconnect lifecycles unchanged. W108 diagnostic, route, 96 recipe, 47 calibration, 7 CS and 112 native recovery replay pass. See regression JSONs.
+- Real machine cancel rate, optical exposure phase, radio feedback and physical latency not measured. No actual device access or flashing. This candidate retains W112 schema 0x0112 for controlled comparison; a future separately reviewed release MUST have a unique schema and independent package/rollback verification. No updater generated.
+
+Candidate HEX SHA-256: 0470de475283553726cdbbb07be3459fd17e630423ca4f46b1c7351624510c52.
+Reproduce with python -B verify113.py, python -B spi_regression.py and python -B verify111.py in this directory. Candidate/test source is isolated; existing W112 release untouched.
