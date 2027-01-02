@@ -1,3 +1,9 @@
+# W288 有线与无线 SensorLock · 配置器 1.72（实验版，未实机验证）
+
+[研究说明与回退](../research/W288-LAB/README.md) · [离线验证](../research/W288-LAB/RESULTS.md)
+
+协议 0x0263。分发页号提取修复代：W282–W287 的 GET/APPLY 路由失效（r7 未减 magic），本版恢复。池剩 23B/最大连续 8B，旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w288` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W287 有线与无线 SensorLock · 配置器 1.71（实验版，未实机验证）
 
 [研究说明与回退](../research/W287-LAB/README.md) · [离线验证](../research/W287-LAB/RESULTS.md)

@@ -177,6 +177,12 @@ namespace OrcusH20Config {
         public bool FaultIdle {
             get { return Schema == 0x260 && (LegacyFlags & 0x10) != 0; }
         }
+        // W282-W287 (0x25d-0x262) dispatcher never extracts the
+        // page number: GET/APPLY routes are dead, restore would
+        // only fail or pass to stock. Refuse outright.
+        public bool FaultDispatcher {
+            get { return Schema >= 0x25d && Schema <= 0x262; }
+        }
 
         public static DesiredConfig Capture(SensorCfg cfg, StatusData st, bool receiver) {
             if (cfg == null || !cfg.Supported || cfg.Schema == 0x234) return null;
@@ -564,6 +570,10 @@ namespace OrcusH20Config {
             if (desired == null) { detail = "no desired snapshot"; return RestoreOutcome.Refused; }
             if (desired.FaultAdaptive) {
                 detail = "W276-W279 adaptive fault schema, refusing to re-apply; upgrade to W280";
+                return RestoreOutcome.Refused;
+            }
+            if (desired.FaultDispatcher) {
+                detail = "W282-W287 dispatcher fault schema, refusing to re-apply; upgrade to W288";
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultIdle) {

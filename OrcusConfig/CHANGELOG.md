@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## W288 有线与无线 SensorLock · 配置器 1.72（实验版，未实机验证）
+
+协议 0x0263。分发页号提取修复代：W282 把 b2 的 magic 比较折叠为 magic+10 时丢了减法，r7 停留在 magic+page，下游页号比较（run 8/9/15、get_tail 4、get_cfg/run_tail 8）全部落空——**W282–W287 的 GET page4/page8 被拒绝、SET page8（APPLY）/page9（stop）/page15（reinit）落到原厂 pass 路径，只有 page10 feed/arm 路由正常**（Unicorn 路由追踪对 W281 复现；W282 测试只覆盖 feed 与 body 拒绝故漏检）。W288 恢复减法（b2 +2B，池尾吸收），其余同 W287，池剩 23B/最大连续 8B，W253–W287 重建逐字节一致。配置器对 W282–W287 显示分发故障警告，AutoRecovery 拒绝恢复。未实机验证，不声称零 bug。见 research/W288-LAB。
+
 ## W287 有线与无线 SensorLock · 配置器 1.71（实验版，未实机验证）
 
 协议 0x0262。空 spare XY 清零代：W284 合并屏障后残余的「深度1 空 spare 被运动样本合并、XY 基假设为零」关闭——非运动样本存入 spare 时 XY 清零，合并基由构造为零，不再依赖空样本 XY 恒零假设；运动样本原样存入、深度1 抬鼠仍丢弃、深度0 首样本/consumer/排空不变（空首样本仍依赖原厂回调忽略无运动位 XY，未实机验证，记录在 RESULTS）。窄分支等价瘦身抵偿，池剩 25B/最大连续 8B，W253–W286 重建逐字节一致。未实机验证，不声称零 bug。见 research/W287-LAB。

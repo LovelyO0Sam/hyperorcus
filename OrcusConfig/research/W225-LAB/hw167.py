@@ -1,7 +1,7 @@
 """W167 hardware FrameSync capability snapshot / DPPIC133 ownership probe."""
 from pair import assemble, M
 import recipe269
-import recipe270, recipe271, recipe272, recipe273, recipe274, recipe276, recipe277, recipe278, recipe280, recipe281, recipe282, recipe284, recipe285, recipe286, recipe287
+import recipe270, recipe271, recipe272, recipe273, recipe274, recipe276, recipe277, recipe278, recipe280, recipe281, recipe282, recipe284, recipe285, recipe286, recipe287, recipe288
 HW_MAGIC=0x7f50
 PACKET=0x2300D340
 SCHEMA=0x0225
@@ -47,7 +47,7 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
     if early:
         extended = 244
     r1=extended in (235,236,237,238,239,240,241,242,243,244)
-    schema=0x0262 if gen>=287 else 0x0261 if gen>=286 else 0x0260 if gen>=285 else 0x025f if gen>=284 else 0x025e if gen>=283 else 0x025d if gen>=282 else 0x025c if tracking==281 else 0x025b if tracking>=280 else 0x025a if tracking==279 else 0x0259 if tracking==278 else 0x0258 if tracking==277 else 0x0257 if tracking==276 else 0x0256 if tracking==274 else 0x0255 if tracking==273 else 0x0254 if tracking==272 else 0x0253 if tracking==271 else 0x0252 if tracking==270 else 0x0251 if tracking==269 else 0x0250 if tracking==268 else 0x024f if tracking==267 else 0x024e if tracking in (266,267,268,269,270,271,272,273,274,276,277,278,279,280,281) else 0x024d if tracking==265 else 0x024c if tracking==264 else 0x024b if tracking==263 else 0x024a if tracking==262 else 0x0249 if tracking==261 else 0x0248 if tracking==260 else 0x0247 if tracking==259 else 0x0246 if tracking==258 else 0x0245 if tracking==257 else 0x0244 if tracking==256 else 0x0243 if tracking==255 else 0x0242 if tracking==254 else 0x0241 if tracking>=253 else 0x0240 if tracking==252 else 0x023f if tracking==251 else 0x023e if tracking==250 else 0x023d if tracking==248 else 0x023c if tracking==247 else 0x023b if tracking else 0x023a if early else 0x0239 if extended==244 else 0x0238 if extended==243 else 0x0237 if extended==242 else 0x0236 if extended==241 else 0x0235 if extended==240 else 0x0234 if extended==239 else 0x0233 if extended==238 else 0x0232 if extended==237 else 0x0231 if extended in (236,237) else 0x0230 if r1 else 0x022D if extended==233 else 0x022C if extended==232 else 0x022B if extended in (231,232,233) else 0x022A if extended==230 else 0x0229 if extended==229 else 0x0228 if extended==228 else 0x0227 if extended==227 else 0x0226 if extended else SCHEMA
+    schema=0x0263 if gen>=288 else 0x0262 if gen>=287 else 0x0261 if gen>=286 else 0x0260 if gen>=285 else 0x025f if gen>=284 else 0x025e if gen>=283 else 0x025d if gen>=282 else 0x025c if tracking==281 else 0x025b if tracking>=280 else 0x025a if tracking==279 else 0x0259 if tracking==278 else 0x0258 if tracking==277 else 0x0257 if tracking==276 else 0x0256 if tracking==274 else 0x0255 if tracking==273 else 0x0254 if tracking==272 else 0x0253 if tracking==271 else 0x0252 if tracking==270 else 0x0251 if tracking==269 else 0x0250 if tracking==268 else 0x024f if tracking==267 else 0x024e if tracking in (266,267,268,269,270,271,272,273,274,276,277,278,279,280,281) else 0x024d if tracking==265 else 0x024c if tracking==264 else 0x024b if tracking==263 else 0x024a if tracking==262 else 0x0249 if tracking==261 else 0x0248 if tracking==260 else 0x0247 if tracking==259 else 0x0246 if tracking==258 else 0x0245 if tracking==257 else 0x0244 if tracking==256 else 0x0243 if tracking==255 else 0x0242 if tracking==254 else 0x0241 if tracking>=253 else 0x0240 if tracking==252 else 0x023f if tracking==251 else 0x023e if tracking==250 else 0x023d if tracking==248 else 0x023c if tracking==247 else 0x023b if tracking else 0x023a if early else 0x0239 if extended==244 else 0x0238 if extended==243 else 0x0237 if extended==242 else 0x0236 if extended==241 else 0x0235 if extended==240 else 0x0234 if extended==239 else 0x0233 if extended==238 else 0x0232 if extended==237 else 0x0231 if extended in (236,237) else 0x0230 if r1 else 0x022D if extended==233 else 0x022C if extended==232 else 0x022B if extended in (231,232,233) else 0x022A if extended==230 else 0x0229 if extended==229 else 0x0228 if extended==228 else 0x0227 if extended==227 else 0x0226 if extended else SCHEMA
     legacy_save=0
     legacy_load_fn=0
     if extended in (240,241,242,243,244):
@@ -498,7 +498,17 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
             # 32B b2, so split it into feed tail / route head /
             # body3 check and allocate smallest-fragment-first.
             b.pools.sort(key=lambda s:s[1]-s[0])
-            if gen>=284:
+            if gen>=288:
+                # W288: restore page extraction in r7 (+2B over the
+                # W282 magic+10 fold, absorbed by the pool tail);
+                # without it run/get/tail page compares never
+                # match. Same checks, destinations, registers.
+                b2=body3=b.code('hw167_b2',['ldr r0,[r4,#8]','cbz r0,body3_bad',
+                  'ldrh r7,[r4,#12]',f'movw r1,#{HW_MAGIC}','subs r7,r7,r1','cmp r7,#10',
+                  'it eq','cmpeq r5,#0x16','beq feed284',f'b.w #{run:#x}',
+                  'feed284:',f'bl #{arm:#x}','cbz r0,body3_bad',
+                  f'b.w #{ok_ctrl:#x}','body3_bad:',f'b.w #{_reject:#x}'])
+            elif gen>=284:
                 # W284: merge feed tail into b2 (36B, one fragment;
                 # same checks, destinations and registers).
                 b2=body3=b.code('hw167_b2',['ldr r0,[r4,#8]','cbz r0,body3_bad',
@@ -825,7 +835,7 @@ def _bench(b,extended,early=False,tracking=False,gen=0):
     if tracking in (266,267,268,269,270,271,272,273,274,276,277,278,279,280,281):
         # Keep the DMA sample live until status and lift have been validated.
         p3_ops=['ldr r5,=0x2fc0e814','ldrb r6,[r4,#104]']+p3_ops[p3_ops.index('status:'):]
-        enqueue=(recipe287 if gen>=287 else recipe286 if gen>=286 else recipe285 if gen>=285 else recipe284 if gen>=284 else recipe282 if gen>=282 else recipe281 if tracking==281 else recipe280 if tracking>=280 else recipe278 if tracking in (278,279) else recipe277 if tracking==277 else recipe276 if tracking==276 else recipe274 if tracking==274 else recipe273 if tracking==273 else recipe272 if tracking==272 else recipe271 if tracking==271 else recipe267 if tracking in (267,268,269,270) else recipe266).producer(b)
+        enqueue=(recipe288 if gen>=288 else recipe287 if gen>=287 else recipe286 if gen>=286 else recipe285 if gen>=285 else recipe284 if gen>=284 else recipe282 if gen>=282 else recipe281 if tracking==281 else recipe280 if tracking>=280 else recipe278 if tracking in (278,279) else recipe277 if tracking==277 else recipe276 if tracking==276 else recipe274 if tracking==274 else recipe273 if tracking==273 else recipe272 if tracking==272 else recipe271 if tracking==271 else recipe267 if tracking in (267,268,269,270) else recipe266).producer(b)
     p3=b.code('hw_isr_p3',p3_ops+[
       # On lift, suppress the control pulse until a valid on-surface motion sample.
       ('ldrb r0,[r5,#1]' if extended else 'ldrb r0,[r4,#0x59]'),'tst r0,#8','beq landed',
