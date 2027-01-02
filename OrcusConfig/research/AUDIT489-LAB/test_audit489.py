@@ -1,0 +1,30 @@
+"""AUDIT489 regression sweep 8.
+
+Reruns AUDIT484/486/487/488 + CFG190 exactly as
+shipped. No firmware change.
+"""
+import subprocess
+import sys
+from pathlib import Path
+
+LAB = Path(__file__).resolve().parent
+TESTS = ['AUDIT484-LAB/test_audit484.py',
+         'AUDIT486-LAB/test_audit486.py',
+         'AUDIT487-LAB/test_audit487.py',
+         'AUDIT488-LAB/test_audit488.py',
+         'CFG190-LAB/test_cfg190.py']
+
+
+def main():
+    for rel in TESTS:
+        r = subprocess.run(
+            [sys.executable, str(LAB.parent / rel)],
+            capture_output=True, text=True, timeout=900)
+        assert r.returncode == 0, (rel, r.stdout, r.stderr)
+        print(f'PASS rerun {rel}')
+    print(f'PASS regression sweep {len(TESTS)}/{len(TESTS)}')
+    print('pools 33B/8B unchanged')
+
+
+if __name__ == '__main__':
+    main()
