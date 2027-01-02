@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT484 branch-label/ldrsb-pld-vldr/quad/value guard (no firmware change)
+
+- Probe round 15: branch label/symbol far wrap, ldrsb/sh/pld/pli/vldr/ldrd far label, strd/vstr label, .quad/.8byte hang/wrap, .value label, rfe/srs suffix, f-double, cbz dot/next, shift/div expr wrap, macro/if/rept branch, zero-byte source rejected/verified; W293 hash unchanged.
+
 ## AUDIT483 stage summary 12 (no firmware change)
 
 - AUDIT477-482 + CFG189 summary; W293/1.89.

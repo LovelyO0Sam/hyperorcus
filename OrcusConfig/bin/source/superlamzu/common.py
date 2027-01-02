@@ -394,6 +394,9 @@ def assemble(source, address):
                 f"at {address:#x} (assembler truncates silently)")
     import ast as _ast
 
+    class _BadExpr(Exception):
+        pass
+
     def _eval(node):
         if isinstance(node, _ast.Expression):
             return _eval(node.body)
@@ -421,17 +424,21 @@ def assemble(source, address):
                 return a - b
             if isinstance(node.op, _ast.Mult):
                 return a * b
-            if isinstance(node.op, _ast.FloorDiv):
-                return a // b
-            if isinstance(node.op, _ast.Mod):
-                return a % b
+            if isinstance(node.op, (_ast.FloorDiv, _ast.Mod)):
+                if b == 0:
+                    raise _BadExpr('div0')
+                q = abs(a) // abs(b)
+                if (a < 0) != (b < 0):
+                    q = -q
+                return q if isinstance(
+                    node.op, _ast.FloorDiv) else a - q * b
             if isinstance(node.op, _ast.LShift):
-                if not (0 <= b <= 63):
-                    raise ValueError('shift')
+                if not (0 <= b <= 4096):
+                    raise _BadExpr('shift')
                 return a << b
             if isinstance(node.op, _ast.RShift):
-                if not (0 <= b <= 63):
-                    raise ValueError('shift')
+                if not (0 <= b <= 4096):
+                    raise _BadExpr('shift')
                 return a >> b
             if isinstance(node.op, _ast.BitAnd):
                 return a & b
@@ -448,11 +455,80 @@ def assemble(source, address):
         if expr.startswith(("'", ':')):
             continue
         try:
-            value = _eval(_ast.parse(
-                expr.replace('/', '//'), mode='eval'))
+            _tree = _ast.parse(
+                expr.replace('/', '//'), mode='eval')
+            value = _eval(_tree)
+        except _BadExpr:
+            raise ValueError(
+                f"immediate expression #{expr} at "
+                f"{address:#x} (assembler wraps the "
+                f"shift/division silently)")
         except Exception:
             continue
-        if not (-(1 << 31) <= value < (1 << 32)):
+        # AUDIT484: intermediate 32-bit wrap changes
+        # the result ((0xffffffff+1)/2 encodes
+        # 0x40000000, -5%3 encodes -2 C-style);
+        # compare against a wrap-at-each-op eval.
+        def _eval32(node):
+            if isinstance(node, _ast.Expression):
+                return _eval32(node.body)
+            if isinstance(node, _ast.Constant) and \
+                    isinstance(node.value, int):
+                return node.value & 0xFFFFFFFF
+            if isinstance(node, _ast.Name):
+                if node.id in symbols:
+                    return symbols[node.id] & 0xFFFFFFFF
+                raise KeyError(node.id)
+            if isinstance(node, _ast.UnaryOp) and isinstance(
+                    node.op, (_ast.UAdd, _ast.USub,
+                              _ast.Invert)):
+                v = _eval32(node.operand)
+                return (+v if isinstance(node.op, _ast.UAdd)
+                        else -v if isinstance(
+                            node.op, _ast.USub)
+                        else ~v) & 0xFFFFFFFF
+            if isinstance(node, _ast.BinOp):
+                a, b = _eval32(node.left), _eval32(node.right)
+                if isinstance(node.op, _ast.Add):
+                    r = a + b
+                elif isinstance(node.op, _ast.Sub):
+                    r = a - b
+                elif isinstance(node.op, _ast.Mult):
+                    r = a * b
+                elif isinstance(node.op, _ast.FloorDiv):
+                    if b == 0:
+                        raise _BadExpr('div0')
+                    r = a // b
+                elif isinstance(node.op, _ast.Mod):
+                    if b == 0:
+                        raise _BadExpr('div0')
+                    r = a % b
+                elif isinstance(node.op, _ast.LShift):
+                    r = a << b if b <= 4096 else 0
+                elif isinstance(node.op, _ast.RShift):
+                    r = a >> b if b <= 4096 else 0
+                elif isinstance(node.op, _ast.BitAnd):
+                    r = a & b
+                elif isinstance(node.op, _ast.BitOr):
+                    r = a | b
+                elif isinstance(node.op, _ast.BitXor):
+                    r = a ^ b
+                else:
+                    raise ValueError('expr')
+                return r & 0xFFFFFFFF
+            raise ValueError('expr')
+
+        try:
+            _wrapped = _eval32(_tree)
+        except _BadExpr:
+            raise ValueError(
+                f"immediate expression #{expr} wraps "
+                f"at {address:#x} (assembler truncates "
+                f"silently)")
+        except Exception:
+            _wrapped = value & 0xFFFFFFFF
+        if not (-(1 << 31) <= value < (1 << 32)) or \
+                _wrapped != value & 0xFFFFFFFF:
             raise ValueError(
                 f"immediate expression #{expr} wraps "
                 f"at {address:#x} (assembler truncates silently)")
@@ -570,7 +646,8 @@ def assemble(source, address):
             + _regpat + r"\b[^\]]*\]\s*(!?)", source):
         _rt, _rt2, _rn = (_reg(m.group(2)), _reg(m.group(3)),
                           _reg(m.group(4)))
-        if m.group(5) and _rn in (_rt, _rt2):
+        if (m.group(1) == 'ldrd' and _rt == _rt2) or \
+                (m.group(5) and _rn in (_rt, _rt2)):
             raise ValueError(
                 f"{m.group(1)} pair/writeback form at "
                 f"{address:#x} (UNPREDICTABLE)")
@@ -697,6 +774,10 @@ def assemble(source, address):
             _wid = _eval(_ast.parse(
                 m.group(2).strip().replace('/', '//'),
                 mode='eval'))
+        except _BadExpr:
+            raise ValueError(
+                f"bitfield expression at {address:#x} "
+                f"(assembler wraps the shift silently)")
         except Exception:
             continue
         if _lsb + _wid > 32:
@@ -712,6 +793,11 @@ def assemble(source, address):
         try:
             _off = _eval(_ast.parse(
                 _expr.replace('/', '//'), mode='eval'))
+        except _BadExpr:
+            raise ValueError(
+                f"post-index offset expression {_expr} "
+                f"at {address:#x} (assembler wraps "
+                f"the shift silently)")
         except Exception:
             continue
         if not (-255 <= _off <= 255):
@@ -719,10 +805,192 @@ def assemble(source, address):
                 f"post-index offset expression {_expr} "
                 f"outside -255..255 at {address:#x} "
                 f"(assembler truncates silently)")
+    # AUDIT484: probe round 15. Plain branch to a
+    # label/symbol beyond range wraps silently
+    # (bl/b/beq/blx far via .rept+.space, bl
+    # symbol far; only absolute # and label+offset
+    # were verified); ldrsb/ldrsh/pld/pli/vldr/
+    # ldrd label far loads the wrong register/
+    # offset (adr_lines extended below); strd/
+    # vstr label stores to a wrapped PC offset;
+    # .quad/.8byte numeric >= 2^64 hangs Keystone
+    # and < -2^63 wraps; .value label emits zero;
+    # rfeia/srsia/srsdb suffixes and legacy
+    # f*-double forms (fldmiax {d0}, faddd,
+    # fmdrr) bypass the A-profile/VFP-double
+    # guard; cbz/cbnz . encodes +128; strd
+    # Rt==Rt2 is UNPREDICTABLE (strd r0,r0 is
+    # shipped practice and stays allowed);
+    # shift/division immediate expressions wrap
+    # (fixed in the evaluator above); and a
+    # source emitting zero bytes (.if 0, .ifdef,
+    # empty macro/rept) silently drops code.
+    # Reject/verify all; near branches, in-range
+    # .quad, .value numeric, flds/fadds single,
+    # b/bl/beq . and exact expressions stay
+    # allowed.
+    for m in re.finditer(
+            r"(?im)^\s*\.(quad|8byte)\s+([^\n;]+)$", source):
+        for tok in m.group(2).split(','):
+            tok = tok.strip()
+            if re.fullmatch(r"-?(?:0x[0-9a-f]+|[0-9]+)",
+                            tok, re.I) and not (
+                    -(1 << 63) <= int(tok, 0) < (1 << 64)):
+                raise ValueError(
+                    f".{m.group(1)} value {tok} out of "
+                    f"64-bit range at {address:#x} "
+                    f"(assembler hangs/wraps silently)")
+    if re.search(r"(?im)^\s*\.value\s+"
+                 r"(?:[A-Za-z_][\w$.]*|[^;\n]*,\s*"
+                 r"[A-Za-z_][\w$.]*)", source) or \
+            re.search(r"(?im)^\s*(?:rfe|srs)"
+                      r"(?:ia|ib|da|db|fa|ea|ed|fd)"
+                      r"(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|"
+                      r"ge|lt|gt|le|al|hs|lo)?\b", source) or \
+            re.search(r"(?im)^\s*f(?:ldm|stm)\w*\s+"
+                      r"[^\n]*\{[^}]*\bd\d+", source) or \
+            re.search(r"(?im)^\s*f\w*d\s+[^\n]*"
+                      r"\bd\d+\b", source) or \
+            re.search(r"(?im)^\s*(?:fmdrr|fmrrd)\b",
+                      source) or \
+            re.search(r"(?im)^\s*cb[n]?z\s+r\d+\s*,"
+                      r"\s*\.\s*$", source):
+        raise ValueError(
+            f"value-label/rfe-srs/f-double/cbz-dot "
+            f"form at {address:#x} (assembler emits "
+            f"zero, wraps or faults on M-class)")
+    if re.search(r"(?im)^\s*strd(?:eq|ne|cs|cc|mi|pl|vs|vc|"
+                 r"hi|ls|ge|lt|gt|le|al|hs|lo)?(?:\.[wn])?\s+"
+                 r"(?:r\d+|lr|pc|sp|ip|fp|sl)\s*,\s*"
+                 r"(?:r\d+|lr|pc|sp|ip|fp|sl)\s*,\s*"
+                 r"\.?[A-Za-z_][\w$.]*\s*$", source) or \
+            re.search(r"(?im)^\s*vstr(?:eq|ne|cs|cc|mi|pl|"
+                      r"vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
+                      r"(?:\.[wn])?\s+s\d+\s*,\s*"
+                      r"\.?[A-Za-z_][\w$.]*\s*$", source):
+        raise ValueError(
+            f"store label form at {address:#x} "
+            f"(assembler wraps PC offset silently; "
+            f"use =value literal pool)")
+    _branch_wanted = []
+    _depth = 0
+    for _line in source.splitlines():
+        _low = _line.strip().lower()
+        if re.match(r"\.(?:macro|if|ifdef|ifndef|rept)\b",
+                    _low):
+            _depth += 1
+            continue
+        if re.match(r"\.(?:endm|endif|endr)\b", _low):
+            _depth = max(0, _depth - 1)
+            continue
+        _bm = re.match(
+            r"(?i)[ \t]*(blx|bl|b(?:eq|ne|cs|cc|mi|pl|vs|"
+            r"vc|hi|ls|ge|lt|gt|le|al|hs|lo)?)(?:\.[wn])?"
+            r"[ \t]+\(?[ \t]*(\.?[A-Za-z_][\w$.]*)"
+            r"[ \t]*\)?[ \t]*$", _line) or re.match(
+            r"(?i)[ \t]*(cb[n]?z)(?:\.[wn])?[ \t]+"
+            r"r\d+[ \t]*,[ \t]*\(?[ \t]*"
+            r"(\.?[A-Za-z_][\w$.]*)[ \t]*\)?[ \t]*$",
+            _line)
+        if _bm and _bm.group(2).lower() not in (
+                'r0', 'r1', 'r2', 'r3', 'r4', 'r5', 'r6',
+                'r7', 'r8', 'r9', 'r10', 'r11', 'r12',
+                'r13', 'r14', 'r15', 'sp', 'lr', 'pc',
+                'ip', 'fp', 'sl'):
+            if _depth:
+                raise ValueError(
+                    f"branch label inside macro/if/rept "
+                    f"at {address:#x} (expansion defeats "
+                    f"target verification silently)")
+            _branch_wanted.append(
+                (_bm.group(1).lower(), _bm.group(2)))
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
     data = bytes(data)
+    if not data:
+        raise ValueError(
+            f"assembly emitted no bytes at {address:#x} "
+            f"(conditional/macro source drops code "
+            f"silently): {source}")
+    if _branch_wanted:
+        _labels = sorted({lab for _, lab in _branch_wanted
+                          if lab not in symbols})
+        _intended = {}
+        if _labels:
+            _variant = (source + "\n.ltorg\n.balign 4\n"
+                        + "\n".join(f".word {lab}"
+                                     for lab in _labels)
+                        + "\n")
+            _vdata, _ = Ks(
+                KS_ARCH_ARM,
+                KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN
+                ).asm(_variant, addr=address)
+            if _vdata is not None and \
+                    len(_vdata) >= 4 * len(_labels):
+                _tail = bytes(_vdata)[-4 * len(_labels):]
+                for _i, _lab in enumerate(_labels):
+                    _intended[_lab] = int.from_bytes(
+                        _tail[4 * _i:4 * _i + 4], 'little')
+        _canon = {'bcs': 'bhs', 'bcc': 'blo'}
+        _wanted_br = Counter()
+        for _kind, _lab in _branch_wanted:
+            _kind = _canon.get(_kind, _kind)
+            _target = symbols.get(_lab,
+                                  _intended.get(_lab))
+            if _target is not None:
+                _wanted_br[(_kind, _target & ~1)] += 1
+        if _wanted_br:
+            from capstone import (Cs, CS_ARCH_ARM,
+                                  CS_MODE_THUMB,
+                                  CS_MODE_MCLASS)
+            _actual_br = Counter()
+            for _ins in Cs(CS_ARCH_ARM,
+                           CS_MODE_THUMB | CS_MODE_MCLASS
+                           ).disasm(data, address):
+                _k = _canon.get(
+                    _ins.mnemonic.replace(".w", ""),
+                    _ins.mnemonic.replace(".w", ""))
+                if _k in ('b', 'bl') or re.fullmatch(
+                        r"b(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|"
+                        r"ls|ge|lt|gt|le|al|hs|lo)", _k):
+                    if _ins.op_str.startswith('#'):
+                        _actual_br[(_k, int(
+                            _ins.op_str[1:], 0) & ~1)] += 1
+                elif _k in ('cbz', 'cbnz') and \
+                        '#' in _ins.op_str:
+                    _actual_br[(_k, int(
+                        _ins.op_str.split('#')[1],
+                        0) & ~1)] += 1
+            if any(k == 'blx' for k, _ in _wanted_br):
+                for _off in range(0, len(data) - 3, 2):
+                    _hw1 = int.from_bytes(
+                        data[_off:_off + 2], 'little')
+                    _hw2 = int.from_bytes(
+                        data[_off + 2:_off + 4], 'little')
+                    if _hw1 & 0xF800 == 0xF000 and \
+                            _hw2 & 0xD001 == 0xC000:
+                        _sgn = (_hw1 >> 10) & 1
+                        _j1 = (_hw2 >> 13) & 1
+                        _j2 = (_hw2 >> 11) & 1
+                        _imm = ((_sgn << 24)
+                                | ((1 - (_j1 ^ _sgn)) << 23)
+                                | ((1 - (_j2 ^ _sgn)) << 22)
+                                | ((_hw1 & 0x3FF) << 12)
+                                | ((_hw2 & 0x7FE) << 1))
+                        if _sgn:
+                            _imm -= 1 << 25
+                        _actual_br[('blx', (
+                            address + _off + 4 + _imm)
+                            & ~3)] += 1
+            _missing_br = _wanted_br - _actual_br
+            if _missing_br:
+                raise ValueError(
+                    f"branch label truncation at "
+                    f"{address:#x}: "
+                    f"{[(k, hex(v)) for k, v in _missing_br]}"
+                    f" not encoded (assembler wraps far "
+                    f"targets silently)")
     # Fixed dev applies this guard too: Keystone can widen a forward label
     # branch without re-resolving an earlier absolute BL/B.W operand. Reject
     # the resulting +2 target rather than emit an untested instruction entry.
@@ -961,20 +1229,47 @@ def assemble(source, address):
     # label forms and verify each adr/ldr label target
     # (and ldr register) by re-assembling with that
     # line as bl label, whose encoded target is exact.
-    adr_lines = [m for m in re.finditer(
-        r"(?im)^[ \t]*(?:adr|ldr|ldrb|ldrh)"
-        r"(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
-        r"(?:\.[wn])?\s+"
-        r"(r\d+|lr|sp|pc|ip|fp|sl)\s*,\s*\(?\s*"
-        r"(\.?[A-Za-z_][\w$.]*)\s*\)?[ \t]*$",
-        source)]
+    adr_lines = []
+    for m in re.finditer(
+            r"(?im)^[ \t]*(?:adr|ldr|ldrb|ldrh|ldrsb|ldrsh)"
+            r"(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
+            r"(?:\.[wn])?\s+"
+            r"(r\d+|lr|sp|pc|ip|fp|sl)\s*,\s*\(?\s*"
+            r"(\.?[A-Za-z_][\w$.]*)\s*\)?[ \t]*$",
+            source):
+        adr_lines.append((m, m.group(1).lower(),
+                          m.group(2)))
+    for m in re.finditer(
+            r"(?im)^[ \t]*(?:pld|pli)"
+            r"(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
+            r"(?:\.[wn])?\s+\(?\s*"
+            r"(\.?[A-Za-z_][\w$.]*)\s*\)?[ \t]*$",
+            source):
+        adr_lines.append((m, None, m.group(1)))
+    for m in re.finditer(
+            r"(?im)^[ \t]*vldr"
+            r"(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
+            r"(?:\.[wn])?\s+(s\d+)\s*,\s*\(?\s*"
+            r"(\.?[A-Za-z_][\w$.]*)\s*\)?[ \t]*$",
+            source):
+        adr_lines.append((m, m.group(1).lower(),
+                          m.group(2)))
+    for m in re.finditer(
+            r"(?im)^[ \t]*ldrd"
+            r"(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
+            r"(?:\.[wn])?\s+"
+            r"(r\d+|lr|sp|pc|ip|fp|sl)\s*,\s*"
+            r"(?:r\d+|lr|sp|pc|ip|fp|sl)\s*,\s*\(?\s*"
+            r"(\.?[A-Za-z_][\w$.]*)\s*\)?[ \t]*$",
+            source):
+        adr_lines.append((m, m.group(1).lower(),
+                          m.group(2)))
     if adr_lines:
         from capstone import (Cs, CS_ARCH_ARM,
                               CS_MODE_THUMB, CS_MODE_MCLASS)
         md = Cs(CS_ARCH_ARM, CS_MODE_THUMB | CS_MODE_MCLASS)
         orig = {i.address: i for i in md.disasm(data, address)}
-        for m in adr_lines:
-            reg, label = m.group(1).lower(), m.group(2)
+        for m, reg, label in adr_lines:
             variant = (source[:m.start()] + f"bl {label}"
                        + source[m.end():])
             _it = None
@@ -1005,7 +1300,7 @@ def assemble(source, address):
                                         'subw', 'ldr',
                                         'ldr.w', 'ldrb',
                                         'ldrb.w', 'ldrh',
-                                        'ldrh.w'):
+                                        'ldrh.w', 'ldrsb', 'ldrsb.w', 'ldrsh', 'ldrsh.w', 'pld', 'pli', 'vldr', 'ldrd', 'ldc', 'stc'):
                     continue
                 intended = int(vi.op_str[1:], 0)
                 if len(vdata) != len(data):
@@ -1020,7 +1315,8 @@ def assemble(source, address):
                             definition.start() > m.start():
                         intended -= len(vdata) - len(data)
                 base = (o.address + 4) & ~3
-                if _omn.startswith('ldr'):
+                if _omn.startswith(('ldr', 'pld', 'pli',
+                                     'vldr')):
                     pm = re.search(
                         r"\[pc(?:, #(-?0x[0-9a-f]+|-?[0-9]+))?\]",
                         o.op_str)
@@ -1030,7 +1326,8 @@ def assemble(source, address):
                     got_reg = o.op_str.split(',')[0].strip()
                     _alias = {'ip': 'r12', 'fp': 'r11',
                               'sl': 'r10'}
-                    if _alias.get(got_reg, got_reg) != \
+                    if reg is not None and \
+                            _alias.get(got_reg, got_reg) != \
                             _alias.get(reg, reg):
                         raise ValueError(
                             f"ldr label register mismatch at "
