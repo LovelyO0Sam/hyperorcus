@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [W292 delivery primask fix](research/W292-LAB/README.md) — schema 0x0267, pools 37B/8B
+
 - [AUDIT291 consolidated adversarial audit](research/AUDIT291-LAB/README.md) — branch/push-pop scans, model sweeps, click-ordering hardware method
 
 - [Configurator 1.75 adaptive fault block](research/CFG175-LAB/README.md) — manual APPLY cannot set adaptive on W271-W290

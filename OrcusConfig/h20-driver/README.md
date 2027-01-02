@@ -1,3 +1,9 @@
+# W292（协议 0x0267）
+
+[说明](../research/W292-LAB/README.md)
+
+delivery primask 修复，池 37B/8B。Windows 上 `build_driver.py --w292` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # 配置器 1.75（纯配置器，W291 固件不变）
 
 [说明](../research/CFG175-LAB/README.md)
