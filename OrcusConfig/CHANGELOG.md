@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT471 historical rebuild under AUDIT470 guard (no firmware change)
+
+- 21 generations byte-identical under AUDIT470 guard.
+
 ## AUDIT470 dollar-label/alias-reg/bitfield-expr guard (no firmware change)
 
 - assemble() rejects $ label-reference, adr ip/fp/sl, pop {r13}, ubfx hex/expr, post-index expr, float-like imm forms; W293 hash unchanged.
