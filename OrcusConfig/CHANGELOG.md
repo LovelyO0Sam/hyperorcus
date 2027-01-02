@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT452 regression sweep 3 (no firmware change)
+
+- AUDIT447/449/450/451 + CFG185 rerun 5/5 PASS.
+
 ## AUDIT451 pool reclaim re-eval + doc/index census 2 (no firmware change)
 
 - Fragments 33B/8B exact, tail-share not worth it; AUDIT363-450 docs complete.
