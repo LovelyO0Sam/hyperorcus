@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [Configurator 1.78 preset/probe enable fix](research/CFG178-LAB/README.md) — presets/probe no longer inherit adaptive fault block, fault warnings in all modes
+
 - [AUDIT293 NEXT sequence model](research/AUDIT293-LAB/README.md) — 4032 cases, no firmware change
 
 - [Configurator 1.77 robustness](research/CFG177-LAB/README.md) — SameR1 null guard, AutoRecovery adaptive clear

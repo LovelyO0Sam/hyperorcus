@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## 配置器 1.78（纯配置器，W292 固件不变）
+
+SyncR1 预设/只读探针启用此前挂在 rAdaptive.Enabled 上，CFG175 禁用 W271–W290 自适应勾选后四张预设与探针被连带禁用（与 CFG175「自适应预设只填门控」矛盾，W288–W290 只读探针也失效）；本版改挂 rEnable+schema≥0x241，自适应故障封锁不变。故障警告（W282–W287 分发失效、W271–W290 自适应守卫/edge）在门控/连续模式说明也显示，不再只在自适应。v177 ps1 过期断言（故障 schema 自适应启用/payload 位、预设调用缺参、说明分支）同步修复。exe 本机未编译，Windows 上 `build_driver.py --v178` 后跑 test_r1_v178.ps1。见 research/CFG178-LAB。
+
 ## AUDIT293 NEXT 序列模型（纯测试，W292 固件不变）
 
 NEXT 独立组装扫 4032 例（模式/phase/marker/pending diff/轮询奇偶/TARGET 极端）全清。残余：点击顺序/探针接收器转发/曝光。不声称零 bug。

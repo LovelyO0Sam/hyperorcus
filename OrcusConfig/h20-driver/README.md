@@ -1,3 +1,9 @@
+# 配置器 1.78（纯配置器，W292 固件不变）
+
+[说明](../research/CFG178-LAB/README.md)
+
+预设/探针启用修复（不再被自适应故障封锁连带禁用）+ 故障警告全模式显示。Windows 上 `build_driver.py --v178` 构建。以下为历史记录。
+
 # 配置器 1.77（纯配置器，W292 固件不变）
 
 [说明](../research/CFG177-LAB/README.md)

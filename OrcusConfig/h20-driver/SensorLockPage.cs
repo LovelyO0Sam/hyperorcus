@@ -257,7 +257,10 @@ namespace OrcusH20Config {
             rGate.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x238;
             rAdaptive.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x239 && !SensorCfg.FaultAdaptiveSchema(st.Cfg.Schema);
             rIdle.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x25d && st.Cfg.Schema!=0x260;
-            rPreset.Enabled=rPresetCont.Enabled=rPresetGate.Enabled=rPresetSafe.Enabled=rProbe.Enabled=rAdaptive.Enabled && st.Cfg.Schema>=0x241;
+            // Presets/probe must not inherit the adaptive fault
+            // block: on W271-W290 the adaptive preset fills
+            // gate-only and the read-only probe still works.
+            rPreset.Enabled=rPresetCont.Enabled=rPresetGate.Enabled=rPresetSafe.Enabled=rProbe.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x241;
             rSync=false;
         }
         void FillR1Preset(int which) {
@@ -298,6 +301,11 @@ namespace OrcusH20Config {
                 st.Cfg.Schema==0x240 && rAdaptive.Checked ? "早晚差达到此值，中心 U 调整一级。" : "连续强位移达到此拍数后允许反馈调节。");
         }
         void UpdateGateNote() {
+            // Fault warnings must show in every mode, not only
+            // adaptive: dispatcher-dead and adaptive-fault
+            // schemas otherwise look healthy in gate/continuous.
+            string warn=(st.Cfg.Schema>=0x25d && st.Cfg.Schema<=0x262 ? "警告：W282–W287 分发页号提取错误，GET/APPLY 路由失效，请升级 W288。" : "")+
+                (SensorCfg.FaultAdaptiveSchema(st.Cfg.Schema) ? "警告：W271–W290 自适应守卫 cbz 截断且 edge pop 返回栈字，自适应请升级 W291；连续/门控不受影响。" : "");
             bool edge=st.Cfg.Schema>=0x240 && rAdaptive.Checked;
             rRunTitle.Text=edge && st.Cfg.Schema>=0x241 ? "净偏差门槛 (分)" : edge ? "净偏差门槛 (拍)" : "连续位移门槛 (拍)";
             UpdateRunAvailability();
@@ -350,21 +358,21 @@ namespace OrcusH20Config {
             if (st.Cfg.Schema>=0x25b && rGate.Checked && !rAdaptive.Checked) {
                 rPeriodTitle.Text="释放 lead（门控）";
                 double lead=(1629+16*(Math.Min(92,(int)rPeriod.Value)-91))/16.0;
-                rNote.Text="PureSync 快门门控（实验）：每拍读后关门 256 tick，释放 lead "+lead.ToString("F1")+" µs（Period 91=101.8 µs，有效 80–92，越大 lead 越大，>92 固件钳制；U 固定 91）。迟到段强制释放，不再永久暂停；连续 64 拍无运动看门狗重开门（静止时恢复计数也会增长）。采样看关门/释放/跳过/恢复增量与 pending"+(st.Cfg.Schema>=0x25c ? "，跳过按迟到关门/迟到释放/极端迟到/其他分桶" : "")+"；若无法移动，完全断电后重连。曝光尚未实测。";
+                rNote.Text=warn+"PureSync 快门门控（实验）：每拍读后关门 256 tick，释放 lead "+lead.ToString("F1")+" µs（Period 91=101.8 µs，有效 80–92，越大 lead 越大，>92 固件钳制；U 固定 91）。迟到段强制释放，不再永久暂停；连续 64 拍无运动看门狗重开门（静止时恢复计数也会增长）。采样看关门/释放/跳过/恢复增量与 pending"+(st.Cfg.Schema>=0x25c ? "，跳过按迟到关门/迟到释放/极端迟到/其他分桶" : "")+"；若无法移动，完全断电后重连。曝光尚未实测。";
                 return;
             }
             if (st.Cfg.Schema>=0x259 && rGate.Checked && !rAdaptive.Checked) {
                 rPeriodTitle.Text="固定 U（门控）";
-                rNote.Text="PureSync 快门门控（实验）：每拍读后关门 07:40=41（288 tick），释放 07:40=40（400 tick，下一读前 101.8 µs）；U 固定 91，标记读跳过、投票冻结。迟到段跳过并计数。采样看关门/释放/跳过增量；若无法移动，完全断电后重连。曝光尚未实测。";
+                rNote.Text=warn+"PureSync 快门门控（实验）：每拍读后关门 07:40=41（288 tick），释放 07:40=40（400 tick，下一读前 101.8 µs）；U 固定 91，标记读跳过、投票冻结。迟到段跳过并计数。采样看关门/释放/跳过增量；若无法移动，完全断电后重连。曝光尚未实测。";
                 return;
             }
             if (st.Cfg.Schema>=0x23F) {
                 rPeriodTitle.Text=rAdaptive.Checked ? "初始窗口 U" : rGate.Checked ? "释放时刻 U" : "周期基值 U";
                 double release=((st.Cfg.Schema>=0x24b ? 576 : 304)+(rAdaptive.Checked ? 210-2*(int)rPeriod.Value : 2*(int)rPeriod.Value-160))/16.0;
-                rNote.Text=!rGate.Checked ? "连续模式 · 倍率 1。U 越大，帧周期越长。增益 0 固定周期。"+(st.Cfg.Schema>=0x25d ? (st.Cfg.Schema==0x260 ? "W285 空闲探针移位错误，已禁用，不要开启，请升级 W286。" : rIdle.Checked ? "空闲流探针已开：空闲拍发零位移空报告，接收器转发未实机验证，可能被丢弃/合并/限速。" : "空闲流探针默认关。") : "") :
+                rNote.Text=warn+(!rGate.Checked ? "连续模式 · 倍率 1。U 越大，帧周期越长。增益 0 固定周期。"+(st.Cfg.Schema>=0x25d ? (st.Cfg.Schema==0x260 ? "W285 空闲探针移位错误，已禁用，不要开启，请升级 W286。" : rIdle.Checked ? "空闲流探针已开：空闲拍发零位移空报告，接收器转发未实机验证，可能被丢弃/合并/限速。" : "空闲流探针默认关。") : "") :
                     "读后短暂停顿，初始释放点 "+release.ToString("F2")+" µs。空读或抬鼠后连续 4 拍有效运动再恢复。"+
                     (rGain.Value==0 ? "增益 0 固定释放点。" : rAdaptive.Checked ?
-                    "达标后缩窗，失败回退等待 "+(rGain.Value==1 ? "32" : "16")+" 组。" : "达标后孤立空读会提前释放。");
+                    "达标后缩窗，失败回退等待 "+(rGain.Value==1 ? "32" : "16")+" 组。" : "达标后孤立空读会提前释放。"));
                 return;
             }
             if (rAdaptive.Checked) {
