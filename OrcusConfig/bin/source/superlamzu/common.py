@@ -197,6 +197,107 @@ def assemble(source, address):
             raise ValueError(
                 f".rept count {tok} at {address:#x} "
                 f"(assembler emits once or hangs)")
+    # AUDIT447: probe round 9. .space/.skip fill values
+    # truncate to a byte (.space 4,0x1234 emits 0x34 x4),
+    # .balignw fill truncates to 16 bits and .balignl
+    # aborts the process, .float/.double overflow to inf
+    # silently, `. = .+N` zero-fills a gap (odd N also
+    # misaligns following code), lsr/asr/ror #0 in a
+    # shifted-register operand drops the shift (written
+    # #0 means 32), symbol expressions wrap/vanish
+    # (.set VAL,0xffffffff then mov r0,#VAL+1 encodes
+    # #0, .word VAL+0x200 and ldr =VAL+1 vanish,
+    # .word label+-0x100000000 wraps), and writeback
+    # with base==destination (ldr r0,[r0,#4]!,
+    # stmia r0!,{r0}) is UNPREDICTABLE yet encodes.
+    # Reject all; in-range fills/expressions, lsl #0,
+    # .ascii/.asciz, .macro/.irp/.if (guards still see
+    # the body text) stay allowed.
+    if re.search(r"(?im)^\s*\.(?:float|double|single|"
+                 r"balignw|balignl)\b", source) or \
+            re.search(r"(?im)^\s*\.\s*=", source) or \
+            re.search(r",\s*(?:lsr|asr|ror)\s+#0x?0*\b",
+                      source, re.I):
+        raise ValueError(
+            f"float/balign/location/shift0 form at {address:#x} "
+            f"(assembler truncates/drops silently)")
+    for m in re.finditer(
+            r"(?im)^\s*\.(space|skip)\s+[0-9]+\s*,\s*([^\n;]+)$",
+            source):
+        fill = m.group(2).strip()
+        if not re.fullmatch(r"-?(?:0x[0-9a-f]+|[0-9]+)", fill, re.I) \
+                or not (0 <= int(fill, 0) <= 255):
+            raise ValueError(
+                f".{m.group(1)} fill {fill} out of range "
+                f"at {address:#x} (assembler truncates silently)")
+    symbols = {}
+    for m in re.finditer(
+            r"(?im)^\s*(?:\.(?:set|equ)\s+([A-Za-z_]\w*)\s*,|"
+            r"([A-Za-z_]\w*)\s*=)\s*(-?(?:0x[0-9a-f]+|[0-9]+))\s*$",
+            source):
+        symbols[m.group(1) or m.group(2)] = int(m.group(3), 0)
+    for m in re.finditer(
+            r"[#=]([A-Za-z_]\w*)\s*([+-])\s*"
+            r"(0x[0-9a-f]+|[0-9]+)\b", source, re.I):
+        if m.group(1) in symbols:
+            v = symbols[m.group(1)] + int(m.group(3), 0) * \
+                (1 if m.group(2) == '+' else -1)
+            if not (-(1 << 31) <= v < (1 << 32)):
+                raise ValueError(
+                    f"symbol expression {m.group(0)} wraps "
+                    f"at {address:#x} (assembler truncates silently)")
+    for m in re.finditer(
+            r"(?im)^\s*\.(?:word|4byte)\s+([^\n;]+)$", source):
+        for tok in m.group(1).split(','):
+            em = re.fullmatch(
+                r"([A-Za-z_]\w*)\s*([+-])\s*"
+                r"(0x[0-9a-f]+|[0-9]+)", tok.strip(), re.I)
+            if not em:
+                continue
+            off = int(em.group(3), 0) * \
+                (1 if em.group(2) == '+' else -1)
+            if em.group(1) in symbols:
+                v = symbols[em.group(1)] + off
+                if not (-(1 << 31) <= v < (1 << 32)):
+                    raise ValueError(
+                        f".word symbol expression {tok.strip()} "
+                        f"vanishes at {address:#x}")
+            elif abs(off) > 0xFFFF:
+                raise ValueError(
+                    f".word label offset {tok.strip()} wraps "
+                    f"at {address:#x} (assembler truncates silently)")
+    for m in re.finditer(
+            r"(?im)^\s*(?:stm|stmia|stmea|stmdb|stmfd)"
+            r"(?:\.w)?\s+(r\d+|sp|lr|pc)!\s*,\s*\{([^{}]*)\}",
+            source):
+        base = {'sp': 13, 'lr': 14, 'pc': 15}.get(
+            m.group(1).lower(),
+            int(m.group(1)[1:]) if m.group(1)[1:].isdigit()
+            else -1)
+        regs = []
+        for tok in m.group(2).split(','):
+            tok = tok.strip().lower()
+            rm = re.fullmatch(r"r(\d+)-r(\d+)", tok)
+            if rm:
+                regs.extend(range(int(rm.group(1)),
+                                  int(rm.group(2)) + 1))
+            elif re.fullmatch(r"r\d+|sp|lr|pc", tok):
+                regs.append({'sp': 13, 'lr': 14, 'pc': 15}.get(
+                    tok, int(tok[1:])))
+        if base in regs:
+            raise ValueError(
+                f"stm writeback base in list at {address:#x} "
+                f"(UNPREDICTABLE, assembler encodes silently)")
+    if re.search(
+            r"(?im)^\s*ldr(?:b|h|sb|sh)?(?:\.w)?\s+"
+            r"(r\d+|sp|lr|pc)\s*,\s*\[\1\b[^\]]*\]\s*(!|,)",
+            source) or re.search(
+            r"(?im)^\s*str(?:b|h)?(?:\.w)?\s+"
+            r"(r\d+|sp|lr|pc)\s*,\s*\[\1\b[^\]]*\]\s*!",
+            source):
+        raise ValueError(
+            f"writeback base==destination at {address:#x} "
+            f"(UNPREDICTABLE, assembler encodes silently)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")

@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT447 space-fill/balignw/float/shift0/symbol-expr guard (no firmware change)
+
+- assemble() rejects fill-truncate/float-overflow/location/shift0/symbol-wrap/writeback forms; W293 hash unchanged.
+
 ## AUDIT446 stage summary 7 (no firmware change)
 
 - AUDIT441-445 summary; W293/1.84.
