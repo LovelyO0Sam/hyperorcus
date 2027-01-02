@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT316: hw_isr event matrix PASS.
 - AUDIT315: hw_advance DMA invariants PASS.
 - AUDIT314: controller random invariants PASS.
 - AUDIT313: gate edge bucket invariants PASS.

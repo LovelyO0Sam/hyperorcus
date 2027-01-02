@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT316 ISR matrix (test only)
+
+- END/STOPPED/forced/bad-length routing: PASS.
+  Firmware unchanged, pools 33B/8B.
+
 ## AUDIT315 advance invariants (test only)
 
 - DMA descriptor bounded all phases x lift: PASS.
