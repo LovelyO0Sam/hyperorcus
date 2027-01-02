@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT374 putXY sequential producer (test only)
+
+- 22936 puts, 3000 rings exact PASS.
+
 ## AUDIT373 getXY sequential drain (test only)
 
 - 12757 pops, 3000 rings to empty PASS.
