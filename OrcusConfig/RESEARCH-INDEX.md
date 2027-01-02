@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT466: long-run 16x25000 stacked PASS.
 - AUDIT465: mixed walk 250x300 stacked combo PASS.
 - AUDIT464: historical rebuild under AUDIT463 guard PASS.
 - AUDIT463: dot-label/dot-n/IT-cond/macro-arg guard PASS.

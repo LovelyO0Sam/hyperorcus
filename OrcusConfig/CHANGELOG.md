@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT466 long-run stacked simulation (no firmware change)
+
+- 16x25000 ops stacked preemption/lift/saturation/downgrade exact.
+
 ## AUDIT465 mixed walk larger + stacked combo (no firmware change)
 
 - 250x300 walk, lift-biased producer preemption at saturation, cfg downgrade preemption, exact.
