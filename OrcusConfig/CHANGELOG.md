@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT382 overnight stage summary 2 (docs)
+
+- W293 + driver 1.83, audits 363-381 exact PASS.
+
 ## AUDIT381 hw_deferred exact differential (test only)
 
 - 20000 invocations vs model PASS.
