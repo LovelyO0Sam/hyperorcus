@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT344 ParseR1 audit (note)
+
+- Validation consistent with cfg_set accept set.
+
 ## AUDIT343 edge bucket expanded (test only)
 
 - 20000 combos PASS.
