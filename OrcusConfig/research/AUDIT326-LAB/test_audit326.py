@@ -12,6 +12,8 @@ sys.path.insert(0, str(LAB.parent / "W225-LAB"))
 sys.path.insert(0, str(LAB.parent.parent / "bin" / "source"))
 import firmware87
 from pair import Arm, S, assemble
+from unicorn import UC_HOOK_CODE
+from unicorn.arm_const import UC_ARM_REG_PC, UC_ARM_REG_R0, UC_ARM_REG_LR
 
 HW = 0x23024000
 LEG = HW + 160
@@ -28,6 +30,14 @@ def main():
     with Arm(im, layout=S.LAYOUT) as m:
         m.uc.mem_write(0xE0735C4, READ)
         m.uc.mem_write(0xE0735E0, WRITE)
+        state = {'fail': 0}
+
+        def hook(uc, a, sz, d):
+            if a == 0xE0735C4 and state['fail']:
+                uc.reg_write(UC_ARM_REG_R0, 1)
+                uc.reg_write(UC_ARM_REG_PC,
+                             uc.reg_read(UC_ARM_REG_LR))
+        m.uc.hook_add(UC_HOOK_CODE, hook)
 
         def load(flags=0x30, high=3, corrupt=False, fail=0):
             x = flags | high << 8
@@ -35,11 +45,7 @@ def main():
             struct.pack_into('<H', rec, 2, x)
             struct.pack_into('<H', rec, 4,
                              x ^ 0x5AA5 ^ (1 if corrupt else 0))
-            if fail:
-                m.uc.mem_write(0xE0735C4, assemble(
-                    ['movs r0,#1', 'bx lr'], 0xE0735C4))
-            else:
-                m.uc.mem_write(0xE0735C4, READ)
+            state['fail'] = fail
             m.uc.mem_write(HW, bytes(256))
             m.uc.mem_write(0x230240D0, bytes(rec))
             m.setreg('r0', 0x1234)
