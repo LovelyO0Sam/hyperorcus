@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT381 hw_deferred exact differential (test only)
+
+- 20000 invocations vs model PASS.
+
 ## AUDIT380 producer/consumer preemption census (test only)
 
 - Anomalies unreachable under primask guard PASS.
