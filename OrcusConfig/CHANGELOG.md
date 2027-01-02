@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT478 historical rebuild under AUDIT477 guard (no firmware change)
+
+- 21 generations byte-identical under AUDIT477 guard.
+
 ## AUDIT477 comment/dotted-label/cond-adr/far-pool guard (no firmware change)
 
 - Probe round 14: trailing-comment/dotted/paren/cond label, =label far pool, branch-expr, comparison-expr, hex-fill, altmacro forms rejected; W293 hash unchanged.

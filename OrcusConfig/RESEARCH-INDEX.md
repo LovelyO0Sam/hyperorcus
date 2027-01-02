@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT478: historical rebuild under AUDIT477 guard PASS.
 - AUDIT477: comment/dotted-label/cond-adr/far-pool guard PASS.
 - AUDIT476: stage summary 11 (AUDIT470-475 + CFG188).
 - AUDIT475: regression sweep 6 5/5 PASS.
