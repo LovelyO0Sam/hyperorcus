@@ -1,5 +1,13 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT303 ref208 model (test only)
+
+- Wired two-SOF bootstrap (W269 ref_seed cbz is dead
+  code, anchor already updated; harmless), wired
+  cadence 120..130, RF cadence 125n+/-120, duplicate
+  rejection, bad-clock seeding: PASS. Firmware
+  unchanged, pools 33B/8B.
+
 ## AUDIT302 hw_deferred model (test only)
 
 - Magic/mode/depth gating, stall208 on depth0,
