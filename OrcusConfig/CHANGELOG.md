@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT346 historical rebuild rerun (test only)
+
+- 21 generations byte-identical.
+
 ## AUDIT345 DesiredConfig audit (note)
 
 - Fault ranges consistent.
