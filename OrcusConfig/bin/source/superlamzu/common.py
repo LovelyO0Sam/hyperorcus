@@ -12,6 +12,10 @@ def assemble(source, address):
     from keystone import Ks, KS_ARCH_ARM, KS_MODE_THUMB, KS_MODE_LITTLE_ENDIAN
     if not isinstance(source, str):
         source = "\n".join(source)
+    # AUDIT352: assembling at an odd address silently
+    # misaligns the literal pool and branch targets.
+    if address & 1:
+        raise ValueError(f"assembly address {address:#x} is odd")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
@@ -95,6 +99,37 @@ def assemble(source, address):
             raise ValueError(
                 f".fill size/value {size}/{m.group(3)} out of range "
                 f"at {address:#x} (assembler truncates silently)")
+    # AUDIT352: a literal pool farther than the PC-relative
+    # ldr range makes Keystone print "out of range
+    # pc-relative fixup" to stderr yet still return bytes
+    # with a wrong register/offset. Verify every
+    # `ldr rN,=value` actually loads that value from the
+    # emitted pool.
+    wanted_lit = Counter(int(m.group(1), 0) & 0xFFFFFFFF
+                           for m in re.finditer(
+                               r"(?im)^\s*ldr(?:\.w)?\s+r\d+\s*,\s*="
+                               r"(-?(?:0x[0-9a-f]+|[0-9]+))\s*$", source))
+    if wanted_lit:
+        from capstone import Cs, CS_ARCH_ARM, CS_MODE_THUMB, CS_MODE_MCLASS
+        loaded = Counter()
+        for i in Cs(CS_ARCH_ARM, CS_MODE_THUMB | CS_MODE_MCLASS).disasm(data, address):
+            if i.mnemonic in ('ldr', 'ldr.w') and '[pc' in i.op_str:
+                m = re.search(r"\[pc(?:, #(-?0x[0-9a-f]+|-?[0-9]+))?\]", i.op_str)
+                if not m:
+                    continue
+                off = int(m.group(1), 0) if m.group(1) else 0
+                # Literal loads use Align(PC + 4, 4) as base
+                # for both narrow and wide encodings.
+                base = (i.address + 4) & ~3
+                pos = base + off - address
+                if 0 <= pos <= len(data) - 4:
+                    loaded[int.from_bytes(data[pos:pos + 4], 'little')] += 1
+        missing_lit = wanted_lit - loaded
+        if missing_lit:
+            raise ValueError(
+                f"literal pool load mismatch at {address:#x}: "
+                f"{[hex(v) for v in missing_lit]} not loaded "
+                "(pool out of PC-relative range?)")
     # AUDIT301 strict guard (HYPERORCUS_STRICT_CBZ=1):
     # Keystone silently truncates cbz/cbnz label offsets
     # beyond +126 (W280-W292 occupied, W290 guard). The

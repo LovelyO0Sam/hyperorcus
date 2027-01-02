@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT352 literal-pool/alignment guards (test only)
+
+- assemble() verifies ldr =value pool loads, rejects odd\n  assembly addresses. W293 hex unchanged, pools 33B/8B.
+
 ## AUDIT351 absolute-branch/directive guards (test only)
 
 - assemble() rejects silent cond-branch widening, cbz #abs
