@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT459 nested advance reachability offline re-proof (no firmware change)
+
+- Branch/pointer/NVIC census: nested advance unreachable in image; stock priorities hardware-record.
+
 ## AUDIT458 mixed walk + interrupt preemption injection (no firmware change)
 
 - 150x200 walk, advance/producer/cfg preemption exact (1677/971/295 hits).
