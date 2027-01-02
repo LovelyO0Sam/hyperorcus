@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT458 mixed walk + interrupt preemption injection (no firmware change)
+
+- 150x200 walk, advance/producer/cfg preemption exact (1677/971/295 hits).
+
 ## AUDIT457 historical rebuild under AUDIT456 guard (no firmware change)
 
 - 21 generations byte-identical under AUDIT456 guard.
