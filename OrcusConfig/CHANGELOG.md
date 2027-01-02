@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT428 swp/lower16/data-label guard (toolchain)
+
+- assemble() rejects swp/lower16/data-label zero forms; W293 hash unchanged.
+
 ## AUDIT427 regression sweep (test only)
 
 - AUDIT416/418/420/423/425 rerun 5/5 PASS.

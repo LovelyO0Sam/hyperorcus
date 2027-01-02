@@ -70,6 +70,19 @@ def assemble(source, address):
             f"store label form at {address:#x} "
             f"(assembler wraps PC offset silently; "
             f"use =value literal pool)")
+    # AUDIT428: swp/swpb (ARM-state only) encode as
+    # unrelated Thumb bytes, .byte/.hword/.short with a
+    # label operand emit zero, and #:lower16:/#:upper16:
+    # immediates emit zero. Reject all three; .word
+    # label encodes the exact address and stays allowed.
+    if re.search(r"(?im)^\s*swpb?\s", source) or \
+            re.search(r"#:(?:lower|upper)16:", source) or \
+            re.search(r"(?im)^\s*\.(?:byte|hword|short)\s+"
+                      r"(?:[A-Za-z_]\w*|[^;\n]*,\s*[A-Za-z_]\w*)",
+                      source):
+        raise ValueError(
+            f"swp/lower16/data-label form at {address:#x} "
+            f"(assembler emits wrong/zero bytes silently)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
