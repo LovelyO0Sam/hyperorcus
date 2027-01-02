@@ -1,10 +1,12 @@
 # ORCUS research archive — 2026-12-30
 
-This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W288 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
+This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W289 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
 
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+
+- [W289 empty first-sample and probe XY zeroing](research/W289-LAB/README.md) — no stored sample carries empty-frame XY
 
 - [W288 dispatcher page extraction fix](research/W288-LAB/README.md) — W282–W287 GET/APPLY routes dead (r7 held magic+page), restored
 

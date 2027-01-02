@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## W289 有线与无线 SensorLock · 配置器 1.73（实验版，未实机验证）
+
+协议 0x0264。空首样本/探针 XY 清零代：W287 后残余的深度0 空首样本与空闲探针样本 XY 原样存入关闭——非运动 XY 清零移到深度分叉前（首样本与 spare 同码长），探针触发时清零样本 XY；存入样本不再携带空帧 XY，空样本 XY 恒零假设在生产者侧不再承重。等价回收抵偿（guard/NEXT/DMA/END 配置字移位测试、merge 窄编码、idle 基址派生、wrap r2 零存、分发合并入口与预留），池剩 33B/最大连续 8B，W253–W288 重建逐字节一致。未实机验证，不声称零 bug。见 research/W289-LAB。
+
 ## W288 有线与无线 SensorLock · 配置器 1.72（实验版，未实机验证）
 
 协议 0x0263。分发页号提取修复代：W282 把 b2 的 magic 比较折叠为 magic+10 时丢了减法，r7 停留在 magic+page，下游页号比较（run 8/9/15、get_tail 4、get_cfg/run_tail 8）全部落空——**W282–W287 的 GET page4/page8 被拒绝、SET page8（APPLY）/page9（stop）/page15（reinit）落到原厂 pass 路径，只有 page10 feed/arm 路由正常**（Unicorn 路由追踪对 W281 复现；W282 测试只覆盖 feed 与 body 拒绝故漏检）。W288 恢复减法（b2 +2B，池尾吸收），其余同 W287，池剩 23B/最大连续 8B，W253–W287 重建逐字节一致。配置器对 W282–W287 显示分发故障警告，AutoRecovery 拒绝恢复。未实机验证，不声称零 bug。见 research/W288-LAB。

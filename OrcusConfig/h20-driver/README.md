@@ -1,3 +1,9 @@
+# W289 有线与无线 SensorLock · 配置器 1.73（实验版，未实机验证）
+
+[研究说明与回退](../research/W289-LAB/README.md) · [离线验证](../research/W289-LAB/RESULTS.md)
+
+协议 0x0264。空首样本/探针 XY 清零代：存入样本不再携带空帧 XY。池剩 33B/最大连续 8B，旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w289` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W288 有线与无线 SensorLock · 配置器 1.72（实验版，未实机验证）
 
 [研究说明与回退](../research/W288-LAB/README.md) · [离线验证](../research/W288-LAB/RESULTS.md)
