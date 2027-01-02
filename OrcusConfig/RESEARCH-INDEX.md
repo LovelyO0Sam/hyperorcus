@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT319: historical rebuild gate PASS (21 gens; W261 pre-existing mismatch).
 - AUDIT318: fault-range cross-file consistency PASS.
 - AUDIT317: arm_a gate matrix PASS.
 - AUDIT316: hw_isr event matrix PASS.

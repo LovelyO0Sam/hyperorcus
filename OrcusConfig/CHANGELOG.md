@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT319 historical rebuild gate (test only)
+
+- 21 delivered hex rebuild byte-identical; W261
+  pre-existing mismatch noted. Firmware unchanged.
+
 ## AUDIT318 fault-range consistency (test only)
 
 - Driver fault schema ranges agree across files: PASS.
