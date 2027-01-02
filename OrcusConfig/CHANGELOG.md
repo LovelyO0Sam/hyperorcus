@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT438 historical rebuild under AUDIT437 guard (no firmware change)
+
+- 21 generations byte-identical under AUDIT437 guard.
+
 ## AUDIT437 text/incbin/leb128/octal/align-fill guard (no firmware change)
 
 - assemble() rejects crash/vanish/octal/truncate forms; W293 hash unchanged.
