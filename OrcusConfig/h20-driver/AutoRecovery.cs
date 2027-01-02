@@ -591,19 +591,19 @@ namespace OrcusH20Config {
             detail = "";
             if (desired == null) { detail = "no desired snapshot"; return RestoreOutcome.Refused; }
             if (desired.FaultAdaptive) {
-                detail = "W276-W279 adaptive fault schema, refusing to re-apply; upgrade to W280";
+                detail = "W276-W279 adaptive fault schema, refusing to re-apply; upgrade to W293";
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultGuardCbz) {
-                detail = "W271-W290 adaptive guard/edge fault schema, refusing to re-apply; upgrade to W291";
+                detail = "W271-W290 adaptive guard/edge fault schema, refusing to re-apply; upgrade to W293";
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultDispatcher) {
-                detail = "W282-W287 dispatcher fault schema, refusing to re-apply; upgrade to W288";
+                detail = "W282-W287 dispatcher fault schema, refusing to re-apply; upgrade to W293";
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultMerge) {
-                detail = "W273/W274/W276 merge-branch fault schema, refusing auto-restore; upgrade to W277";
+                detail = "W273/W274/W276 merge-branch fault schema, refusing auto-restore; upgrade to W293";
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultOccupied) {
@@ -611,7 +611,7 @@ namespace OrcusH20Config {
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultIdle) {
-                detail = "W285 idle probe fault schema with probe on, refusing to re-apply; APPLY to clear it or upgrade to W286";
+                detail = "W285 idle probe fault schema with probe on, refusing to re-apply; APPLY to clear it or upgrade to W293";
                 return RestoreOutcome.Refused;
             }
             dev.Dispose();
