@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT509 pool/doc census 10 (no firmware change)
+
+- Pool 33B/8B exact, no reclaim; AUDIT363-508 + CFG184-193 docs complete.
+
 ## CFG193 strict R1 preset parse (configurator 1.93)
 
 - Exactly 8 lines, canonical unsigned ints; tampered preset cannot replay unsaved parameters.
