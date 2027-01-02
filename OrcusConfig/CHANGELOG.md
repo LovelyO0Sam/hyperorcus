@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT318 fault-range consistency (test only)
+
+- Driver fault schema ranges agree across files: PASS.
+
 ## AUDIT317 arm gates (test only)
 
 - arm_a gate matrix PASS. Firmware unchanged,
