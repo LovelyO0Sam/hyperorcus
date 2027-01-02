@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT501 long-run upgrade-preempt simulation 3 (no firmware change)
+
+- 56x55000 ops upgrade-preempt combo stacked exact.
+
 ## AUDIT500 mixed walk upgrade-preempt combo 3 (no firmware change)
 
 - 500x550 walk, cfg upgrade preemption, cfg-branch downgrade, merge/barrier producer, stacked exact.
