@@ -1,6 +1,6 @@
 """Private motion-only Thumb paths. No edits to common kernel code."""
 from pair import assemble
-def patch(b,q,drain=False,slim277=False):
+def patch(b,q,drain=False,slim277=False,reclaim_bytes=64):
  assert q.SAMPLE==0x2300e04c and q.Q==0x2300de70 and q.BUF==0x2300de98
  assert b.image.get(q.THREAD,36)==q.OLD_THREAD
  extra=set()
@@ -123,7 +123,7 @@ def patch(b,q,drain=False,slim277=False):
  if slim277:
   # W277 reclaim reserve: held until after the last allocation
   # (firmware87 releases it) so reclaimed space stays contiguous.
-  b.reclaim_bytes277=64
+  b.reclaim_bytes277=reclaim_bytes
   b.reclaim_reserve277=b.alloc('reclaim_reserve277',
                               bytes(b.reclaim_bytes277),2)
   for _a in range(b.reclaim_reserve277,

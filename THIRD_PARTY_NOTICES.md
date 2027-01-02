@@ -28,6 +28,8 @@ These sources informed register mapping, protocol analysis and timing experiment
   - Public articles: [firmware](https://xbabtech.com/blog/firmware/), [smoothing](https://xbabtech.com/blog/smoothing/), [downshift](https://xbabtech.com/blog/downshift/), [sensorlock](https://xbabtech.com/blog/sensorlock/).
   - Used as cross-platform background on sensor smoothing, downshift, reading/frame timing, Motion Sync, SensorLock, and the public XA25 `.fw` packaging/protocol. ORCUS is a PAW3955 custom sensor; PAW3950 values and semantics are not assumed to be identical.
   - XA25 firmware and downloaded control-page resources are not redistributed here.
+- **PureSync** — MIT-licensed frame-synchronization project.
+  - The W278 gate mode follows the PureSync "Locked" operating principle (frame rate slightly above poll rate, per-poll shutter gating with a fixed release lead). No PureSync implementation code is copied; the Orcus timing constants come from this project's own W234 measurements.
 - **Hyperdrako** — <https://gitlab.jaceee.dev/open/hyperdrako>
   - Used as a read-only reference for software frame-lock architecture, motion feedback, register write protection and failure recovery. No Hyperdrako implementation is copied into this repository.
 - **V6S research** — <https://github.com/ChuJianXx/v6s-research>

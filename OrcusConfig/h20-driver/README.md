@@ -1,4 +1,10 @@
-# W277 有线与无线 SensorLock · 配置器 1.58（实验版，未实机验证）
+# W278 有线与无线 SensorLock · 配置器 1.59（实验版，未实机验证）
+
+[研究说明与回退](../research/W278-LAB/README.md) · [离线验证](../research/W278-LAB/RESULTS.md)
+
+协议 0x0259（线格式同 W277）。新增 PureSync 式快门门控（默认关）：只勾「逐拍门控 PureSync」、不勾自适应时，逐拍关门 288 tick、释放 400 tick（下一读前 101.8 µs），U 固定 91、投票冻结；采样显示关门/释放/跳过增量。自适应模式行为同 W277。池剩 32B/最大连续 12B，旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w278` 构建，默认 exe 尚未切换。以下为历史记录。
+
+## W277（历史）
 
 [研究说明与回退](../research/W277-LAB/README.md) · [离线验证](../research/W277-LAB/RESULTS.md)
 

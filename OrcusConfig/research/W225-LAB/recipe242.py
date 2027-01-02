@@ -3,10 +3,17 @@
 HW+80 scheduled U, +81 consecutive strong samples, +82 correction TTL,
 +83 pending empty. Do not integrate error from the continuous-frame mode.
 """
-def controller(b,adaptive=0,edge=False,split_weak=False):
+def controller(b,adaptive=0,edge=False,split_weak=False,gate278=False):
     # W244 shares the RX validation, motion detector and counters.
     def route(kind):
         if not adaptive: return []
+        if gate278:
+            # W278: route on the gate bit (HW+124 bit15) instead of
+            # the adaptive bit, so gate-only polls also reach the
+            # edge wrapper (which freezes voting and schedules the
+            # shutter writes). Hit/miss counting above is shared.
+            return ['ldr r0,[r4,#124]','lsls r0,#16',f'bpl plain{kind}',
+                    f'movs r0,#{kind}',f'b.w #{adaptive:#x}',f'plain{kind}:']
         return ['cmp r2,#128',f'blo plain{kind}',f'movs r0,#{kind}',f'b.w #{adaptive:#x}',f'plain{kind}:']
     return b.code('control242',[
         *([] if edge else ['ldr r1,=0x2300d398','ldrb r0,[r1]','cbz r0,sample',
