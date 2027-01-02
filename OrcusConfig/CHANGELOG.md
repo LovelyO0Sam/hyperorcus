@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT340 controller expanded random (test only)
+
+- 20000 combos U bounded.
+
 ## AUDIT339 guard expanded random (test only)
 
 - 20000 combos bounded.
