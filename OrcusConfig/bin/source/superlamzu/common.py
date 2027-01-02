@@ -47,6 +47,22 @@ def assemble(source, address):
                 f"post-index offset {m.group(1)} outside "
                 f"-255..255 at {address:#x} "
                 f"(assembler truncates silently)")
+    # AUDIT420: numeric adr / add rd,pc,#imm are ADR
+    # pseudo-forms in Keystone: outside the narrow
+    # 0..1020 step-4 window (or unaligned/negative)
+    # the offset silently wraps modulo 4096 into a
+    # subw (adr r0,#4096 -> subw r0,pc,#4; adr
+    # r0,#6 -> subw r0,pc,#0xffe). Reject the numeric
+    # forms; label adr and explicit addw/subw rd,pc
+    # encode exactly and stay allowed.
+    if re.search(r"(?im)^\s*adr(?:\.w)?\s+(?:r\d+|lr|sp)\s*,\s*#",
+                 source) or re.search(
+            r"(?im)^\s*add\s+(?:r\d+|lr)\s*,\s*pc\s*,\s*#",
+            source):
+        raise ValueError(
+            f"numeric adr/add-pc immediate at {address:#x} "
+            f"(assembler wraps offset modulo 4096 silently; "
+            f"use label adr or addw/subw)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")

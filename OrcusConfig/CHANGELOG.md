@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT420 numeric adr/add-pc truncation guard (toolchain)
+
+- assemble() rejects numeric adr/add-pc wrap forms; W293 hash unchanged.
+
 ## AUDIT419 configurator sampling-parse expansion (test only)
 
 - EndError/buckets/legacy-sanitize exhaustive mirrors PASS.
