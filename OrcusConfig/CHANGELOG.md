@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT410 assembler probe round 2 (test only)
+
+- No new silent truncation found PASS.
+
 ## AUDIT409 historical rebuild rerun (test only)
 
 - 21 generations byte-identical under AUDIT408 guard.
