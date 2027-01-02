@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT464 historical rebuild under AUDIT463 guard (no firmware change)
+
+- 21 generations byte-identical under AUDIT463 guard.
+
 ## AUDIT463 dot-label/dot-n/IT-cond/macro-arg guard (no firmware change)
 
 - assemble() rejects .L/$ label bypass, .n/IT-cond forms, space/plus/paren imm wrap, macro-arg/equiv/inst/p2align/cpu-arch-fpu forms, pop-sp/long-mul UNPREDICTABLE; W293 hash unchanged.
