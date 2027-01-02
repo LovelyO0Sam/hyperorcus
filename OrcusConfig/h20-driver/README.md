@@ -1,3 +1,9 @@
+# W270 有线与无线 SensorLock · 配置器 1.52（实验版，未实机验证）
+
+[研究说明与回退](../research/W270-LAB/README.md) · [离线验证](../research/W270-LAB/RESULTS.md)
+
+协议 0x0252。迟到辅助相位在本拍内救援（比较改写为捕获戳 +64、封顶 1920），不再发布已过期比较值滑到下一拍造成精确 4 kHz；跨拍辅助 END 同样救援，投票 TARGET 钳制 ±5→±3。其余继承 W269。配置器需在 Windows 上 `build_driver.py --w270` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W269 有线与无线 SensorLock · 配置器 1.51（实验版）
 
 [鼠标更新器、设置与回退](../research/W269-LAB/README.md) · [配置器](OrcusH20Config-W269.exe) · [离线验证](../research/W269-LAB/RESULTS.md)

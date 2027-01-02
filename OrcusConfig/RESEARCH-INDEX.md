@@ -1,11 +1,13 @@
 # ORCUS research archive — 2026-12-30
 
-This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W240/W240B generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
+This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W270 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
 
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
 
+- [W270 expired-compare rescue research](research/W270-LAB/README.md)
+- [W269 deadline guard research](research/W269-LAB/README.md)
 - [W240B hotfix research](research/W240B-LAB/README.md)
 - [W240 research](research/W240-LAB/README.md)
 - [Original 1.10 firmware research](research/DEEPSEEK-STOCK-LAB/v1.10/README.md)
@@ -248,6 +250,35 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 - [W24-R22](research/W24-R22/)
 - [W240-LAB](research/W240-LAB/)
 - [W240B-LAB](research/W240B-LAB/)
+- [W241-LAB](research/W241-LAB/)
+- [W242-LAB](research/W242-LAB/)
+- [W243-LAB](research/W243-LAB/)
+- [W244-LAB](research/W244-LAB/)
+- [W245-LAB](research/W245-LAB/)
+- [W246-LAB](research/W246-LAB/)
+- [W247-LAB](research/W247-LAB/)
+- [W248-LAB](research/W248-LAB/)
+- [W250-LAB](research/W250-LAB/)
+- [W251-LAB](research/W251-LAB/)
+- [W252-LAB](research/W252-LAB/)
+- [W253-LAB](research/W253-LAB/)
+- [W254-LAB](research/W254-LAB/)
+- [W255-LAB](research/W255-LAB/)
+- [W256-LAB](research/W256-LAB/)
+- [W257-LAB](research/W257-LAB/)
+- [W258-LAB](research/W258-LAB/)
+- [W259-LAB](research/W259-LAB/)
+- [W260-LAB](research/W260-LAB/)
+- [W261-LAB](research/W261-LAB/)
+- [W262-LAB](research/W262-LAB/)
+- [W263-LAB](research/W263-LAB/)
+- [W264-LAB](research/W264-LAB/)
+- [W265-LAB](research/W265-LAB/)
+- [W266-LAB](research/W266-LAB/)
+- [W267-LAB](research/W267-LAB/)
+- [W268-LAB](research/W268-LAB/)
+- [W269-LAB](research/W269-LAB/)
+- [W270-LAB](research/W270-LAB/)
 - [W25-R23](research/W25-R23/)
 - [W26-R24](research/W26-R24/)
 - [W27-R24](research/W27-R24/)

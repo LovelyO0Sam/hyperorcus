@@ -14,13 +14,13 @@ from unicorn import UC_HOOK_MEM_WRITE,UC_HOOK_MEM_READ
 def build(*, extended=False, sync_after=False):
  from target214 import mouse_builder
  b=mouse_builder()
- if extended in (256,257,258,259,260,261,262,263,264,265,266,267,268,269): b.recipe_header=10
+ if extended in (256,257,258,259,260,261,262,263,264,265,266,267,268,269,270): b.recipe_header=10
  if extended==252: b.recipe_header=24
  if extended in (253,254,255): b.recipe_header=16
  check_external_recipe_entries(b.image,target=S.RECIPES)
- if extended in (266,267,268,269):
-  import recipe266, recipe267, recipe268, recipe269
-  (recipe269 if extended==269 else recipe268 if extended==268 else recipe267 if extended==267 else recipe266).share_tails(b,S)
+ if extended in (266,267,268,269,270):
+  import recipe266, recipe267, recipe268, recipe269, recipe270
+  (recipe270 if extended==270 else recipe269 if extended==269 else recipe268 if extended==268 else recipe267 if extended==267 else recipe266).share_tails(b,S)
  for index,entry in enumerate((S.RECIPES.FLASH_RECIPES[:5]+S.RECIPES.FLASH_RECIPES[6:7])):
   pairs=recipe_events(b.image,entry,target=S.RECIPES,runner=S.run)
   assert pairs[262:]==bytes.fromhex('c000fe017f0740407f00' if index==5 else 'c000fe007f0740407f00') and all(x<128 for x in pairs[:262:2])
@@ -28,7 +28,7 @@ def build(*, extended=False, sync_after=False):
   start=entry+2;tail=start+66*8
   assert b.image.get(entry,2)==bytes.fromhex('13b5') and b.image.get(tail,6)==bytes.fromhex('0c217f20e5f7' if index==5 else ('0c217f20e6f7' if index>=3 else '0c217f20e7f7'))
   from recipes210 import pack
-  if extended in (255,256,257,258,259,260,261,262,263,264,265,266,267,268,269) and index==0: b.regs255=pairs[:260:2]
+  if extended in (255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270) and index==0: b.regs255=pairs[:260:2]
   pack(b,start,tail,pairs[:132],'headB' if index in (2,5) else 'headA',str(index))
  # Sixth recipe includes an initial native RMW; leave all of it and its first
  # write intact. Trace confirms subsequent 65 constant writes reach 0xe087720.
