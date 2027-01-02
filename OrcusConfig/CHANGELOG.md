@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT426 historical rebuild under AUDIT425 guard (test only)
+
+- 21 generations byte-identical under AUDIT425 guard.
+
 ## AUDIT425 adr/ldr label truncation guard (toolchain)
 
 - assemble() verifies adr/ldr label targets; W293 hash unchanged.
