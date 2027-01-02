@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT498: nul/end/section/org/s-dup guard PASS.
 - AUDIT497: stage summary 14 (AUDIT491-496 + CFG191).
 - AUDIT496: regression sweep 9 5/5 PASS.
 - AUDIT495: pool reclaim re-eval + doc/index census 8 PASS.

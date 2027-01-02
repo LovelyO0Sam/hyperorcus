@@ -957,6 +957,33 @@ def assemble(source, address):
             f"coproc2/cps-mode/sel-vmov-pc form at "
             f"{address:#x} (encodes silently, faults "
             f"or UNPREDICTABLE on the M-class target)")
+    # AUDIT498: probe round 17. A NUL byte
+    # truncates the source silently (following
+    # code dropped); .end drops following code;
+    # .data section switch makes .word label
+    # emit zero and .rodata/.org/.app-file
+    # switch/gap/hang silently (.org .+4
+    # zero-fills like the rejected .=.+N,
+    # .app-file hangs Keystone); s-register
+    # duplicate lists (vpop/vstm/vldm/fldm
+    # {s0,s0}) deduplicate silently (duplicate
+    # guard extended above); vldm/vstm with pc
+    # base is UNPREDICTABLE yet encodes.
+    # Reject all; .abort/.warning/.list metadata,
+    # .zero fill, vpush {s0-s3} and ordinary
+    # vldm/vstm stay allowed.
+    if "\x00" in source:
+        raise ValueError(
+            f"NUL byte in source at {address:#x} "
+            f"(assembler truncates silently)")
+    if re.search(r"(?im)^\s*\.(?:end|data|rodata|org|"
+                 r"app-file)\b", source) or \
+            re.search(r"(?im)^\s*(?:vldm|vstm|fldm|fstm)"
+                      r"\w*\s+(?:pc|r15)!?\s*,", source):
+        raise ValueError(
+            f"end/section/org/app-file/vldm-pc form "
+            f"at {address:#x} (assembler drops code, "
+            f"emits zero, hangs or UNPREDICTABLE)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
@@ -1261,6 +1288,16 @@ def assemble(source, address):
             elif re.fullmatch(r"r\d+|sp|lr|pc|ip|fp|sl", tok):
                 regs.append(_alias360[tok] if tok in _alias360
                             else int(tok[1:]))
+            elif re.fullmatch(r"[sd]\d+", tok):
+                regs.append(tok)
+            else:
+                _sm = re.fullmatch(r"([sd])(\d+)-([sd])(\d+)",
+                                   tok)
+                if _sm and _sm.group(1) == _sm.group(3):
+                    regs.extend(
+                        f"{_sm.group(1)}{_n}" for _n in range(
+                            int(_sm.group(2)),
+                            int(_sm.group(4)) + 1))
         if len(regs) != len(set(regs)):
             raise ValueError(
                 f"duplicated register in list {{{m.group(1)}}} "
