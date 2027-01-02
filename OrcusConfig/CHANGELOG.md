@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT500 mixed walk upgrade-preempt combo 3 (no firmware change)
+
+- 500x550 walk, cfg upgrade preemption, cfg-branch downgrade, merge/barrier producer, stacked exact.
+
 ## AUDIT499 historical rebuild under AUDIT498 guard (no firmware change)
 
 - 21 generations byte-identical under AUDIT498 guard.
