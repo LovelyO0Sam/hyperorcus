@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT307 pool reclaim evaluation (no change)
+
+- get280_j/tail280_j already encode as short branches;
+  no pool to reclaim there. Firmware stays W293.
+
 ## AUDIT306 branch census (test only)
 
 - Recursive branch targets over 81 allocations land
