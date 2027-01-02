@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT404 allocation/branch census (test only)
+
+- Reserve overlaps only; 455 targets in flash PASS.
+
 ## AUDIT403 build reproducibility/HEX validity (test only)
 
 - Two strict builds identical, HEX valid PASS.
