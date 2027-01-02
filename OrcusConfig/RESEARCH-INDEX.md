@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT417: XY ring integrated put/get walk PASS.
 - AUDIT416: hw_advance sequence walk PASS.
 - AUDIT415: stage summary 4 (AUDIT401-414).
 - AUDIT414: cfg_set8 stateful walk PASS.

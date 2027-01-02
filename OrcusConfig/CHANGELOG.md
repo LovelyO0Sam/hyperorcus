@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT417 XY ring integrated walk (test only)
+
+- 800 walks x 60 interleaved put/get ops exact vs model PASS.
+
 ## AUDIT416 hw_advance sequence walk (test only)
 
 - 500 walks x 64 chained advances exact vs model PASS.
