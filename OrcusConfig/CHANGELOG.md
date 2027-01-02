@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## W290 有线与无线 SensorLock · 配置器 1.75（实验版，未实机验证）
+
+协议 0x0265。守卫对抗复审发现自适应 phase0 cbz 截断：守卫 in-time phase0 早退用 `cbz r3,ok_j`（ok_j 跳 ok274），cbz 前向范围只有 +126B、ok_j 在分支后方，Keystone 静默截断编码偏移不报错。W271 守卫长大后 ok274 超出 cbz 范围，准时 phase0 事件落入守卫中段——W271–W278 进 check274 路由加载、W280–W288 进恢复计数自增（HW+138+1、跳过 HW+82+1、keep_cont 把 CC 改写 capture+64）、W289 落在 `adds r2,#1` 把陈旧 r2 存 HW+138。连续/门控 classic 路径用 cmp/beq 不受影响。W290 改 cmp/beq ok274 并删 ok_j stub，同码长（deadline290 334B），池剩 33B/最大连续 8B。守卫全扫差分 19740 例仅 200 例不同（全为自适应 phase0 in-time，W290 计数/CC 不动），W253–W289 重建逐字节一致。配置器对 W271–W289 自适应显示 cbz 警告，AutoRecovery 拒绝自适应恢复。未实机验证，不声称零 bug。见 research/W290-LAB。
+
 ## 配置器 1.74（纯配置器，W289 固件不变）
 
 采样显示健壮性：合并屏障增量改掩码计算（arm 纪元重置不再显示负数，与门控分桶一致）；屏障计数在门控/自适应采样也显示（此前仅连续模式，屏障实际全模式生效）；自适应增益说明按 W274 保中心修正（12 拍无法判向保留已学习中心，不再写重置）。纯配置器，协议 0x0264/W289 hex 不变；exe 本机未编译（无 csc），Windows 上 `build_driver.py --v174` 后跑 test_r1_v174.ps1。见 research/CFG174-LAB。

@@ -1,3 +1,9 @@
+# W290 有线与无线 SensorLock · 配置器 1.75（实验版，未实机验证）
+
+[研究说明与回退](../research/W290-LAB/README.md) · [离线验证](../research/W290-LAB/RESULTS.md)
+
+协议 0x0265。自适应守卫 phase0 cbz 截断修复代：W271–W289 准时 phase0 事件落入守卫中段改写计数/CC，自适应请升级本版；连续/门控不受影响。池剩 33B/最大连续 8B，旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w290` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # 配置器 1.74（纯配置器，W289 固件不变）
 
 [说明](../research/CFG174-LAB/README.md)

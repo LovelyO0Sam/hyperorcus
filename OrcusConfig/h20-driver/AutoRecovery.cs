@@ -180,6 +180,13 @@ namespace OrcusH20Config {
         // W282-W287 (0x25d-0x262) dispatcher never extracts the
         // page number: GET/APPLY routes are dead, restore would
         // only fail or pass to stock. Refuse outright.
+        // W271-W289 (0x253-0x264) adaptive guard phase0 cbz
+        // truncation: in-time phase0 lands mid-guard and
+        // rewrites recovery/skip counters and CC. Refuse
+        // adaptive restore; continuous/gate unaffected.
+        public bool FaultGuardCbz {
+            get { return Adaptive && Schema >= 0x253 && Schema <= 0x264; }
+        }
         public bool FaultDispatcher {
             get { return Schema >= 0x25d && Schema <= 0x262; }
         }
@@ -570,6 +577,10 @@ namespace OrcusH20Config {
             if (desired == null) { detail = "no desired snapshot"; return RestoreOutcome.Refused; }
             if (desired.FaultAdaptive) {
                 detail = "W276-W279 adaptive fault schema, refusing to re-apply; upgrade to W280";
+                return RestoreOutcome.Refused;
+            }
+            if (desired.FaultGuardCbz) {
+                detail = "W271-W289 adaptive guard cbz fault schema, refusing to re-apply; upgrade to W290";
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultDispatcher) {
