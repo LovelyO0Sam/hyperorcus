@@ -45,11 +45,11 @@ def integrate(b,sync_handler,extended=False,sync_after=False):
  import phase_motion_queue_candidate as q
  from fifo import patch
  b.pools.sort(key=lambda s:s[0]-s[1])
- if extended in (256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271):
+ if extended in (256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272):
   a,z=b.pools[0]; b.pools[0]=((a+3)&~3,z)
  extra=patch(b,q)
 
- if extended in (231,232,233,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271):
+ if extended in (231,232,233,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272):
   fast=0xe088668  # original forward copy for enqueue and peek
  else:
   fast=b.code('forward16',code)
@@ -134,7 +134,7 @@ def integrate(b,sync_handler,extended=False,sync_after=False):
   ops8.extend([f'ldrb r3,[r1,#{j}]',f'strb r3,[r0,#{j}]'])
  ops8+=['adds r1,#4','adds r0,#4','subs r2,#4','bne loop','subs r0,#8','mov r2,r1','adds r3,r0,#7','cmp r1,r2','bx lr','.ltorg']
  # W252 leaves this eight-byte copy on its original stock path.
- if extended not in (231,232,233,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271):
+ if extended not in (231,232,233,252,253,254,255,256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272):
   fast8=b.code('forward8_private',ops8)
   b.edit(site8,assemble([f'bl #{fast8:#x}'],site8),'ordinary private compact 8-byte source copy; preserve forward order and generic fallback')
  from hw167 import install_hw

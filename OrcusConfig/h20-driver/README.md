@@ -1,4 +1,10 @@
-# W271 有线与无线 SensorLock · 配置器 1.53（实验版，未实机验证）
+# W272 有线与无线 SensorLock · 配置器 1.54（实验版，未实机验证）
+
+[研究说明与回退](../research/W272-LAB/README.md) · [离线验证](../research/W272-LAB/RESULTS.md)
+
+协议 0x0254。守卫 phase0 救援阈值 1920→1984、救援领先量 +64→+48（慢性延迟上限 256→272 tick）、边界戳 1908 修复、守卫瘦身 252B→248B；其余继承 W271。配置器需在 Windows 上 `build_driver.py --w272` 构建，默认 exe 尚未切换。以下为历史记录。
+
+## W271（历史）
 
 [研究说明与回退](../research/W271-LAB/README.md) · [离线验证](../research/W271-LAB/RESULTS.md)
 

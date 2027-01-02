@@ -10,8 +10,8 @@ namespace OrcusH20Config {
         public int LegacyFlags, LegacyHighDpi;
         public int[] Words;
         public bool R1 { get { return IsR1(Schema); } }
-        public static bool IsR1(int schema) { return schema>=0x230 && schema<=0x253; }
-        public string R1Name { get { return Schema==0x253 ? "W271" : Schema==0x252 ? "W270" : Schema==0x251 ? "W269" : Schema==0x250 ? "W268" : Schema==0x24f ? "W267" : Schema==0x24e ? "W266" : Schema==0x24d ? "W265" : Schema==0x24c ? "W264" : Schema==0x24b ? "W263" : Schema==0x24a ? "W262" : Schema==0x249 ? "W261" : Schema==0x248 ? "W260" : Schema==0x247 ? "W259" : Schema==0x246 ? "W258" : Schema==0x245 ? "W257" : Schema==0x244 ? "W256" : Schema==0x243 ? "W255" : Schema==0x242 ? "W254" : Schema==0x241 ? "W253" : Schema==0x240 ? "W252" : Schema==0x23F ? "W251" : Schema==0x23E ? "W250" : "W"+(235+Schema-0x230); } }
+        public static bool IsR1(int schema) { return schema>=0x230 && schema<=0x254; }
+        public string R1Name { get { return Schema==0x254 ? "W272" : Schema==0x253 ? "W271" : Schema==0x252 ? "W270" : Schema==0x251 ? "W269" : Schema==0x250 ? "W268" : Schema==0x24f ? "W267" : Schema==0x24e ? "W266" : Schema==0x24d ? "W265" : Schema==0x24c ? "W264" : Schema==0x24b ? "W263" : Schema==0x24a ? "W262" : Schema==0x249 ? "W261" : Schema==0x248 ? "W260" : Schema==0x247 ? "W259" : Schema==0x246 ? "W258" : Schema==0x245 ? "W257" : Schema==0x244 ? "W256" : Schema==0x243 ? "W255" : Schema==0x242 ? "W254" : Schema==0x241 ? "W253" : Schema==0x240 ? "W252" : Schema==0x23F ? "W251" : Schema==0x23E ? "W250" : "W"+(235+Schema-0x230); } }
         public int WatchStreak;
         public static byte[] PackR1(int schema,int phase,int period,int gain,int run) {
             if (!IsR1(schema) || phase<0 || phase>124 || period<80 || period>105 || gain<0 || gain>4 ||
@@ -155,7 +155,7 @@ namespace OrcusH20Config {
         }
         TabPage BuildR1() {
             var p=new TabPage("SensorLock") {BackColor=Theme.Bg};
-            rHeader=LabelAt(p,"R1   /   W235 – W271",30,12,386,30);
+            rHeader=LabelAt(p,"R1   /   W235 – W272",30,12,386,30);
             rHeader.Font=new Font("Segoe UI",12,FontStyle.Bold);
             rEnable=CheckAt(p,"允许接管  ·  8000 Hz",30,50,194,23);
             rEnable.CheckedChanged+=delegate {
@@ -211,7 +211,7 @@ namespace OrcusH20Config {
             rGate.Visible=false; rGate.Checked=false;
             rEnable.Enabled=rPhase.Enabled=rPeriod.Enabled=rGain.Enabled=rRun.Enabled=rMeasure.Enabled=false;
             rState.Text=""; if(chkSensorLock!=null) chkSensorLock.Text="SensorLock (硬件五相)";
-            rHeader.Text="R1   /   W235 – W271";
+            rHeader.Text="R1   /   W235 – W272";
             rStats.Text="请连接支持 R1 的鼠标并重新读取。";
             rNote.Text="有线优先。使用无线时保留 Crystal 接收器并拔掉鼠标线。";
         }
@@ -249,7 +249,7 @@ namespace OrcusH20Config {
             if (edge) {
                 rPeriodTitle.Text="起始周期 U";
                 if (st.Cfg.Schema>=0x244) {
-                    rNote.Text=(st.Cfg.Schema==0x253 ? "每拍一次位移、两组帧标记。极端迟到辅助相位改写到下一拍早期（96）而非封顶过期值；大救援偏移的样本不参与帧相位投票；投票 TARGET 钳制非对称（1448–1736）；深度2队列满时合并位移而非丢弃。守卫不中止链路、停启对不可达、07:42 隔拍限频均继承。曝光尚未实测。" :
+                    rNote.Text=(st.Cfg.Schema==0x254 ? "每拍一次位移、两组帧标记。守卫救援阈值与领先量按发布延迟分析收紧（phase0 阈值 1984、领先 +48），慢性延迟上限提高；极端迟到改写下一拍早期、大救援偏移不投票、队列满合并位移均继承。曝光尚未实测。" : st.Cfg.Schema==0x253 ? "每拍一次位移、两组帧标记。极端迟到辅助相位改写到下一拍早期（96）而非封顶过期值；大救援偏移的样本不参与帧相位投票；投票 TARGET 钳制非对称（1448–1736）；深度2队列满时合并位移而非丢弃。守卫不中止链路、停启对不可达、07:42 隔拍限频均继承。曝光尚未实测。" :
                     st.Cfg.Schema==0x252 ? "每拍一次位移、两组帧标记。迟到的辅助相位在本拍内救援：比较值改写到捕获时刻 +64 tick（封顶 1920）再发布，不再发布已过期比较值滑到下一拍造成精确 4 kHz；跨拍辅助 END 同样救援。守卫不中止链路、停启对不可达、待解码缓存、07:42 隔拍限频与投票映射均继承。曝光尚未实测。" :
                     st.Cfg.Schema==0x251 ? "每拍一次位移、两组帧标记。截止守卫不再中止链路：捕获超时、跨拍或迟到只计入诊断计数（读取照常 8 kHz 送出，跳过不再导致丢拍）；首个有线 SOF 参考直接锚定，参考闭环可自举。停启对不可达、待解码缓存、07:42 隔拍限频、捕获等待 8 次读取与投票映射均继承。曝光尚未实测。" :
                     st.Cfg.Schema==0x250 ? "每拍一次位移、两组帧标记。逐帧/门控模式不再发送 07:40 停启对（W234 实测重启延迟 L≈100-105 µs，是此前 4 kHz 与冻结的根源）；标记读在所有模式下可用，投票映射与 W267 一致。待解码缓存保留非抬鼠样本，07:42 写入隔拍限频，捕获等待 8 次读取。曝光尚未实测。" :
