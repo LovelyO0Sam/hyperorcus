@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## CFG185 configurator 1.85 W276-W279 note dead-branch fix (no firmware change)
+
+- Warning prefix group; W276-W279 descriptions reachable, upgrade targets preserved.
+
 ## AUDIT450 interrupt interleave all phases + nested census (no firmware change)
 
 - Producer/cfg interrupts exact at 1240 boundaries; nested tear censused, ISR-side callers only.
