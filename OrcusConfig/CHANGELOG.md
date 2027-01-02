@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT331 stop model (test only)
+
+- Stop paths: PASS.
+
 ## AUDIT330 realign model (test only)
 
 - Recovery/failed paths: PASS.
