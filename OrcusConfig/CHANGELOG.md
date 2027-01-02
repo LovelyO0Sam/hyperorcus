@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT329 p3 model (test only)
+
+- Gates/routing: PASS.
+
 ## AUDIT328 wrap model (test only)
 
 - Phase/capture rules: PASS.
