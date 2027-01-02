@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT311 dispatcher matrix (test only)
+
+- GET/SET page routing over malformed grid: PASS.
+  Firmware unchanged, pools 33B/8B.
+
 ## AUDIT310 primask census (test only)
 
 - mrs/cpsid/msr primask same-register pairing: PASS.
