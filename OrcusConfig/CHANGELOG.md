@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT455 stage summary 8 (no firmware change)
+
+- AUDIT447-454 + CFG185 summary; W293/1.85.
+
 ## AUDIT454 historical rebuild under AUDIT453 guard (no firmware change)
 
 - 21 generations byte-identical under AUDIT453 guard.
