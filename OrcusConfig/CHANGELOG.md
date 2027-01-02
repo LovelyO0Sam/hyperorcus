@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT359 cold-boot garbage scan (test only)
+
+- 400 hw_init + 400 arm_a randomized cases PASS.
+
 ## AUDIT358 Unicorn JIT-cache stub census (test only)
 
 - AUDIT332 WR-failure path genuinely exercised via hook.
