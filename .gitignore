@@ -7,11 +7,11 @@ __pycache__/
 .venv/
 
 # Compiled artifacts and build outputs of this project (not committed)
+# NOTE: firmware *.hex images are tracked in the repo by owner request.
 *.exe
 *.dll
 *.pdb
 *.zip
-*.hex
 *.bin
 *.fw
 *.log
