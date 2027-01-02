@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT406 stack-frame census (test only)
+
+- Max frame 40B, sp adjusts bounded PASS.
+
 ## AUDIT405 sampling/AutoRecovery consistency (test only)
 
 - Delta math/guards/constants PASS.
