@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT514 mixed walk upgrade-preempt combo 4 (no firmware change)
+
+- 600x650 walk upgrade preemption stacked exact.
+
 ## AUDIT513 historical rebuild (no firmware change)
 
 - 21 generations byte-identical.
