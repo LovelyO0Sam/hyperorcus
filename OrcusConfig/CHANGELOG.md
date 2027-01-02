@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT342 adaptive long drift (test only)
+
+- 300k beats tracking err 1.0U.
+
 ## AUDIT341 queue expanded random (test only)
 
 - 60000 ops vs model PASS.
