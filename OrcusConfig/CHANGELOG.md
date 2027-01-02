@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT393 quiesce/stop exact differentials (test only)
+
+- 7000 invocations vs model PASS.
+
 ## AUDIT392 snapshot_words/stamp210 exact differentials (test only)
 
 - 15000 invocations vs model PASS.
