@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT453 immediate-expression/label-offset guard (no firmware change)
+
+- assemble() evaluates imm expressions, rejects label+offset forms; W293 hash unchanged.
+
 ## AUDIT452 regression sweep 3 (no firmware change)
 
 - AUDIT447/449/450/451 + CFG185 rerun 5/5 PASS.

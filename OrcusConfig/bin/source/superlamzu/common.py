@@ -298,6 +298,95 @@ def assemble(source, address):
         raise ValueError(
             f"writeback base==destination at {address:#x} "
             f"(UNPREDICTABLE, assembler encodes silently)")
+    # AUDIT453: probe round 10. Immediate expressions
+    # wrap silently (mov r0,#1<<32 and #0xffffffff+1
+    # encode #0; #A*16 with A=0x10000000 wraps),
+    # adr/ldr label+offset bypasses the AUDIT425 label
+    # verification and wraps far targets, cbz
+    # label+offset bypasses the strict truncation
+    # guard, and ldr =label+-2^32 wraps the pool word.
+    # Evaluate constant immediate expressions and
+    # range-check the result; reject label+offset
+    # branch/adr/ldr forms and large =label offsets.
+    # Exact expressions (#1+2, #(1<<32)-1, #2*3+1)
+    # and small =label offsets stay allowed.
+    if re.search(r"(?im)^\s*(?:adr|ldr|ldrb|ldrh|cbz|cbnz)"
+                 r"(?:\.w)?\s+(?:r\d+|lr|sp|pc)\s*,\s*"
+                 r"[A-Za-z_]\w*\s*[+-]", source):
+        raise ValueError(
+            f"label+offset adr/ldr/cbz form at {address:#x} "
+            f"(assembler wraps far targets silently)")
+    for m in re.finditer(r"=([A-Za-z_]\w*)\s*([+-])\s*"
+                         r"(0x[0-9a-f]+|[0-9]+)\b", source, re.I):
+        if m.group(1) not in symbols and \
+                int(m.group(3), 0) > 0xFFFF:
+            raise ValueError(
+                f"=label offset {m.group(0)} wraps "
+                f"at {address:#x} (assembler truncates silently)")
+    import ast as _ast
+
+    def _eval(node):
+        if isinstance(node, _ast.Expression):
+            return _eval(node.body)
+        if isinstance(node, _ast.Constant) and \
+                isinstance(node.value, int):
+            return node.value
+        if isinstance(node, _ast.Name):
+            if node.id in symbols:
+                return symbols[node.id]
+            raise KeyError(node.id)
+        if isinstance(node, _ast.UnaryOp) and isinstance(
+                node.op, (_ast.UAdd, _ast.USub, _ast.Invert)):
+            v = _eval(node.operand)
+            return +v if isinstance(node.op, _ast.UAdd) else \
+                -v if isinstance(node.op, _ast.USub) else ~v
+        if isinstance(node, _ast.BinOp) and isinstance(
+                node.op, (_ast.Add, _ast.Sub, _ast.Mult,
+                          _ast.FloorDiv, _ast.Mod,
+                          _ast.LShift, _ast.RShift,
+                          _ast.BitAnd, _ast.BitOr, _ast.BitXor)):
+            a, b = _eval(node.left), _eval(node.right)
+            if isinstance(node.op, _ast.Add):
+                return a + b
+            if isinstance(node.op, _ast.Sub):
+                return a - b
+            if isinstance(node.op, _ast.Mult):
+                return a * b
+            if isinstance(node.op, _ast.FloorDiv):
+                return a // b
+            if isinstance(node.op, _ast.Mod):
+                return a % b
+            if isinstance(node.op, _ast.LShift):
+                if not (0 <= b <= 63):
+                    raise ValueError('shift')
+                return a << b
+            if isinstance(node.op, _ast.RShift):
+                if not (0 <= b <= 63):
+                    raise ValueError('shift')
+                return a >> b
+            if isinstance(node.op, _ast.BitAnd):
+                return a & b
+            if isinstance(node.op, _ast.BitOr):
+                return a | b
+            return a ^ b
+        raise ValueError('expr')
+
+    for m in re.finditer(r"#([^,\]}\n;]+)", source):
+        expr = m.group(1).strip()
+        if not re.search(r"<<|>>|[*%&|^~]|(?<=[\w)])\s*[+-]\s*[\w(]",
+                         expr):
+            continue
+        if expr.startswith(("'", ':')):
+            continue
+        try:
+            value = _eval(_ast.parse(
+                expr.replace('/', '//'), mode='eval'))
+        except Exception:
+            continue
+        if not (-(1 << 31) <= value < (1 << 32)):
+            raise ValueError(
+                f"immediate expression #{expr} wraps "
+                f"at {address:#x} (assembler truncates silently)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
