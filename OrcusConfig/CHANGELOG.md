@@ -1,5 +1,11 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT309 stack census (test only)
+
+- Push/pop register counts pair per allocation except
+  intentional stock-tail exits: PASS. Firmware
+  unchanged, pools 33B/8B.
+
 ## AUDIT308 literal census (test only)
 
 - All reachable PC-relative literals classify as
