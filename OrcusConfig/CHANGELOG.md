@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT353 historical rebuild under new guards (test only)
+
+- 21 generations byte-identical; W274/W276 known bhs.w\n  fault rebuilds via cond-branch opt-out only.
+
 ## AUDIT352 literal-pool/alignment guards (test only)
 
 - assemble() verifies ldr =value pool loads, rejects odd\n  assembly addresses. W293 hex unchanged, pools 33B/8B.

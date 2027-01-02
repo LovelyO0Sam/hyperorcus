@@ -70,6 +70,16 @@ def assemble(source, address):
                     target = (address + off + 4 + imm) & ~3
                     actual[('blx', target)] += 1
         missing = wanted - actual
+        # AUDIT353: W273/W274/W276 shipped the mis-encoded
+        # bhs.w #merge (fixed W277, do-not-flash). Historical
+        # rebuilds of those exact images may opt out for
+        # conditional branches only; every other kind and
+        # every other generation stays guarded.
+        import os as _os
+        if missing and _os.environ.get(
+                'HYPERORCUS_ALLOW_KNOWN_ABS_COND') == '1' and all(
+                re.fullmatch(r"b" + cond, k) for k, _ in missing):
+            missing = Counter()
         if missing:
             raise ValueError(f"assembler changed absolute branch targets at {address:#x}: "
                              f"{[(k, hex(v)) for k, v in missing]}; "

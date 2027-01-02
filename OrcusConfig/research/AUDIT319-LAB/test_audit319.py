@@ -5,6 +5,7 @@ current source (non-strict cbz mode for historical
 fault generations). No firmware change.
 """
 import hashlib
+import os
 import sys
 from pathlib import Path
 
@@ -22,6 +23,14 @@ def main():
         hexpath = LAB.parent / f'W{ext}-LAB' / f'W{ext}.hex'
         if not hexpath.exists():
             continue
+        # AUDIT353: W274/W276 shipped the mis-encoded
+        # bhs.w #merge (fixed W277); the AUDIT351 guard
+        # rejects it, so historical rebuilds of exactly
+        # those generations opt out for cond branches.
+        if ext in (274, 276):
+            os.environ['HYPERORCUS_ALLOW_KNOWN_ABS_COND'] = '1'
+        else:
+            os.environ.pop('HYPERORCUS_ALLOW_KNOWN_ABS_COND', None)
         b, _ = firmware87.build(extended=ext)
         tmp = LAB / f'.rebuild{ext}.hex'
         b.write(tmp)
