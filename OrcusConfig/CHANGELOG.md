@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT427 regression sweep (test only)
+
+- AUDIT416/418/420/423/425 rerun 5/5 PASS.
+
 ## AUDIT426 historical rebuild under AUDIT425 guard (test only)
 
 - 21 generations byte-identical under AUDIT425 guard.
