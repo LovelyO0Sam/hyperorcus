@@ -1241,6 +1241,17 @@ namespace OrcusH20Config {
         void ApplyAll() {
             if (!dev.IsOpen) { MessageBox.Show(this, "未连接 ORCUS H20（请用 USB 线连接）。", "未连接"); return; }
             if (!canWrite) { MessageBox.Show(this, "读取未完整，已禁止写入；请重新读取。", "未就绪"); return; }
+            // CFG188: manual APPLY must not arm the all-mode
+            // hang/jump fault schemas (AutoRecovery already
+            // refuses; warnings alone let a click hang the
+            // mouse). APPLY with lock off still works.
+            if (chkSensorLock.Checked && st.Cfg.Supported && st.Cfg.R1 &&
+                (st.Cfg.Schema == 0x249 || (st.Cfg.Schema >= 0x255 && st.Cfg.Schema <= 0x257))) {
+                MessageBox.Show(this, st.Cfg.Schema == 0x249 ?
+                    "W261 启用 SensorLock 即死机（全模式），已拒绝接管，请升级 W293。取消勾选允许接管后仍可应用其他参数。" :
+                    "W273/W274/W276 合并分支误编码跳野（全模式），已拒绝接管，请升级 W293。取消勾选允许接管后仍可应用其他参数。", "拒绝接管");
+                return;
+            }
             if (chkSensorLock.Checked && st.Cfg.Supported && !st.Cfg.R1 && !st.Cfg.Extended && !st.Cfg.HasSmooth && cboSmoothFix.SelectedIndex == 1 &&
                 MessageBox.Show("此版本无法只读识别 W225。仅 W225 支持落地平滑，旧版可能拒绝设置。继续应用？","W225",MessageBoxButtons.OKCancel) != DialogResult.OK) return;
             loading = true; btnApply.Enabled = false;
