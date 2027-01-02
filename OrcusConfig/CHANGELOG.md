@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT341 queue expanded random (test only)
+
+- 60000 ops vs model PASS.
+
 ## AUDIT340 controller expanded random (test only)
 
 - 20000 combos U bounded.
