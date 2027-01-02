@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT422 long-run mixed simulation (test only)
+
+- 200 walks x 200 mixed drift/late/mode ops exact PASS.
+
 ## AUDIT421 historical rebuild under AUDIT420 guard (test only)
 
 - 21 generations byte-identical under AUDIT420 guard.
