@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT367 guard exact differential (test only)
+
+- 35000 deadline290 invocations vs model PASS.
+
 ## AUDIT366 hw_advance exact differential (test only)
 
 - 20000 invocations vs model PASS, sentinel windows.
