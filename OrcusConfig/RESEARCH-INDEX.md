@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [AUDIT293 NEXT sequence model](research/AUDIT293-LAB/README.md) — 4032 cases, no firmware change
+
 - [Configurator 1.77 robustness](research/CFG177-LAB/README.md) — SameR1 null guard, AutoRecovery adaptive clear
 
 - [AUDIT292 primask/basepri pairing scan](research/AUDIT292-LAB/README.md) — no firmware change

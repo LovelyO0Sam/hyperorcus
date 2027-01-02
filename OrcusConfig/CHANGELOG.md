@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT293 NEXT 序列模型（纯测试，W292 固件不变）
+
+NEXT 独立组装扫 4032 例（模式/phase/marker/pending diff/轮询奇偶/TARGET 极端）全清。残余：点击顺序/探针接收器转发/曝光。不声称零 bug。
+
 ## 配置器 1.77（纯配置器，W292 固件不变）
 
 SameR1(null) 返回 false 不再空引用；AutoRecovery R1Payload 在 W271–W290 故障 schema 永不置自适应位（纵深防御，恢复本已拒绝）。exe 本机未编译，Windows 上 `build_driver.py --v177` 后跑 test_r1_v177.ps1。见 research/CFG177-LAB。
