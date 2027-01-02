@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT379 motion_hard write sequence (test only)
+
+- 2000 sequences exact order+values PASS.
+
 ## AUDIT378 motion_completion differential (test only)
 
 - 30000 invocations vs model PASS.
