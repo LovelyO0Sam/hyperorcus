@@ -172,6 +172,11 @@ namespace OrcusH20Config {
         public bool FaultAdaptive {
             get { return Adaptive && Schema >= 0x257 && Schema <= 0x25a; }
         }
+        // W285 (0x260) idle probe shift tests the watchdog
+        // counter, not the gate bit: never restore bit4 there.
+        public bool FaultIdle {
+            get { return Schema == 0x260 && (LegacyFlags & 0x10) != 0; }
+        }
 
         public static DesiredConfig Capture(SensorCfg cfg, StatusData st, bool receiver) {
             if (cfg == null || !cfg.Supported || cfg.Schema == 0x234) return null;
@@ -203,7 +208,9 @@ namespace OrcusH20Config {
             if (R1)
                 return cfg.Gate == Gate && cfg.Adaptive == Adaptive && cfg.Phase == Phase &&
                     cfg.Period == Period && cfg.Gain == Gain && cfg.Run == Run &&
-                    cfg.LegacyFlags == LegacyFlags && cfg.LegacyHighDpi == LegacyHighDpi;
+                    (cfg.LegacyFlags & (Schema == 0x260 ? ~0x10 : ~0)) ==
+                        (LegacyFlags & (Schema == 0x260 ? ~0x10 : ~0)) &&
+                    cfg.LegacyHighDpi == LegacyHighDpi;
             return cfg.Flags == Flags && (cfg.FpsId | cfg.HighDpi << 4) == FpsPacked;
         }
 
@@ -213,7 +220,8 @@ namespace OrcusH20Config {
         }
 
         public byte[] R1Payload() {
-            byte[] data = SensorCfg.PackR1Ex(Schema, Phase, Period, Gain, Run, LegacyFlags, LegacyHighDpi);
+            byte[] data = SensorCfg.PackR1Ex(Schema, Phase, Period, Gain, Run,
+                Schema == 0x260 ? LegacyFlags & ~0x10 : LegacyFlags, LegacyHighDpi);
             if (Schema >= 0x238 && Gate) data[0] |= 128;
             if (Schema >= 0x239 && Gate && Adaptive) data[1] |= 128;
             if (Schema >= 0x259 && Schema <= 0x25a && Gate && !Adaptive) data[1] = 91;
@@ -556,6 +564,10 @@ namespace OrcusH20Config {
             if (desired == null) { detail = "no desired snapshot"; return RestoreOutcome.Refused; }
             if (desired.FaultAdaptive) {
                 detail = "W276-W279 adaptive fault schema, refusing to re-apply; upgrade to W280";
+                return RestoreOutcome.Refused;
+            }
+            if (desired.FaultIdle) {
+                detail = "W285 idle probe fault schema with probe on, refusing to re-apply; APPLY to clear it or upgrade to W286";
                 return RestoreOutcome.Refused;
             }
             dev.Dispose();

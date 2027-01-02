@@ -80,8 +80,11 @@ def producer(b, gate_check=False):
         'cbnz r6,tail282',
         'ldrb r1,[r5,#1]', 'tst r1,#0x88', 'bne tail282',
         'ldr r0,[r4,#124]',
-        # W285: check the gate bit (word bit7), not adaptive
-        # (bit15); cfg_set8 enforces adaptive => gate.
+        # Config word: gate = bit15 (HW+125 bit7), adaptive =
+        # bit23 (HW+126 bit7), HW+124 = watchdog counter.
+        # gate_check=True is the W285 shift-24 variant, which
+        # tests the counter bit7 -- kept only so W285 rebuilds
+        # byte-identical; W286 uses the default shift 16.
         'lsls r0,#24' if gate_check else 'lsls r0,#16', 'bmi tail282',
         'ldrb r0,[r4,#160]', 'tst r0,#16', 'beq tail282',
         'orr r1,#128', 'strb r1,[r5,#1]',

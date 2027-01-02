@@ -1,3 +1,9 @@
+# W286 有线与无线 SensorLock · 配置器 1.70（实验版，未实机验证）
+
+[研究说明与回退](../research/W286-LAB/README.md) · [离线验证](../research/W286-LAB/RESULTS.md)
+
+协议 0x0261。空闲探针移位回退代：W285 移位 24 查的是看门狗计数位，探针在门控/自适应误触发、连续模式被抑制，**W285 不要开启空闲探针**（配置器在 0x0260 禁用勾选、APPLY 清 bit4）；W286 恢复 W284 的移位 16。池剩 38B/最大连续 8B，旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w286` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W285 有线与无线 SensorLock · 配置器 1.69（实验版，未实机验证）
 
 [研究说明与回退](../research/W285-LAB/README.md) · [离线验证](../research/W285-LAB/RESULTS.md)
