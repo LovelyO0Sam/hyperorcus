@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT368 NEXT exact differential (test only)
+
+- 30000 NEXT invocations via END path PASS.
+
 ## AUDIT367 guard exact differential (test only)
 
 - 35000 deadline290 invocations vs model PASS.

@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT368: NEXT 30000 exact differential PASS.
 - AUDIT367: deadline290 guard 35000 exact differential PASS.
 - AUDIT366: hw_advance 20000 exact differential PASS.
 - AUDIT365: delivery saturation counters PASS.
