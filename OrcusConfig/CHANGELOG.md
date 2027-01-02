@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## CFG186 configurator 1.86 R1Name future schema + adaptive warning (no firmware change)
+
+- Future schema naming from W293 anchor; W273/W274/W276 warning in adaptive branch too.
+
 ## AUDIT459 nested advance reachability offline re-proof (no firmware change)
 
 - Branch/pointer/NVIC census: nested advance unreachable in image; stock priorities hardware-record.
