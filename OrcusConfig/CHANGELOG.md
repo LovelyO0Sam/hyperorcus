@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT333 worker dead code (note)
+
+- Auto worker unreachable in current image; occupied
+  retry covered by driver CFG182. Firmware stays W293.
+
 ## AUDIT332 reinit model (test only)
 
 - Stop/restore/BUSY release: PASS.
