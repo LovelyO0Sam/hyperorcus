@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT443 DeliverySummary gate boundaries (no firmware change)
+
+- Seconds/mode/config/counter edges and wrap exact.
+
 ## AUDIT442 historical rebuild under AUDIT441 guard (no firmware change)
 
 - 21 generations byte-identical under AUDIT441 guard.
