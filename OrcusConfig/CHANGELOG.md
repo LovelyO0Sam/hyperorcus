@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT502 pool/doc census 9 (no firmware change)
+
+- Pool 33B/8B exact, no reclaim; AUDIT363-501 + CFG184-192 docs complete.
+
 ## CFG192 strict auto-options parse (configurator 1.92)
 
 - enabled/driftAuto exactly once 0/1 or both off; truncated/tampered options cannot enable auto-restore.
