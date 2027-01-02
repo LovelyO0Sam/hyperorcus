@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT321 residual checklist (docs)
+
+- Real-device verification items consolidated.
+
 ## AUDIT320 W261 rebuild diff (note)
 
 - 4 guard bytes differ; W261 already do-not-flash.
