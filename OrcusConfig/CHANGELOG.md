@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT394 hw_stop_a/b exact differentials (test only)
+
+- 10000 invocations vs model PASS.
+
 ## AUDIT393 quiesce/stop exact differentials (test only)
 
 - 7000 invocations vs model PASS.
