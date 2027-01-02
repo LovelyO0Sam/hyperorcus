@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT297 自适应闭环漂移模拟（纯测试，W292 固件不变）
+
+实际 edge 代码闭环驱动：真 U 91→95.5（+5%）→86.5（−5%）80000 拍中心跟踪误差 ≤1.0 U；阶跃 U80/85/100/105 精确捕获；增益0 固定中心；门槛248 仍捕获；陈旧突发+500 拍静默保中心后重捕获。标记生成为模型非传感器物理，曝光未测。不声称零 bug。
+
 ## AUDIT296 冷启动/arm 纪元/stop 审计（纯测试，W292 固件不变）
 
 垃圾 RAM 模型：hw_init selector2 清 208B+magic+INIT 配置（phase20/U90/gain1、模式关、mode0），其他 selector 不动状态（暖复位跳过 selector2 为残余，实机断电读 page8 验证）；arm_a 拒绝一切非零 mode/坏 magic；arm_b 纪元计数全清、配置/legacy 保留、IPR421 保存+置 0x20，TARGET/spare/排空计数为有意保留并记录；stop_c 清 mode/diag。残余不变。不声称零 bug。
