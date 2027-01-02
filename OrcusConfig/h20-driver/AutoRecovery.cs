@@ -1,4 +1,4 @@
-// Configurator 1.62: automatic recovery after wake / hot-plug, plus
+﻿// Configurator 1.62: automatic recovery after wake / hot-plug, plus
 // configuration drift detection. Pure host-side feature: it only replays
 // the last successfully applied configuration through the existing config
 // writes (WriteR1 / WriteSensorCfg / WritePolling / SensorArm). It never
@@ -345,15 +345,15 @@ namespace OrcusH20Config {
         }
 
         void BuildAutoRecoveryControls(TabPage p) {
-            chkAutoRestore = CheckAt(p, "自动恢复（唤醒/热插拔）", 32, 436, 250, 20);
+            chkAutoRestore = CheckAt(p, "自动恢复（唤醒/热插拔）", 32, 472, 250, 20);
             tip.SetToolTip(chkAutoRestore,
                 "系统睡眠唤醒、设备拔插或接收器重连后，自动重连并恢复上次 APPLY 的配置与接管状态。" +
                 "仅在协议与配置档完全一致时写入；有未应用更改时暂停。不会刷固件。");
-            chkDriftAuto = CheckAt(p, "漂移自动重下发", 290, 436, 170, 20);
+            chkDriftAuto = CheckAt(p, "漂移自动重下发", 290, 472, 170, 20);
             tip.SetToolTip(chkDriftAuto,
                 "每 30 秒校验设备实际配置与期望配置。默认只提示不写入；勾选后不一致时自动重下发（5 分钟冷却）。" +
                 "手动改动请用 APPLY，APPLY 会更新期望配置。");
-            lblAutoCount = LabelAt(p, "", 466, 436, 170, 20);
+            lblAutoCount = LabelAt(p, "", 466, 472, 170, 20);
             lblAutoCount.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             lblAutoCount.ForeColor = Theme.Muted;
             chkAutoRestore.CheckedChanged += delegate {

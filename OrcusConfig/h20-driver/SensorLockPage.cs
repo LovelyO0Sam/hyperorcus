@@ -142,7 +142,14 @@ namespace OrcusH20Config {
         ComboBox rRun;
         CheckBox rEnable,rGate,rAdaptive,rIdle;
         Label rHeader,rNote,rStats,rState,rPeriodTitle,rRunTitle;
-        Button rMeasure,rRestoreAxis,rPreset;
+        Button rMeasure,rRestoreAxis,rPreset,rPresetCont,rPresetGate,rPresetSafe;
+        // Preset cards (configurator 1.67): gate, adaptive, phase,
+        // period U, gain, run threshold. Fill-only; APPLY writes.
+        static readonly int[][] R1PresetTable=new int[][]{
+            new int[]{0,0,20,91,2,24},  // continuous steady
+            new int[]{1,1,20,91,2,24},  // adaptive recommended
+            new int[]{1,0,20,91,2,24},  // gate default lead
+            new int[]{1,0,20,88,2,24}}; // gate conservative lead
         bool rSync;
         NumericUpDown NumberAt(Control p,int x,string title,int min,int max,int value,bool periodField=false) {
             var label=LabelAt(p,title,x,27,145,22);
@@ -190,27 +197,36 @@ namespace OrcusH20Config {
             rNote.ForeColor=Theme.Muted;
             rPeriod.ValueChanged+=delegate { if (rGate.Checked) UpdateGateNote(); };
             rGain.ValueChanged+=delegate { UpdateRunAvailability(); if (rGate.Checked) UpdateGateNote(); };
-            var stats=GroupAt(p,"相位参考与运动计数",28,242,608,153);
+            var stats=GroupAt(p,"相位参考与运动计数",28,242,608,189);
             rMeasure=ButtonAt(stats,"采样 2 秒",466,20,120,28);
             tip.SetToolTip(rMeasure,"W255 及以上支持主机计数。保持窗口在前台并持续快速移动。主机位移只统计这只鼠标的非零 Raw Input，不能直接测量 USB 轮询频率。");
             rMeasure.Click+=delegate {MeasureR1();};
             rRestoreAxis=ButtonAt(stats,"恢复方向",466,58,120,28);
             tip.SetToolTip(rRestoreAxis,"重新初始化传感器。已接管时按当前参数重新接管，不写配置档。");
             rRestoreAxis.Click+=delegate { RestoreAxis(); };
-            rPreset=ButtonAt(stats,"填入建议值",466,96,120,28);
-            tip.SetToolTip(rPreset,"启用逐拍和自适应，填入 20 µs、U 91、增益 2、门槛 24。保留高级调节和接管开关。点击 APPLY 后写入。");
-            rPreset.Click+=delegate { FillR1Preset(); };
-            rStats=LabelAt(stats,"",18,19,438,130);
+            rPresetCont=ButtonAt(stats,"预设：连续稳妥",330,20,120,28);
+            tip.SetToolTip(rPresetCont,"关闭逐拍门控与自适应，填入 20 µs、U 91、增益 2、门槛 24，空闲流探针关闭。保留高级调节和接管开关。点击 APPLY 后写入。");
+            rPresetCont.Click+=delegate { FillR1Preset(0); };
+            rPreset=ButtonAt(stats,"预设：自适应建议",330,58,120,28);
+            tip.SetToolTip(rPreset,"启用逐拍和自适应，填入 20 µs、U 91、增益 2、门槛 24，空闲流探针关闭。保留高级调节和接管开关。点击 APPLY 后写入。");
+            rPreset.Click+=delegate { FillR1Preset(1); };
+            rPresetGate=ButtonAt(stats,"预设：门控默认",330,96,120,28);
+            tip.SetToolTip(rPresetGate,"只启用逐拍门控（默认 lead U 91），填入 20 µs、增益 2、门槛 24，空闲流探针关闭。点击 APPLY 后写入。");
+            rPresetGate.Click+=delegate { FillR1Preset(2); };
+            rPresetSafe=ButtonAt(stats,"预设：门控保守",330,134,120,28);
+            tip.SetToolTip(rPresetSafe,"只启用逐拍门控，提前释放（U 88，lead 更大、迟到容忍更高），填入 20 µs、增益 2、门槛 24，空闲流探针关闭。点击 APPLY 后写入。");
+            rPresetSafe.Click+=delegate { FillR1Preset(3); };
+            rStats=LabelAt(stats,"",18,19,300,160);
             tip.SetToolTip(rStats,"W264 及以上自适应模式显示本机 RF 接口返回 1 和其他返回值的次数，包含其他业务，不代表接收器确认。跨拍为辅助操作越过周期的次数。跳过后的阶段名是最近一次超时位置。END/服务为最近一次位移读取的两个计时器读数，每微秒 16 tick。");
             rStats.Font=new Font("Microsoft YaHei UI",9);
-            LabelAt(p,"帧标记用于估计相位，无法直接测量曝光。W244 起断电后需重新应用时序参数并手动接管。",32,400,610,34).ForeColor=Theme.Muted;
+            LabelAt(p,"帧标记用于估计相位，无法直接测量曝光。W244 起断电后需重新应用时序参数并手动接管。",32,436,610,34).ForeColor=Theme.Muted;
             BuildAutoRecoveryControls(p);
             ClearR1();
             return p;
         }
         void ClearR1() {
 
-            rRestoreAxis.Visible=rRestoreAxis.Enabled=rPreset.Visible=rPreset.Enabled=false;
+            rRestoreAxis.Visible=rRestoreAxis.Enabled=rPreset.Visible=rPreset.Enabled=rPresetCont.Visible=rPresetCont.Enabled=rPresetGate.Visible=rPresetGate.Enabled=rPresetSafe.Visible=rPresetSafe.Enabled=false;
             rAdaptive.Visible=false; rAdaptive.Checked=false;
             rGate.Visible=false; rGate.Checked=false;
             rIdle.Visible=false; rIdle.Checked=false;
@@ -228,15 +244,19 @@ namespace OrcusH20Config {
             rGate.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x238;
             rAdaptive.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x239;
             rIdle.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x25d;
-            rPreset.Enabled=rAdaptive.Enabled && st.Cfg.Schema>=0x241;
+            rPreset.Enabled=rPresetCont.Enabled=rPresetGate.Enabled=rPresetSafe.Enabled=rAdaptive.Enabled && st.Cfg.Schema>=0x241;
             rSync=false;
         }
-        void FillR1Preset() {
+        void FillR1Preset(int which) {
             if (!rPreset.Enabled || st.Cfg.Schema<0x241 || loading) return;
-            rGate.Checked=rAdaptive.Checked=true;
-            rPhase.Value=20; rPeriod.Value=91; rGain.Value=2;
-            rRun.SelectedItem=24;
-            rStats.Text="已填入建议值。确认允许接管后点击 APPLY。";
+            int[] v=R1PresetTable[which];
+            if (v[1]!=0) { rGate.Checked=true; rAdaptive.Checked=true; }
+            else { rAdaptive.Checked=false; rGate.Checked=v[0]!=0; }
+            rIdle.Checked=false;
+            rPhase.Value=v[2]; rPeriod.Value=v[3]; rGain.Value=v[4];
+            rRun.SelectedItem=v[5];
+            string[] names=new string[]{"连续稳妥","自适应建议","门控默认","门控保守"};
+            rStats.Text="已填入预设："+names[which]+"。确认允许接管后点击 APPLY。";
         }
         void UpdateRunAvailability() {
             // Preserve the selected threshold in the payload even while gain is zero.
@@ -385,7 +405,7 @@ namespace OrcusH20Config {
             rIdle.Visible=c.Schema>=0x25d;
             rIdle.Checked=c.Schema>=0x25d && (c.LegacyFlags&0x10)!=0;
             UpdateGateNote();
-            rRestoreAxis.Visible=rPreset.Visible=c.Schema>=0x241;
+            rRestoreAxis.Visible=rPreset.Visible=rPresetCont.Visible=rPresetGate.Visible=rPresetSafe.Visible=c.Schema>=0x241;
             rRestoreAxis.Enabled=c.Schema>=0x241 && edit && (c.Mode==0 || c.Mode==3);
             rMeasure.Enabled=c.Mode==3;
             rStats.Text=c.Mode==3 ? "已解码 "+(uint)c.Words[10]+" 次    ·    "+

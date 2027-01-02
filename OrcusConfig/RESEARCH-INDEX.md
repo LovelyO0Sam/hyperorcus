@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [Configurator 1.67 preset cards](research/CFG167-LAB/README.md) — four fill-only presets (continuous/adaptive/gate default/gate conservative), idle probe forced off
+
 - [W284 merge barrier](research/W284-LAB/README.md) — empty/lift samples no longer merge into spare displacement, barrier counter HW+145; clicks bypass merging (ordering residual open)
 
 - [W283 stall streak arm-epoch reset](research/W283-LAB/README.md) — HW+144/145 cleared with the arm epoch, watchdog re-counts after arm

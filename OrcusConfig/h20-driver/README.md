@@ -1,3 +1,9 @@
+# W284 有线与无线 SensorLock · 配置器 1.67（实验版，未实机验证）
+
+[预设卡说明](../research/CFG167-LAB/README.md) · [W284 研究说明](../research/W284-LAB/README.md)
+
+协议 0x025f，固件 W284 不变。配置器 1.67：四张 fill-only 预设卡（连续稳妥/自适应建议/门控默认/门控保守），强制关空闲流探针。配置器需在 Windows 上 `build_driver.py --v167` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W284 有线与无线 SensorLock · 配置器 1.66（实验版，未实机验证）
 
 [研究说明与回退](../research/W284-LAB/README.md) · [离线验证](../research/W284-LAB/RESULTS.md)

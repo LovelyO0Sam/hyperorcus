@@ -3,6 +3,7 @@ lab = pathlib.Path(__file__).resolve().parent
 versions = {f'--w{n}': f'OrcusH20Config-W{n}.exe' for n in range(228,285)
             if n not in (234,235,236,249,275)}
 versions['--v162'] = 'OrcusH20Config-1.62.exe'  # configurator-only, W280 firmware
+versions['--v167'] = 'OrcusH20Config-1.67.exe'  # configurator-only, W284 firmware
 if len(sys.argv)>2 or (len(sys.argv)==2 and sys.argv[1] not in versions):
     sys.exit('Specify one supported --wNNN output name or omit for OrcusH20Config.exe')
 exe = lab / (versions[sys.argv[1]] if len(sys.argv)==2 else 'OrcusH20Config.exe')

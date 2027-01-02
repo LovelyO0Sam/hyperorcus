@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## 配置器 1.67（W284 固件不变，实验版，未实机验证）
+
+PureSync 可搬清单⑤预设卡扩充：单个「填入建议值」扩为四张预设卡（连续稳妥/自适应建议/门控默认 lead U91/门控保守 lead U88 提前释放），全部 fill-only（APPLY 才写入）、schema≥0x241 门控、强制关闭空闲流探针、保留接管开关与高级调节。统计组增高 36px，自动恢复行下移。纯配置器，协议 0x025f/W284 hex 不变；exe 本机未编译（无 csc），Windows 上 `build_driver.py --v167`。见 research/CFG167-LAB。
+
 ## W284 有线与无线 SensorLock · 配置器 1.66（实验版，未实机验证）
 
 协议 0x025f。合并屏障代（PureSync 可搬清单④）：点击/滚轮走原厂独立路径、不经运动合并，无法被 drain-merge/生产者合并吞掉（与合并报告的顺序残余因无已知按键状态源仍开放）；生产者合并此前只拒绝抬鼠样本，深度≥2 的空样本会把可能陈旧的 XY 合并进 spare，W284 只合并有效运动样本（(flags&0x88)==0x80），空/抬鼠样本在屏障丢弃并计数 HW+145（饱和字节，arm 纪元清零，采样显示增量）。深度0/1、consumer、排空合并、默认关空闲流探针、门控/自适应不变；残余：深度1 空 spare 仍可被合并（XY 基假设为零，替换 spare 池空间不足）。池回收（仅 W284，等价）：arm 纪元 strd、arm_a2 stmia 基址复用、watchdog 半字状态比较+窄 foreign 尾、stall/ref/ISR/realign 基址派生、dispatcher feed 尾并入 b2。池剩 38B/最大连续 8B；W253/W269/W274/W276/W277/W278/W279/W280/W281/W282/W283 重建逐字节一致。未实机验证，曝光/L 未测，不声称零 bug。见 research/W284-LAB。
