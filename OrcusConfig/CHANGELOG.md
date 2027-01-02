@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT332 reinit model (test only)
+
+- Stop/restore/BUSY release: PASS.
+
 ## AUDIT331 stop model (test only)
 
 - Stop paths: PASS.
