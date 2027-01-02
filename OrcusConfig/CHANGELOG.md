@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT449 expanded mixed walk mode1/phase variant (no firmware change)
+
+- 300x300 drift/late/mode/lift/downgrade/saturation exact.
+
 ## AUDIT448 historical rebuild under AUDIT447 guard (no firmware change)
 
 - 21 generations byte-identical under AUDIT447 guard.
