@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT434 interrupt interleave x DMA boundary (no firmware change)
+
+- Producer/cfg interrupts exact at 386 boundaries; nested-advance tear censused, ISR-side callers only.
+
 ## AUDIT433 expanded mixed walk lift/downgrade/saturation (no firmware change)
 
 - 200x200 drift/late/mode/lift/downgrade/saturation exact PASS.
