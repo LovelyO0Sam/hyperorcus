@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## CFG193 strict R1 preset parse (configurator 1.93)
+
+- Exactly 8 lines, canonical unsigned ints; tampered preset cannot replay unsaved parameters.
+
 ## AUDIT508 long-run downgrade-preempt simulation 3 (no firmware change)
 
 - 64x60000 ops downgrade-preempt combo stacked exact.

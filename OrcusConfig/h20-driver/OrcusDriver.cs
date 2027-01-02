@@ -990,10 +990,27 @@ namespace OrcusH20Config {
                 string path=R1PresetPath();
                 if (!File.Exists(path)) return false;
                 string[] s=File.ReadAllLines(path);
-                if (s.Length<8 || s[0]!="w239" || s[1]!="1") return false;
-                if (!int.TryParse(s[2],out phase) || !int.TryParse(s[3],out period) ||
-                    !int.TryParse(s[4],out gain) || !int.TryParse(s[5],out run) ||
-                    !int.TryParse(s[6],out flags) || !int.TryParse(s[7],out highDpi)) return false;
+                // CFG193: strict preset parse. Extra
+                // trailing lines were ignored and
+                // TryParse accepted signed/padded
+                // forms, so a tampered preset could
+                // replay parameters nobody saved.
+                // Require exactly the 8 saved lines
+                // (one trailing empty line allowed)
+                // with canonical unsigned integers.
+                if (s.Length==9 && s[8].Length==0)
+                    s=new string[]{s[0],s[1],s[2],s[3],s[4],s[5],s[6],s[7]};
+                if (s.Length!=8 || s[0]!="w239" || s[1]!="1") return false;
+                int[] v=new int[6];
+                for (int i=0;i<6;i++) {
+                    string t=s[2+i];
+                    if (t.Length==0 || t.Length>10) return false;
+                    foreach (char c in t)
+                        if (c<'0' || c>'9') return false;
+                    if (!int.TryParse(t,out v[i])) return false;
+                }
+                phase=v[0]; period=v[1]; gain=v[2];
+                run=v[3]; flags=v[4]; highDpi=v[5];
                 SensorCfg.PackR1Ex(0x234,phase,period,gain,run,flags,highDpi);
                 return true;
             } catch { return false; }
