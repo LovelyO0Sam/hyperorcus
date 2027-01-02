@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT469 stage summary 10 (no firmware change)
+
+- AUDIT463-468 + CFG187 summary; W293/1.87.
+
 ## AUDIT468 regression sweep 5 (no firmware change)
 
 - AUDIT463/465/466/467 + CFG187 rerun 5/5 PASS.
