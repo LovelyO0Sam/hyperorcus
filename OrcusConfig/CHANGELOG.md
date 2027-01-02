@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT399 hw_sync_enter exact differential (test only)
+
+- 12000 invocations, failure injection PASS.
+
 ## AUDIT398 hw_arm_a gate/fault exact differential (test only)
 
 - 8000 mutated environments vs model PASS.
