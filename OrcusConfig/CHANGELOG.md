@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT488 pool reclaim re-eval + doc/index census 7 (no firmware change)
+
+- Fragments 33B/8B exact, tail-share not worth it; AUDIT363-487 docs complete.
+
 ## CFG190 configurator 1.90 central SensorArm refusal (no firmware change)
 
 - SensorArm itself refuses W261/W273-W276 before Diag(10); disarm unchanged; v190 ps1 + build entry.
