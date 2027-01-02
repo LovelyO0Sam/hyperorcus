@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT327: quiesce model PASS.
 - AUDIT324: overnight iteration summary.
 - AUDIT323: HW state offset census PASS.
 - AUDIT322: callee-saved clobber census PASS.

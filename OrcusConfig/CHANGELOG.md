@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT327 quiesce model (test only)
+
+- Quiet/stuck paths: PASS.
+
 ## AUDIT324 overnight summary (docs)
 
 - Bugs found/fixed and audit coverage consolidated.
