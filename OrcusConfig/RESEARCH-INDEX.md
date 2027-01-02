@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- CFG182 (configurator 1.82): SensorArm retries 0x16 occupied.
 - AUDIT307: pool reclaim candidate already narrow, no W294.
 - AUDIT306: recursive branch-target census PASS (81 allocations).
 - CFG181 (configurator 1.81): AutoRecovery refuses W280-W292 auto-restore (occupied fault).

@@ -346,6 +346,9 @@ namespace OrcusH20Config {
             Thread.Sleep(SensorCfg.IsR1(lastSchema) ? 250 : 140);
         }
 
+        // Retryable arm statuses: 0x13 not-ready, 0x16 SPI
+        // BUSY occupied (W293+; transient stock write),
+        // 0x17. 0x14/0x15 sync failure stops immediately.
         public void SensorArm() {
             Exception last = null;
             for (int i = 0; i < 5; i++) {
@@ -353,7 +356,7 @@ namespace OrcusH20Config {
                 catch (DeviceError ex) {
                     last = ex;
                     SensorCfg current = ReadSensorCfg();
-                    if (!current.Supported || current.Mode != 0 || (current.R1 && current.Status != 0x13 && current.Status != 0x17) || current.Status == 0x14 || current.Status == 0x15)
+                    if (!current.Supported || current.Mode != 0 || (current.R1 && current.Status != 0x13 && current.Status != 0x16 && current.Status != 0x17) || current.Status == 0x14 || current.Status == 0x15)
                         throw new DeviceError("接管失败或状态不确定，停止重试。状态 0x" + current.Status.ToString("X2"), ex.Status);
                     Thread.Sleep(80 + i * 60);
                 }

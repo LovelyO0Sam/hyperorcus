@@ -1,5 +1,11 @@
 # ORCUS ZERO 变更记录
 
+## Configurator 1.82 (CFG182)
+
+- SensorArm retries status 0x16 (SPI BUSY occupied,
+  reachable since W293) like 0x13/0x17; 0x14/0x15
+  still stop. Driver exe not compiled locally.
+
 ## AUDIT307 pool reclaim evaluation (no change)
 
 - get280_j/tail280_j already encode as short branches;
