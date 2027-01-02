@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT391 axis253/rf_sum253 exact differentials (test only)
+
+- 30000 invocations vs model PASS.
+
 ## AUDIT390 legacy_load/save exact differential (test only)
 
 - 25000 records vs model PASS.
