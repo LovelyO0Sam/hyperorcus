@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT445 regression sweep 2 (no firmware change)
+
+- AUDIT441/443/444 rerun 3/3 PASS.
+
 ## AUDIT444 expanded mixed walk latch/token variant (no firmware change)
 
 - 250x240 drift/late/mode/lift/downgrade/saturation exact.
