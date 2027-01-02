@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## CFG190 configurator 1.90 central SensorArm refusal (no firmware change)
+
+- SensorArm itself refuses W261/W273-W276 before Diag(10); disarm unchanged; v190 ps1 + build entry.
+
 ## AUDIT487 long-run upgrade-preempt simulation 2 (no firmware change)
 
 - 40x45000 ops upgrade-preempt combo stacked exact.

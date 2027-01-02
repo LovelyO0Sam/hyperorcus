@@ -350,6 +350,19 @@ namespace OrcusH20Config {
         // BUSY occupied (W293+; transient stock write),
         // 0x17. 0x14/0x15 sync failure stops immediately.
         public void SensorArm() {
+            // CFG190: central arm refusal. Every call
+            // site already refuses the all-mode hang/
+            // jump fault schemas (CFG187-189), but the
+            // arm primitive itself did not: a future
+            // call site forgetting the check would
+            // hang/jump the mouse. Refuse here too,
+            // before any Diag(10) write; SensorStop
+            // stays available for disarming.
+            if (lastSchema == 0x249 ||
+                (lastSchema >= 0x255 && lastSchema <= 0x257))
+                throw new DeviceError(lastSchema == 0x249 ?
+                    "W261 启用 SensorLock 即死机（全模式），已拒绝接管，请升级 W293。" :
+                    "W273/W274/W276 合并分支误编码跳野（全模式），已拒绝接管，请升级 W293。", 0);
             Exception last = null;
             for (int i = 0; i < 5; i++) {
                 try { Diag(10, true, null); Thread.Sleep(180); return; }
