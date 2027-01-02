@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT365 delivery saturation scan (test only)
+
+- 20000 snapshots exact; saturate/wrap driven PASS.
+
 ## AUDIT364 hw_isr event interleaving (test only)
 
 - 18000 invocations, 600 sequences, 6 routes PASS.
