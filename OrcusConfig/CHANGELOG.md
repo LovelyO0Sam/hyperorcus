@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT457 historical rebuild under AUDIT456 guard (no firmware change)
+
+- 21 generations byte-identical under AUDIT456 guard.
+
 ## AUDIT456 label-prefix/0b/=expr/alias/A-profile guard (no firmware change)
 
 - assemble() rejects guard-bypass syntax, 0b/=expr wrap, alias/UNPREDICTABLE/A-profile forms; W293 hash unchanged.
