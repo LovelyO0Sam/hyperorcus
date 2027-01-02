@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT423 counter saturation combination (test only)
+
+- Saturating/wrapping counters interleaved, no cross-talk PASS.
+
 ## AUDIT422 long-run mixed simulation (test only)
 
 - 200 walks x 200 mixed drift/late/mode ops exact PASS.
