@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT320 W261 rebuild diff (note)
+
+- 4 guard bytes differ; W261 already do-not-flash.
+
 ## AUDIT319 historical rebuild gate (test only)
 
 - 21 delivered hex rebuild byte-identical; W261
