@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT421 historical rebuild under AUDIT420 guard (test only)
+
+- 21 generations byte-identical under AUDIT420 guard.
+
 ## AUDIT420 numeric adr/add-pc truncation guard (toolchain)
 
 - assemble() rejects numeric adr/add-pc wrap forms; W293 hash unchanged.
