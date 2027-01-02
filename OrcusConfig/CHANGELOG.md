@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT383 immediate truncation guards (test only)
+
+- assemble() rejects >32-bit imm, ubfx/sbfx overflow.
+
 ## AUDIT382 overnight stage summary 2 (docs)
 
 - W293 + driver 1.83, audits 363-381 exact PASS.

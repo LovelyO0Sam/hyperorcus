@@ -16,6 +16,27 @@ def assemble(source, address):
     # misaligns the literal pool and branch targets.
     if address & 1:
         raise ValueError(f"assembly address {address:#x} is odd")
+    # AUDIT383: an immediate or literal value outside the
+    # 32-bit range silently truncates in Keystone
+    # (movs r0,#0x100000000 encodes movs r0,#0; the
+    # ldr =value pool word wraps likewise). Reject any
+    # #imm / =value outside [-2^31, 2^32). ubfx/sbfx
+    # with lsb+width > 32 are architecturally
+    # UNPREDICTABLE yet assemble silently; reject too.
+    for m in re.finditer(
+            r"[#=](-?(?:0x[0-9a-f]+|[0-9]+))\b", source, re.I):
+        v = int(m.group(1), 0)
+        if not (-(1 << 31) <= v < (1 << 32)):
+            raise ValueError(
+                f"immediate {m.group(1)} outside 32-bit range "
+                f"at {address:#x} (assembler truncates silently)")
+    for m in re.finditer(
+            r"(?im)^\s*[su]bfx\s+r\d+\s*,\s*r\d+\s*,\s*"
+            r"#(\d+)\s*,\s*#(\d+)\s*$", source):
+        if int(m.group(1)) + int(m.group(2)) > 32:
+            raise ValueError(
+                f"bitfield lsb+width {m.group(1)}+{m.group(2)} "
+                f"exceeds 32 at {address:#x} (UNPREDICTABLE)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
