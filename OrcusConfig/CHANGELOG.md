@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT390 legacy_load/save exact differential (test only)
+
+- 25000 records vs model PASS.
+
 ## AUDIT389 legacy_apply exact differential (test only)
 
 - 20000 invocations, failure injection PASS.
