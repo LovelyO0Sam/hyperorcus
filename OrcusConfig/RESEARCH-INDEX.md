@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT450: interrupt interleave all phases + nested census PASS.
 - AUDIT449: expanded mixed walk mode1/phase variant PASS.
 - AUDIT448: historical rebuild under AUDIT447 guard PASS.
 - AUDIT447: space-fill/balignw/float/shift0/symbol-expr guard PASS.

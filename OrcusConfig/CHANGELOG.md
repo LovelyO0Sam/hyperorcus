@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT450 interrupt interleave all phases + nested census (no firmware change)
+
+- Producer/cfg interrupts exact at 1240 boundaries; nested tear censused, ISR-side callers only.
+
 ## AUDIT449 expanded mixed walk mode1/phase variant (no firmware change)
 
 - 300x300 drift/late/mode/lift/downgrade/saturation exact.
