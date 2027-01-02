@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## W283 有线与无线 SensorLock · 配置器 1.65（实验版，未实机验证）
+
+协议 0x025e。stall streak 纪元重置代（W280 候选修复）：arm 纪元清零序列补清 HW+144 stall streak 与 HW+145 reserved，与 pending/reason/探针计数/分桶同纪元；此前 streak 跨 stop/arm 携带，64 拍看门狗可能在新纪元提前重开门，现 arm 后重新计数。其余同 W282（分桶/lead/默认关空闲流探针，接收器转发仍未实机验证，降级前先关探针）。池剩 36B/最大连续 8B 不变；W253/W269/W274/W276/W277/W278/W279/W280/W281/W282 重建逐字节一致，Unicorn arm_b 差分证明 W282 携带、W283 清零。未实机验证，曝光/L 未测，不声称零 bug。见 research/W283-LAB。
+
 ## W282 有线与无线 SensorLock · 配置器 1.64（实验版，未实机验证）
 
 协议 0x025d。Continuous Idle Stream 探针代（PureSync 可搬清单③）：LegacyFlags bit4 持久化开关，默认关；仅连续模式+已开启+队列空+有效空样本时给样本置运动位发零位移空报告/保活候选并计数（HW+146 u16，arm 纪元重置），运动/抬鼠/门控/队列非空样本永不触碰。接收器是否转发零位移报告未实机验证，可能被丢弃/合并/限速或改变唤醒与报告节奏，驱动开关与提示明确标注；降级前先关闭（旧驱动读回拒绝 bit4），固件 cfg_set 仅 W282+ 接受 bit4。page4 word6 改暴露探针计数（原投票/跳过阶段），采样显示探针增量；代价是自适应采样不再显示跳过阶段名。分桶/lead/看门狗继承 W281。池回收（仅 W282，等价）：advance/controller/arm/stop/ISR 基址派生与 DMA 基址复用、dispatcher 拆分合并 body3。池剩 36B/最大连续 8B；W253/W269/W274/W276/W277/W278/W279/W280/W281 重建逐字节一致。未实机验证，曝光/L 未测，不声称零 bug。见 research/W282-LAB。

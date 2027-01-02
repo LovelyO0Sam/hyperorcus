@@ -1,3 +1,11 @@
+# W283 有线与无线 SensorLock · 配置器 1.65（实验版，未实机验证）
+
+[研究说明与回退](../research/W283-LAB/README.md) · [离线验证](../research/W283-LAB/RESULTS.md)
+
+协议 0x025e。stall streak 纪元重置代：arm 时 HW+144/145 与其他门控计数同纪元清零，64 拍看门狗 arm 后重新计数；空闲流探针（默认关，接收器转发未实机验证）/分桶/lead 继承 W282，降级前先关探针。池剩 36B/最大连续 8B，旧代字节不变；未实机验证，曝光/L 未测。配置器需在 Windows 上 `build_driver.py --w283` 构建（OrcusH20Config-W283.exe），默认 exe 尚未切换。以下为历史记录。
+
+## W282（历史）
+
 # W282 有线与无线 SensorLock · 配置器 1.64（实验版，未实机验证）
 
 [研究说明与回退](../research/W282-LAB/README.md) · [离线验证](../research/W282-LAB/RESULTS.md)
