@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT510 regression sweep 11 (no firmware change)
+
+- AUDIT505/507/508/509 + CFG193 rerun 5/5 PASS.
+
 ## AUDIT509 pool/doc census 10 (no firmware change)
 
 - Pool 33B/8B exact, no reclaim; AUDIT363-508 + CFG184-193 docs complete.
