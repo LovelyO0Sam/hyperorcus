@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT416 hw_advance sequence walk (test only)
+
+- 500 walks x 64 chained advances exact vs model PASS.
+
 ## AUDIT415 stage summary 4 (docs only)
 
 - AUDIT401-414 summary; W293/1.83 unchanged.
