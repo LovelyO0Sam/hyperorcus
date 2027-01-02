@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT361: configurator text/schema consistency PASS.
 - AUDIT360: register-list duplicate guard, W293 unchanged.
 - AUDIT359: cold-boot garbage-RAM scan PASS.
 - AUDIT358: JIT-cache stub census, AUDIT332 fixed.

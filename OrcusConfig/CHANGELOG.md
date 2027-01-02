@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT361 configurator text consistency (test only)
+
+- Fault ranges, R1Name mapping, 1.83 header PASS.
+
 ## AUDIT360 register-list duplicate guard (test only)
 
 - assemble() rejects duplicated registers in {...} lists.
