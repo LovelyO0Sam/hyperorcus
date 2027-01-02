@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT337 arm_b model (test only)
+
+- Epoch entry PASS.
+
 ## AUDIT336 summary update (note)
 
 - AUDIT325-335 models/audits summarized.
