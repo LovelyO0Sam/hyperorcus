@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT467 pool reclaim re-eval + doc/index census 4 (no firmware change)
+
+- Fragments 33B/8B exact, tail-share not worth it; AUDIT363-466 docs complete.
+
 ## CFG187 configurator 1.87 W261 warning + auto-restore refusal (no firmware change)
 
 - W261 hang warning in gate/continuous too; Fault261 refuses re-arm auto-restore.
