@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT304 ack208/sof208 model (test only)
+
+- E1 ACK gates, plain/ordinary stock tails, SOF
+  entry: PASS. Firmware unchanged, pools 33B/8B.
+
 ## AUDIT303 ref208 model (test only)
 
 - Wired two-SOF bootstrap (W269 ref_seed cbz is dead

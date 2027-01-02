@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT304: ack208/sof208 entry model PASS.
 - AUDIT303: ref208 model PASS; W269 ref_seed dead code noted (two-SOF bootstrap).
 - AUDIT302: hw_deferred decode gating model PASS (magic/mode/depth/stall/pop).
 - AUDIT301: strict cbz/cbnz truncation guard in assemble() (env-gated, build293 default on); strict W292 rejected, W293 clean.
