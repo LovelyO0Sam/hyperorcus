@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT385 pool reclaim re-evaluation (test only)
+
+- 23 wide-insn candidates all justified, no reclaim.
+
 ## AUDIT384 historical rebuild rerun (test only)
 
 - 21 generations byte-identical under new guards.
