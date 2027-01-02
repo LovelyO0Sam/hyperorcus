@@ -1,0 +1,52 @@
+{
+  "R27_payload_verified": true,
+  "actual_callback_cases": 128,
+  "adjacent_pair_cases": 2,
+  "changed_recipe_abi_cases": 18,
+  "classification_cases": 768,
+  "diagnostic_mmio_writes": 0,
+  "experiment_set_rejected": 3,
+  "fallbacks": 255,
+  "motion_cases": 4,
+  "native_timer_rate": [
+    {
+      "compare": 43947,
+      "request_us": 0,
+      "ticks": 154
+    },
+    {
+      "compare": 115,
+      "request_us": 125,
+      "ticks": 8
+    },
+    {
+      "compare": 250,
+      "request_us": 250,
+      "ticks": 4
+    },
+    {
+      "compare": 500,
+      "request_us": 500,
+      "ticks": 2
+    },
+    {
+      "compare": 1000,
+      "request_us": 1000,
+      "ticks": 1
+    }
+  ],
+  "period_cases": 648,
+  "rejected": 129,
+  "ring_cases": [
+    208,
+    208
+  ],
+  "sampled_cases": 4,
+  "stock_0742_values_sorted": [
+    20,
+    37,
+    40
+  ],
+  "stock_spi_traces": 96,
+  "valid": 64
+}

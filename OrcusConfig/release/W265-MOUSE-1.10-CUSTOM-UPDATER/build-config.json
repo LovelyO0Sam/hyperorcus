@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W265-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W265 0x024D. Hardened frame-marker capture (trigger + dsb settle before the CC5 read), bounded-miss skip counting, schema 0x024D. Fixes the W264 field failures: every auxiliary launch read as late (valid markers 0.0%, ~4 kHz report rate) and the occasional X-axis reversal from stale displacement stamps. Experimental offline build. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W265-LAB\\W265.hex",
+    "label": "W265-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W265-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

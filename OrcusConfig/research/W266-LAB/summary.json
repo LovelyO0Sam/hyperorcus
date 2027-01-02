@@ -1,0 +1,100 @@
+{
+  "firmware": "48e3d6c5d23f97197006bab7e6373bd3915b05d4da7fe99df50783acd414e7a0",
+  "driver": "30c31a99ec59c2eb3668836f9126c88276a11999c4b5b00298a723f63f79baf3",
+  "updater": "f6ac34d383cbdf7aac8106e6adb43586b30b2a49b2ba4e35bf955d7105b19d0e",
+  "schema": "0x024e",
+  "hardware_validated": false,
+  "stub_submissions": 3072,
+  "model": {
+    "independent": {
+      "cases": 40,
+      "warm_samples": 15960,
+      "warm_empty": 7,
+      "warm_multi": 15,
+      "samples": 32000,
+      "empty": 0,
+      "multi": 0
+    },
+    "stress24": {
+      "cases": 24,
+      "warm_samples": 9576,
+      "warm_empty": 6,
+      "warm_multi": 12,
+      "samples": 19200,
+      "empty": 0,
+      "multi": 0
+    },
+    "stress40": {
+      "cases": 24,
+      "warm_samples": 9576,
+      "warm_empty": 6,
+      "warm_multi": 12,
+      "samples": 19200,
+      "empty": 0,
+      "multi": 0
+    },
+    "nominal": {
+      "cases": 8,
+      "warm_samples": 3192,
+      "warm_empty": 0,
+      "warm_multi": 2,
+      "samples": 6400,
+      "empty": 0,
+      "multi": 0
+    },
+    "long": {
+      "cases": 8,
+      "warm_samples": 3192,
+      "warm_empty": 2,
+      "warm_multi": 4,
+      "samples": 124800,
+      "empty": 0,
+      "multi": 0
+    },
+    "abrupt": {
+      "cases": 24,
+      "warm_samples": 9576,
+      "warm_empty": 6,
+      "warm_multi": 12,
+      "samples": 19200,
+      "empty": 25,
+      "multi": 21
+    },
+    "transient": {
+      "cases": 24,
+      "warm_samples": 9576,
+      "warm_empty": 6,
+      "warm_multi": 12,
+      "samples": 19200,
+      "empty": 14,
+      "multi": 14
+    },
+    "mixed": {
+      "cases": 96,
+      "warm_samples": 38304,
+      "warm_empty": 12,
+      "warm_multi": 34,
+      "samples": 76800,
+      "empty": 23,
+      "multi": 28
+    },
+    "holdout": {
+      "cases": 64,
+      "warm_samples": 25536,
+      "warm_empty": 5,
+      "warm_multi": 20,
+      "samples": 51200,
+      "empty": 23,
+      "multi": 17
+    },
+    "fixed": {
+      "cases": 8,
+      "warm_samples": 3192,
+      "warm_empty": 36,
+      "warm_multi": 34,
+      "samples": 6400,
+      "empty": 70,
+      "multi": 70
+    }
+  }
+}

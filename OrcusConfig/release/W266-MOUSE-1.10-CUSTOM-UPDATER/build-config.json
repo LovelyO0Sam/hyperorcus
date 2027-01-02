@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W266-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W266 (0x024E), wired SOF and Crystal E1. Bounded marker scheduling and CC0 recovery, two pending motion slots, lift filtering and verified axis restore. Experimental offline build. No receiver update. Physical exposure timing and 8 kHz delivery unverified.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W266-LAB\\W266.hex",
+    "label": "W266-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W266-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

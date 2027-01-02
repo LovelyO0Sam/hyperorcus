@@ -1,0 +1,277 @@
+{
+  "bounded": {
+    "hardware_tested": false,
+    "model_only": true,
+    "results": {
+      "11-invalid_at_B": true,
+      "11-invalid_before_A": true,
+      "11-late_B": true,
+      "11-late_read": true,
+      "11-missing_A_END": true,
+      "11-profile_mismatch": true,
+      "13-invalid_at_B": true,
+      "13-invalid_before_A": true,
+      "13-late_B": true,
+      "13-late_read": true,
+      "13-missing_A_END": true,
+      "13-profile_mismatch": true,
+      "plain_no_gpio_reads": 8
+    }
+  },
+  "gates": {
+    "flashable": false,
+    "model_only": true,
+    "physical_tested": false,
+    "variants": {
+      "54": {
+        "gpio_reads": 64,
+        "histogram": [
+          16,
+          16,
+          0,
+          0
+        ],
+        "mode": 11,
+        "only_slots": [
+          54,
+          91
+        ],
+        "restore": true
+      },
+      "56": {
+        "gpio_reads": 64,
+        "histogram": [
+          16,
+          16,
+          0,
+          0
+        ],
+        "mode": 13,
+        "only_slots": [
+          56,
+          91
+        ],
+        "restore": true
+      },
+      "mode_refused": 252
+    }
+  },
+  "normal": {
+    "hardware_tested": false,
+    "model_only": true,
+    "results": {
+      "ring_bounds_W90": {
+        "W59": {
+          "overrun": 6,
+          "refused": 24,
+          "valid": 144
+        },
+        "W60": {
+          "overrun": 0,
+          "refused": 96,
+          "valid": 144
+        }
+      },
+      "ring_read_W90": {
+        "W60": {
+          "overread": 112,
+          "rejected": 0,
+          "valid": 96
+        },
+        "W61": {
+          "overread": 0,
+          "rejected": 112,
+          "valid": 96
+        },
+        "valid_instruction_delta": [
+          -1
+        ]
+      },
+      "single_status_W90": {
+        "native_status_cases": 1024,
+        "one_read_and_instruction_saved": true,
+        "physical_tested": false
+      },
+      "tail_queue_W90": {
+        "backlog_cases": 128,
+        "blocked_waiter_cases": 16,
+        "capacity": 8,
+        "failed_get_protected": true,
+        "native_ring2_init": true,
+        "overflow_on_ninth": true,
+        "phase_lifecycle_isolation_cases": 3,
+        "physical_tested": false,
+        "preemption_preserves_order": true,
+        "ring2_dequeue_cases": 8,
+        "ring2_full_push_pop": true,
+        "startup_order_cases": 2
+      }
+    }
+  },
+  "safety": {
+    "model_only": true,
+    "ordinary": [
+      {
+        "drops": 25,
+        "duplicate_retries": 25,
+        "epoch": 0,
+        "full_hardware_reconnect": false,
+        "ordinary_received": 26,
+        "rate": 16,
+        "reset_wrapper_tested": true,
+        "wrap_confirmed": true,
+        "wrapper_clears_pending": false
+      },
+      {
+        "drops": 25,
+        "duplicate_retries": 25,
+        "epoch": 1,
+        "full_hardware_reconnect": false,
+        "ordinary_received": 26,
+        "rate": 16,
+        "reset_wrapper_tested": true,
+        "wrap_confirmed": true,
+        "wrapper_clears_pending": false
+      },
+      {
+        "drops": 25,
+        "duplicate_retries": 25,
+        "epoch": 0,
+        "full_hardware_reconnect": false,
+        "ordinary_received": 26,
+        "rate": 32,
+        "reset_wrapper_tested": true,
+        "wrap_confirmed": true,
+        "wrapper_clears_pending": false
+      },
+      {
+        "drops": 25,
+        "duplicate_retries": 25,
+        "epoch": 1,
+        "full_hardware_reconnect": false,
+        "ordinary_received": 26,
+        "rate": 32,
+        "reset_wrapper_tested": true,
+        "wrap_confirmed": true,
+        "wrapper_clears_pending": false
+      },
+      {
+        "drops": 25,
+        "duplicate_retries": 25,
+        "epoch": 0,
+        "full_hardware_reconnect": false,
+        "ordinary_received": 26,
+        "rate": 64,
+        "reset_wrapper_tested": true,
+        "wrap_confirmed": true,
+        "wrapper_clears_pending": false
+      },
+      {
+        "drops": 25,
+        "duplicate_retries": 25,
+        "epoch": 1,
+        "full_hardware_reconnect": false,
+        "ordinary_received": 26,
+        "rate": 64,
+        "reset_wrapper_tested": true,
+        "wrap_confirmed": true,
+        "wrapper_clears_pending": false
+      },
+      {
+        "drops": 25,
+        "duplicate_retries": 25,
+        "epoch": 0,
+        "full_hardware_reconnect": false,
+        "ordinary_received": 26,
+        "rate": 128,
+        "reset_wrapper_tested": true,
+        "wrap_confirmed": true,
+        "wrapper_clears_pending": false
+      },
+      {
+        "drops": 25,
+        "duplicate_retries": 25,
+        "epoch": 1,
+        "full_hardware_reconnect": false,
+        "ordinary_received": 26,
+        "rate": 128,
+        "reset_wrapper_tested": true,
+        "wrap_confirmed": true,
+        "wrapper_clears_pending": false
+      }
+    ],
+    "physical_tested": false,
+    "recipes": {
+      "downshift_sites": 14,
+      "recipe_abi_cases": 42,
+      "spi_cases": 96
+    },
+    "ring_read": {
+      "W60": {
+        "overread": 112,
+        "rejected": 0,
+        "valid": 96
+      },
+      "W61": {
+        "overread": 0,
+        "rejected": 112,
+        "valid": 96
+      },
+      "valid_instruction_delta": [
+        -1
+      ]
+    },
+    "single_status": {
+      "native_status_cases": 1024,
+      "one_read_and_instruction_saved": true,
+      "physical_tested": false
+    },
+    "tail_queue": {
+      "backlog_cases": 128,
+      "blocked_waiter_cases": 16,
+      "capacity": 8,
+      "failed_get_protected": true,
+      "native_ring2_init": true,
+      "overflow_on_ninth": true,
+      "phase_lifecycle_isolation_cases": 8,
+      "physical_tested": false,
+      "preemption_preserves_order": true,
+      "ring2_dequeue_cases": 8,
+      "ring2_full_push_pop": true,
+      "startup_order_cases": 2
+    },
+    "wired": {
+      "busy_nonempty_instructions_saved": [
+        102
+      ],
+      "direct_cases": 1600,
+      "empty_free_extra_instructions": [
+        3
+      ],
+      "interleave_cases": 150,
+      "new_duplicate_final_head_cases": 0,
+      "old_duplicate_final_head_cases": 50,
+      "physical_usb_tested": false,
+      "synthetic_preemption": true
+    },
+    "worker": {
+      "actual_event_dispatch": 1,
+      "bad_quality": 1,
+      "bounded_recovery_lockout": 1,
+      "deferred_fault_restore": 1,
+      "firmware_generated": false,
+      "full_sessions": 3,
+      "hardware_tested": false,
+      "idle": 1,
+      "lift": 1,
+      "mode": 1,
+      "native_worker_and_queue_mocked": true,
+      "no_sof": 1,
+      "physical_timing_measured": false,
+      "queue_retry": 1,
+      "rejected": 5,
+      "remaining_pool_total": 64,
+      "stale_rate": 1
+    }
+  }
+}

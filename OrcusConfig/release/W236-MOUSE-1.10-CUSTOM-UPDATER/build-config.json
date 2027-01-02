@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W236-MOUSE",
+  "note": "W236 鼠标实验固件，协议 0x0231。连续位移门控、隔拍确认空读。默认自动接管，20 us / 90 / 1 / 40 拍。未实机验证。",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W236-LAB\\W236.hex",
+    "label": "W236-R1-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W236-R1-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

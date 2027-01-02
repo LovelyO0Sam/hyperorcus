@@ -1,0 +1,401 @@
+{
+  "full": {
+    "actual_callback_cases": 128,
+    "changed_recipe_abi_cases": 42,
+    "core": {
+      "bytes": 176,
+      "hardware_tested": false,
+      "model_only": true,
+      "native_cases": 645120,
+      "peripheral_accesses": 0
+    },
+    "integration": {
+      "hardware_gates": 9,
+      "model_only": true,
+      "physical_tested": false,
+      "timer_cases": 90
+    },
+    "joint": [
+      432,
+      14
+    ],
+    "leases": 12,
+    "max_normal_stack": 32,
+    "native_rate": [
+      {
+        "compare": 43947,
+        "request_us": 0,
+        "ticks": 154
+      },
+      {
+        "compare": 115,
+        "request_us": 125,
+        "ticks": 8
+      },
+      {
+        "compare": 250,
+        "request_us": 250,
+        "ticks": 4
+      },
+      {
+        "compare": 500,
+        "request_us": 500,
+        "ticks": 2
+      },
+      {
+        "compare": 1000,
+        "request_us": 1000,
+        "ticks": 1
+      }
+    ],
+    "receiver_usb": {
+      "busy_nonempty_instructions_saved": [
+        38
+      ],
+      "direct_cases": 600,
+      "empty_free_extra_instructions": [
+        3
+      ],
+      "interleave_cases": 225,
+      "new_duplicate_final_head_cases": 0,
+      "old_duplicate_final_head_cases": 75,
+      "ordinary_endpoint_cases": 150,
+      "physical_usb_timing": false,
+      "preemption_order_synthetic": true
+    },
+    "ring": [
+      208,
+      208
+    ],
+    "sof": 288,
+    "stock_0742_values_sorted": [
+      20,
+      37,
+      40
+    ],
+    "stock_spi_traces": 96,
+    "targets": {
+      "cases": 100,
+      "model": {
+        "75": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 75
+        },
+        "81": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 81
+        },
+        "87": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 87
+        },
+        "90": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 90
+        }
+      },
+      "model_only": true,
+      "physical_tested": false
+    }
+  },
+  "phase": {
+    "cases": 12,
+    "model_only": true,
+    "page1": [
+      "tagged",
+      "seq_match",
+      "link",
+      "range",
+      "index",
+      "clock",
+      "step",
+      "time"
+    ],
+    "page2": [
+      "linear_votes",
+      "shadow_clock",
+      "shadow_step",
+      "shadow_time",
+      "circular_votes",
+      "phase_min",
+      "phase_max",
+      "phase_last"
+    ],
+    "peripheral_writes": 0,
+    "scenarios": [
+      {
+        "name": "normal",
+        "page1": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4
+        ],
+        "page2": [
+          4,
+          5,
+          4,
+          4,
+          4,
+          54,
+          54,
+          54
+        ]
+      },
+      {
+        "name": "wrap",
+        "page1": [
+          5,
+          5,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "page2": [
+          0,
+          5,
+          4,
+          4,
+          4,
+          1,
+          124,
+          5
+        ]
+      },
+      {
+        "name": "gap",
+        "page1": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          0,
+          0
+        ],
+        "page2": [
+          0,
+          3,
+          2,
+          2,
+          2,
+          54,
+          54,
+          54
+        ]
+      },
+      {
+        "name": "badtime",
+        "page1": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          2,
+          0
+        ],
+        "page2": [
+          0,
+          3,
+          2,
+          0,
+          0,
+          54,
+          54,
+          54
+        ]
+      },
+      {
+        "name": "jumps",
+        "page1": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3
+        ],
+        "page2": [
+          0,
+          4,
+          3,
+          3,
+          0,
+          30,
+          90,
+          90
+        ]
+      },
+      {
+        "name": "seq",
+        "page1": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "page2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          54,
+          54,
+          54
+        ]
+      },
+      {
+        "name": "link",
+        "page1": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "page2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          54,
+          54,
+          54
+        ]
+      },
+      {
+        "name": "clock",
+        "page1": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "page2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          54,
+          54,
+          54
+        ]
+      },
+      {
+        "name": "marker",
+        "page1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "page2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "length",
+        "page1": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "page2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "badindex",
+        "page1": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "page2": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          54,
+          54,
+          54
+        ]
+      }
+    ]
+  }
+}

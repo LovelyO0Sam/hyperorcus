@@ -1,0 +1,14 @@
+time_ns,event
+0,read
+100000,exposure
+101000,fall
+200000,exposure
+201000,fall
+220000,u37
+301000,exposure
+302000,fall
+401000,exposure
+402000,fall
+501000,exposure
+502000,fall
+520000,read

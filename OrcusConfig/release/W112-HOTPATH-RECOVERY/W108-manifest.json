@@ -1,0 +1,50 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "30dafd425e9ceb2e666da9bc2494d79e0aed6d9826b9001f1153c65e32280926"
+    }
+  },
+  "authorization_confirmed": false,
+  "automatic_flash": false,
+  "capture_enabled": false,
+  "enabled_by_default": false,
+  "files": {
+    "ORCUS-H20-W108-PARTIAL-MOUSE.exe": "874db919082f921e309ada180d57e7eeca67d55e1537b242449b2a790a4d6762",
+    "README.md": "db1a5a2a0c8a7906d4b3a0f849364b5f052b50dbd30f1ba78476a2f73dfc47a3",
+    "Read108.cs": "a3e7f2178adeeabffec38e98b9f728772d59d302b789ac0f1c37b8e9a8f22b87",
+    "Read108.exe": "3400d0c089e22c5e199d89ed614efb9ab897d419d9815ec5ec6398343ed39841",
+    "audit-test.log": "d901f8a079572fde943d0c57763645a0c3a61d3382b8c98999f5ce62147c0bb8",
+    "audit108.py": "095055d9fd1af42795b37b57f0603619c76a9de89eb093ce32192a0b3dfc991f",
+    "checks64.py": "bb76a3832d824ceee9862729ba122b1bae1c3501eabf67cd90fd583ec358e951",
+    "detail.bin": "186fb2ad689865c135e1561323b869ce4766a1a1d466303152d76ef2b84c74dd",
+    "firmware.py": "4da085099a2c0b561e432d443cdd345948b4ca666b8990515bb3757c40a0cac7",
+    "host.log": "267203e6f210254e59d7d9930f1daf84ef51532c84258d53230b5ccef04b204b",
+    "mock.bin": "07795abf23d663508ab723f2618c764869fd3b679f03b3fbc60a48d14bac32f2",
+    "release108.py": "77be8008baefaac19a851d98001195ffd74be9b1b8751a6b7f2daa453ed836fc",
+    "route-check.json": "042779e69723d6ef85f9465e83d3dbc1101bae4b4dcabd27fa0bb9f5e125a647",
+    "route_check.py": "1d63a00e089bf989e3edac4e349511cdc367ea8fd2867e20ca2248920311b661",
+    "samples.bin": "dc926999e34ca22341645e1d2529e5077ac01c65fa03685548f47769cbfc1365",
+    "tests.json": "1583d224e526708fe96a0c3989e6a7ab8c97538d6ae8d53f28fbc6600a314ff3",
+    "unittest.log": "428995b041ad22b6c4db4b22d52872bfcf87ba4b5152b105735135014e975dbd",
+    "verification.json": "10013e6ec7a76b26c3c63fb82eca50ff5aa9c19ca5cf93f2fbc4fae35611cbc7",
+    "verify108.py": "33e5e441d99a787e1a0173417b3f025d68653818bbf87df02a7d2ce06ee1c403"
+  },
+  "hardware_tested": false,
+  "model_only": true,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W108-PARTIAL-MOUSE.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "874db919082f921e309ada180d57e7eeca67d55e1537b242449b2a790a4d6762"
+  },
+  "receiver_changed": false,
+  "schema": "0x0108",
+  "scope": "fixed GET for stock route readback and per-slot passive GPIO sampling",
+  "sensorlock_verified": false
+}

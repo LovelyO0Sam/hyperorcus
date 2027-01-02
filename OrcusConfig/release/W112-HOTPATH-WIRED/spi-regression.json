@@ -1,0 +1,38 @@
+{
+  "parent_source_sha256": "4da085099a2c0b561e432d443cdd345948b4ca666b8990515bb3757c40a0cac7",
+  "mouse_stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "candidate_hex_sha256": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e",
+  "w108_to_w112_spi_changes": [
+    {
+      "address": "0x0e06dc3e",
+      "before": "12f013fc",
+      "after": "d0e8af0f"
+    },
+    {
+      "address": "0x0e06dc5c",
+      "before": "12f004fc",
+      "after": "d0e8af0f"
+    }
+  ],
+  "ordinary_6B": {
+    "w108_total": 112,
+    "w111_total": 108,
+    "w108_to_cs": 40,
+    "w111_to_cs": 36,
+    "w108_to_start": 107,
+    "w111_to_start": 103,
+    "cs_to_start_both": 67
+  },
+  "cases": 320,
+  "successful_SPI_starts": 35,
+  "accepted_motion_lifecycles": 96,
+  "foreground_irq_interleavings": 36,
+  "instructions_removed_histogram": {
+    "2": 250,
+    "4": 70
+  },
+  "abi_note": "LR volatile before a subsequent BL on early rejects; all callee-saved registers, r0-r12, SP, APSR, BASEPRI, PRIMASK compared; original LR on stack returned via POP PC.",
+  "real_device_io": false,
+  "flash": false,
+  "real_latency_measured": false
+}

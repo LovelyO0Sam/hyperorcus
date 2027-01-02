@@ -1,0 +1,81 @@
+{
+  "alloc_cases": 48,
+  "both_R27_payload_pairs_verified": true,
+  "changed_recipe_abi_cases": 18,
+  "diagnostic_mmio_writes": 0,
+  "experiment_set_rejected": 3,
+  "fallbacks": 255,
+  "irq_cases": 192,
+  "matched_callers": [
+    [
+      "0x23004fd7",
+      40
+    ],
+    [
+      "0x23005483",
+      40
+    ],
+    [
+      "0x23005883",
+      40
+    ],
+    [
+      "0x23005cbf",
+      20
+    ],
+    [
+      "0x23006117",
+      37
+    ],
+    [
+      "0x23006541",
+      37
+    ],
+    [
+      "0xe085edf",
+      40
+    ],
+    [
+      "0xe086337",
+      40
+    ],
+    [
+      "0xe08678f",
+      40
+    ],
+    [
+      "0xe086ce1",
+      40
+    ],
+    [
+      "0xe087139",
+      40
+    ],
+    [
+      "0xe0875ad",
+      40
+    ],
+    [
+      "0xe0879ed",
+      40
+    ],
+    [
+      "0xe087db9",
+      40
+    ]
+  ],
+  "rejected": 129,
+  "ring_cases": [
+    208,
+    208
+  ],
+  "spi_cases": 768,
+  "stats_rejected": 5,
+  "stock_0742_values_sorted": [
+    20,
+    37,
+    40
+  ],
+  "stock_spi_traces": 96,
+  "valid": 64
+}

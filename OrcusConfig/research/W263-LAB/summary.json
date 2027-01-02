@@ -1,0 +1,131 @@
+{
+  "firmware": "590f819a3d593ee1f04ab092a46187b9d888c759ecaf94b392e497cbb1681a02",
+  "driver": "6bf784cab06563eaf6332acb1cf92e3bd29ef0bd4e65afec6f9873600c0f9b27",
+  "updater": "27774018ae687291dc0b8f583b98304f6cbbe2b70d41abcc25348bf10ddd224b",
+  "schema": "0x024b",
+  "hardware_validated": false,
+  "stub_submissions": 3072,
+  "model": {
+    "baseline": {
+      "cases": 40,
+      "mean_of_median_age_us": 30.7895,
+      "mean_of_sd_us": 3.6778,
+      "warm_samples": 15960,
+      "warm_empty": 8,
+      "warm_multi": 8,
+      "samples": 32000,
+      "empty": 0,
+      "multi": 0
+    },
+    "independent": {
+      "cases": 40,
+      "mean_of_median_age_us": 28.6965,
+      "mean_of_sd_us": 3.699,
+      "warm_samples": 15960,
+      "warm_empty": 10,
+      "warm_multi": 15,
+      "samples": 32000,
+      "empty": 0,
+      "multi": 0
+    },
+    "stress24": {
+      "cases": 24,
+      "mean_of_median_age_us": 31.1833,
+      "mean_of_sd_us": 2.6346,
+      "warm_samples": 9576,
+      "warm_empty": 4,
+      "warm_multi": 8,
+      "samples": 19200,
+      "empty": 0,
+      "multi": 0
+    },
+    "stress40": {
+      "cases": 24,
+      "mean_of_median_age_us": 31.1942,
+      "mean_of_sd_us": 2.5225,
+      "warm_samples": 9576,
+      "warm_empty": 4,
+      "warm_multi": 6,
+      "samples": 19200,
+      "empty": 0,
+      "multi": 0
+    },
+    "nominal": {
+      "cases": 8,
+      "mean_of_median_age_us": 30.1288,
+      "mean_of_sd_us": 2.6863,
+      "warm_samples": 3192,
+      "warm_empty": 2,
+      "warm_multi": 0,
+      "samples": 6400,
+      "empty": 0,
+      "multi": 0
+    },
+    "long": {
+      "cases": 8,
+      "mean_of_median_age_us": 28.8938,
+      "mean_of_sd_us": 3.7612,
+      "warm_samples": 3192,
+      "warm_empty": 4,
+      "warm_multi": 4,
+      "samples": 124800,
+      "empty": 0,
+      "multi": 0
+    },
+    "abrupt": {
+      "cases": 24,
+      "mean_of_median_age_us": 31.2583,
+      "mean_of_sd_us": 7.8567,
+      "warm_samples": 9576,
+      "warm_empty": 4,
+      "warm_multi": 8,
+      "samples": 19200,
+      "empty": 8,
+      "multi": 2
+    },
+    "transient": {
+      "cases": 24,
+      "mean_of_median_age_us": 31.3038,
+      "mean_of_sd_us": 9.2112,
+      "warm_samples": 9576,
+      "warm_empty": 4,
+      "warm_multi": 8,
+      "samples": 19200,
+      "empty": 11,
+      "multi": 7
+    },
+    "mixed": {
+      "cases": 96,
+      "mean_of_median_age_us": 30.3173,
+      "mean_of_sd_us": 6.4062,
+      "warm_samples": 38304,
+      "warm_empty": 13,
+      "warm_multi": 32,
+      "samples": 76800,
+      "empty": 21,
+      "multi": 14
+    },
+    "holdout": {
+      "cases": 64,
+      "mean_of_median_age_us": 30.3656,
+      "mean_of_sd_us": 6.5577,
+      "warm_samples": 25536,
+      "warm_empty": 9,
+      "warm_multi": 19,
+      "samples": 51200,
+      "empty": 17,
+      "multi": 6
+    },
+    "fixed": {
+      "cases": 8,
+      "mean_of_median_age_us": 63.335,
+      "mean_of_sd_us": 36.1788,
+      "warm_samples": 3192,
+      "warm_empty": 36,
+      "warm_multi": 34,
+      "samples": 6400,
+      "empty": 70,
+      "multi": 70
+    }
+  }
+}

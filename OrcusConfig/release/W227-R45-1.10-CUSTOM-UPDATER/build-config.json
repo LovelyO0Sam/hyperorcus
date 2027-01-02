@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "label": "W227-R45",
+  "note": "",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\W227.hex",
+    "label": "W227",
+    "title": "LAMZU ORCUS H20 8K Mouse W227 EXPERIMENTAL UPDATER"
+  },
+  "receiver": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\rx\\R45.hex",
+    "label": "R45",
+    "title": "LAMZU Crystal 8K Receiver R45 EXPERIMENTAL UPDATER",
+    "cpuapp_path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\DEEPSEEK-STOCK-LAB\\v1.10\\inputs\\receiver_cpuapp.hex",
+    "cpuapp_origin": "stock"
+  }
+}

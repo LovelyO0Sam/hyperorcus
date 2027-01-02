@@ -13,7 +13,9 @@
 - `test240.py` 增加真实 stock NVM 路径：SET 后断言 PRIMASK=0、NVM 记录正确，arm 后仍为 0；legacy=4。
 - 实机验证（仅限已刷的旧 W240）：驱动 1.24 读取当前 W240/mode 3/legacy=0x0164 正常；把高 DPI 1→2 后旧固件 SET 成功但驱动报“诊断读取失败”，随后设备长时间无响应；稍后设备恢复并显示 0x0264，说明旧构建能写 NVM 但会在 SET 后禁中断。修复版只做了离线仿真验证（PRIMASK=0），**尚未刷机验证**。
 
-修复后产物：W240.hex / W240B.hex SHA-256 `c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b`；W240 更新器（重建）SHA-256 `bca69703343a73b655daab8c1aec8d0f2a8c072143d17e34f493bddff1b7a4f9`；**推荐 W240B 更新器** `release/W240B-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240B-R1-NVM-LAB-MOUSE-ONLY.exe` SHA-256 `95ce4f445950da2fc5ae4a002e1b64bce48f431701d2ae9f691633a49b197434`。驱动 1.24 不变（`90d79a81…`）。旧 W240 更新器 `b497c69d…` 是问题版本，不要再使用；旧 W240 HEX `f5b091cd…` 不要刷。
+第二轮修复（同日晚上，同协议）：**legacy_apply 写校验**。旧构建的死区/高 DPI 内联写、bank 切换和最终恢复 bank 7 均不检查返回值，run_tab 表写失败也被忽略；仿真注入 (7f,13) 失败后 (0D:4F) 落在 bank 6，坐实“错误 bank 写”风险是“偶发左右反向”的头号嫌疑。修复后每个 bank 切换、run_tab 表写对、最终 bank 7 恢复都检查，任何一笔失败恢复 bank 0（stock mode-0 resting bank）并返回 0，由 `hw_sync_enter` 报 `first_failed (0x12)`；数据值写（06:6B/0D:4F/00:47）仍不检查以适配代码池预算，失败只跳过该值且前面是已检查的 bank 切换。配套：`legacy_load/save` 压缩为半字读写 + 0x5AA5 字异或校验（净省 16+4 字节），`legacy_load` 返回 flags|highDpi<<8 到 r3（保留写 HW+0xA0/A1、保持 r0/r4/r5/r6）；`legacy_apply` 复用 hw_sync_enter 存活的 r6=WR|1；新增 `legacy_guards=7` 故障注入用例锁定中止/部分应用语义。
+
+修复后产物：W240.hex / W240B.hex SHA-256 `21997f2b4568d879945b24b38a832076a0a8fea8b5521a08c0adb3fbfbc7f58d`；W240 更新器（重建）SHA-256 `c8af5bcc40439e47b4cf8c6be0a62fee1882f46d405c6f39108f46ca853e69a7`；**推荐 W240B 更新器** `release/W240B-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240B-R1-NVM-LAB-MOUSE-ONLY.exe` SHA-256 `a57384339d2dd17cb9e4851b54351add23ddff2991e6ca217dcd9e60a47612a8`。驱动 1.24 不变（`90d79a81…`）。旧 W240 更新器 `b497c69d…` 与首轮重建的 `bca69703…`、W240B 更新器 `95ce4f44…` 均不含写校验修复，不要再使用；旧 W240 HEX `f5b091cd…`/`c35f08cf…` 不要刷。
 
 ## 结论
 
@@ -61,20 +63,21 @@ W240 把 CPI Downshift、Set-down 平滑、死区、高 DPI 滤波的 2 字节�
 | real_pipeline | 4 |
 | sync_fail | 1 |
 | legacy | 4 |
+| legacy_guards | 7 |
 
 补充：
 
-- `legacy_test` 第一段：init_hw 仅 stub NVM 一次（无记录），页 8 SET `[20,90,1,0xA4,3]` 返回 A0；记录写入 `0x1A72E0`，`[2..5]` 为 `A4,03,A4^A5,03^5A`；页 8 w11=0x03A4；arm 后 fake sensor 寄存器为 downshift 修复 `(0,4E/4F/51/52)=(3,31,3,31)`、平滑 `(12,4D)/(24,54)=(2,2)`、死区 `(6,6B)=0x3F`、高 DPI `(13,4F)/(0,47)=(0x81,1)`，且 bank 回 7。
+- `legacy_test` 第一段：init_hw 仅 stub NVM 一次（无记录），页 8 SET `[20,90,1,0xA4,3]` 返回 A0；记录写入 `0x1A72E0`，`[2..5]` 为 `A4,03,A4^A5,03^5A`；页 8 w11=0x03A4；arm 后 fake sensor 寄存器为 downshift 修复 `(0,4E/4F/51/52)=(3,31,3,31)`、平滑 `(12,4D)/(24,54)=(2,2)`、死区 `(6,6B)=0x3F`、高 DPI `(13,4F)/(0,47)=(0x81,1)`，且 bank 回 7。`legacy_guards=7`：bank 13/dsfix 表/恢复 bank 7 失败 → 0xa3+0x12、无错误 bank 残留写、bank 0（(7f,0) 失败时停在 bank 7，属文档边界）；smooth 表 (0x54,2) 失败 → 中止；数据值写 (06:6B)/(00:47) 失败 → 良性部分应用，arm 成功且 bank 一致；无 stock replay。
 - 第二段：新模拟 RAM（断电）保留 NVM 记录；`hw_init` 后立即断言 `HW+0xA0=flags`、`HW+0xA1=3`（开机载入）；随后不发送 SET，只 arm 仍写同样寄存器并通过；页 8 w11 回读 0x03A4。
 - 第三段：默认无记录（NVM stub 返回 0）启动/arm 不写任何旧调节寄存器；页 8 w2/w3 等正常。
 - `boot_init=2`：验证启动钩子 selector 清除状态、magic、FF01/0x70，以及非 2 选择器不清除；NVM stub 保证开机 `legacy_load` 不进入仿真等待循环。
-- 哈希：`test240.json` 记录 `sha256=c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b`。
+- 哈希：`test240.json` 记录 `sha256=21997f2b4568d879945b24b38a832076a0a8fea8b5521a08c0adb3fbfbc7f58d`。
 
 `python -B test_wireless240.py`（exit 0）：
 
 ```json
 {
-  "sha256": "c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b",
+  "sha256": "21997f2b4568d879945b24b38a832076a0a8fea8b5521a08c0adb3fbfbc7f58d",
   "compiled_payloads": 12,
   "legacy_payload": "00000002100116007a01000000587f145a01a403000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
   "frames": 524,
@@ -96,7 +99,7 @@ W240 把 CPI Downshift、Set-down 平滑、死区、高 DPI 滤波的 2 字节�
 - 1.24 变更：`SensorCfg.IsR1` 扩到 0x0235；页 8 规范化为旧页 7 参考数组（`r[1]=w[2]`、`r[3]=w[2]`、`r[5]=w[9]`、`r[8]=w[3]`）；`R1LegacyWord` 对 0x0235 读页 8 w11；`MeasureR1` 将 w3 显示为“接受参考”而非“错误”，旧调节从 w11 读取且不调用页 7 诊断；SensorLock 页/状态/说明适配 W240。
 - W240 下主机侧 `w239-preset.txt` 自动保存/重放**不启用**（仅 schema 0x0234 使用），避免驱动用主机旧值覆盖固件 NVM。固件 NVM 是旧调节字的权威来源。
 - `test_driver.py --w240` 通过；`test_r1.ps1` 通过 12 组 schema 560–565（有线/无线）UI 用例，含旧调节控件在 564/565 启用、W240 页 8 参考映射断言。`rf237.py` 接受 0x0235 并新增 `parse8_240`。
-- 修复后 W240 更新器 `release/W240-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240-R1-NVM-LAB-MOUSE-ONLY.exe` SHA-256 `bca69703343a73b655daab8c1aec8d0f2a8c072143d17e34f493bddff1b7a4f9`；**推荐 W240B 更新器** `release/W240B-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240B-R1-NVM-LAB-MOUSE-ONLY.exe` SHA-256 `95ce4f445950da2fc5ae4a002e1b64bce48f431701d2ae9f691633a49b197434`；manifest 的 `packed_sha256` 与最终 HEX SHA 一致，`stock_layout_equal=true`，`hardware_validation=not performed in this build`，`automatic_flash=false`。**未运行更新器。**
+- 修复后 W240 更新器 `release/W240-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240-R1-NVM-LAB-MOUSE-ONLY.exe` SHA-256 `c8af5bcc40439e47b4cf8c6be0a62fee1882f46d405c6f39108f46ca853e69a7`（每次重建 salt/IV 变化，EXE 哈希随构建变化，载荷 HEX 一致）；**推荐 W240B 更新器** `release/W240B-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240B-R1-NVM-LAB-MOUSE-ONLY.exe` SHA-256 `a57384339d2dd17cb9e4851b54351add23ddff2991e6ca217dcd9e60a47612a8`；两个更新器均内嵌 `21997f2b…` HEX；manifest 的 `packed_sha256` 与最终 HEX SHA 一致，`stock_layout_equal=true`，`hardware_validation=not performed in this build`，`automatic_flash=false`。**未运行更新器。**
 - 旧版本重建摘要未变：W239 `d74e89c7…`、W238 `0914de0d…`、W237 `dc79f934…`、W236 `c9200cb3…`。W239/W237/W238/W236 离线测试通过（W235 的 `test_host235.py` 重建偶发触发既有 Keystone 分支宽度重定位保护，属跨进程非确定性，与 W240 改动无关；W240 构建多次一致）。
 
 ## 仍需上机确认

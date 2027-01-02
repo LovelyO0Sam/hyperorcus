@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "label": "W260-MOUSE",
+  "base_stock": "official ORCUS/Crystal 1.10",
+  "build_type": "community experimental",
+  "provenance": "local build from user-supplied Intel HEX candidates using the upstream 1.10 updater packaging components",
+  "source_installers_modified": false,
+  "updater_copies_modified": true,
+  "authenticode_signed": false,
+  "hardware_validation": "not performed in this build",
+  "device_compatibility": "requires validation on target hardware",
+  "automatic_flash": false,
+  "build_hash": "changes between rebuilds because the upstream packer generates fresh salt and IV",
+  "updater_engine": "upstream 1.10 FirmwareUpdate 5.0.0.9 assembly; .text/.sdata/.reloc unchanged",
+  "packaging_implementation": "upstream XviProtect + ZipHelper invoked by UpdaterPackager.cs; HSTXVI01 replaced via Win32 UpdateResourceW",
+  "note": "ORCUS H20 8K 1.10 mouse only. W260 0x0248. Takeover SPI END exit restores the full stock epilogue (bl RF pump; bl scheduler poke; pop) in stock handler order - body first, kick last - fixing the W259 field regression (555 stalls, delivery 8.7/10) caused by the missing per-END scheduler poke, while keeping W259's fix for the W258 read-latency issue. Fixed 0x20 IPR both transports, deadline guard, SOF/Crystal ACK. Experimental, offline tests only. Manual 8 kHz arm. No receiver update.",
+  "sources": [
+    {
+      "input": "mouse",
+      "payload_role": "W260-EDGE-LAB-CPURAD",
+      "member": "1.hex",
+      "origin": "user",
+      "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W260-LAB\\W260.hex",
+      "name": "W260.hex",
+      "sha256": "abb2355340afa6865f5dc14f84c6831252639cfc654059edb81f19631e80447f",
+      "hex_bytes": 495249,
+      "packed_sha256": "abb2355340afa6865f5dc14f84c6831252639cfc654059edb81f19631e80447f",
+      "packed_bytes": 495249,
+      "line_endings_normalized": false,
+      "span_bytes": 176020,
+      "defined_bytes": 176002,
+      "hex_base": "0x0e067000",
+      "hex_end_exclusive": "0x0e091f94",
+      "stock_layout_equal": true,
+      "allowed_window": [
+        "0x0e067000",
+        "0x0e0a0000"
+      ]
+    }
+  ],
+  "packages": {
+    "mouse": {
+      "file": "ORCUS-H20-W260-EDGE-LAB-MOUSE-ONLY.exe",
+      "sha256": "a547a94c77937be960d1184b7e070bd046f6bc2d725fa4178f5b36a43dd8f8d6",
+      "bytes": 1254400,
+      "resource_sha256": "279ae9ca3917df04e6399e5efd41a7bb21518d32c54a6bcfb96d4bde389aee46",
+      "resource_bytes": 717393,
+      "resource_changed": true,
+      "host_blob_sha256": "279ae9ca3917df04e6399e5efd41a7bb21518d32c54a6bcfb96d4bde389aee46",
+      "salt": "8841f4dee5f1040b7a2fb7798289659e",
+      "meta_model": "LAMZU ORCUS H20 8K",
+      "meta_fw": "00.00.01.10",
+      "meta_files": "1.hex",
+      "zip_members": [
+        "Config.ini",
+        "1.hex",
+        "logo.ico",
+        "XVI.meta"
+      ],
+      "zip_password": "ahQZ1ft4P6dbfCP6aahekx0C7KTN6dUijeIZp6VSw5o=",
+      "config_title": "LAMZU ORCUS H20 8K Mouse W260-EDGE-LAB EXPERIMENTAL UPDATER",
+      "factory_mode": "0",
+      "firmware_slots": {
+        "FWFile": "1.hex",
+        "FWFile2": ""
+      },
+      "payloads": [
+        {
+          "member": "1.hex",
+          "role": "W260-EDGE-LAB-CPURAD",
+          "plaintext_sha256": "abb2355340afa6865f5dc14f84c6831252639cfc654059edb81f19631e80447f",
+          "plaintext_bytes": 495249,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac_ok": true,
+          "encrypted_sha256": "7420ec275d81a5f5550c9a4413f7809a68bc9e20f0b3864217f9a142e16a41db"
+        }
+      ],
+      "updater_launcher_sections_unchanged": {
+        ".text": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+        ".sdata": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3",
+        ".reloc": "89426bc0702f8be06b2cc17fa232dd22769a7dd2e6c8697cf3c91c8a29317793"
+      },
+      "source_extractor_verified": true,
+      "authenticode_signed": false,
+      "official_installer": "LAMZU ORCUS H20 8K Mouse 00.00.01.10 Fac 37B0 0042 37B0 0043 1 20261207_14_16_16.exe",
+      "official_installer_sha256": "a0a1d69f7ed81afe9b389ae91c44cdfa1cc9dc9d8e65c81fcecd75ce8e31818f",
+      "firmware": [
+        {
+          "member": "1.hex",
+          "role": "W260-EDGE-LAB-CPURAD",
+          "sha256": "abb2355340afa6865f5dc14f84c6831252639cfc654059edb81f19631e80447f",
+          "bytes": 495249,
+          "packed_sha256": "abb2355340afa6865f5dc14f84c6831252639cfc654059edb81f19631e80447f",
+          "packed_bytes": 495249,
+          "line_endings_normalized": false
+        }
+      ],
+      "launcher_mode": "official 1.10 updater in explicit Lab mode",
+      "automatic_flash": false,
+      "build_type": "community experimental",
+      "hardware_validation": "not performed in this build"
+    }
+  },
+  "build_config": "build-config.json",
+  "wrapper": "Build-W260-MOUSE-Updater.ps1",
+  "not_included": [
+    "hardware validation results"
+  ]
+}

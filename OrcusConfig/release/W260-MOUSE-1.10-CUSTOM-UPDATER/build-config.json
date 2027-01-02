@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W260-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W260 0x0248. Takeover SPI END exit restores the full stock epilogue (bl RF pump; bl scheduler poke; pop) in stock handler order - body first, kick last - fixing the W259 field regression (555 stalls, delivery 8.7/10) caused by the missing per-END scheduler poke, while keeping W259's fix for the W258 read-latency issue. Fixed 0x20 IPR both transports, deadline guard, SOF/Crystal ACK. Experimental, offline tests only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W260-LAB\\W260.hex",
+    "label": "W260-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W260-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

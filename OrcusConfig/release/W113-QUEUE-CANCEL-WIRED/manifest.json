@@ -1,0 +1,80 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137"
+    }
+  },
+  "authorization_confirmed": false,
+  "automatic_flash": false,
+  "backlog_snapshot_included": false,
+  "capture_enabled": false,
+  "device_access": false,
+  "expected_release_hex": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137",
+  "files": {
+    "ORCUS-H20-W113-QUEUE-CANCEL-MOUSE.exe": "eedb726869dc604e726c3e4a85fdaa0a96775f965170d9affdc05d4681312ebd",
+    "README.md": "38a0a78d9af7b08d360f06612f9688bca5898dcd28e08dde7273f9529412ef2a",
+    "Read113.cs": "5d24c4223d6d971e7ab76a51f60f218379e5d6493a04d92dcb89f9f46ab9d3b0",
+    "Read113.exe": "83dfa530bcd269b328b8405d397c1bd227d2d4867d94cd96626a002ec2bf56f7",
+    "W113-RELEASE.hex": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137",
+    "audit-test.log": "d901f8a079572fde943d0c57763645a0c3a61d3382b8c98999f5ce62147c0bb8",
+    "audit113.py": "b322474129ea5cf265426fd1f0a2f01ddf6535f98ccdac645484004326274fdd",
+    "checks64.py": "bb76a3832d824ceee9862729ba122b1bae1c3501eabf67cd90fd583ec358e951",
+    "detail.bin": "d778b85ecefba962850f97d1c0e920ff84f7a96ac118db7e4e10a6fc748bf26d",
+    "diagnostic-regression.json": "1583d224e526708fe96a0c3989e6a7ab8c97538d6ae8d53f28fbc6600a314ff3",
+    "firmware.py": "4594dc8716560c7e1e68b50100a494bba509def59ebb285739d423adfff5e5b5",
+    "host.log": "65ab875db3e5b92de46035a75bfb38e2000ca35d5a9c19fb5b1f14e54086aa2f",
+    "lifecycle111.py": "0de4963761be83434b04e4e8e29535754e4717ab91b56e273856ef6164a5d326",
+    "mock.bin": "2fd075262c9638fbe936eccbd0372418ff134adfff7d3e2f26b490b9f7487174",
+    "regression.json": "9305baa4e552456458c874d3ab687ec7bd7faf1d683055add19ef0a4caabf78b",
+    "release113.py": "c16288339b87b12888e2a0f73b408b43a78b310742d8bc3859773f13ba8d8a1e",
+    "route-check.json": "042779e69723d6ef85f9465e83d3dbc1101bae4b4dcabd27fa0bb9f5e125a647",
+    "route_check.py": "1d63a00e089bf989e3edac4e349511cdc367ea8fd2867e20ca2248920311b661",
+    "samples.bin": "86a6c51a0e9871a241e725222f2d215ed66d92421cf8fae7e754612fdc334f18",
+    "spi-regression.json": "041a1acb2b8ecc9a0b1cda22564719a95ff9c1bf226ba5c78c45c39b3bd05002",
+    "spi_regression.py": "ba64183e84c901543d06991859828914bc7fedb0eaf32d74ed62dcfdb222fd32",
+    "unittest.log": "078a4a907c0db03c3be185dd30e540be53379b18dabdaf1e96e438867efc975f",
+    "usb-regression.json": "4eac171bb210f49084bbf8efcf372957b6f1c4d67a352e2deb7306f79dcf2b07",
+    "verification.json": "3c4ce861bf6bf1ac31852c8ddbac2fc561b06dc5341b40388d13c4e1a06f61b0",
+    "verify111.py": "33e5e441d99a787e1a0173417b3f025d68653818bbf87df02a7d2ce06ee1c403",
+    "verify113.py": "250ba5250a0ac5a307c4f28cf5c1243542295abccdc66564a836d68c89326d07"
+  },
+  "hardware_tested": false,
+  "host_readback": {
+    "file": "Read113.exe",
+    "offline_test_pass": true,
+    "schema": "0x0113",
+    "sha256": "83dfa530bcd269b328b8405d397c1bd227d2d4867d94cd96626a002ec2bf56f7"
+  },
+  "model_only": true,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W113-QUEUE-CANCEL-MOUSE.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "eedb726869dc604e726c3e4a85fdaa0a96775f965170d9affdc05d4681312ebd"
+  },
+  "queue_layout_changed": false,
+  "receiver_changed": false,
+  "rollback": {
+    "folder": "W113-QUEUE-CANCEL-RECOVERY",
+    "known_rollback": {
+      "file": "ORCUS-H20-W112-HOTPATH-MOUSE.exe",
+      "schema": "0x0112",
+      "sha256": "63e3535d9ea326887cb8ca1caa0c71fa3500e070d9e248ca867b0db3232c6e33"
+    },
+    "manifest_sha256": "7fe1068b75782665f651c3aca0a8b9f795f96bc7700efa557c69163da278f06f",
+    "manufacturer": {
+      "file": "STOCK-mouse.exe",
+      "sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c"
+    }
+  },
+  "schema": "0x0113",
+  "scope": "ignore failed/canceled original motion queue get; nominal path unchanged; W113 GET schema",
+  "sensorlock_verified": false,
+  "title": "ORCUS-H20-W113 QUEUE CANCEL WIRED"
+}

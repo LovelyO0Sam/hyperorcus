@@ -1,0 +1,786 @@
+{
+  "scope": "Readable ORCUS stock 0.0.1.9 firmware inputs in this workspace; name/content inventory only, no device I/O, no flashing, no installer execution",
+  "target_manifest": {
+    "path": "bin/source/ORCUS/target.py",
+    "sha256": "70037285f14174becc4f4fbff49f80a188033165397d25491057a94513037588",
+    "platform_declared": "54H20, dual core (CPUAPP + CPURAD)",
+    "registered_image_count": 3,
+    "registered_mouse_image_count": 1,
+    "registered_mouse_cpuapp_image_count": 0,
+    "registered_images": [
+      {
+        "manifest_key": "mouse",
+        "filename": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+        "path": "bin/source/firmware/ORCUS/mouse/DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+        "file_bytes": 494603,
+        "sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+        "base": "0xe067000",
+        "end_exclusive": "0xe091ea4",
+        "defined_bytes": 175770,
+        "inferred_core_from_filename": "CPURAD"
+      },
+      {
+        "manifest_key": "receiver_cpuapp",
+        "filename": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+        "path": "bin/source/firmware/ORCUS/receiver/DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+        "file_bytes": 121267,
+        "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+        "base": "0xe03a800",
+        "end_exclusive": "0xe045044",
+        "defined_bytes": 43056,
+        "inferred_core_from_filename": "CPUAPP"
+      },
+      {
+        "manifest_key": "receiver_cpurad",
+        "filename": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+        "path": "bin/source/firmware/ORCUS/receiver/DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+        "file_bytes": 263337,
+        "sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+        "base": "0xe0b1000",
+        "end_exclusive": "0xe0c7d84",
+        "defined_bytes": 93564,
+        "inferred_core_from_filename": "CPURAD"
+      }
+    ]
+  },
+  "factory_updaters": [
+    {
+      "path": "bin/stock/LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+      "file_bytes": 1544469,
+      "sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+      "device_kind": "receiver",
+      "failure_domain": "embedded XVI.zip payload; installer executable not launched",
+      "payload_archive_name": "XVI.zip",
+      "payload_archive_bytes": 213089,
+      "payload_archive_sha256": "52666e6c37d90a45bf3aebf89bd03a7037ea091bb65d4f2707f3fa436f9346ba",
+      "payload_member_names": [
+        "Config.ini",
+        "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+        "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+        "SnxHidLib.DLL",
+        "log4net.config",
+        "logo.ico"
+      ],
+      "firmware_member_count": 2,
+      "firmware_members": [
+        {
+          "name": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+          "bytes": 121267,
+          "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+          "registered_stock_role": "receiver_cpuapp",
+          "registered_stock_core": "CPUAPP",
+          "matches_registered_stock_sha256": true
+        },
+        {
+          "name": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+          "bytes": 263337,
+          "sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+          "registered_stock_role": "receiver_cpurad",
+          "registered_stock_core": "CPURAD",
+          "matches_registered_stock_sha256": true
+        }
+      ],
+      "all_firmware_members_match_registered_stock": true,
+      "has_mouse_cpuapp_firmware_member": false
+    },
+    {
+      "path": "bin/stock/LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+      "file_bytes": 1589082,
+      "sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+      "device_kind": "mouse",
+      "failure_domain": "embedded XVI.zip payload; installer executable not launched",
+      "payload_archive_name": "XVI.zip",
+      "payload_archive_bytes": 257518,
+      "payload_archive_sha256": "381fec052bba0727374dfb7f1930b228709a4d066914bff1d3756c76b47cfc84",
+      "payload_member_names": [
+        "Config.ini",
+        "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+        "SnxHidLib.DLL",
+        "log4net.config",
+        "logo.ico"
+      ],
+      "firmware_member_count": 1,
+      "firmware_members": [
+        {
+          "name": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+          "bytes": 494603,
+          "sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+          "registered_stock_role": "mouse",
+          "registered_stock_core": "CPURAD",
+          "matches_registered_stock_sha256": true
+        }
+      ],
+      "all_firmware_members_match_registered_stock": true,
+      "has_mouse_cpuapp_firmware_member": false
+    }
+  ],
+  "factory_updater_summary": {
+    "count": 2,
+    "embedded_firmware_members": 3,
+    "mouse_updater_firmware_members": 1,
+    "receiver_updater_firmware_members": 2,
+    "all_members_match_registered_stock": true,
+    "mouse_cpuapp_member_found": false
+  },
+  "hex_inventory": {
+    "root": "OrcusConfig",
+    "total_hex_files": 53,
+    "unique_sha256_count": 40,
+    "registered_stock_input_count": 3,
+    "registered_stock_inputs": [
+      {
+        "path": "bin/source/firmware/ORCUS/mouse/DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+        "file_bytes": 494603,
+        "sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+        "classification": "registered_stock_input",
+        "registered_stock_role": "mouse"
+      },
+      {
+        "path": "bin/source/firmware/ORCUS/receiver/DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+        "file_bytes": 121267,
+        "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+        "classification": "registered_stock_input",
+        "registered_stock_role": "receiver_cpuapp"
+      },
+      {
+        "path": "bin/source/firmware/ORCUS/receiver/DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+        "file_bytes": 263337,
+        "sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+        "classification": "registered_stock_input",
+        "registered_stock_role": "receiver_cpurad"
+      }
+    ],
+    "identical_copy_of_stock_count": 1,
+    "identical_copies_of_stock": [
+      {
+        "path": "bin/source/build/orcus/super/CRYSTAL_8K_CPUAPP_STOCK_0.0.1.9.hex",
+        "file_bytes": 121267,
+        "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+        "classification": "identical_copy_of_registered_stock",
+        "registered_stock_role": "receiver_cpuapp"
+      }
+    ],
+    "outside_registered_stock_hash_set_count": 49,
+    "outside_registered_stock_hash_set": [
+      {
+        "path": "bin/source/build/orcus/super/CRYSTAL_8K_CPURAD_PREVIEW_0.0.1.9.hex",
+        "file_bytes": 263337,
+        "sha256": "f37e9ae0765e561f8b923a41bacce868986a364d5a650fe4eb57eece0b33482a",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta10_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "d8cc5ea40cb2dec31dcae5ad412e45d99f08ea23610867ed1b2586bd33571f8b",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta1_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "5a1e469114ebe32c6dcf2aa9797f26454e559a3a6d395541078437cc81eeb44c",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta2_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "cec7367142e020edf2f892c19d31585023907acc863892615088a9282d0e0fa1",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta3_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "69a64e404c1bfe35272be3dfd6d607fa31457ed5eff7f4e8c5ca8b8ea3736f8f",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta4_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "69a64e404c1bfe35272be3dfd6d607fa31457ed5eff7f4e8c5ca8b8ea3736f8f",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta5_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "2612b307ba0f9eb097f31597e8db4bc4e0b41c0f97d021f5331d7d602dc73ed7",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta6_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "960892f7fa93fdbc6f14a4f60bb6fe40e3a5f5d4261189f6430b6ea4b12453a2",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta7_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "9b87ffbd07ce7b37f07b723ed5810e5de4606c92f859a92185ddb742404ae7bf",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta8_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "5a81accffba406f885bbdc59b166458fb005df034483e38583b4ed872874eef1",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta9_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "7531688ba11903e0a2156cd82c4cd715b54bc3a0eeb5290179bf3ae6dead4077",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "release/20261228-W118-ACCEPTANCE/W118-HOTPATH-QUEUE-WIRED/W118-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "aed6ff05a38aa90441ea62708ed9e7b726d0ec97e3c713b7c01f79cbe04195e7",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "release/W112-HOTPATH-WIRED/W112-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "release/W113-QUEUE-CANCEL-WIRED/W113-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "release/W118-HOTPATH-QUEUE-WIRED/W118-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "aed6ff05a38aa90441ea62708ed9e7b726d0ec97e3c713b7c01f79cbe04195e7",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "release/W127-QUEUE16-WIRED/W127-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "2cdb7c5491bc9d338e6f2b104dc23b9740a6603f993b9c7a4e6bb1d3053c03ff",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "release/W131-PEEK16-WIRED/W131-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "42302a191bd6f21c95392bf4e329b5c2655195cf1c17134c302ebe325900811f",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "release/W134-FIFO-WIRED/W134-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "345e7f4c8359bb689df257109a282a0c5b4edbb2323d905c3e79ef5aeb606620",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "release/W16-FRAMESYNC-EXPERIMENT-WIRED/W16-EXPERIMENT-MOUSE.hex",
+        "file_bytes": 494603,
+        "sha256": "4c1ae2ead87a2e1bf2bd9e0392424f73105d07aa58d08d43771744f50265f015",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "release/W16B-FRAMESYNC-EXPERIMENT-WIRED/W16-EXPERIMENT-MOUSE.hex",
+        "file_bytes": 494603,
+        "sha256": "3fe9f1853b4ea686013b65a14a526f54df6f03edd5596aa466681b8918afd758",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/hyperdrako/official-firmware/54H_dongle_Cpuapp_App_v01.09.02.05.hex",
+        "file_bytes": 129907,
+        "sha256": "21c5f7339842d415c4b697fee59cbc7c3c17c3cc0e7dfad1fafdabe2fdcc141d",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/hyperdrako/official-firmware/54H_dongle_Cpurad_App_v01.09.02.05.hex",
+        "file_bytes": 265111,
+        "sha256": "921b7583c57d3a06a57af643e37229f75d2bf23546c56d6bc639f4b34bb99c08",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/hyperdrako/official-firmware/54H_mouse_Cpurad_App_v01.09.02.05.hex",
+        "file_bytes": 424147,
+        "sha256": "fd5bc42050cfc26d5e415fe208dd44560ed09ffe512a030f870a546459ae95d6",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/hyperdrako/out/patched_RXABSSOF_RAD.hex",
+        "file_bytes": 265449,
+        "sha256": "aa86d10b21ae7567ffb50657a7d45c7b837480d97715e0f8f1be910fc5a90b83",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/hyperdrako/out/patched_RXCANARY_APP.hex",
+        "file_bytes": 129907,
+        "sha256": "52d27c78ef08615eab51faf01f8c0f312e01558d477e117a5b5164431c398197",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/hyperdrako/out/patched_RXCANARY_RAD.hex",
+        "file_bytes": 265111,
+        "sha256": "b22b340748c2cc81cf520c5174c362f98c3758aeb4dadaac30cd66c16d835c2d",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/hyperdrako/out/patched_RXLAYOUT_APP.hex",
+        "file_bytes": 129907,
+        "sha256": "f80d98893b3b1b8d49ad9ed2802537b4289246e23dd955f323dfc06940da0c3e",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/hyperdrako/out/patched_RXSCREEN_APP.hex",
+        "file_bytes": 129907,
+        "sha256": "f9e43e411014f98d2c548e7fe67fb866499b401a8e5e7ab4aa36a968b7dc277d",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/puresync/firmware/puresync/WL_BEAST_X_V2_8K_Dongle_54LM20_PureSync.hex",
+        "file_bytes": 353852,
+        "sha256": "653d0c226dd5bbdc4bfb353a50b7d4f0354da9cc5a6d54a3ad461101fcf54b4c",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/puresync/firmware/puresync/WL_BEAST_X_V2_8K_Mouse_54LM20_PureSync.hex",
+        "file_bytes": 506032,
+        "sha256": "007ec8719a2d5a37bfd7270b1dd47ae50c6b7a032abf7c1a98d79f24b55c6f1e",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/puresync/firmware/stock/WL_BEAST_X_V2_8K_Dongle_54LM20_App_v0.0.15.0_20260927.hex",
+        "file_bytes": 336244,
+        "sha256": "aa6ce1d9e69fc79f40dab0a50433da56e682c25c5817a79e69620ed860c89d86",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/puresync/firmware/stock/WL_BEAST_X_V2_8K_Mouse_54LM20_App_v0.0.15.0_20260927.hex",
+        "file_bytes": 475415,
+        "sha256": "daf8eb131330255f38a03adab8552bacfc7f0e3f00ee14f9072da5a1b43d974b",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/puresync/puresync-app/public/fw/WL_BEAST_X_V2_8K_Dongle_54LM20_App_v0.0.15.0_20260927.hex",
+        "file_bytes": 336244,
+        "sha256": "aa6ce1d9e69fc79f40dab0a50433da56e682c25c5817a79e69620ed860c89d86",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/puresync/puresync-app/public/fw/WL_BEAST_X_V2_8K_Dongle_54LM20_PureSync.hex",
+        "file_bytes": 353852,
+        "sha256": "653d0c226dd5bbdc4bfb353a50b7d4f0354da9cc5a6d54a3ad461101fcf54b4c",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/puresync/puresync-app/public/fw/WL_BEAST_X_V2_8K_Mouse_54LM20_App_v0.0.15.0_20260927.hex",
+        "file_bytes": 475415,
+        "sha256": "daf8eb131330255f38a03adab8552bacfc7f0e3f00ee14f9072da5a1b43d974b",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/HY41-FRAME-LAB/refs/puresync/puresync-app/public/fw/WL_BEAST_X_V2_8K_Mouse_54LM20_PureSync.hex",
+        "file_bytes": 506032,
+        "sha256": "007ec8719a2d5a37bfd7270b1dd47ae50c6b7a032abf7c1a98d79f24b55c6f1e",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W111-LAB/W111-OFFLINE-CANDIDATE.hex",
+        "file_bytes": 494603,
+        "sha256": "8b2098aa69464764f04b79c097f64b40a5d8231cfbc7177dcebbb63e1d27e155",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W112-LAB/W112-OFFLINE-CANDIDATE.hex",
+        "file_bytes": 494603,
+        "sha256": "2cff706a558d1e7ad94c5fdbbe40d485d36e52c04e6cc5420ea9a62bd8018ae6",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W112-LAB/W112-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W113-LAB/W113-OFFLINE-CANDIDATE.hex",
+        "file_bytes": 494603,
+        "sha256": "0470de475283553726cdbbb07be3459fd17e630423ca4f46b1c7351624510c52",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W113-LAB/W113-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W115-LAB/W115-OFFLINE-CANDIDATE.hex",
+        "file_bytes": 494603,
+        "sha256": "874d0e897aeb072bdf15da62380b01b323cd73f0aabb51d89f602746ba16192d",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W116-LAB/W116-OFFLINE-CANDIDATE.hex",
+        "file_bytes": 494603,
+        "sha256": "7161332ca4a1c1cc310efa0c18cabd105ce4d69275a0ee028cbc2d462230ed09",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W118-LAB/W118-FROM-W112-OFFLINE.hex",
+        "file_bytes": 494603,
+        "sha256": "871ad66d3283691d74413aab5e569814ecaa5865fc3ada0c89b30f32176e6d19",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W118-LAB/W118-FROM-W113-OFFLINE.hex",
+        "file_bytes": 494603,
+        "sha256": "ec2985bee20419ef44c8866ccdfc45f55ec5b85cace863eec46b5ee93315a994",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W118-LAB/W118-RELEASE.hex",
+        "file_bytes": 494603,
+        "sha256": "aed6ff05a38aa90441ea62708ed9e7b726d0ec97e3c713b7c01f79cbe04195e7",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W127-LAB/W127-OFFLINE.hex",
+        "file_bytes": 494603,
+        "sha256": "2cdb7c5491bc9d338e6f2b104dc23b9740a6603f993b9c7a4e6bb1d3053c03ff",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W131-LAB/W131-OFFLINE.hex",
+        "file_bytes": 494603,
+        "sha256": "42302a191bd6f21c95392bf4e329b5c2655195cf1c17134c302ebe325900811f",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      },
+      {
+        "path": "research/W134-LAB/W134-OFFLINE.hex",
+        "file_bytes": 494603,
+        "sha256": "345e7f4c8359bb689df257109a282a0c5b4edbb2323d905c3e79ef5aeb606620",
+        "classification": "outside_registered_stock_hash_set",
+        "registered_stock_role": null
+      }
+    ],
+    "explicitly_modified_build_orcus_super_count": 11,
+    "explicitly_modified_build_orcus_super": [
+      {
+        "path": "bin/source/build/orcus/super/CRYSTAL_8K_CPURAD_PREVIEW_0.0.1.9.hex",
+        "file_bytes": 263337,
+        "sha256": "f37e9ae0765e561f8b923a41bacce868986a364d5a650fe4eb57eece0b33482a",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta10.json",
+            "profile": "ZERO-beta10",
+            "artifact_role": "receiver_cpurad",
+            "changed_bytes": 618,
+            "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta10_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "d8cc5ea40cb2dec31dcae5ad412e45d99f08ea23610867ed1b2586bd33571f8b",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta10.json",
+            "profile": "ZERO-beta10",
+            "artifact_role": "mouse",
+            "changed_bytes": 7727,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta1_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "5a1e469114ebe32c6dcf2aa9797f26454e559a3a6d395541078437cc81eeb44c",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta1.json",
+            "profile": "ZERO-beta1",
+            "artifact_role": "mouse",
+            "changed_bytes": 6829,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta2_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "cec7367142e020edf2f892c19d31585023907acc863892615088a9282d0e0fa1",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta2.json",
+            "profile": "ZERO-beta2",
+            "artifact_role": "mouse",
+            "changed_bytes": 6836,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta3_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "69a64e404c1bfe35272be3dfd6d607fa31457ed5eff7f4e8c5ca8b8ea3736f8f",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta3.json",
+            "profile": "ZERO-beta3",
+            "artifact_role": "mouse",
+            "changed_bytes": 7638,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          },
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta4.json",
+            "profile": "ZERO-beta4",
+            "artifact_role": "mouse",
+            "changed_bytes": 7638,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta4_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "69a64e404c1bfe35272be3dfd6d607fa31457ed5eff7f4e8c5ca8b8ea3736f8f",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta3.json",
+            "profile": "ZERO-beta3",
+            "artifact_role": "mouse",
+            "changed_bytes": 7638,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          },
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta4.json",
+            "profile": "ZERO-beta4",
+            "artifact_role": "mouse",
+            "changed_bytes": 7638,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta5_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "2612b307ba0f9eb097f31597e8db4bc4e0b41c0f97d021f5331d7d602dc73ed7",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta5.json",
+            "profile": "ZERO-beta5",
+            "artifact_role": "mouse",
+            "changed_bytes": 7720,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta6_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "960892f7fa93fdbc6f14a4f60bb6fe40e3a5f5d4261189f6430b6ea4b12453a2",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta6.json",
+            "profile": "ZERO-beta6",
+            "artifact_role": "mouse",
+            "changed_bytes": 7742,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta7_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "9b87ffbd07ce7b37f07b723ed5810e5de4606c92f859a92185ddb742404ae7bf",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta7.json",
+            "profile": "ZERO-beta7",
+            "artifact_role": "mouse",
+            "changed_bytes": 7742,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta8_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "5a81accffba406f885bbdc59b166458fb005df034483e38583b4ed872874eef1",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta8.json",
+            "profile": "ZERO-beta8",
+            "artifact_role": "mouse",
+            "changed_bytes": 7744,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      },
+      {
+        "path": "bin/source/build/orcus/super/ORCUS_MOUSE_ZERO-beta9_0.0.1.9.hex",
+        "file_bytes": 494603,
+        "sha256": "7531688ba11903e0a2156cd82c4cd715b54bc3a0eeb5290179bf3ae6dead4077",
+        "classification": "explicitly_modified_derivative_not_stock",
+        "manifest_matches": [
+          {
+            "manifest": "bin/source/build/orcus/super/ORCUS_0.0.1.9_ZERO-beta9.json",
+            "profile": "ZERO-beta9",
+            "artifact_role": "mouse",
+            "changed_bytes": 7727,
+            "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+          }
+        ]
+      }
+    ]
+  },
+  "zip_inventory": {
+    "archive_count": 168,
+    "read_error_count": 0,
+    "read_errors": [],
+    "hex_or_bin_member_count": 4,
+    "hex_or_bin_members": [
+      {
+        "archive": "measurements/W6-R5-offline.zip",
+        "member": "W6-mouse-lab.hex"
+      },
+      {
+        "archive": "measurements/W6-R5-offline.zip",
+        "member": "R5-receiver-cpurad-lab.hex"
+      },
+      {
+        "archive": "release/W16-FRAMESYNC-EXPERIMENT-WIRED.zip",
+        "member": "W16-EXPERIMENT-MOUSE.hex"
+      },
+      {
+        "archive": "release/W16B-FRAMESYNC-EXPERIMENT-WIRED.zip",
+        "member": "W16-EXPERIMENT-MOUSE.hex"
+      }
+    ],
+    "cpuapp_named_member_count": 0,
+    "mouse_cpuapp_named_member_count": 0
+  },
+  "exe_inventory": {
+    "exe_count": 1401,
+    "firmware_filename_marker_hits": {
+      "mouse_cpurad": {
+        "count": 426,
+        "sample_paths": [
+          "bin/stock/LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+          "release/02-SuperLamzu-ORCUS-H20-8K-Mouse-0.0.1.9-ZERO-beta1.exe",
+          "release/02-SuperLamzu-ORCUS-H20-8K-Mouse-0.0.1.9-ZERO-beta2.exe",
+          "release/20261228-W118-ACCEPTANCE/W118-HOTPATH-QUEUE-RECOVERY/ORCUS-H20-W112-HOTPATH-MOUSE.exe",
+          "release/20261228-W118-ACCEPTANCE/W118-HOTPATH-QUEUE-RECOVERY/STOCK-mouse.exe"
+        ]
+      },
+      "receiver_cpuapp": {
+        "count": 206,
+        "sample_paths": [
+          "release/01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta1.exe",
+          "release/01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta2.exe",
+          "release/beta10/01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta10.exe",
+          "release/beta3/01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta3.exe",
+          "release/beta4/01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta4.exe"
+        ]
+      },
+      "receiver_cpurad": {
+        "count": 284,
+        "sample_paths": [
+          "bin/stock/LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+          "release/01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta1.exe",
+          "release/01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta2.exe",
+          "release/beta10/01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta10.exe",
+          "release/beta3/01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta3.exe"
+        ]
+      },
+      "mouse_cpuapp": {
+        "count": 0,
+        "sample_paths": []
+      }
+    },
+    "generic_cpuapp_or_capuapp_token_exe_count": 206,
+    "mouse_cpuapp_filename_marker_hits": 0
+  },
+  "missing_roles": [
+    {
+      "role": "mouse_cpuapp",
+      "status": "Not registered in the target stock image set; absent as a firmware member from both factory installers; no matching mouse CPUAPP filename marker in the workspace executable inventory",
+      "impact": "No independent readable stock mouse CPUAPP image exists to decompile",
+      "interpretation_limit": "This is an input-availability finding. It does not prove whether runtime uses CPUAPP, or whether an image exists elsewhere or in an unreadable/protected location."
+    }
+  ],
+  "excluded_nonstock_variants": [
+    {
+      "family": "build/orcus/super ZERO-beta and CPURAD preview images",
+      "reason": "Their matching JSON manifests bind them to modified bytes relative to the registered stock SHA-256; they are experimental derivatives"
+    },
+    {
+      "family": "W88/R38 receiver and W-series laboratory builds",
+      "reason": "Experimental/modified releases outside the stock target image set; the R38 CPURAD plaintext is not present in the readable HEX inventory"
+    }
+  ],
+  "method": {
+    "factory_payload_parsing": "7-Zip extracted XVI.zip from each installer as data, not execution; Python zipfile decrypted members in memory using the repository's existing payload password; only names, sizes and hashes were retained",
+    "hex_inventory": "SHA-256 over every *.hex under OrcusConfig",
+    "zip_inventory": "Member-name scan over every *.zip under OrcusConfig",
+    "exe_inventory": "Lowercased byte-marker scan over every *.exe under OrcusConfig",
+    "device_io": false,
+    "installer_execution": false,
+    "firmware_output": false
+  }
+}

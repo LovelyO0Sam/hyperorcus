@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W256-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W256 0x0244. Deadline guard, SOF/Crystal ACK. Experimental, offline tests only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W256-LAB\\W256.hex",
+    "label": "W256-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W256-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

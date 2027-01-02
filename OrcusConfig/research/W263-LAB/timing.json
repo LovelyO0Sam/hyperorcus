@@ -1,0 +1,62 @@
+[
+  {
+    "radio": 0,
+    "profile": "normal",
+    "reads": 512,
+    "submitted": 512,
+    "markers": 1536,
+    "votes": 510,
+    "writes": 15,
+    "skips": 0
+  },
+  {
+    "radio": 0,
+    "profile": "late_motion",
+    "reads": 512,
+    "submitted": 512,
+    "markers": 1536,
+    "votes": 510,
+    "writes": 15,
+    "skips": 0
+  },
+  {
+    "radio": 0,
+    "profile": "contention",
+    "reads": 512,
+    "submitted": 512,
+    "markers": 1312,
+    "votes": 306,
+    "writes": 256,
+    "skips": 103
+  },
+  {
+    "radio": 1,
+    "profile": "normal",
+    "reads": 512,
+    "submitted": 512,
+    "markers": 1536,
+    "votes": 510,
+    "writes": 15,
+    "skips": 0
+  },
+  {
+    "radio": 1,
+    "profile": "late_motion",
+    "reads": 512,
+    "submitted": 512,
+    "markers": 1536,
+    "votes": 510,
+    "writes": 15,
+    "skips": 0
+  },
+  {
+    "radio": 1,
+    "profile": "contention",
+    "reads": 512,
+    "submitted": 512,
+    "markers": 1312,
+    "votes": 306,
+    "writes": 256,
+    "skips": 103
+  }
+]

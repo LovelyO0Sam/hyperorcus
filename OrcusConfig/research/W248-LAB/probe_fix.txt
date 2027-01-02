@@ -1,0 +1,10 @@
+{
+  "deferred": [
+    "a4bf0500fdff"
+  ],
+  "pause": 0,
+  "direct_lift": [
+    "a4bf01000200"
+  ]
+}
+PASS ISR-deferred lift mask on W249

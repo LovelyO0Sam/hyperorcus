@@ -1,0 +1,1154 @@
+[
+  {
+    "t": 0.02756499999668449,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 0.13757049999549054,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 0.24761699998634867,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 0.3575661999930162,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 0.46756739998818375,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 0.5775695999909658,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 0.6875676999916323,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 0.7976217000104953,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 0.9075701999827288,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 1.017574199999217,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 1.12757439998677,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 1.2375748000049498,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 1.3475804000045173,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 1.4575796999852173,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 1.5676295000012033,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 1.6775817000016104,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 1.7875820999906864,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 1.8975846999965142,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.007584000006318,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.1176356000069063,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.2275885999843013,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.3376377999957185,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.4475913000060245,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.5575901999836788,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.666593500005547,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.7766005999874324,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.88664750001044,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 2.9965951000049245,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 3.106648699991638,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 3.216599200008204,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 3.3266016999841668,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 3.4366030000091996,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 3.5466055999859236,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 3.6566563000087626,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 3.76660850000917,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 3.8766112999874167,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 3.9866138999932446,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 4.096611199987819,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 4.206665799982147,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 4.315612999984296,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 4.425665799994022,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 4.535617199988337,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 4.645618100010324,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 4.755619500007015,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 4.865622699988307,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 4.975674899993464,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 5.085622499987949,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 5.195624399988446,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 5.305625799985137,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 5.415627599984873,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 5.525680099992314,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 5.634630999993533,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 5.744682199991075,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 5.854632900009165,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 5.964634500007378,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 6.0746357000025455,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 6.184637600003043,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 6.2946901000104845,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 6.404639899992617,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 6.514692299999297,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 6.624643899995135,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 6.7346443999849726,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 6.8446476999961305,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 6.954646500002127,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 7.064700999995694,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 7.174654200003715,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 7.28465079999296,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 7.394653800001834,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 7.504653099982534,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 7.614706099993782,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 7.724660599982599,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 7.834708899987163,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 7.9436599999899045,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 8.05366169998888,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 8.163667899993015,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 8.273665099986829,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 8.383717399992747,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 8.493666599999415,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 8.60366999998223,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 8.71367480000481,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 8.823671299993293,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 8.933724400005303,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 9.043673000007402,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 9.153724700008752,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 9.263678699993761,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 9.373678600008134,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 9.483678599994164,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 9.593686000007438,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 9.703733600006672,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 9.81368679998559,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 9.923739699996077,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 10.033687699993607,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 10.143688899988774,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 10.25368970001,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 10.363690800004406,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 10.47374369998579,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 10.583693199994741,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 10.693696200003615,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 10.803706300008344,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 10.91370000000461,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 11.023752899985993,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 11.133701699989615,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 11.243754700000864,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 11.353706499998225,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 11.463705000001937,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 11.573705099988729,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": true
+  },
+  {
+    "t": 11.68371029998525,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 11.793760600005044,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 11.903727800003253,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 12.013716199988266,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 12.123714599991217,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 12.233715299982578,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 12.342767399997683,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 12.4527218999865,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 12.56272159999935,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 12.672720500006108,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 12.782772600010503,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 12.891725599998608,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.001722199987853,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.111727499985136,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.221728500007885,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.331780200009234,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.441730499995174,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.551730200008024,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.661732100008521,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.771733100002166,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.88178749999497,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  },
+  {
+    "t": 13.991737999982433,
+    "receiver": [
+      true,
+      89,
+      187
+    ],
+    "wired": false
+  }
+]

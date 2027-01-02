@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "label": "W230-R45",
+  "note": "W230 把 B 槽改为真正不写 07:40 的 C 组对照；A 组和 W229 无线页 8 修复保留，配合驱动 1.15 使用。",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\W230.hex",
+    "label": "W230",
+    "title": "LAMZU ORCUS H20 8K Mouse W230 NO-WRITE CONTROL EXPERIMENTAL UPDATER"
+  },
+  "receiver": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\rx\\R45.hex",
+    "label": "R45",
+    "title": "LAMZU Crystal 8K Receiver R45 EXPERIMENTAL UPDATER",
+    "cpuapp_path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\DEEPSEEK-STOCK-LAB\\v1.10\\inputs\\receiver_cpuapp.hex",
+    "cpuapp_origin": "stock"
+  }
+}

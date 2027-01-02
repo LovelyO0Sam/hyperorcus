@@ -1,0 +1,171 @@
+{
+  "allocations": [
+    {
+      "address": "0x0E085EF8",
+      "bytes": 132,
+      "name": "stock_pairs0"
+    },
+    {
+      "address": "0x0E085F7C",
+      "bytes": 132,
+      "name": "stock_pairs1"
+    },
+    {
+      "address": "0x0E086000",
+      "bytes": 132,
+      "name": "stock_pairs2"
+    },
+    {
+      "address": "0x0E086350",
+      "bytes": 132,
+      "name": "stock_pairs3"
+    },
+    {
+      "address": "0x0E0863D4",
+      "bytes": 132,
+      "name": "stock_pairs4"
+    },
+    {
+      "address": "0x0E086458",
+      "bytes": 132,
+      "name": "stock_pairs5"
+    },
+    {
+      "address": "0x0E086084",
+      "bytes": 40,
+      "name": "init65"
+    },
+    {
+      "address": "0x0E0864DC",
+      "bytes": 72,
+      "name": "stats"
+    },
+    {
+      "address": "0x0E0867A8",
+      "bytes": 176,
+      "name": "core71"
+    },
+    {
+      "address": "0x0E086858",
+      "bytes": 312,
+      "name": "timer_control71"
+    },
+    {
+      "address": "0x0E0860AC",
+      "bytes": 40,
+      "name": "native_rate_release71"
+    },
+    {
+      "address": "0x0E086C00",
+      "bytes": 120,
+      "name": "sof_stamp69"
+    },
+    {
+      "address": "0x0E086C78",
+      "bytes": 98,
+      "name": "spi_phase72"
+    },
+    {
+      "address": "0x0E086CDA",
+      "bytes": 66,
+      "name": "spi_sample72"
+    },
+    {
+      "address": "0x0E086D1C",
+      "bytes": 124,
+      "name": "spi_entry72"
+    },
+    {
+      "address": "0x0E086D98",
+      "bytes": 28,
+      "name": "push_bounds"
+    },
+    {
+      "address": "0x0E087058",
+      "bytes": 232,
+      "name": "rf_observe75"
+    },
+    {
+      "address": "0x0E087140",
+      "bytes": 144,
+      "name": "rf_request75"
+    },
+    {
+      "address": "0x0E086DB4",
+      "bytes": 52,
+      "name": "rf_stats75"
+    },
+    {
+      "address": "0x0E0871D0",
+      "bytes": 84,
+      "name": "arm71"
+    },
+    {
+      "address": "0x0E08790C",
+      "bytes": 68,
+      "name": "rf_control75"
+    },
+    {
+      "address": "0x0E087950",
+      "bytes": 252,
+      "name": "read_only"
+    }
+  ],
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "f0e6647249acfc0e1b866868b87e2f521585449eddedacabf58f9464e2d7106d"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "9e172007318fbc07b661c695469d67a087bc419bba25307a5cc30d3317afe564"
+    }
+  },
+  "automatic_flash": false,
+  "capture_enabled": false,
+  "files": {
+    "CRYSTAL-8K-R27-RECEIVER-ONLY.exe": "e46d9baf588d9a58c61b562a347dd09416508fa006f85a18b2558793b5fa483a",
+    "ORCUS-H20-W75-MOUSE-ONLY.exe": "6e7781214efe18dcd781726aa82dfa7960b7c00cb01a61214d83a68e0e406bb7",
+    "OrcusW75Diagnostics.exe": "e6b91f2ddb81995b104e03042ed7bdb2c4e0edcc65925850f5aa41cee7a0f2c3",
+    "README.md": "3c667c7c1d31ad39c1890df6336903656a9ec68bc0b444a7edb2dbae9165d954",
+    "tests.txt": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c",
+    "unittest.log": "63f49d98e22c5ca324d06f092593408088d133b4f03c65beb5b6d29e2deafda7",
+    "verification.json": "837e78c0bf0ed822eb2efd815a18463aa02c75cca05b2b3655749bb180766343"
+  },
+  "hardware_tested": false,
+  "lease_ticks": 16384,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W75-MOUSE-ONLY.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "6e7781214efe18dcd781726aa82dfa7960b7c00cb01a61214d83a68e0e406bb7"
+  },
+  "play_ticks": 14400000,
+  "receiver": {
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "file": "CRYSTAL-8K-R27-RECEIVER-ONLY.exe",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ],
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "sha256": "e46d9baf588d9a58c61b562a347dd09416508fa006f85a18b2558793b5fa483a"
+  },
+  "rf_diagnostic_default_enabled": false,
+  "rf_phase_actuator_enabled": false,
+  "rf_request_budget": 8192,
+  "sensorlock": false,
+  "soak_ticks": 240000,
+  "software_pll_default_enabled": false
+}

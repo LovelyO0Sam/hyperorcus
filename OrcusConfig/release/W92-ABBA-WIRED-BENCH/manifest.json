@@ -1,0 +1,92 @@
+{
+  "abba_schedule": [
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54
+  ],
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "34061313e912eaf8a0692dd9f4ed1c12396f7b5b9656a11b7fc85874846fe27d"
+    }
+  },
+  "automatic_flash": false,
+  "based_on": "W63 independent bench; W88 daily baseline untouched",
+  "compare_gap_us": [
+    37,
+    35
+  ],
+  "enabled_by_default": false,
+  "files": {
+    "GateBench.cs": "9769fda557e3e2b5db2fa96e6b7799dfb32b2696ef85ad7582c02c67367de13d",
+    "GateBench92.exe": "0f6e509e48f6ca3bb709cc97122323a833111fb21d3cd88b412756aa4770ec7b",
+    "ORCUS-H20-W92-ABBA-MOUSE-BENCH.exe": "42f280cbef46b94ae45098a73582c1cb425ad4ae8a973bb5bd27ec82e2cad842",
+    "README.md": "5fbe03f61ecae0b1583e9f6440e9662862f78f992d86a506cdf0b5ae21ea796e",
+    "abba.py": "675fdad5cee447984c506c779e3810af50fc77091cea9af392a7c1ef2efae2d4",
+    "abba_analysis.py": "453bf48643bc7789f94e5d2873da78a11fd1bfac070281391cc9bdd2f075e8ca",
+    "abba_faults.py": "970846dde2872dc7755b9a21877d562cfe252f1f9b485202fdecb29e12a6a145",
+    "gate92_safety.py": "69bd21525d0f6c1a9d3290cee69a18cd3528f01d559259b01247f904fa29ff49",
+    "normal92.py": "a79559f931801b2f3d3d309db46a4c1f9e9297f375eb609e2868b5fde4b20b63",
+    "verification.json": "b0afd1db467f38e4ba245f9505f8d66d8ad72047bceaaa5baadcbf40720b72f3"
+  },
+  "gate_b": [
+    54,
+    56
+  ],
+  "hardware_tested": false,
+  "max_experimental_frames": 32,
+  "mode_allowlist": [
+    0,
+    1,
+    11,
+    13,
+    15,
+    17,
+    19
+  ],
+  "model_only": true,
+  "motion_observation": "before B and before SPI burst OR 64/74/84us pre-burst triplet",
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W92-ABBA-MOUSE-BENCH.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "42f280cbef46b94ae45098a73582c1cb425ad4ae8a973bb5bd27ec82e2cad842"
+  },
+  "receiver_changed": false,
+  "sensorlock_verified": false,
+  "spi_read": 91
+}

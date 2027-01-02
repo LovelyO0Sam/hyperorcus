@@ -1,0 +1,16 @@
+{
+  "hex_sha256": "bf78bde230466e209d44c5339dfb91be8cbf584c808011c574a3bdaa21413dcb",
+  "cycles": 10,
+  "frames": 185064,
+  "decoded": 185064,
+  "errors": 0,
+  "wraps": [
+    8,
+    2,
+    6,
+    0
+  ],
+  "retry_count": 3,
+  "all_stopped": true,
+  "hz": 7983.051902931926
+}

@@ -1,0 +1,5 @@
+Read-only sample rejected: 未确认 W75 响应；设备忙、拒绝或版本不符。不会自动重复命令。
+Read-only sample rejected: 未确认 W75 响应；设备忙、拒绝或版本不符。不会自动重复命令。
+Read-only sample rejected: 未确认 W75 响应；设备忙、拒绝或版本不符。不会自动重复命令。
+Read-only sample rejected: 未确认 W75 响应；设备忙、拒绝或版本不符。不会自动重复命令。
+TARGET=87 TIMER_N=16384 TIMER_LAST=89 SPI_MIN=91 SPI_LAST=99 SPI_MAX=103 SPI_N=255 REJECT=0 WRITES=2190 RESTORED=115

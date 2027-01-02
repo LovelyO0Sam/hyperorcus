@@ -1,0 +1,32 @@
+{
+  "model_only": true,
+  "control": [
+    {
+      "radio": false,
+      "initial_us": 28,
+      "final_us": 30.0
+    },
+    {
+      "radio": false,
+      "initial_us": 36,
+      "final_us": 34.9375
+    },
+    {
+      "radio": true,
+      "initial_us": 28,
+      "final_us": 30.0
+    },
+    {
+      "radio": true,
+      "initial_us": 36,
+      "final_us": 34.9375
+    }
+  ],
+  "irq418_instructions": [
+    31,
+    29,
+    28
+  ],
+  "relay_read": true,
+  "relay_control_denied": true
+}

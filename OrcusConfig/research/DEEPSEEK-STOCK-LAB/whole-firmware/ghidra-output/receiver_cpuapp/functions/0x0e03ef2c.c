@@ -1,0 +1,27 @@
+
+undefined4 FUN_0e03ef2c(undefined1 param_1,undefined1 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  undefined2 local_10;
+  undefined2 local_e;
+  undefined2 uStack_c;
+  undefined1 local_a;
+  undefined1 local_9;
+  undefined4 uStack_8;
+  
+  if (*(char *)(DAT_0e03ef5c + 4) == '\0') {
+    uVar1 = 1;
+  }
+  else {
+    local_10 = 0x301;
+    local_e = (undefined2)param_3;
+    uStack_c = (undefined2)((uint)param_3 >> 0x10);
+    local_a = param_1;
+    local_9 = param_2;
+    uStack_8 = param_3;
+    uVar1 = FUN_0e042948(&local_10,8);
+  }
+  return uVar1;
+}
+

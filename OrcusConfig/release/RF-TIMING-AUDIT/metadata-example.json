@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "clock_basis": "common_monotonic_capture_relative",
+  "time_unit": "us",
+  "timestamp_semantics": {
+    "sof": "sof_start",
+    "host_in": "bus_in_start",
+    "ready": "report_ready",
+    "data_ack": "bus_ack_end"
+  },
+  "all_motion_in_observed": true,
+  "trace_kind": "synthetic",
+  "port": "demo-port",
+  "clock_id": "test-clock",
+  "trial_margin_us": 10,
+  "timestamp_uncertainty_us": "0.05"
+}

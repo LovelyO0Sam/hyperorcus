@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W263-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W263 0x024B. Paired marker timing and late SPI recovery for wired SOF and Crystal ACK. Experimental offline build. Manual 8 kHz arm. Optical exposure and end-to-end latency unverified. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W263-LAB\\W263.hex",
+    "label": "W263-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W263-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

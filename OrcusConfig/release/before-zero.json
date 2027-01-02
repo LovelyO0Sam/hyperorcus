@@ -1,0 +1,74 @@
+{
+  "saved": {
+    "valid": true,
+    "settings": {
+      "fps": 255,
+      "lock": 0,
+      "lead": 1,
+      "custom": [
+        50,
+        1,
+        1
+      ],
+      "smoothing": 1,
+      "tracking": 0,
+      "motion_path": 1,
+      "abs_motion": 0,
+      "optical_click": 0
+    }
+  },
+  "record": "534c5a320501ff00320101020100c15c",
+  "fps": {
+    "requested": 255,
+    "applied": 255,
+    "pending": false,
+    "recipe": {
+      "unit": 50,
+      "slow": 1,
+      "fast": 1
+    },
+    "readback": {
+      "unit": 50,
+      "slow": 1,
+      "fast": 1
+    },
+    "readback_valid": true,
+    "readback_matches": true
+  },
+  "smoothing": {
+    "requested": "reduced",
+    "pending": false,
+    "verified": true,
+    "failed": false,
+    "register_value": 2
+  },
+  "lock": {
+    "enabled": false,
+    "lead_us": 1,
+    "effective_lead_us": 1
+  },
+  "path": "direct",
+  "tracking": {
+    "enabled": false
+  },
+  "debounce": [
+    {
+      "pre": 0,
+      "post": 2,
+      "plock": 0,
+      "relock": 10
+    },
+    {
+      "pre": 0,
+      "post": 2,
+      "plock": 0,
+      "relock": 10
+    },
+    {
+      "pre": 0,
+      "post": 2,
+      "plock": 20,
+      "relock": 20
+    }
+  ]
+}

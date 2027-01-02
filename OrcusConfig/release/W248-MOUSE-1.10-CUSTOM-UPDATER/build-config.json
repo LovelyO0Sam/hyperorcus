@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W248-MOUSE",
+  "note": "H20 8K 1.10 mouse only. W248 0x023D SOF and ACK validity guards. Manual 8 kHz arm. Offline validation only. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W248-LAB\\W248.hex",
+    "label": "W248-ADAPTIVE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W248-ADAPTIVE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

@@ -1,0 +1,15 @@
+{
+  "capture_cases": 5,
+  "irq_delay_us": 4,
+  "rf_rollover": true,
+  "started_stop": true,
+  "wired_phases": 125,
+  "ack_frames": 63,
+  "radio_shortened": 62,
+  "nominal_after_missing": true,
+  "stopped_recovery": true,
+  "pending_preserved": true,
+  "physical_tested": false,
+  "mouse": "ec1a429b9419ff1073c67f414c0eded7a515d9a7989373721f66163e81f751b2",
+  "receiver": "71768ba31fb74799e08fde5d4e1d149c401dd0219dad0a6774845668329ad8b1"
+}

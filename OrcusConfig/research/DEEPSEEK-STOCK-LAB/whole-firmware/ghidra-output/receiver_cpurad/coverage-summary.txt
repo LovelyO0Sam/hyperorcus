@@ -1,0 +1,7 @@
+program	receiver_cpurad.bin
+functions	1126
+instructions	31950
+instruction_bytes	82794
+instruction_bytes_outside_functions	10
+function_body_bytes	82784
+unresolved_code_references	0

@@ -1,0 +1,88 @@
+{
+  "release": "LOW-LATENCY-W7-R6",
+  "experimental": true,
+  "manual_only": true,
+  "hardware_flash_tested": false,
+  "physical_latency_measured": false,
+  "native_sensorlock": false,
+  "firmware": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "17e051d9ef9a951a7a9545928b1a3ae6866608bb066bb6d7830ff8bcbab16a71"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "38bc151c33ed81fb11e3b4733e1dfe7dfccf45fd43fd92a1bb0cce01d150410b"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "mouse_installer": {
+    "file": "ORCUS-H20-8K-W7-MOUSE-ONLY.exe",
+    "sha256": "b5e29a8a248313ae16ed4bfd10dcb161f0aa928316353787305e1fa9eb774095",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "receiver_installer": {
+    "file": "CRYSTAL-8K-R6-RECEIVER-ONLY.exe",
+    "sha256": "d0621a1fd28f77e0d40f59805d08000610d6b12a9cc5d5cba9e36f0423ff1523",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  },
+  "recoveries": {
+    "w5_mouse": {
+      "sha256": "0d5f400730c96f3796cef7a34434667648b3821de9569b6b2fca7ee356780516"
+    },
+    "r4_receiver": {
+      "sha256": "aa840b4dd147d82b410df1bd2aaa8842dc234fe5c8c7cae3a11d1429f81ec809"
+    }
+  },
+  "validation": {
+    "mouse": {
+      "address": "0xe08b40c",
+      "runtime": "0x23002af4",
+      "changed_bytes": 11,
+      "original": "4ff00303cdf800305ff00003cdf808300393d6f80130514d",
+      "candidate": "4ff00303cdf800305ff00003cde90233d6f80130dff84451",
+      "no_direct_interior_entry": true,
+      "stack_bytes": 56,
+      "local_record_bytes": 16,
+      "baseline_sha256": "0da0cda2bad6f3524c53c8d7b1c07732a423ba952d5d0423d6011a747b017298",
+      "hex_sha256": "17e051d9ef9a951a7a9545928b1a3ae6866608bb066bb6d7830ff8bcbab16a71",
+      "cases": 2304,
+      "saved_instructions": 1,
+      "lifecycle": 32,
+      "nested": 96
+    },
+    "receiver": {
+      "address": "0xe0c3c74",
+      "runtime": "0x23001958",
+      "changed_bytes": 7,
+      "original": "4ff00303cdf800305ff00003cdf8083003933368",
+      "candidate": "4ff00303cdf800305ff00003cde90233d6f80030",
+      "no_direct_interior_entry": true,
+      "stack_bytes": 56,
+      "local_record_bytes": 16,
+      "baseline_sha256": "072e81782326363d59ed5f7eb71c51255538cbe12e080806017ca72ba97c82fd",
+      "hex_sha256": "38bc151c33ed81fb11e3b4733e1dfe7dfccf45fd43fd92a1bb0cce01d150410b",
+      "cases": 2304,
+      "saved_instructions": 1,
+      "lifecycle": 24,
+      "nested": 96
+    },
+    "rf_cases": 88
+  }
+}

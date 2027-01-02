@@ -1,0 +1,19 @@
+{
+  "direct_cases": 600,
+  "interleave_cases": 225,
+  "extra_direct_instructions": [
+    -12,
+    0
+  ],
+  "stock_reads": 6,
+  "bad_clock_auto_reacquire": true,
+  "usb_submit_R33_R37": [
+    41,
+    29
+  ],
+  "manual_stop_no_tag": 255,
+  "ordinary": 208,
+  "submit": 144,
+  "endpoints": 150,
+  "physical_tested": false
+}

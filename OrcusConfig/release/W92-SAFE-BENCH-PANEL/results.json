@@ -1,0 +1,292 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "results": [
+    {
+      "case": "no_sof",
+      "pre": [
+        1,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "final": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "frames": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "started": [],
+      "restored": true,
+      "ownership": 0,
+      "period": 115
+    },
+    {
+      "case": "late_first",
+      "pre": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        3
+      ],
+      "final": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "frames": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "started": [],
+      "restored": true,
+      "ownership": 0,
+      "period": 115
+    },
+    {
+      "case": "late_second",
+      "pre": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        3
+      ],
+      "final": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "frames": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "started": [
+        "c041"
+      ],
+      "restored": true,
+      "ownership": 0,
+      "period": 115
+    },
+    {
+      "case": "late64",
+      "pre": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        3
+      ],
+      "final": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "frames": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "started": [
+        "c041",
+        "c040"
+      ],
+      "restored": true,
+      "ownership": 0,
+      "period": 115
+    },
+    {
+      "case": "missing_first_end",
+      "pre": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        3
+      ],
+      "final": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "frames": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "started": [
+        "c041"
+      ],
+      "restored": true,
+      "ownership": 0,
+      "period": 115
+    },
+    {
+      "case": "missing_second_end",
+      "pre": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        3
+      ],
+      "final": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "frames": 0,
+      "histogram": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "started": [
+        "c041",
+        "c040"
+      ],
+      "restored": true,
+      "ownership": 0,
+      "period": 115
+    }
+  ]
+}

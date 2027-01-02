@@ -24,7 +24,8 @@
   "real_pipeline": 4,
   "sync_fail": 1,
   "legacy": 4,
+  "legacy_guards": 7,
   "vector421": "0xe08737d",
   "spi_start": "18f066ba",
-  "sha256": "c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b"
+  "sha256": "21997f2b4568d879945b24b38a832076a0a8fea8b5521a08c0adb3fbfbc7f58d"
 }

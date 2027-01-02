@@ -1,0 +1,1 @@
+ORCUS H20 37B0:0042 mouse only. W127 verified wired rollback, Read127.exe status checks schema 0x0127. STOCK-mouse.exe is the manufacturer fallback. Check hashes and power first. Do not unplug or use on receiver.

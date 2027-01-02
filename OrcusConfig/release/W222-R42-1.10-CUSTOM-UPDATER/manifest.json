@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "target": "ORCUS H20 8K Mouse W222 / Crystal 8K Receiver R42 wireless 8K optimized candidates",
+  "base_stock": "official ORCUS/Crystal 1.10",
+  "build_type": "community experimental",
+  "provenance": "local build using the upstream 1.10 updater's own packaging components and local firmware candidates",
+  "source_installers_modified": false,
+  "updater_copies_modified": true,
+  "authenticode_signed": false,
+  "hardware_validation": "not performed in this build",
+  "device_compatibility": "requires validation on target hardware",
+  "automatic_flash": false,
+  "build_hash": "changes between rebuilds because the upstream packer generates fresh salt and IV",
+  "updater_engine": "upstream 1.10 FirmwareUpdate 5.0.0.9 assembly; .text/.sdata/.reloc unchanged",
+  "packaging_implementation": "upstream XviProtect + ZipHelper invoked by UpdaterPackager.cs; HSTXVI01 replaced via Win32 UpdateResourceW",
+  "packages": {
+    "mouse": {
+      "file": "ORCUS-H20-W222-MOUSE-ONLY.exe",
+      "sha256": "0d5d930b2918b6e7172a84b25a1b351b3b006ebecbefb56b16b721268e08155e",
+      "bytes": 1254400,
+      "resource_sha256": "1003c27a17aba4b308d38da8ece03e711e6dedddcc29facaa569c77f35a5b0a3",
+      "resource_bytes": 717393,
+      "resource_changed": true,
+      "host_blob_sha256": "1003c27a17aba4b308d38da8ece03e711e6dedddcc29facaa569c77f35a5b0a3",
+      "salt": "c3e7a117936df9e14f9f23ac4544d684",
+      "meta_model": "LAMZU ORCUS H20 8K",
+      "meta_fw": "00.00.01.10",
+      "meta_files": "1.hex",
+      "zip_members": [
+        "Config.ini",
+        "1.hex",
+        "logo.ico",
+        "XVI.meta"
+      ],
+      "zip_password": "QGjQfuAsGYIizy7XUFYoI3MR+kCl6QItMYZpAmZFAkM=",
+      "config_title": "LAMZU ORCUS H20 8K Mouse W222 WIRELESS 8K EXPERIMENTAL UPDATER",
+      "factory_mode": "0",
+      "firmware_slots": {
+        "FWFile": "1.hex",
+        "FWFile2": ""
+      },
+      "payloads": [
+        {
+          "member": "1.hex",
+          "role": "W222-CPURAD",
+          "plaintext_sha256": "0741034c19361eb54de1b829d8a759761c0bf07995c7f2bbef9f31e95b9a5673",
+          "plaintext_bytes": 495249,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac_ok": true,
+          "encrypted_sha256": "5dcbe30a40b87a75569e65cd313a47fd1ed1ed7e96e030f62b41da011ec5112b"
+        }
+      ],
+      "updater_launcher_sections_unchanged": {
+        ".text": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+        ".sdata": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3",
+        ".reloc": "89426bc0702f8be06b2cc17fa232dd22769a7dd2e6c8697cf3c91c8a29317793"
+      },
+      "source_extractor_verified": true,
+      "authenticode_signed": false,
+      "official_installer": "LAMZU ORCUS H20 8K Mouse 00.00.01.10 Fac 37B0 0042 37B0 0043 1 20261207_14_16_16.exe",
+      "official_installer_sha256": "a0a1d69f7ed81afe9b389ae91c44cdfa1cc9dc9d8e65c81fcecd75ce8e31818f",
+      "firmware": [
+        {
+          "member": "1.hex",
+          "role": "W222-CPURAD",
+          "sha256": "0741034c19361eb54de1b829d8a759761c0bf07995c7f2bbef9f31e95b9a5673",
+          "bytes": 495249
+        }
+      ],
+      "launcher_mode": "official 1.10 updater in explicit Lab mode",
+      "automatic_flash": false,
+      "build_type": "community experimental",
+      "hardware_validation": "not performed in this build"
+    },
+    "receiver": {
+      "file": "CRYSTAL-8K-R42-RECEIVER-ONLY.exe",
+      "sha256": "10298032d9b53601ab2861027e55a5108075a65213e180c9881ffa47a773d895",
+      "bytes": 1143808,
+      "resource_sha256": "73c4f913c408b60b60ae3ea73ae4f8c4b8848c8fd494049b55f5bfde48614573",
+      "resource_bytes": 606913,
+      "resource_changed": true,
+      "host_blob_sha256": "73c4f913c408b60b60ae3ea73ae4f8c4b8848c8fd494049b55f5bfde48614573",
+      "salt": "bfbdce5d4dca495527fb298042952db7",
+      "meta_model": "LAMZU Crystal 8K",
+      "meta_fw": "00.00.01.10",
+      "meta_files": "1.hex|2.hex",
+      "zip_members": [
+        "Config.ini",
+        "1.hex",
+        "2.hex",
+        "logo.ico",
+        "XVI.meta"
+      ],
+      "zip_password": "T5ztTkO6/LclqjCZH3cO+Atw+YhEtVhRGZ4KwUwN4/Y=",
+      "config_title": "LAMZU Crystal 8K Receiver R42 WIRELESS 8K EXPERIMENTAL UPDATER",
+      "factory_mode": "0",
+      "firmware_slots": {
+        "FWFile": "1.hex",
+        "FWFile2": "2.hex"
+      },
+      "payloads": [
+        {
+          "member": "1.hex",
+          "role": "CPUAPP-1.10",
+          "plaintext_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+          "plaintext_bytes": 121267,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac_ok": true,
+          "encrypted_sha256": "0bcfeb2f7283cc77987f9a8fafe1df293564b4b358aa2b369605d948b05ed046"
+        },
+        {
+          "member": "2.hex",
+          "role": "R42-CPURAD",
+          "plaintext_sha256": "214218a288a8c68f2b58df67d8dffc175557140a703d19ccf92b52520b7da0f0",
+          "plaintext_bytes": 263337,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac_ok": true,
+          "encrypted_sha256": "fe8ac57621a06f8a3aa3287dbb52b2c3ffa0a334595233f3cebbe7a2b833d6d1"
+        }
+      ],
+      "updater_launcher_sections_unchanged": {
+        ".text": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+        ".sdata": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3",
+        ".reloc": "89426bc0702f8be06b2cc17fa232dd22769a7dd2e6c8697cf3c91c8a29317793"
+      },
+      "source_extractor_verified": true,
+      "authenticode_signed": false,
+      "official_installer": "LAMZU Crystal 8K Receiver 00.00.01.10 Fac 37B0 0036 37B0 0037 2 20261207_14_17_42.exe",
+      "official_installer_sha256": "5d4f40cf70d5bce7d9b16dcfc8b3dd87eeea207fe75429e8b606b29047a5df1f",
+      "firmware": [
+        {
+          "member": "1.hex",
+          "role": "CPUAPP-1.10",
+          "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+          "bytes": 121267
+        },
+        {
+          "member": "2.hex",
+          "role": "R42-CPURAD",
+          "sha256": "214218a288a8c68f2b58df67d8dffc175557140a703d19ccf92b52520b7da0f0",
+          "bytes": 263337
+        }
+      ],
+      "launcher_mode": "official 1.10 updater in explicit Lab mode",
+      "automatic_flash": false,
+      "build_type": "community experimental",
+      "hardware_validation": "not performed in this build"
+    }
+  },
+  "not_included": [
+    "mouse CPUAPP binary (not present in the upstream 1.10 mouse installer)",
+    "hardware validation results"
+  ]
+}

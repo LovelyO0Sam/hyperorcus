@@ -1,0 +1,36 @@
+{
+  "patch": {
+    "changed_bytes": 22,
+    "start": "0xe07ef64",
+    "span_bytes": 36,
+    "direct_interior_entries": 0,
+    "entry_pointer": "0xe07f2e4",
+    "queue_layout_unchanged": true
+  },
+  "parent_sha256": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e",
+  "schema": "0x0113",
+  "schema_patch": {
+    "address": "0xe08616c",
+    "prior": "40f21210",
+    "now": "40f21310",
+    "changed_bytes": 1
+  },
+  "normal_queue_cases": 512,
+  "native_purge_tcb_status": "0xffffffdd",
+  "stock_overflow_policy": "unchanged 8 slots; ninth purges",
+  "native_callback_abi": "same pointer, data, stack location, masks and NZCV; private worker r4 no longer caches global pointer",
+  "old": {
+    "cases": 48,
+    "stale_callbacks": 48,
+    "reacquired_after_valid": 0
+  },
+  "new": {
+    "cases": 48,
+    "stale_callbacks": 0,
+    "reacquired_after_valid": 48
+  },
+  "known_limitation": "stock notification queue still repeats the latest sample under backlog; this patch only fixes canceled/failed get, not sample buffering or exposure feedback",
+  "hardware_tested": false,
+  "physical_io": false,
+  "candidate_sha256": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137"
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W233-MOUSE",
+  "note": "W233 仅鼠标 CPURAD，驱动 1.18，有线 8K 固定脉宽实验。未实机验证，不能确认曝光控制。保留 W232 回退。",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\W233.hex",
+    "label": "W233",
+    "title": "LAMZU ORCUS H20 8K Mouse W233 EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

@@ -1,0 +1,10 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "default_off": true,
+  "invalid_control_cases": 32,
+  "lifecycle_cases": 2,
+  "max_start_opportunities": 16384,
+  "no_control_mmio": true,
+  "stop_wired_transition": true
+}

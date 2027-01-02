@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W262-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W262 0x024a. Hotfix for W261: the wrap-aware deadline guard loaded the timer base into r7, which the takeover ISR does not save (push {r0-r6,lr}) - enabling SensorLock corrupted the interrupted firmware context and hardfaulted the mouse within one tick (driver 诊断命令发送失败, cursor frozen). W262 restores r5 (inside the save set, field-proven by W256-W260); skip-advance semantics unchanged and a poisoned-r7..r11 regression now guards every guard case. Experimental, offline tests only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W262-LAB\\W262.hex",
+    "label": "W262-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W262-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

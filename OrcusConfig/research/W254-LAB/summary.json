@@ -1,0 +1,549 @@
+{
+  "sha256": {
+    "firmware": "a915fc1c2d947646833897d5d939f77b4468bef4d9b02fe21c830386595f58cb",
+    "driver": "96a4162998950511179b9e1b8e75397fbfc6261642f7d14ff3feaf8a43a3e552",
+    "updater": "9a46a7f290a614f649bf1f96d1576f87686f90d4d477e00852e4b3c3f0da3785"
+  },
+  "results": {
+    "stress24": {
+      "W253": {
+        "all": {
+          "warm_samples": 9576,
+          "warm_empty": 16,
+          "warm_multi": 20,
+          "samples": 19200,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 4788,
+          "warm_empty": 8,
+          "warm_multi": 10,
+          "samples": 9600,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 4788,
+          "warm_empty": 8,
+          "warm_multi": 10,
+          "samples": 9600,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 99,
+        "worst_sd": 4.75,
+        "median_age": 29.2
+      },
+      "W254": {
+        "all": {
+          "warm_samples": 9576,
+          "warm_empty": 5,
+          "warm_multi": 11,
+          "samples": 19200,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 4788,
+          "warm_empty": 3,
+          "warm_multi": 6,
+          "samples": 9600,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 4788,
+          "warm_empty": 2,
+          "warm_multi": 5,
+          "samples": 9600,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 44,
+        "worst_sd": 5.61,
+        "median_age": 37.53
+      }
+    },
+    "stress40": {
+      "W253": {
+        "all": {
+          "warm_samples": 9576,
+          "warm_empty": 14,
+          "warm_multi": 20,
+          "samples": 19200,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 4788,
+          "warm_empty": 8,
+          "warm_multi": 11,
+          "samples": 9600,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 4788,
+          "warm_empty": 6,
+          "warm_multi": 9,
+          "samples": 9600,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 114,
+        "worst_sd": 4.33,
+        "median_age": 29.16
+      },
+      "W254": {
+        "all": {
+          "warm_samples": 9576,
+          "warm_empty": 5,
+          "warm_multi": 11,
+          "samples": 19200,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 4788,
+          "warm_empty": 3,
+          "warm_multi": 6,
+          "samples": 9600,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 4788,
+          "warm_empty": 2,
+          "warm_multi": 5,
+          "samples": 9600,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 48,
+        "worst_sd": 5.44,
+        "median_age": 37.53
+      }
+    },
+    "nominal": {
+      "W253": {
+        "all": {
+          "warm_samples": 3192,
+          "warm_empty": 2,
+          "warm_multi": 6,
+          "samples": 6400,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 1596,
+          "warm_empty": 1,
+          "warm_multi": 3,
+          "samples": 3200,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 1596,
+          "warm_empty": 1,
+          "warm_multi": 3,
+          "samples": 3200,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 44,
+        "worst_sd": 4.22,
+        "median_age": 28.07
+      },
+      "W254": {
+        "all": {
+          "warm_samples": 3192,
+          "warm_empty": 0,
+          "warm_multi": 2,
+          "samples": 6400,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 1596,
+          "warm_empty": 0,
+          "warm_multi": 1,
+          "samples": 3200,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 1596,
+          "warm_empty": 0,
+          "warm_multi": 1,
+          "samples": 3200,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 10,
+        "worst_sd": 4.74,
+        "median_age": 36.78
+      }
+    },
+    "fixed": {
+      "W253": {
+        "all": {
+          "warm_samples": 3192,
+          "warm_empty": 36,
+          "warm_multi": 34,
+          "samples": 6400,
+          "empty": 70,
+          "multi": 70
+        },
+        "wired": {
+          "warm_samples": 1596,
+          "warm_empty": 18,
+          "warm_multi": 17,
+          "samples": 3200,
+          "empty": 35,
+          "multi": 35
+        },
+        "wireless": {
+          "warm_samples": 1596,
+          "warm_empty": 18,
+          "warm_multi": 17,
+          "samples": 3200,
+          "empty": 35,
+          "multi": 35
+        },
+        "last_slip": 1199,
+        "worst_sd": 37.25,
+        "median_age": 63.28
+      },
+      "W254": {
+        "all": {
+          "warm_samples": 3192,
+          "warm_empty": 36,
+          "warm_multi": 34,
+          "samples": 6400,
+          "empty": 70,
+          "multi": 70
+        },
+        "wired": {
+          "warm_samples": 1596,
+          "warm_empty": 18,
+          "warm_multi": 17,
+          "samples": 3200,
+          "empty": 35,
+          "multi": 35
+        },
+        "wireless": {
+          "warm_samples": 1596,
+          "warm_empty": 18,
+          "warm_multi": 17,
+          "samples": 3200,
+          "empty": 35,
+          "multi": 35
+        },
+        "last_slip": 1199,
+        "worst_sd": 37.25,
+        "median_age": 63.28
+      }
+    },
+    "independent": {
+      "W253": {
+        "all": {
+          "warm_samples": 15960,
+          "warm_empty": 18,
+          "warm_multi": 46,
+          "samples": 32000,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 7980,
+          "warm_empty": 9,
+          "warm_multi": 23,
+          "samples": 16000,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 7980,
+          "warm_empty": 9,
+          "warm_multi": 23,
+          "samples": 16000,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 166,
+        "worst_sd": 5.84,
+        "median_age": 25.64
+      },
+      "W254": {
+        "all": {
+          "warm_samples": 15960,
+          "warm_empty": 6,
+          "warm_multi": 14,
+          "samples": 32000,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 7980,
+          "warm_empty": 3,
+          "warm_multi": 6,
+          "samples": 16000,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 7980,
+          "warm_empty": 3,
+          "warm_multi": 8,
+          "samples": 16000,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 54,
+        "worst_sd": 6.5,
+        "median_age": 34.2
+      }
+    },
+    "transient": {
+      "W253": {
+        "all": {
+          "warm_samples": 9576,
+          "warm_empty": 16,
+          "warm_multi": 20,
+          "samples": 19200,
+          "empty": 19,
+          "multi": 19
+        },
+        "wired": {
+          "warm_samples": 4788,
+          "warm_empty": 8,
+          "warm_multi": 10,
+          "samples": 9600,
+          "empty": 10,
+          "multi": 10
+        },
+        "wireless": {
+          "warm_samples": 4788,
+          "warm_empty": 8,
+          "warm_multi": 10,
+          "samples": 9600,
+          "empty": 9,
+          "multi": 9
+        },
+        "last_slip": 568,
+        "worst_sd": 19.35,
+        "median_age": 29.39
+      },
+      "W254": {
+        "all": {
+          "warm_samples": 9576,
+          "warm_empty": 5,
+          "warm_multi": 11,
+          "samples": 19200,
+          "empty": 14,
+          "multi": 14
+        },
+        "wired": {
+          "warm_samples": 4788,
+          "warm_empty": 3,
+          "warm_multi": 6,
+          "samples": 9600,
+          "empty": 6,
+          "multi": 6
+        },
+        "wireless": {
+          "warm_samples": 4788,
+          "warm_empty": 2,
+          "warm_multi": 5,
+          "samples": 9600,
+          "empty": 8,
+          "multi": 8
+        },
+        "last_slip": 536,
+        "worst_sd": 13.03,
+        "median_age": 37.58
+      }
+    },
+    "abrupt": {
+      "W253": {
+        "all": {
+          "warm_samples": 9576,
+          "warm_empty": 16,
+          "warm_multi": 20,
+          "samples": 19200,
+          "empty": 259,
+          "multi": 151
+        },
+        "wired": {
+          "warm_samples": 4788,
+          "warm_empty": 8,
+          "warm_multi": 10,
+          "samples": 9600,
+          "empty": 130,
+          "multi": 32
+        },
+        "wireless": {
+          "warm_samples": 4788,
+          "warm_empty": 8,
+          "warm_multi": 10,
+          "samples": 9600,
+          "empty": 129,
+          "multi": 119
+        },
+        "last_slip": 1193,
+        "worst_sd": 37.38,
+        "median_age": 29.92
+      },
+      "W254": {
+        "all": {
+          "warm_samples": 9576,
+          "warm_empty": 5,
+          "warm_multi": 11,
+          "samples": 19200,
+          "empty": 23,
+          "multi": 17
+        },
+        "wired": {
+          "warm_samples": 4788,
+          "warm_empty": 3,
+          "warm_multi": 6,
+          "samples": 9600,
+          "empty": 12,
+          "multi": 10
+        },
+        "wireless": {
+          "warm_samples": 4788,
+          "warm_empty": 2,
+          "warm_multi": 5,
+          "samples": 9600,
+          "empty": 11,
+          "multi": 7
+        },
+        "last_slip": 587,
+        "worst_sd": 19.05,
+        "median_age": 37.94
+      }
+    },
+    "mixed": {
+      "W253": {
+        "all": {
+          "warm_samples": 38304,
+          "warm_empty": 31,
+          "warm_multi": 70,
+          "samples": 76800,
+          "empty": 93,
+          "multi": 51
+        },
+        "wired": {
+          "warm_samples": 19152,
+          "warm_empty": 18,
+          "warm_multi": 37,
+          "samples": 38400,
+          "empty": 35,
+          "multi": 33
+        },
+        "wireless": {
+          "warm_samples": 19152,
+          "warm_empty": 13,
+          "warm_multi": 33,
+          "samples": 38400,
+          "empty": 58,
+          "multi": 18
+        },
+        "last_slip": 1094,
+        "worst_sd": 38.39,
+        "median_age": 27.87
+      },
+      "W254": {
+        "all": {
+          "warm_samples": 38304,
+          "warm_empty": 12,
+          "warm_multi": 34,
+          "samples": 76800,
+          "empty": 19,
+          "multi": 25
+        },
+        "wired": {
+          "warm_samples": 19152,
+          "warm_empty": 7,
+          "warm_multi": 19,
+          "samples": 38400,
+          "empty": 8,
+          "multi": 12
+        },
+        "wireless": {
+          "warm_samples": 19152,
+          "warm_empty": 5,
+          "warm_multi": 15,
+          "samples": 38400,
+          "empty": 11,
+          "multi": 13
+        },
+        "last_slip": 548,
+        "worst_sd": 15.9,
+        "median_age": 36.88
+      }
+    },
+    "long": {
+      "W253": {
+        "all": {
+          "warm_samples": 3192,
+          "warm_empty": 2,
+          "warm_multi": 6,
+          "samples": 124800,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 1596,
+          "warm_empty": 1,
+          "warm_multi": 3,
+          "samples": 62400,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 1596,
+          "warm_empty": 1,
+          "warm_multi": 3,
+          "samples": 62400,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 56,
+        "worst_sd": 5.74,
+        "median_age": 25.95
+      },
+      "W254": {
+        "all": {
+          "warm_samples": 3192,
+          "warm_empty": 2,
+          "warm_multi": 4,
+          "samples": 124800,
+          "empty": 0,
+          "multi": 0
+        },
+        "wired": {
+          "warm_samples": 1596,
+          "warm_empty": 1,
+          "warm_multi": 2,
+          "samples": 62400,
+          "empty": 0,
+          "multi": 0
+        },
+        "wireless": {
+          "warm_samples": 1596,
+          "warm_empty": 1,
+          "warm_multi": 2,
+          "samples": 62400,
+          "empty": 0,
+          "multi": 0
+        },
+        "last_slip": 33,
+        "worst_sd": 6.64,
+        "median_age": 34.22
+      }
+    }
+  }
+}

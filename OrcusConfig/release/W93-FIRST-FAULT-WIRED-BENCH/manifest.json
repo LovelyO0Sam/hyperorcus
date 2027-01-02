@@ -1,0 +1,95 @@
+{
+  "abba_schedule": [
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54
+  ],
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "4b83f9d780742ed10613387261500d1701f0d674caaec0164e490cad67eb367f"
+    }
+  },
+  "automatic_flash": false,
+  "based_on": "W92 independent bench; W86 prior daily baseline untouched",
+  "compare_gap_us": [
+    37,
+    35
+  ],
+  "enabled_by_default": false,
+  "files": {
+    "GateBench93.cs": "a0debaba81b8e6d97bd12ce07776e7ef6c36a64fc99d7fe87fe3fdf3ec2ff5c5",
+    "GateBench93.exe": "5798dfdacac55ddb4a40a03956e926c3410f6ab0914397943b585363778801c4",
+    "NativeProtocol93.cs": "6ba6a77165dd5c5ecffadb88bacf73ecb7a869ed499149ca8acf7fdc4a7d3f1d",
+    "ORCUS-H20-W93-FIRST-FAULT-MOUSE-BENCH.exe": "ddb10a0b4bde72e390e67346d380cf6420d68c3796df826ee0328cffb3dc3d88",
+    "README.md": "210fbb3114d5fe3d7a22d17fb4a2aba7888a9a39cb23b6ae738710cb2fca39e2",
+    "abba93.py": "a6399f20879344581a615c04b28b6d065287fdf6a7b52eee85ac0431532835d5",
+    "fault93.py": "d446eb28673c204a52aa18915df3ed633bcba7f2106ab47abf4da6b95ddc0b5a",
+    "gate93_safety.py": "39a3ede7915d2b6621dc2f2e305f02afb6466236f36a41fe5864f8d1f7505a0d",
+    "normal93.py": "87ea403ab20908457868ddac08b3aeaec7a92e23ee04eb2bd633bbe51243735c",
+    "trace93-results.json": "69a452be5a2a63399b0e9aa2eaae50a905f8d071aead89f954d71217356d424d",
+    "trace93.py": "af7776f0021236ec04c1dfe3d805e5caa8d34e4a85665dd370e29ecb9010e50a",
+    "verification.json": "c9ed55be09a0d1a13e5addda78849bef9adb9cd5fb1233469a31118b099abff9",
+    "verify93.py": "5fc6a84d076a946a3d045a9e08e7592cc4b70edfeb5c9e8d6191ae1062137cf0"
+  },
+  "gate_b": [
+    54,
+    56
+  ],
+  "hardware_tested": false,
+  "max_experimental_frames": 32,
+  "mode_allowlist": [
+    0,
+    1,
+    11,
+    13,
+    15,
+    17,
+    19
+  ],
+  "model_only": true,
+  "motion_observation": "before B and before SPI burst OR 64/74/84us pre-burst triplet",
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W93-FIRST-FAULT-MOUSE-BENCH.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "ddb10a0b4bde72e390e67346d380cf6420d68c3796df826ee0328cffb3dc3d88"
+  },
+  "receiver_changed": false,
+  "sensorlock_verified": false,
+  "spi_read": 91
+}

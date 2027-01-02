@@ -1,0 +1,36 @@
+{
+  "experiment": "W16 wired only; minimal stock 0.0.1.9 branch, not W15 feature set",
+  "hardware_tested": false,
+  "physical_exposure_verified": false,
+  "default_enabled": false,
+  "receiver_modified": false,
+  "source_stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+  "verified_native_recipe_checks": {
+    "spi_cases": 96,
+    "recipe_abi_cases": 42,
+    "downshift_sites": 14
+  },
+  "remaining_pool_total": 2442,
+  "candidate_hex_sha256": "3fe9f1853b4ea686013b65a14a526f54df6f03edd5596aa466681b8918afd758",
+  "installer": {
+    "file": "ORCUS-H20-W16B-FRAMESYNC-EXPERIMENT-MOUSE-ONLY.exe",
+    "sha256": "10f3b75d15bd87aa9ddea4591c708017deb9bdac253aaa14bb35c7ee6c5ed527",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "files": {
+    "offline-tests.json": "62e3e956c1afa1058125c0521b64fcd3d7a9cc4ef2acc7dbe255c0a225d91c91",
+    "ORCUS-H20-W16B-FRAMESYNC-EXPERIMENT-MOUSE-ONLY.exe": "10f3b75d15bd87aa9ddea4591c708017deb9bdac253aaa14bb35c7ee6c5ed527",
+    "README.md": "0b279979abc4f615a4ecc96c8248e265ac53e51a7d55ab501d2754238f9e882d",
+    "RECOVERY-ORCUS-STOCK-MOUSE.exe": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "RECOVERY-W15-MOUSE-ONLY.exe": "5216d811a70bdac34324b608244b7bfad337f47fb4e4d9d53c77c4921ffa2ee2",
+    "W16-Control.exe": "cd68175bacf4eeeb2330f4c9b04b0d4cff4cad855d7f1a34ad93923cf60ffaaa",
+    "W16-EXPERIMENT-MOUSE.hex": "3fe9f1853b4ea686013b65a14a526f54df6f03edd5596aa466681b8918afd758",
+    "W16LabConsole.cs": "c9996be88cb9bfb5cc714eb7b35ceb5da7335180093ef79afb884e600a99d305"
+  }
+}

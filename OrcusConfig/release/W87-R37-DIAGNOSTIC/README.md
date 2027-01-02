@@ -1,0 +1,9 @@
+# W87/R37 PureSync evidence review (experimental)
+W87/R37 is based on the independently developed W87-R37-GATE-LAB snapshot and W86/R36. This snapshot does not modify the original Agent's directory or source. It includes the original paired RF timing experiment, default off; receiver CPUAPP remains stock. No true exposure lock, GPIO capture authorization or hardware IN token capture has been verified. No device accesses or flash are performed here.
+
+The upstream PureSync source configured two timed write stages and an Auto T_IN setting; its target hardware differs from ORCUS. The upstream author describes locked mode, USB port phase measurement and slip checks: https://github.com/shaiuxx/WLMouse-Beast-X-V2-PureSync
+See PURESYNC.md for the original W86 comparison and review.py for the stricter offline evidence contract.
+
+Important correction: the earlier gate_tin.py phase-only decision can accept the synthetic exposure event 10 us *before* gate B as a 115 us phase lag. The stricter review.py does not count phase congruence as causality; it requires positive absolute timing and an independently calibrated bound. Cross-epoch relationships require independent report/event association. The motion endpoint token, ready event and acknowledged report are matched by explicit IDs, not guessed from a USB completion. 124 phase bins and 16 synthetic scenarios verify the distinction. No true exposure phase is claimed.
+
+The legacy gate_tin.py is kept for reproducibility; never treat follows_b as hardware proof. review.py accepts common-clock CSV and outputs conservative evidence, not commands. Neither tool writes hardware. Optical sensor confirmation, independent photodiode/logic analyzer and USB bus timing are still required. W81/R31 is the last independently verified hardware baseline; recovery includes those exact files plus stock. Do not automatically flash an unverified experimental package.

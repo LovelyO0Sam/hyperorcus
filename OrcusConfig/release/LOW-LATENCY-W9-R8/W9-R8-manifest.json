@@ -1,0 +1,138 @@
+{
+  "release": "LOW-LATENCY-W9-R8",
+  "experimental": true,
+  "manual_only": true,
+  "hardware_flash_tested": false,
+  "physical_latency_measured": false,
+  "native_sensorlock": false,
+  "firmware": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "fce7594bdce9cbca6c3abb21b7e6434d31b15f01d6ebb4f9c616d62933c2727f"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "9154814e33cf6c4de16d00eff4d0a4fe3afeb05cbfa5f95e720b5dae700dd9b4"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "mouse_installer": {
+    "file": "ORCUS-H20-8K-W9-MOUSE-ONLY.exe",
+    "sha256": "51c137d1071c8a2a18b6530de46063cd98dcf49a862d12408b54923b354d4ddd",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "receiver_installer": {
+    "file": "CRYSTAL-8K-R8-RECEIVER-ONLY.exe",
+    "sha256": "4b8819e15173d5afbfe62c21197ada8a114cbd5be6ba1fbdfdf992f190d4cdd2",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  },
+  "recoveries": {
+    "w5_mouse": {
+      "sha256": "0d5f400730c96f3796cef7a34434667648b3821de9569b6b2fca7ee356780516"
+    },
+    "r4_receiver": {
+      "sha256": "aa840b4dd147d82b410df1bd2aaa8842dc234fe5c8c7cae3a11d1429f81ec809"
+    },
+    "w8_mouse": {
+      "sha256": "95b5343d8abd10c93ac35ef82499913c8d91292b1d748f5aa0f9eeba5f18758c"
+    },
+    "r7_receiver": {
+      "sha256": "03c919e58cc93ab6d27526ed76886eb4d515ac86a66486aa76948bc5770696de"
+    }
+  },
+  "validation": {
+    "mouse": {
+      "baseline_sha256": "0039fbea571ce23308fe338a6e99d5e61ae2a1e0cea0e827df970290ac231f70",
+      "hex_sha256": "fce7594bdce9cbca6c3abb21b7e6434d31b15f01d6ebb4f9c616d62933c2727f",
+      "changed_bytes": 9,
+      "native_lock_checks": 26,
+      "stable_slot_spacing": [
+        65,
+        33
+      ],
+      "guard_cases": 576,
+      "synthetic_us": {
+        "1": [
+          {
+            "adjusted": 251,
+            "mean_abs_trim_us": 0.555,
+            "mean_abs_error_us": 1.119,
+            "peak_error_us": 5
+          },
+          {
+            "adjusted": 234,
+            "mean_abs_trim_us": 0.238,
+            "mean_abs_error_us": 1.09,
+            "peak_error_us": 5
+          }
+        ],
+        "2": [
+          {
+            "adjusted": 253,
+            "mean_abs_trim_us": 0.552,
+            "mean_abs_error_us": 1.151,
+            "peak_error_us": 4
+          },
+          {
+            "adjusted": 223,
+            "mean_abs_trim_us": 0.225,
+            "mean_abs_error_us": 1.084,
+            "peak_error_us": 5
+          }
+        ],
+        "4": [
+          {
+            "adjusted": 270,
+            "mean_abs_trim_us": 0.593,
+            "mean_abs_error_us": 1.151,
+            "peak_error_us": 4
+          },
+          {
+            "adjusted": 217,
+            "mean_abs_trim_us": 0.221,
+            "mean_abs_error_us": 1.085,
+            "peak_error_us": 5
+          }
+        ],
+        "8": [
+          {
+            "adjusted": 279,
+            "mean_abs_trim_us": 0.604,
+            "mean_abs_error_us": 1.139,
+            "peak_error_us": 4
+          },
+          {
+            "adjusted": 214,
+            "mean_abs_trim_us": 0.215,
+            "mean_abs_error_us": 1.049,
+            "peak_error_us": 4
+          }
+        ]
+      }
+    },
+    "receiver": {
+      "baseline_sha256": "2da66a79833813b7af9256b3e1fa1e7ed13a5fcc24936e003797559067d5ade5",
+      "hex_sha256": "9154814e33cf6c4de16d00eff4d0a4fe3afeb05cbfa5f95e720b5dae700dd9b4",
+      "changed_bytes": 17,
+      "submit_cases": 144,
+      "lifecycle": 24,
+      "rf_cases": 88
+    }
+  }
+}

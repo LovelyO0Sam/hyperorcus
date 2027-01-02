@@ -1,0 +1,17 @@
+{
+  "sha256": "61fd1dec4247e74738846b1dc829c4e463bcb242329e9ac2d7fc7e4546b2963e",
+  "updater_sha256": "5718aa2ee616621f4e86725cb5ce89c87fcc1cdcc549071ecc2372f4f4c42f55",
+  "schema": "0x024a",
+  "driver": "OrcusH20Config-W262.exe",
+  "suites": {
+    "test_guard262": "30 semantic + r7-r11 poison matrix + disasm check ALL PASS",
+    "w261_repro": "shipped W261 hex: guard returns r7=0x5f9a3000 (poisoned 0xA5A5A5A5 clobbered)",
+    "test_rate262": "42 boundaries + 12 AB rows: W262 8000.0 Hz all profiles, skips=0 except contention=31",
+    "test262": "all green (recipes/motion/takeover/factory_equal/realign...) sha matches delivery",
+    "test_adaptive262": "PASS 100",
+    "test_lock262": "5 OK",
+    "test_kick262": "PASS 15 incl schema 0x4a02",
+    "byte_diff": "14 bytes vs W261 (guard register encodings + schema immediates), size 495249 unchanged"
+  },
+  "notes": "W262 hotfix: W261 guard used r7 (not in ISR save set push {r0-r6,lr}) -> enabling SensorLock hardfaulted the mouse within one tick. Restored r5 (field-proven W256-W260). Skip-advance semantics unchanged."
+}

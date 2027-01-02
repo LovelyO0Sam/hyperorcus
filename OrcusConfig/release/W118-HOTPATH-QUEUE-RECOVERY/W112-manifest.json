@@ -1,0 +1,77 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e"
+    }
+  },
+  "authorization_confirmed": false,
+  "automatic_flash": false,
+  "capture_enabled": false,
+  "device_access": false,
+  "expected_release_hex": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e",
+  "files": {
+    "ORCUS-H20-W112-HOTPATH-MOUSE.exe": "63e3535d9ea326887cb8ca1caa0c71fa3500e070d9e248ca867b0db3232c6e33",
+    "README.md": "2ee5df3cb3f8941183a286aed10d335495e76974c1dbaffab044ebd0d64f5c3f",
+    "Read112.cs": "97d10864b68426a565ef35b2ef7f3cf2d976655ef89bfcf2592a858572f15377",
+    "Read112.exe": "ac6eed7f03b384bee23ec60fccf776c5ea61f5d56b32d1057605eeee6efa72f8",
+    "W112-RELEASE.hex": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e",
+    "audit-test.log": "d901f8a079572fde943d0c57763645a0c3a61d3382b8c98999f5ce62147c0bb8",
+    "audit112.py": "a5b126b9b71a8bdc180bfcbadc62f36241fee932c3df62b18d25cea94b9b05a1",
+    "checks64.py": "bb76a3832d824ceee9862729ba122b1bae1c3501eabf67cd90fd583ec358e951",
+    "detail.bin": "1b85b2b11872c572baad29a04823d83ba1bc8f5a26cc66c1b8a1f2eef03bc948",
+    "diagnostic-regression.json": "1583d224e526708fe96a0c3989e6a7ab8c97538d6ae8d53f28fbc6600a314ff3",
+    "firmware.py": "d1f235bcdeb34e494d732dd8b56e245c7229b5719dcfc32295321ce59de5d8e8",
+    "host.log": "8fbd0af4bce95cc47821b983ec2b570ef96d05be15246f4adb2fcc77b642a3ed",
+    "lifecycle111.py": "0de4963761be83434b04e4e8e29535754e4717ab91b56e273856ef6164a5d326",
+    "mock.bin": "ab20e9024f97427ffa44aeb3fa5945b099ecc97e005d18b1f94f06f235590741",
+    "release112.py": "8719e50db03553e5f8b7d0f1fc1c7b9f04e79ab91938353f6257e28f783219c0",
+    "route-check.json": "042779e69723d6ef85f9465e83d3dbc1101bae4b4dcabd27fa0bb9f5e125a647",
+    "route_check.py": "1d63a00e089bf989e3edac4e349511cdc367ea8fd2867e20ca2248920311b661",
+    "samples.bin": "743e1e6d4e73d740acf2e3761a0d1c04f7ff43955916586492c8047da40c12dc",
+    "spi-regression.json": "74e2b3205d8a028c270539415241e2170b881551f0061c7ca04757d54c1a2c16",
+    "spi_regression.py": "721228f34de994eeb1ca03694eee027367fe65c223db70c0322bb982cd7d340b",
+    "unittest.log": "def740ee90d5aa3042369b60c7815973d855a50f8d218f5059637598540cae8e",
+    "usb-regression.json": "e2466ef5e9cd851f560d192e4425a0e21cdcae9b0b021dd5bc3ebcab55aa57d2",
+    "verification.json": "8d04505153bfd98a6b087df2f0db8f4a39a4e5b1a0c3eae7ac97b4f93482c394",
+    "verify111.py": "33e5e441d99a787e1a0173417b3f025d68653818bbf87df02a7d2ce06ee1c403",
+    "verify112.py": "8ac0ead750fa1c0c99891e7e9892a481be91ce42989c4664e473926e3f92165c"
+  },
+  "hardware_tested": false,
+  "host_readback": {
+    "file": "Read112.exe",
+    "offline_test_pass": true,
+    "schema": "0x0112",
+    "sha256": "ac6eed7f03b384bee23ec60fccf776c5ea61f5d56b32d1057605eeee6efa72f8"
+  },
+  "model_only": true,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W112-HOTPATH-MOUSE.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "63e3535d9ea326887cb8ca1caa0c71fa3500e070d9e248ca867b0db3232c6e33"
+  },
+  "receiver_changed": false,
+  "rollback": {
+    "folder": "W112-HOTPATH-RECOVERY",
+    "known_rollback": {
+      "file": "ORCUS-H20-W108-PARTIAL-MOUSE.exe",
+      "schema": "0x0108",
+      "sha256": "874db919082f921e309ada180d57e7eeca67d55e1537b242449b2a790a4d6762"
+    },
+    "manifest_sha256": "cf9ff7ab98b7a02760484159f8d6f597fcf684848cdbe37a1afef23ea3466e46",
+    "manufacturer": {
+      "file": "STOCK-mouse.exe",
+      "sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c"
+    }
+  },
+  "schema": "0x0112",
+  "scope": "two pre-CS acquire loads + aligned ordinary USB private stack init; W112 GET schema change only",
+  "sensorlock_verified": false,
+  "title": "ORCUS-H20-W112 HOTPATH WIRED"
+}

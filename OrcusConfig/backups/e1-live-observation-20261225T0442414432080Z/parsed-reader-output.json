@@ -1,0 +1,33 @@
+{
+  "device": {
+    "vid": "37B0",
+    "pid": "0042",
+    "usb_bcd": "0401",
+    "interface": 2,
+    "usage_page": "ffff",
+    "feature_bytes": 65,
+    "mode": "wired USB",
+    "native_version": "0.0.1.9",
+    "identity_query_matches_baseline": true,
+    "firmware_family": "ZERO beta10-compatible (not image attestation)"
+  },
+  "experiment": "E1 one-shot GPIO/GRTC",
+  "observation": {
+    "nonce": 392462073,
+    "before": 32393966,
+    "after": 32393967,
+    "width_ticks": 1,
+    "level": 1,
+    "gpio_direction": 188,
+    "pin_cnf": 12,
+    "pin_output": false,
+    "cnf_output": false,
+    "input_connected": true,
+    "clockpin": false,
+    "possible_input": true,
+    "frame_clock_verified": false
+  },
+  "host_request_ms": 31.1,
+  "host_request_time_is_not_motion_latency": true,
+  "frame_clock_verified": false
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W245-MOUSE",
+  "note": "W245 0x023A experimental, H20 8K 1.10 mouse only. Manual arm at 8 kHz. Adaptive gate assumes retained displacement during pause. Offline tests only. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W245-LAB\\W245.hex",
+    "label": "W245-SYNC-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W245-SYNC-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

@@ -1,0 +1,135 @@
+{
+  "images_sha256": {
+    "stock": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+    "W112": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e",
+    "W118": "aed6ff05a38aa90441ea62708ed9e7b726d0ec97e3c713b7c01f79cbe04195e7"
+  },
+  "each_image_cases": 192,
+  "compared_images": 3,
+  "total_transactions": 576,
+  "responses_and_profile_ram_and_save_count_equal": true,
+  "unique_command_pairs": [
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      26
+    ],
+    [
+      0,
+      133
+    ],
+    [
+      0,
+      135
+    ],
+    [
+      0,
+      154
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      1,
+      19
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      1,
+      128
+    ],
+    [
+      1,
+      129
+    ],
+    [
+      1,
+      130
+    ],
+    [
+      1,
+      132
+    ],
+    [
+      1,
+      136
+    ],
+    [
+      1,
+      137
+    ],
+    [
+      1,
+      138
+    ],
+    [
+      1,
+      139
+    ],
+    [
+      1,
+      141
+    ],
+    [
+      1,
+      143
+    ],
+    [
+      1,
+      147
+    ],
+    [
+      1,
+      148
+    ]
+  ],
+  "save_scheduling_stubbed": true,
+  "active_profile_apply_stubbed": true,
+  "profile_reset_not_tested": true,
+  "physical_hid": false,
+  "rf_native_relay_tested": false,
+  "sensor_cpimapping_measured": false
+}

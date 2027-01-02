@@ -1,0 +1,164 @@
+{
+  "bounded": {
+    "default_off": true,
+    "invalid_control_cases": 32,
+    "lifecycle_cases": 2,
+    "max_start_opportunities": 16384,
+    "model_only": true,
+    "no_control_mmio": true,
+    "physical_tested": false,
+    "stop_wired_transition": true
+  },
+  "normal": {
+    "callback_cases": 128,
+    "fallback_cases": 509,
+    "max_armed_stack": 72,
+    "max_default_off_stack": 32,
+    "max_stock_stack": 32,
+    "model_only": true,
+    "phase_accepted": 12,
+    "phase_cases": 864,
+    "physical_tested": false,
+    "recipes": {
+      "changed_recipe_abi_cases": 18,
+      "stock_0742_values_sorted": [
+        20,
+        37,
+        40
+      ],
+      "stock_spi_traces": 96
+    }
+  },
+  "prior_passive_pairing": {
+    "case_count": 10,
+    "cases": [
+      {
+        "accepted": true,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 6,
+        "synthetic_age": 0
+      },
+      {
+        "accepted": true,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 6,
+        "synthetic_age": 2
+      },
+      {
+        "accepted": true,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 6,
+        "synthetic_age": 8
+      },
+      {
+        "accepted": true,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 6,
+        "synthetic_age": 124
+      },
+      {
+        "accepted": false,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 6,
+        "synthetic_age": 125
+      },
+      {
+        "accepted": true,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 8,
+        "synthetic_age": 0
+      },
+      {
+        "accepted": true,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 8,
+        "synthetic_age": 2
+      },
+      {
+        "accepted": true,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 8,
+        "synthetic_age": 8
+      },
+      {
+        "accepted": true,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 8,
+        "synthetic_age": 124
+      },
+      {
+        "accepted": false,
+        "busy_after": 0,
+        "busy_at_callback": 1,
+        "busy_at_clear_instruction": 1,
+        "duplicate_count_unchanged": true,
+        "length": 8,
+        "synthetic_age": 125
+      }
+    ],
+    "hardware_tested": false,
+    "model_only": true
+  },
+  "ring": {
+    "model_only": true,
+    "native_rate": [
+      {
+        "compare": 43947,
+        "request_us": 0,
+        "ticks": 154
+      },
+      {
+        "compare": 115,
+        "request_us": 125,
+        "ticks": 8
+      },
+      {
+        "compare": 250,
+        "request_us": 250,
+        "ticks": 4
+      },
+      {
+        "compare": 500,
+        "request_us": 500,
+        "ticks": 2
+      },
+      {
+        "compare": 1000,
+        "request_us": 1000,
+        "ticks": 1
+      }
+    ],
+    "physical_tested": false,
+    "ring": [
+      208,
+      208
+    ]
+  }
+}

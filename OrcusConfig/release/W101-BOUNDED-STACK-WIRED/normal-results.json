@@ -1,0 +1,53 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "core_register_values_injected": true,
+  "launch_cases": 72,
+  "stack_equal_at_launch": true,
+  "max_stack": 32,
+  "native_mmio_equal": true,
+  "callback_cases": 64,
+  "invalid_control_cases": 32,
+  "lifecycle_cases": 2,
+  "fallback_cases": 509,
+  "ring": [
+    208,
+    208
+  ],
+  "native_rate": [
+    {
+      "request_us": 0,
+      "compare": 43947,
+      "ticks": 154
+    },
+    {
+      "request_us": 125,
+      "compare": 115,
+      "ticks": 8
+    },
+    {
+      "request_us": 250,
+      "compare": 250,
+      "ticks": 4
+    },
+    {
+      "request_us": 500,
+      "compare": 500,
+      "ticks": 2
+    },
+    {
+      "request_us": 1000,
+      "compare": 1000,
+      "ticks": 1
+    }
+  ],
+  "recipes": {
+    "stock_spi_traces": 96,
+    "changed_recipe_abi_cases": 18,
+    "stock_0742_values_sorted": [
+      20,
+      37,
+      40
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "original_shared_heap_bytes": 8192,
+  "isolated_initial_message_capacity": 254,
+  "ordinary_alloc_failure_at": 255,
+  "user_message_allocation_bytes": 24,
+  "raw_allocator_requested_bytes": 28,
+  "intrusive_append_wrapper_allocations": 0,
+  "held_message_uses_allocator_slot": true,
+  "after_release_new_message_reused_same_address": true,
+  "peek_does_not_unlink": true,
+  "native_fifo_order_verified": true,
+  "exact_release_pointer_and_heap_verified": true,
+  "isolated_refill_capacity": 254,
+  "not_live_available_headroom_or_dedicated_queue_limit": true
+}

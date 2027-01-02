@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W234D-SYNC-HOLD",
+  "note": "W234D: W234C probe plus sync-mode hold/pulse diagnostics and W233-order register combo; wired only, stock replay on exit, not hardware-verified, not SensorLock",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W234D-SYNC-HOLD-LAB\\W234d.hex",
+    "label": "W234D-SYNC-HOLD",
+    "title": "LAMZU ORCUS H20 8K Mouse W234D-SYNC-HOLD EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

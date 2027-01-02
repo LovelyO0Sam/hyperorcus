@@ -1,0 +1,16 @@
+from pair import P,SEVEN
+def package(files):
+ reports={'artifacts':{},'automatic_flash':False,'hardware_tested':False}
+ with tempfile.TemporaryDirectory(dir=LAB) as td:
+  tmp=Path(td)
+  for role,key in [('mouse','Mouse/W162-CPURAD.hex'),('receiver_cpurad','Receiver/R38-CPURAD.hex'),('receiver_cpuapp','Receiver/R38-CPUAPP-stock.hex')]:
+   fact=T.IMAGES[role]
+   (tmp/fact.filename).write_bytes(files[key])
+   reports['artifacts'][role]=dict(file=fact.filename,sha256=digest(files[key]))
+  for role,folder,name,title in [('mouse','Mouse','ORCUS-H20-W162-MOUSE-ONLY.exe','ORCUS-H20-W162 FIFO SYNC TEST'),('receiver','Receiver','CRYSTAL-8K-R38-RECEIVER-ONLY.exe','CRYSTAL-8K-R38 SOF BOUNDED EXPERIMENT')]:
+   spec=dict(P.PACKAGES[role],name=name,title=title)
+   src,=[p for p in (ROOT/'bin/stock').glob('*.exe') if sha(p)==spec['stock_sha256']]
+   reports[role]=P._package(src,P._sfx_prefix(src.read_bytes()),spec,tmp,reports,SEVEN,tmp)
+   files[folder+'/'+name]=(tmp/name).read_bytes()
+   assert digest(files[folder+'/'+name])==reports[role]['sha256']
+ files['Evidence/updaters.json']=json.dumps(reports,indent=2).encode()

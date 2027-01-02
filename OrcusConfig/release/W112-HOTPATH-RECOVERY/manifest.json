@@ -1,0 +1,24 @@
+{
+  "auto_flash": false,
+  "files": {
+    "ORCUS-H20-W108-PARTIAL-MOUSE.exe": "874db919082f921e309ada180d57e7eeca67d55e1537b242449b2a790a4d6762",
+    "RECOVERY.md": "dc4f1d2aff172d76bba5ca505456b3f2401eb51236ec1bfb315a66c20a6f2d67",
+    "Read108.exe": "3400d0c089e22c5e199d89ed614efb9ab897d419d9815ec5ec6398343ed39841",
+    "STOCK-mouse.exe": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "W108-manifest.json": "b457a869832488ca8481408ca4d6cb4ebc63c911013ed5f9979ed20b9e9d1503"
+  },
+  "known_rollback": {
+    "file": "ORCUS-H20-W108-PARTIAL-MOUSE.exe",
+    "schema": "0x0108",
+    "sha256": "874db919082f921e309ada180d57e7eeca67d55e1537b242449b2a790a4d6762"
+  },
+  "manufacturer": {
+    "file": "STOCK-mouse.exe",
+    "sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c"
+  },
+  "readback_tool": {
+    "file": "Read108.exe",
+    "sha256": "3400d0c089e22c5e199d89ed614efb9ab897d419d9815ec5ec6398343ed39841"
+  },
+  "receiver_changed": false
+}

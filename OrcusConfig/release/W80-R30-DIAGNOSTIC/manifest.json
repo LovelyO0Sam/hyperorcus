@@ -1,0 +1,106 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "1722ac46e309f66de39782ce610e48bc90def61632ac7fdb8ef3ff875a588716"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "f93fb9ded057707730380dc4d21db1587bcc7aa24dce3fff52a0575bbba4f597"
+    }
+  },
+  "automatic_flash": false,
+  "files": {
+    "CRYSTAL-8K-R30-RECEIVER-ONLY.exe": "96235dd2ea65ccbcbc5a6e7e840b44e67c0e2809b2b91e9bc2a03f67636099d4",
+    "CrystalR30Phase.exe": "9b64ab66d432853dfac7b919c2beb568dbbc9f141ebce2590227852d8b9a05e1",
+    "ORCUS-H20-W80-MOUSE-ONLY.exe": "6a63bb896f0594a6e61cdaee72d93cdf72c656aaefb85b07c00f5d75fcf579ab",
+    "OrcusW80Diagnostics.exe": "eb17b48c1b071af64c99988fed2cf49a6bd0736c1d847e050caab9c08a89ee70",
+    "README.md": "1c1083c6dcf9ea9d98f3c360132db4f3ff6e34d7f0636c2464445d55282c9d59",
+    "Read30.exe": "197ab9004871596751f32580451e7ba81c63b7f8beb029640130c24f719b792e",
+    "ReadW80.exe": "0de616319781a5dd5ac454218a507b90e80df646df656ab6372dcc510a79f3d4",
+    "host-tests.txt": "a61f5f5cbf49ff4c79f5183209cb2ac6716b0b078e65ee99e872b6c75bd5156f",
+    "unittest.log": "150116f8ece1662871f01878a19a8ef28c6a55cc04c830dc5084e5ff1f71b6cc",
+    "verification.json": "319fcfd1e3996ab125afaaa76646e81cd0badf610e1ca6cf0c9279936d23ca0c"
+  },
+  "hardware_sof_capture": false,
+  "hardware_tested": false,
+  "max_samples_per_trial": 63,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W80-MOUSE-ONLY.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "6a63bb896f0594a6e61cdaee72d93cdf72c656aaefb85b07c00f5d75fcf579ab"
+  },
+  "mouse_unchanged": true,
+  "optical_exposure_verified": false,
+  "receiver": {
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "file": "CRYSTAL-8K-R30-RECEIVER-ONLY.exe",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ],
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "sha256": "96235dd2ea65ccbcbc5a6e7e840b44e67c0e2809b2b91e9bc2a03f67636099d4"
+  },
+  "receiver_cpuapp_changed": false,
+  "receiver_feedback_default_enabled": false,
+  "receiver_feedback_present": false,
+  "receiver_layout": {
+    "completion": 587216052,
+    "edits": [
+      [
+        "0xe0c5754",
+        8
+      ],
+      [
+        "0xe0c575c",
+        116
+      ],
+      [
+        "0xe0b2f72",
+        4
+      ],
+      [
+        "0xe0c5a38",
+        84
+      ],
+      [
+        "0xe0c5b36",
+        52
+      ],
+      [
+        "0xe0c5b6a",
+        20
+      ],
+      [
+        "0xe0c57d0",
+        24
+      ],
+      [
+        "0xe0c41ee",
+        4
+      ],
+      [
+        "0xe0c3b7c",
+        4
+      ]
+    ],
+    "head": 84,
+    "host": 235689820,
+    "no_rf_tags": true,
+    "submit": 587216974,
+    "tail": 52
+  }
+}

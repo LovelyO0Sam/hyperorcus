@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W251-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W251 0x023F scale 1, motion-qualified pulse and adaptive release. Manual 8 kHz arm. Offline validation only. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W251-LAB\\W251.hex",
+    "label": "W251-ADAPTIVE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W251-ADAPTIVE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

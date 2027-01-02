@@ -304,7 +304,11 @@ namespace OrcusH20Config {
                 int[] w = Diag(8, false, null);
                 c.Supported = true;
                 c.Schema = lastSchema;
-                if (c.R1) { c=SensorCfg.ParseR1(lastSchema,w); Last.Cfg=c; return c; }
+                if (c.R1) {
+                    c=SensorCfg.ParseR1(lastSchema,w);
+                    if (lastSchema==0x234) c.SetLegacy(R1LegacyWord());
+                    return c;
+                }
                 c.Flags = w[0] & 0xFF;
                 c.PulseControl = lastSchema >= 0x0228;
                 c.VerifyTiming = lastSchema >= 0x0227;
@@ -424,7 +428,10 @@ namespace OrcusH20Config {
             // Read commands are cmd|0x80; sending the bare cmd performs a SET with 0
             // and cleared the flag on every status refresh (Tracking always read back off).
             byte[] p = Read(page, cmd | 0x80, 2, profile);
-            if (p.Length < 2 || p[1] > 1) throw new InvalidDataException("开关回复无效");
+            return DecodeFlag(p);
+        }
+        public static int DecodeFlag(byte[] p) {
+            if (p == null || p.Length < 2 || p[1] > 1) throw new InvalidDataException("开关回复无效");
             return p[1];
         }
 
@@ -462,7 +469,7 @@ namespace OrcusH20Config {
         public void WriteFlag(int page, int cmd, int profile, bool on) {
             Write(page, cmd, profile, on ? 1 : 0);
             byte[] p = Read(page, cmd | 0x80, 2, profile);
-            if (p.Length < 2 || (p[1] == 1) != on) throw new DeviceError("开关读回不符", 0);
+            if (DecodeFlag(p) != (on ? 1 : 0)) throw new DeviceError("开关读回不符", 0);
         }
         public void WriteLod(int profile, int code) {
             Write(1, 0x08, profile, code & 0xFF);
@@ -632,7 +639,7 @@ namespace OrcusH20Config {
         void BuildUi() {
             var info = GroupAt(this, "Info", 16, 12, 674, 100);
             lblFw = LabelAt(info, "Firmware Version :", 12, 16, 250, 20);
-            lblSw = LabelAt(info, "Software Version : V1.24", 12, 44, 250, 20);
+            lblSw = LabelAt(info, "Software Version : V1.48", 12, 44, 250, 20);
             btnFactory = ButtonAt(info, "Factory Reset", 566, 60, 96, 25);
             btnFactory.Click += delegate { FactoryReset(); };
             btnReload = ButtonAt(info, "重新读取", 462, 60, 96, 25);
@@ -779,7 +786,7 @@ namespace OrcusH20Config {
             tip.SetToolTip(cboSmoothFix,
                 "xbabtech 文章所述 set-down 平滑（放下后约 450 ms 内 16 帧平滑）的寄存器值作者未公开。" +
                 "本项在 W225 固件上用 ORCUS 原厂轨迹/SDK 中已有的 reduced 值：0C:4D=0x02、18:54=0x02，" +
-                "arm 时写入并逐项读回；不写 Ripple（0D:4F 由 Ripple Control 控制）。未实机验证。");
+                "接管时写入，R1 检查写入结果；不写 Ripple（0D:4F 由 Ripple Control 控制）。未实机验证。");
 
             chkMotion = CheckAt(p, "Motion Sync", 58, 104, 130, 20);
             chkMotion.CheckedChanged += delegate { MarkDirty(); };
@@ -949,7 +956,7 @@ namespace OrcusH20Config {
         void SaveR1Preset(int phase,int period,int gain,int run,int flags,int highDpi) {
             try {
                 string path=R1PresetPath();
-                if (flags==0 && highDpi==0) {
+                if (phase==20 && period==90 && gain==1 && run==40 && flags==0 && highDpi==0) {
                     if (File.Exists(path)) File.Delete(path);
                     return;
                 }
@@ -970,8 +977,7 @@ namespace OrcusH20Config {
                 if (!int.TryParse(s[2],out phase) || !int.TryParse(s[3],out period) ||
                     !int.TryParse(s[4],out gain) || !int.TryParse(s[5],out run) ||
                     !int.TryParse(s[6],out flags) || !int.TryParse(s[7],out highDpi)) return false;
-                if (phase<0 || phase>124 || period<80 || period>105 || gain<0 || gain>4 ||
-                    run<8 || run>248 || run%8!=0 || flags<0 || flags>255 || highDpi<0 || highDpi>4) return false;
+                SensorCfg.PackR1Ex(0x234,phase,period,gain,run,flags,highDpi);
                 return true;
             } catch { return false; }
         }
@@ -983,22 +989,20 @@ namespace OrcusH20Config {
             var cfg=st.Cfg;
             // W240 persists its legacy word in mouse MRAM and restores it in
             // firmware; never replay a host-side preset over that authority.
-            if (!cfg.R1 || cfg.Schema!=0x234) return;
+            if (!cfg.R1 || cfg.Schema!=0x234 || dirty || cfg.Mode!=3 || st.PollingHz!=8000) return;
             if (cfg.Phase==phase && cfg.Period==period && cfg.Gain==gain && cfg.Run==run &&
                 cfg.LegacyFlags==flags && cfg.LegacyHighDpi==highDpi) return;
             restoringPreset=true;
             try {
                 dev.SensorStop();
                 var idle=dev.ReadSensorCfg();
-                if (!idle.Supported || idle.Mode!=0) return;
+                if (!idle.Supported || idle.Mode!=0 || !idle.SameR1(cfg)) throw new DeviceError("自动恢复前参数变化，请重新读取",0);
                 dev.WriteR1(SensorCfg.PackR1Ex(cfg.Schema,phase,period,gain,run,flags,highDpi));
                 dev.SensorArm();
                 var after=dev.ReadSensorCfg();
-                if (!after.Supported || after.Mode!=3) throw new DeviceError("自动恢复后 SensorLock 未接管",0);
-                try {
-                    int lw=dev.R1LegacyWord();
-                    after.LegacyFlags=lw&0xff; after.LegacyHighDpi=(lw>>8)&0xff;
-                } catch { }
+                if (!after.Supported || after.Mode!=3 || after.Phase!=phase || after.Period!=period ||
+                    after.Gain!=gain || after.Run!=run || after.LegacyFlags!=flags || after.LegacyHighDpi!=highDpi)
+                    throw new DeviceError("自动恢复后参数或接管状态不符",0);
                 st.Cfg=after;
                 loading=true;
                 try { LoadR1(after); } finally { loading=false; }
@@ -1029,7 +1033,7 @@ namespace OrcusH20Config {
             btnTiming.Enabled = preview || (st.Cfg.VerifyTiming && st.PollOk);
             int[] products = {100,88,80,72,66,62,58,54,50,48,44,42,40};
             int product = cboFps.Enabled ? products[Math.Max(0,cboFps.SelectedIndex)] : 75;
-            lblTiming.Text = st.Cfg.R1 ? "请在 SensorLock 页设置读相位和运动门槛。仅 8000 Hz 可接管。" : !available ? "" : !eightK ? "五相时序固定为 125 µs，低回报率暂不支持接管。" :
+            lblTiming.Text = st.Cfg.R1 ? "请在 SensorLock 页调整时序。仅 8000 Hz 可接管。" : !available ? "" : !eightK ? "五相时序固定为 125 µs，低回报率暂不支持接管。" :
                 !active ? "SensorLock 未勾选。8K 同周期实验需要 W227。" :
                 "待应用时序估算 · " + (cboFps.Enabled ? "固定档" : "基础配方") + "约 " +
                 (product * 1.25).ToString("0.##") + " µs / 帧，USB 目标 125 µs / 报告。\n" +
@@ -1064,7 +1068,7 @@ namespace OrcusH20Config {
             btnFactory.Enabled = btnReload.Enabled = false;
             maxCpi = 40000;
             lblFw.Text = "Firmware Version : V1.10 (W231)";
-            lblSw.Text = "Software Version : V1.24";
+            lblSw.Text = "Software Version : V1.48";
             cboPolling.SelectedIndex = 0;
             cboLod.SelectedIndex = 2;
             cboLevels.SelectedIndex = 3;
@@ -1094,9 +1098,9 @@ namespace OrcusH20Config {
 
         void LoadFromDevice(bool useVerifiedStatus = false) {
             if (preview) return;
+            loading = true;
             ClearR1();
             btnFactory.Enabled = false;
-            loading = true;
             canWrite = false; btnApply.Enabled = false;
             lblStatus.Text = "正在读取设备…"; lblStatus.ForeColor = Theme.Muted;
             lblStatus.Refresh();
@@ -1106,7 +1110,7 @@ namespace OrcusH20Config {
                     st = new StatusData();
 
                     lblFw.Text = "Firmware Version : —";
-                    lblSw.Text = "Software Version : V1.24";
+                    lblSw.Text = "Software Version : V1.48";
                     lblStatus.Text = "未找到 ORCUS H20 配置接口（请用 USB 线连接鼠标，37B0:0042 MI_02）";
                     lblStatus.ForeColor = Theme.Warn;
                     SetCfgControlsEnabled(false);
@@ -1120,7 +1124,7 @@ namespace OrcusH20Config {
                 maxCpi = cfg.Supported && cfg.MaxCpi >= 50 ? cfg.MaxCpi : 40000;
                 uiProfile = st.Profile;
                 lblFw.Text = st.HasFw ? ("Firmware Version : V" + st.FwMajor + "." + st.FwMinor.ToString("00") + (cfg.Supported ? (cfg.R1 ? " (" + cfg.R1Name + ")" : cfg.Schema == 0x022D ? " (W233)" : cfg.Schema == 0x022C ? " (W232)" : cfg.Schema == 0x022B ? " (W231)" : cfg.Schema >= 0x022A ? " (W230)" : cfg.Schema >= 0x0229 ? " (W229)" : cfg.PulseControl ? " (W228)" : cfg.VerifyTiming ? " (W227)" : cfg.Extended ? " (W226)" : cfg.HasSmooth ? " (W225)" : " (W222–225)") : "")) : "Firmware Version : —";
-                lblSw.Text = "Software Version : V1.24";
+                lblSw.Text = "Software Version : V1.48";
                 if (st.PollOk) {
                     cboPolling.SelectedIndex = Array.IndexOf(pollRates, st.PollingHz);
                     if (cboPolling.SelectedIndex < 0) cboPolling.SelectedIndex = 0;
@@ -1183,7 +1187,9 @@ namespace OrcusH20Config {
                     chkSham.Text = cfg.NoWriteControl ? "C 组 · 不写 07:40" : "B 组 · 无上升沿";
                     SetCfgControlsEnabled(true);
                     if (cfg.R1) {
-                        lblCfgInfo.Text = cfg.R1Name + " · 单次 7B 读取，旧版五相设置不可用。";
+                        lblCfgInfo.Text = cfg.R1Name + " · 单次 7B 读取，旧版五相设置不可用。"+
+                            (cfg.Schema>=0x241 ? "\n保留 Motion Sync 设置。测试逐帧同步建议关闭它。指定高 DPI 滤波时会覆盖 Ripple。" :
+                             cfg.Schema>=0x236 ? "\n接管时关闭原厂 Motion Sync。指定高 DPI 滤波时会覆盖 Ripple。退出接管后恢复原厂档案。" : "");
                     } else if (cfg.Extended) {
                         lblCfgInfo.Text = (cfg.Schema == 0x022D ? "W233 手动" : cfg.Schema == 0x022C ? "W232 手动" : cfg.Schema == 0x022B ? "W231 手动" : cfg.Schema >= 0x022A ? "W230" : cfg.Schema >= 0x0229 ? "W229" : cfg.PulseControl ? "W228" : cfg.VerifyTiming ? "W227" : "W226")
                             + (cfg.PulseControl ? ((cfg.Flags & 1) == 0 ? " A · 41→40" : cfg.NoWriteControl ? " C · 不写 07:40" : " B · 40→40") : "")
@@ -1253,6 +1259,7 @@ namespace OrcusH20Config {
                     fpsId |= cboHigh.SelectedIndex << 4;
                 }
             }
+            bool verifyArm = false;
             bool sensorChanged = cfgOk && (cfg.R1 ? !MatchesR1(cfg) : cfg.Flags != flags || (cfg.FpsId | cfg.HighDpi << 4) != fpsId);
             try {
                 int hz = pollRates[Math.Max(0, cboPolling.SelectedIndex)];
@@ -1271,7 +1278,7 @@ namespace OrcusH20Config {
 
                 if (cfg.R1) {
                     var now=dev.ReadSensorCfg();
-                    if (now.Schema!=cfg.Schema || !now.SameR1(cfg)) throw new DeviceError("参数已变化，请重新读取",0);
+                    if (now.Mode!=cfg.Mode || !now.SameR1(cfg)) throw new DeviceError("参数已变化，请重新读取",0);
                     if (sensorChanged && dev.Receiver && cfg.Schema<0x232)
                         throw new DeviceError("无线写入参数需要 W237",0);
                 }
@@ -1284,7 +1291,7 @@ namespace OrcusH20Config {
                     if (cfg.R1 || writeSensor || cfg.Mode != 0) {
                         dev.SensorStop();
                         SensorCfg idle = dev.ReadSensorCfg();
-                        if (!idle.Supported || idle.Mode != 0 || idle.Extended != cfg.Extended)
+                        if (!idle.Supported || idle.Mode != 0 || idle.Schema != cfg.Schema || (cfg.R1 && !idle.SameR1(cfg)))
                             throw new DeviceError("无法确认 SPI 已释放，停止写入", 0);
                         if (cfg.R1) {
                             if (sensorChanged) dev.WriteR1(R1Payload());
@@ -1305,7 +1312,7 @@ namespace OrcusH20Config {
                 if (dpiChanged) Try(errors, "DPI/档位", delegate { dev.WriteDpi(profile, stages, active); });
                 if (st.AngleOk && (st.AngleSnap == 1) != chkAngle.Checked) Try(errors, "Angle Snapping", delegate { dev.WriteFlag(1, 0x04, profile, chkAngle.Checked); });
                 if (st.MotionOk && (st.MotionSync == 1) != chkMotion.Checked) Try(errors, "Motion Sync", delegate { dev.WriteFlag(1, 0x09, profile, chkMotion.Checked); });
-                if (st.RippleOk && ((st.Ripple == 1) != smoothOn || cfg.HighDpi != 0)) Try(errors, "Ripple/Smoothing", delegate { dev.WriteFlag(1, 0x0A, profile, smoothOn); });
+                if (st.RippleOk && ((st.Ripple == 1) != smoothOn || cfg.HighDpi != 0 || cfg.LegacyHighDpi != 0)) Try(errors, "Ripple/Smoothing", delegate { dev.WriteFlag(1, 0x0A, profile, smoothOn); });
                 if ((st.DpiXY == 1) != chkXY.Checked) Try(errors, "X/Y Settings", delegate { dev.WriteFlag(1, 0x0D, profile, chkXY.Checked); });
                 if (st.TrackingOk && (st.Tracking == 1) != chkTracking.Checked) Try(errors, "Tracking", delegate { dev.WriteFlag(1, 0x13, profile, chkTracking.Checked); });
                 if (st.LodOk && cboLod.SelectedIndex != initialLodIndex) Try(errors, "LOD", delegate { dev.WriteLod(profile, lod); });
@@ -1315,6 +1322,10 @@ namespace OrcusH20Config {
 
                 if (cfgOk && sensorLockOn && errors.Count == 0) {
                     Try(errors, "启动 SensorLock", delegate {
+                        if (cfg.R1) {
+                            dev.CheckR1Profile(profile);
+                            verifyArm = true;
+                        }
                         dev.SensorArm();
                         SensorCfg after = dev.ReadSensorCfg();
                         if (!after.Supported || after.Mode != 3) throw new DeviceError("SensorLock 未进入接管模式 (mode " + after.Mode + ")", 0);
@@ -1331,18 +1342,11 @@ namespace OrcusH20Config {
                 if (errors.Count == 0) {
                     st = dev.ReadStatus();
                     SensorCfg afterCfg = dev.ReadSensorCfg();
-                    if (cfg.R1 && afterCfg.Schema>=0x234) {
-                        try {
-                            int lw=dev.R1LegacyWord();
-                            afterCfg.LegacyFlags=lw&0xff;
-                            afterCfg.LegacyHighDpi=(lw>>8)&0xff;
-                        } catch { }
-                    }
                     st.Cfg = afterCfg; afterCfg.HasSmooth = cfg.HasSmooth;
                     if (!st.ProfileOk || st.Profile != profile || !st.PollOk || st.PollingHz != hz ||
                         !st.XYOk || (st.DpiXY == 1) != chkXY.Checked)
                         throw new DeviceError("应用后配置档、回报率或 X/Y 读回不符", 0);
-                    if (cfgOk && (!afterCfg.Supported || cfg.Extended != afterCfg.Extended ||
+                    if (cfgOk && (!afterCfg.Supported || afterCfg.Schema != cfg.Schema || cfg.Extended != afterCfg.Extended ||
                         afterCfg.Mode != (sensorLockOn ? 3 : 0) || (cfg.R1 ? !MatchesR1(afterCfg) : afterCfg.Flags != flags ||
                         (afterCfg.FpsId | afterCfg.HighDpi << 4) != fpsId)))
                         throw new DeviceError("应用后传感器配置或接管状态不符", 0);
@@ -1351,6 +1355,7 @@ namespace OrcusH20Config {
                         if (st.Stages[i][0] != stages[i][0] || (chkXY.Checked && st.Stages[i][1] != stages[i][1]))
                             throw new DeviceError("应用后 DPI 第 " + (i + 1) + " 档读回不符", 0);
                     if (st.ActiveStage != active) throw new DeviceError("应用后活动 DPI 档不符（设备 " + st.ActiveStage + " / 目标 " + active + "）", 0);
+                    verifyArm = false;
                     dirty = false;
                     if (cfg.R1 && cfg.Schema==0x234) {
                         SaveR1Preset((int)rPhase.Value,(int)rPeriod.Value,(int)rGain.Value,
@@ -1367,6 +1372,18 @@ namespace OrcusH20Config {
             } catch (Exception ex) {
                 lblStatus.Text = "应用失败：" + ex.Message; lblStatus.ForeColor = Theme.Warn; dirty = true;
             } finally {
+                // ARM may have reached the mouse even if its reply was lost.
+                if (verifyArm) {
+                    try {
+                        dev.SensorStop();
+                        var stopped=dev.ReadSensorCfg();
+                        if (!stopped.Supported || stopped.Schema!=cfg.Schema || stopped.Mode!=0)
+                            throw new DeviceError("停止后状态不符",0);
+                        lblStatus.Text+="，已停止接管";
+                    } catch (Exception stopError) {
+                        errors.Add("未确认停止接管，请重新读取或完全断电："+stopError.Message);
+                    }
+                }
                 loading = false;
                 btnApply.Enabled = dirty && canWrite;
                 if (errors.Count > 0) {

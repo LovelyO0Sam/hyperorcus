@@ -1,0 +1,30 @@
+{
+  "W247": {
+    "cycle/old_sof": 1991,
+    "cycle/transition": 1991,
+    "cycle/wired": 1991,
+    "cycle/bad_stamp": 1991,
+    "cycle/expired_ack": 1991,
+    "cycle/cadence": 1991,
+    "gate_cycle/old_sof": 1991,
+    "gate_cycle/transition": 1991,
+    "gate_cycle/wired": 1991,
+    "gate_cycle/bad_stamp": 1991,
+    "gate_cycle/expired_ack": 1991,
+    "gate_cycle/cadence": 1991
+  },
+  "W248": {
+    "cycle/old_sof": 1997,
+    "cycle/transition": 1997,
+    "cycle/wired": 1997,
+    "cycle/bad_stamp": 1997,
+    "cycle/expired_ack": 1997,
+    "cycle/cadence": 1997,
+    "gate_cycle/old_sof": 1997,
+    "gate_cycle/transition": 1997,
+    "gate_cycle/wired": 1997,
+    "gate_cycle/bad_stamp": 1997,
+    "gate_cycle/expired_ack": 1997,
+    "gate_cycle/cadence": 1997
+  }
+}

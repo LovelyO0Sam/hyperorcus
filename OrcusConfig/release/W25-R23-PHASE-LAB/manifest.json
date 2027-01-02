@@ -1,0 +1,56 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "1ffedb601e27fc72098d1d81abbfc91b7f4d30cda14adf373996340be39bcc2a"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "d61d4007a18ccf2e8522358ccc18337b13831bf4f2cbd16378d5609ee038cea0"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "hardware_tested": false,
+  "automatic_flash": false,
+  "enabled_by_default": false,
+  "time_reference": "DSTS.SOFFN + GRTC lower envelope at SOF IRQ; stock RADIO ADDRESS-reset TIMER020 CC5 snapshot at qualified ACK",
+  "exposure_verified": false,
+  "hardware_sof_capture": false,
+  "hardware_crc_capture": false,
+  "crc_irq_model_only": true,
+  "hardware_address_reset_reconstruction": true,
+  "physical_validation": false,
+  "mouse": {
+    "file": "ORCUS-H20-W25-MOUSE-ONLY.exe",
+    "sha256": "4e6d9d5abc050846ed1cdac1eb11c827922a12fdd9e24ba5fd2fe123d49ceb85",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "receiver": {
+    "file": "CRYSTAL-8K-R23-RECEIVER-ONLY.exe",
+    "sha256": "11c1a8ca7aacd6e9d84bec9c3ee4d16acd1b33c38c91e64dac4ed38f26b9cb46",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  },
+  "files": {
+    "CRYSTAL-8K-R23-RECEIVER-ONLY.exe": "11c1a8ca7aacd6e9d84bec9c3ee4d16acd1b33c38c91e64dac4ed38f26b9cb46",
+    "offline.json": "83a9e5aad13388e0a07ef3a5c4711abafef8c9224447763f6fa66ae421f69e2f",
+    "ORCUS-H20-W25-MOUSE-ONLY.exe": "4e6d9d5abc050846ed1cdac1eb11c827922a12fdd9e24ba5fd2fe123d49ceb85",
+    "README.md": "52bb7f079080de087c99768e3eee126bc01bce3fed8fe5217683774354653672",
+    "W25-Control.exe": "a5e16f09db059cfc916af14354b8aa83211f09f1e4dc5f2df8165d88ee4cf59b"
+  }
+}

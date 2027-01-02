@@ -1,0 +1,56 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "205311007b789505a6d0c99b5b0d6d03b1d3bf8c2363964bb37675a26a1d861b"
+    }
+  },
+  "automatic_flash": false,
+  "based_on": "W63 independent bench; W88 daily baseline untouched",
+  "compare_gap_us": [
+    37,
+    35
+  ],
+  "enabled_by_default": false,
+  "files": {
+    "GateBench.cs": "91d4904db4816eeb5a04434c2edaba43df986734205623050dea23f503ff7ce2",
+    "GateBench91.exe": "414a18d868ab1b7ac6d824f9b9143d6542a149118c801637a440173ba91b9086",
+    "ORCUS-H20-W91-TRIPLET-MOUSE-BENCH.exe": "fd21b5275554415b262cabc9b3c15fc29dc7c3fe4f06ed4cf699a630394550d1",
+    "README.md": "2fe1b515ef3f207440b4066aa3811b32b710fda8031b0697861e9236a880dc1d",
+    "gate91_safety.py": "477193d3a6346221b2d271b48b2fb0c8ad62fe336c70299ac7181e3783d6a011",
+    "normal91.py": "8d6333f21dc8ca305d552b77a2eb1e80bff5885b476c09e4822c34ce5afd262f",
+    "triplet.py": "5a4ddc06a0c8f251414e373a322753323846cece5f04ef3c441d54cc0b2b26c9",
+    "triplet_faults.py": "4a1db87a34ababe7a7346067a195d45a9e132456a9c86bfec36f3b8c4498147c",
+    "verification.json": "7394a7d8ea8e3180d76d35de4fe0450d22e0c10bd936d25b7d1dd2870bfc6357"
+  },
+  "gate_b": [
+    54,
+    56
+  ],
+  "hardware_tested": false,
+  "max_experimental_frames": 32,
+  "mode_allowlist": [
+    0,
+    1,
+    11,
+    13,
+    15,
+    17
+  ],
+  "model_only": true,
+  "motion_observation": "before B and before SPI burst OR 64/74/84us pre-burst triplet",
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W91-TRIPLET-MOUSE-BENCH.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "fd21b5275554415b262cabc9b3c15fc29dc7c3fe4f06ed4cf699a630394550d1"
+  },
+  "receiver_changed": false,
+  "sensorlock_verified": false,
+  "spi_read": 91
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W234B-MOUSE",
+  "note": "W234b rev2 仅鼠标 CPURAD，协议 0x022F。已从首轮实机 evidence-15 确认真正 MOTION 位为 RX[1] bit7（0x24<->0xA4，且 3B 部分读会清除它并清零随后 7B 的 ΔX/ΔY；RX[2] 为固定 0xBF）。rev2 把 op6/op7 的边缘检测修正到 RX[1] bit7。未刷写、未实机验证。",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W234-FRAME-LAB\\W234b.hex",
+    "label": "LAMZU-ORCUS-H20-8K-Mouse-W234b-PHASE-DETECTOR-LAB-UPDATER",
+    "title": "LAMZU ORCUS H20 8K Mouse LAMZU-ORCUS-H20-8K-Mouse-W234b-PHASE-DETECTOR-LAB-UPDATER EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

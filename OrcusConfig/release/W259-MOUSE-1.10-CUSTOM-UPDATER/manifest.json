@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "label": "W259-MOUSE",
+  "base_stock": "official ORCUS/Crystal 1.10",
+  "build_type": "community experimental",
+  "provenance": "local build from user-supplied Intel HEX candidates using the upstream 1.10 updater packaging components",
+  "source_installers_modified": false,
+  "updater_copies_modified": true,
+  "authenticode_signed": false,
+  "hardware_validation": "not performed in this build",
+  "device_compatibility": "requires validation on target hardware",
+  "automatic_flash": false,
+  "build_hash": "changes between rebuilds because the upstream packer generates fresh salt and IV",
+  "updater_engine": "upstream 1.10 FirmwareUpdate 5.0.0.9 assembly; .text/.sdata/.reloc unchanged",
+  "packaging_implementation": "upstream XviProtect + ZipHelper invoked by UpdaterPackager.cs; HSTXVI01 replaced via Win32 UpdateResourceW",
+  "note": "ORCUS H20 8K 1.10 mouse only. W259 0x0247. Takeover SPI END runs the stock RF pump at the exit (stock handler order: body first, pump last) so a busy RF callback list can no longer delay the sensor read past the TIMER130 compare; fixed 0x20 IPR both transports, deadline guard, SOF/Crystal ACK. Fixes W258 residual merged deltas (110 stalls, max gap 0.712 ms). Experimental, offline tests only. Manual 8 kHz arm. No receiver update.",
+  "sources": [
+    {
+      "input": "mouse",
+      "payload_role": "W259-EDGE-LAB-CPURAD",
+      "member": "1.hex",
+      "origin": "user",
+      "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W259-LAB\\W259.hex",
+      "name": "W259.hex",
+      "sha256": "2bed87d891f7be6ff022b98b7427aa82688adfb8c893fe2e190db4708cfd45fd",
+      "hex_bytes": 495249,
+      "packed_sha256": "2bed87d891f7be6ff022b98b7427aa82688adfb8c893fe2e190db4708cfd45fd",
+      "packed_bytes": 495249,
+      "line_endings_normalized": false,
+      "span_bytes": 176020,
+      "defined_bytes": 176002,
+      "hex_base": "0x0e067000",
+      "hex_end_exclusive": "0x0e091f94",
+      "stock_layout_equal": true,
+      "allowed_window": [
+        "0x0e067000",
+        "0x0e0a0000"
+      ]
+    }
+  ],
+  "packages": {
+    "mouse": {
+      "file": "ORCUS-H20-W259-EDGE-LAB-MOUSE-ONLY.exe",
+      "sha256": "11b2527cc222b1f0c9af1b1bb604c931d289923007b6e1a9bc2336cc7dc1ddfc",
+      "bytes": 1254400,
+      "resource_sha256": "6fff377ce42cbcf01f604236362a8068b669dd3c45e395ac145dc95b8ece7b83",
+      "resource_bytes": 717393,
+      "resource_changed": true,
+      "host_blob_sha256": "6fff377ce42cbcf01f604236362a8068b669dd3c45e395ac145dc95b8ece7b83",
+      "salt": "e802596cda821380deb4040da09e08f4",
+      "meta_model": "LAMZU ORCUS H20 8K",
+      "meta_fw": "00.00.01.10",
+      "meta_files": "1.hex",
+      "zip_members": [
+        "Config.ini",
+        "1.hex",
+        "logo.ico",
+        "XVI.meta"
+      ],
+      "zip_password": "seiG9/ScxJ3Rjql3wPRvg50+g6PXKSpRJWAOFzKSnWE=",
+      "config_title": "LAMZU ORCUS H20 8K Mouse W259-EDGE-LAB EXPERIMENTAL UPDATER",
+      "factory_mode": "0",
+      "firmware_slots": {
+        "FWFile": "1.hex",
+        "FWFile2": ""
+      },
+      "payloads": [
+        {
+          "member": "1.hex",
+          "role": "W259-EDGE-LAB-CPURAD",
+          "plaintext_sha256": "2bed87d891f7be6ff022b98b7427aa82688adfb8c893fe2e190db4708cfd45fd",
+          "plaintext_bytes": 495249,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac_ok": true,
+          "encrypted_sha256": "1ff90a9ab075d5ec9253abf2d58f79150cd8d9986291951ed9205f865b3f2c76"
+        }
+      ],
+      "updater_launcher_sections_unchanged": {
+        ".text": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+        ".sdata": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3",
+        ".reloc": "89426bc0702f8be06b2cc17fa232dd22769a7dd2e6c8697cf3c91c8a29317793"
+      },
+      "source_extractor_verified": true,
+      "authenticode_signed": false,
+      "official_installer": "LAMZU ORCUS H20 8K Mouse 00.00.01.10 Fac 37B0 0042 37B0 0043 1 20261207_14_16_16.exe",
+      "official_installer_sha256": "a0a1d69f7ed81afe9b389ae91c44cdfa1cc9dc9d8e65c81fcecd75ce8e31818f",
+      "firmware": [
+        {
+          "member": "1.hex",
+          "role": "W259-EDGE-LAB-CPURAD",
+          "sha256": "2bed87d891f7be6ff022b98b7427aa82688adfb8c893fe2e190db4708cfd45fd",
+          "bytes": 495249,
+          "packed_sha256": "2bed87d891f7be6ff022b98b7427aa82688adfb8c893fe2e190db4708cfd45fd",
+          "packed_bytes": 495249,
+          "line_endings_normalized": false
+        }
+      ],
+      "launcher_mode": "official 1.10 updater in explicit Lab mode",
+      "automatic_flash": false,
+      "build_type": "community experimental",
+      "hardware_validation": "not performed in this build"
+    }
+  },
+  "build_config": "build-config.json",
+  "wrapper": "Build-W259-MOUSE-Updater.ps1",
+  "not_included": [
+    "hardware validation results"
+  ]
+}

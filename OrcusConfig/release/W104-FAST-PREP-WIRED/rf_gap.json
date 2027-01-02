@@ -1,0 +1,146 @@
+{
+  "model_only": true,
+  "rf_air_test": false,
+  "cases": [
+    {
+      "phase": 9,
+      "missed": 1,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 9,
+      "missed": 1,
+      "interrupted": "applied",
+      "before_resume": 124,
+      "after": 125
+    },
+    {
+      "phase": 9,
+      "missed": 4,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 9,
+      "missed": 4,
+      "interrupted": "applied",
+      "before_resume": 124,
+      "after": 125
+    },
+    {
+      "phase": 9,
+      "missed": 32,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 9,
+      "missed": 32,
+      "interrupted": "applied",
+      "before_resume": 124,
+      "after": 125
+    },
+    {
+      "phase": 9,
+      "missed": 256,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 9,
+      "missed": 256,
+      "interrupted": "applied",
+      "before_resume": 124,
+      "after": 125
+    },
+    {
+      "phase": 9,
+      "missed": 4096,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 9,
+      "missed": 4096,
+      "interrupted": "applied",
+      "before_resume": 124,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 1,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 1,
+      "interrupted": "applied",
+      "before_resume": 126,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 4,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 4,
+      "interrupted": "applied",
+      "before_resume": 126,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 32,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 32,
+      "interrupted": "applied",
+      "before_resume": 126,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 256,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 256,
+      "interrupted": "applied",
+      "before_resume": 126,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 4096,
+      "interrupted": "queued",
+      "before_resume": 125,
+      "after": 125
+    },
+    {
+      "phase": 121,
+      "missed": 4096,
+      "interrupted": "applied",
+      "before_resume": 126,
+      "after": 125
+    }
+  ]
+}

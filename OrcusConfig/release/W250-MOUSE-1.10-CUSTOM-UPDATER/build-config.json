@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W250-MOUSE",
+  "note": "H20 8K 1.10 mouse only. W250 0x023E gate stall watchdog (auto fallback to continuous after ~2s total sensor silence). Manual 8 kHz arm. Offline validation only. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W250-LAB\\W250.hex",
+    "label": "W250-ADAPTIVE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W250-ADAPTIVE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

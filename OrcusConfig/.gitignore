@@ -1,1 +1,33 @@
+# 编译产物与二进制（不入库）
+*.hex
+*.exe
+*.zip
+*.pkg
+*.dll
+*.bin
+*.elf
+*.axf
+*.pyd
+*.pyc
+*.mp4
+*.7z
+
+# Python
 __pycache__/
+
+# 虚拟环境（bin/env 由 kunai 环境说明重建）
+bin/env/
+
+# 实验室的临时与输出目录
+tmp*/
+build/
+dist/
+!bin/source/build/
+
+# 嵌套参考仓库（hyperdrako / puresync 等）
+research/*/refs/
+research/*/*/refs/
+
+# 工作区内部
+.workbuddy/
+.acl-recovery/

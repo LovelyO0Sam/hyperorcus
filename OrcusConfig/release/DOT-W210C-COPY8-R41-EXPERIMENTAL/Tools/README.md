@@ -1,0 +1,8 @@
+# W210C host monitor integration
+
+This directory contains the original W210C release tool with an actual source patch to interval() and monitor(). The original release is unchanged. No MCU firmware or connected device was changed; no HID commands were sent. Run test_host.py using the user-specified Python 3.13. Tests extract only the two host monitor functions; no device libraries loaded. The patch refuses ambiguous counter resets/wraps and overlapping endpoint time windows, fixes the first slow-read crash, and reports the host-time frame-count bounds. Existing rejected_reads is deliberately null: a pending-accounted residual is not proof of rejected input. The legacy compare command also uses the stricter interval calculation; its actual device operation remains unchanged and untested.
+
+Seven recorded radio-*.json windows yielded logical frame rates 6125.1-7071.3 Hz and zero changes to logged errors/recoveries. They are not USB report rate measurements. The existing ABA file shows 6272.9/6934.7/7979.2 Hz (feedback on/off/restored). Variation across one short ABA is not a controlled estimate of feedback effects. Page 4 timing is captured after page 7 so do not add wrap_total to the page 7 frame count as an exact loss/conservation proof, or interpret phase field as optical exposure or physical end-to-end latency. Keep test conditions separate; priority is a stable logical frame count and physical report timing before claiming hardware lock.
+
+Source release: W210C/R41. Patch does not alter auto-feed, receiver, boot, SPI, DMA, IRQ or measurement commands. Apply only after checking the pinned source SHA and coordinating with the other agent.
+

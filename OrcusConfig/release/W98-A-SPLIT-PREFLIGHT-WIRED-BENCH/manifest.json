@@ -1,0 +1,108 @@
+{
+  "abba_schedule": [
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54
+  ],
+  "absolute_launch_A": [
+    46,
+    47
+  ],
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "ad70b0f08f749d4d1bef6732ec345ad0ab6aa9767d304e6610d1d12f1d405127"
+    }
+  },
+  "automatic_flash": false,
+  "based_on": "W92 independent bench; W86 prior daily baseline untouched",
+  "compare_event_A": 38,
+  "compare_gap_us": [
+    37,
+    35
+  ],
+  "enabled_by_default": false,
+  "files": {
+    "GateBench98.cs": "38316005a22a2c766d2d2fcf78d98431f2c623ad716d2785f0d1f001b887e3a2",
+    "GateBench98.exe": "51a883248f05624d8031103d7f6ecf709918a669235013289be750c7a61d9862",
+    "NativeProtocol98.cs": "927a53fa1acaa1fff2679d3a4e840e802814d36f99219809f0bc3b1da31ff4ec",
+    "ORCUS-H20-W98-A-SPLIT-PREFLIGHT-MOUSE-BENCH.exe": "b3f678dff8b63b0d599778e9021516e083086f69b88943dade0d6b5ac2a28a06",
+    "README.md": "a023fe702b9be8118a4cbcf58795df072acadd8e2cc709babdab94ac0bcc5d91",
+    "abba98.py": "e9de759a0c4c0a12043fe37b0e667a3d58dbc6b3e8124b7f2442451b946d0fde",
+    "arm98-results.json": "f8a30242a0ad73e16b73b1aead36ae2ca2fd78ea13198f9e6c6e41e9e3e0f738",
+    "arm98.py": "270e202c5f547a3df534409f47f88dc24dbde47c06a8dd30024c121714bc1de4",
+    "fault98.py": "609499ee76d285edc23851da88febce93ec7180b5f1680a18815042860fa7229",
+    "gate98_safety.py": "cffbd502868002c0a6bf144dec7cb7c452d432aab7326ff7c07ee8cbcfa4dcd9",
+    "normal98.py": "69f05cd62ca17e084aaa54f8d4bb4801e411b304b72233d66896832387475bc1",
+    "results.json": "67a529ad1ad9a11e61e584863d4c5ebacf007f9a85150ede055d7597e1cd858d",
+    "split98.py": "a0e1f9ed92306131f2eb4d1b22d75f0d06094a277b15a74e6d0845e88cea9959",
+    "trace98-results.json": "51a75348e46dfb8877409252e0225f785f81a730c3f3a7751be4dec6f1132981",
+    "verification.json": "6a7448d88773065bdb025e3dd797b92f76e62dd1dc9ab8811577b24989446a07",
+    "verify98.py": "f41cd6cdf1cef4cc7849afc2cf7afd6cd2f79f3a9398f9527d8730b84d546c94",
+    "verify_trace98.py": "76777363455648e31c2255ec5997e7255b75862846af2889ddc1265bf5d7db66"
+  },
+  "gate_b": [
+    54,
+    56
+  ],
+  "hardware_tested": false,
+  "max_experimental_frames": 32,
+  "mode_allowlist": [
+    0,
+    1,
+    11,
+    13,
+    15,
+    17,
+    19
+  ],
+  "model_only": true,
+  "motion_observation": "before B and before SPI burst OR 64/74/84us pre-burst triplet",
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W98-A-SPLIT-PREFLIGHT-MOUSE-BENCH.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "b3f678dff8b63b0d599778e9021516e083086f69b88943dade0d6b5ac2a28a06"
+  },
+  "preflight_A": [
+    43,
+    44
+  ],
+  "receiver_changed": false,
+  "sensorlock_verified": false,
+  "spi_read": 91
+}

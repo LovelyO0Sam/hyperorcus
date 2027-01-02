@@ -1,0 +1,15 @@
+{
+  "ordinary": 768,
+  "hard_recovery": 8,
+  "grant": 10,
+  "boot_init": 2,
+  "probe_symbols": {
+    "hw_init": "0xe086288",
+    "hw_page2": "0xe0864dc",
+    "hw_gw_gate": "0xe087058",
+    "hw_gw_p1": "0xe087138",
+    "hw_gw_p2": "0xe087268",
+    "hw_gw_p3": "0xe087328"
+  },
+  "sha256": "aa335d969780ec8fe8e1bbc34f030ddbea62cfba284232adffbb87f40167fdf0"
+}

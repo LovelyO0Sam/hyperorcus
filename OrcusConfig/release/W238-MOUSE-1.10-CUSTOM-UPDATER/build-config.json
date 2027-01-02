@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W238-MOUSE",
+  "note": "W238 无线参考诊断与长重传锚点修复，仅离线验证，待手动刷写验证",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W238-LAB\\W238.hex",
+    "label": "W238-R1-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W238-R1-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

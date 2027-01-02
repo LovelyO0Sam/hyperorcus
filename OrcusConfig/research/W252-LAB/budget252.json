@@ -1,0 +1,114 @@
+[
+  {
+    "radio": 0,
+    "adaptive": false,
+    "phase": 0,
+    "min_ticks": 47,
+    "max_instructions_to_publish": 218,
+    "nominal_cpu_cycles": 940
+  },
+  {
+    "radio": 0,
+    "adaptive": false,
+    "phase": 2,
+    "min_ticks": 31,
+    "max_instructions_to_publish": 109,
+    "nominal_cpu_cycles": 620
+  },
+  {
+    "radio": 0,
+    "adaptive": false,
+    "phase": 3,
+    "min_ticks": 1597,
+    "max_instructions_to_publish": 107,
+    "nominal_cpu_cycles": 31940
+  },
+  {
+    "radio": 1,
+    "adaptive": false,
+    "phase": 0,
+    "min_ticks": 47,
+    "max_instructions_to_publish": 218,
+    "nominal_cpu_cycles": 940
+  },
+  {
+    "radio": 1,
+    "adaptive": false,
+    "phase": 2,
+    "min_ticks": 31,
+    "max_instructions_to_publish": 109,
+    "nominal_cpu_cycles": 620
+  },
+  {
+    "radio": 1,
+    "adaptive": false,
+    "phase": 3,
+    "min_ticks": 1597,
+    "max_instructions_to_publish": 107,
+    "nominal_cpu_cycles": 31940
+  },
+  {
+    "radio": 0,
+    "adaptive": true,
+    "phase": 0,
+    "min_ticks": 151,
+    "max_instructions_to_publish": 234,
+    "nominal_cpu_cycles": 3020
+  },
+  {
+    "radio": 0,
+    "adaptive": true,
+    "phase": 1,
+    "min_ticks": 135,
+    "max_instructions_to_publish": 106,
+    "nominal_cpu_cycles": 2700
+  },
+  {
+    "radio": 0,
+    "adaptive": true,
+    "phase": 2,
+    "min_ticks": 103,
+    "max_instructions_to_publish": 110,
+    "nominal_cpu_cycles": 2060
+  },
+  {
+    "radio": 0,
+    "adaptive": true,
+    "phase": 3,
+    "min_ticks": 294,
+    "max_instructions_to_publish": 123,
+    "nominal_cpu_cycles": 5880
+  },
+  {
+    "radio": 1,
+    "adaptive": true,
+    "phase": 0,
+    "min_ticks": 151,
+    "max_instructions_to_publish": 234,
+    "nominal_cpu_cycles": 3020
+  },
+  {
+    "radio": 1,
+    "adaptive": true,
+    "phase": 1,
+    "min_ticks": 135,
+    "max_instructions_to_publish": 106,
+    "nominal_cpu_cycles": 2700
+  },
+  {
+    "radio": 1,
+    "adaptive": true,
+    "phase": 2,
+    "min_ticks": 103,
+    "max_instructions_to_publish": 110,
+    "nominal_cpu_cycles": 2060
+  },
+  {
+    "radio": 1,
+    "adaptive": true,
+    "phase": 3,
+    "min_ticks": 294,
+    "max_instructions_to_publish": 123,
+    "nominal_cpu_cycles": 5880
+  }
+]

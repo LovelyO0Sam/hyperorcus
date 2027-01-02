@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W254-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W254 0x0242, dual marker timing and bounded holdover for wired SOF and Crystal ACK. Experimental, offline validation only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W254-LAB\\W254.hex",
+    "label": "W254-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W254-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

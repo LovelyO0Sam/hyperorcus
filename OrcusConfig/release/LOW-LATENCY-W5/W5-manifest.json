@@ -1,0 +1,314 @@
+{
+  "release": "LOW-LATENCY-W5",
+  "experimental": true,
+  "manual_only": true,
+  "hardware_flash_tested": false,
+  "physical_latency_measured": false,
+  "native_sensorlock": false,
+  "motion_sync_algorithm_unchanged": true,
+  "protocol_changed": false,
+  "new_hardware_resources": false,
+  "m2_included": false,
+  "receiver_unchanged": {
+    "version": "R4",
+    "installer": "LOW-LATENCY-R4\\CRYSTAL-8K-R4-RECEIVER-ONLY.exe",
+    "installer_sha256": "aa840b4dd147d82b410df1bd2aaa8842dc234fe5c8c7cae3a11d1429f81ec809",
+    "hex_sha256": "62587d6ccdd8dc207bea00d638dc69ad48c29d613a5785040a7f821d60c2e342"
+  },
+  "firmware": {
+    "mouse": {
+      "file": "mouse.hex",
+      "sha256": "e46a572263175cc9a934dd80a3f9fdd4cd4a45db97b30d8b04e74d953b2d7647",
+      "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+      "changed_bytes": 7876
+    }
+  },
+  "installer": {
+    "file": "ORCUS-H20-8K-W5-MOUSE-ONLY.exe",
+    "sha256": "0d5f400730c96f3796cef7a34434667648b3821de9569b6b2fca7ee356780516",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "recoveries": {
+    "recovery-w4": {
+      "file": "recovery-w4/ORCUS-H20-8K-W4-MOUSE-ONLY.exe",
+      "sha256": "76160f74ca2f06d74e4f49ef65c73f1bf9c8d4352168e402ec05375aa2d89eb9",
+      "embedded_hex_sha256": "2ea61be1af5f2c5b3006c80d2bfc36ca454be03464bd9a084cf13b923799b3b9",
+      "actual_downgrade_tested": false
+    },
+    "recovery-w3": {
+      "file": "recovery-w3/ORCUS-H20-8K-W1-M1-W2-W3-MOUSE-ONLY.exe",
+      "sha256": "51d4c9122ea25af29d59eeb05d8cf775944de9c9a61850368d64eb8b76f92b4d",
+      "embedded_hex_sha256": "534a40507df67215e38158fd59486abc66f844b83787b8248f99dead9b5aecf3",
+      "actual_downgrade_tested": false
+    },
+    "recovery-beta7": {
+      "file": "recovery-beta7/02-SuperLamzu-ORCUS-H20-8K-Mouse-0.0.1.9-ZERO-beta7.exe",
+      "sha256": "2cedb91912d54a46837ef5b8a3922e4151b4b081d23c12cdbf7b5cff59638067",
+      "embedded_hex_sha256": "9b87ffbd07ce7b37f07b723ed5810e5de4606c92f859a92185ddb742404ae7bf",
+      "actual_downgrade_tested": false
+    },
+    "recovery-beta10": {
+      "file": "recovery-beta10/02-SuperLamzu-ORCUS-H20-8K-Mouse-0.0.1.9-ZERO-beta10.exe",
+      "sha256": "d66163d99f5fea7e8fa44daa5a33daa35800983cb728e64667bf42d06028a361",
+      "embedded_hex_sha256": "d8cc5ea40cb2dec31dcae5ad412e45d99f08ea23610867ed1b2586bd33571f8b",
+      "actual_downgrade_tested": false
+    },
+    "recovery-stock": {
+      "file": "recovery-stock/LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+      "sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+      "embedded_hex_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+      "actual_downgrade_tested": false
+    }
+  },
+  "validation": {
+    "static": {
+      "changed_bytes": 26,
+      "normal_span": "0xe06dc90",
+      "generic_fallback": "0xe087d30",
+      "fallback_bytes": 14,
+      "stock_tx_initial_address": "0x2fc0e800",
+      "stock_rx_initial_address": "0x2fc0e814",
+      "verified_no_executable_external_interior_entry": true,
+      "false_branch_literal": "0xe06dc30",
+      "predecessor_returns_via_bx": true,
+      "fast_bytes": "062c5af04d801e6099809971",
+      "fallback_code": "1e70581c224600f088fce5f7afbf"
+    },
+    "mouse_hex_sha256": "e46a572263175cc9a934dd80a3f9fdd4cd4a45db97b30d8b04e74d953b2d7647",
+    "receiver_R4_unchanged": true,
+    "direct_native_start_cases_each": 12096,
+    "fixed_length_savings_instructions": 29,
+    "fixed_length_cases_each": 288,
+    "fallback_success_cases_each": 1440,
+    "fallback_extra_instructions": 2,
+    "rejected_path_instruction_change": 0,
+    "actual_native_motion_driver_init_lifecycle_cases_each": 32,
+    "actual_motion_bursts_each": 96,
+    "controlled_nested_attempt_cases_each": 36,
+    "native_motion_sync_cases_each": 360,
+    "native_motion_sync_synthetic_read_cases_each": 36,
+    "wired_freshness_guard_cases_each": 288,
+    "usb_report_cases_each": 2304,
+    "usb_failure_lifecycle_cases_each": 32,
+    "usb_report_interleavings_each": 96,
+    "usb_submit_driver_cases_each": 1536,
+    "usb_reconnect_chains_each": 8,
+    "usb_driver_interleavings_each": 20,
+    "irq_regression": {
+      "cases": 48,
+      "rates": [
+        1,
+        2,
+        4,
+        8
+      ],
+      "transport_modes": 2,
+      "direct_thread": true,
+      "irq_completion_and_busy_clear_same": true,
+      "hardware_events_stubbed": true
+    },
+    "rf_confirmed": {
+      "scenarios": 8,
+      "ordinary_acks": 208,
+      "dropped_acks": 200,
+      "duplicate_retries": 200,
+      "native_queue_wrap_and_reset_same": true,
+      "aa_sender_ownership_not_implemented": true,
+      "hardware_measured": false,
+      "details": [
+        {
+          "rate": 16,
+          "epoch": 0,
+          "ordinary_received": 26,
+          "drops": 25,
+          "duplicate_retries": 25,
+          "wrap_confirmed": true,
+          "reset_wrapper_tested": true,
+          "wrapper_clears_pending": false,
+          "full_hardware_reconnect": false
+        },
+        {
+          "rate": 16,
+          "epoch": 1,
+          "ordinary_received": 26,
+          "drops": 25,
+          "duplicate_retries": 25,
+          "wrap_confirmed": true,
+          "reset_wrapper_tested": true,
+          "wrapper_clears_pending": false,
+          "full_hardware_reconnect": false
+        },
+        {
+          "rate": 32,
+          "epoch": 0,
+          "ordinary_received": 26,
+          "drops": 25,
+          "duplicate_retries": 25,
+          "wrap_confirmed": true,
+          "reset_wrapper_tested": true,
+          "wrapper_clears_pending": false,
+          "full_hardware_reconnect": false
+        },
+        {
+          "rate": 32,
+          "epoch": 1,
+          "ordinary_received": 26,
+          "drops": 25,
+          "duplicate_retries": 25,
+          "wrap_confirmed": true,
+          "reset_wrapper_tested": true,
+          "wrapper_clears_pending": false,
+          "full_hardware_reconnect": false
+        },
+        {
+          "rate": 64,
+          "epoch": 0,
+          "ordinary_received": 26,
+          "drops": 25,
+          "duplicate_retries": 25,
+          "wrap_confirmed": true,
+          "reset_wrapper_tested": true,
+          "wrapper_clears_pending": false,
+          "full_hardware_reconnect": false
+        },
+        {
+          "rate": 64,
+          "epoch": 1,
+          "ordinary_received": 26,
+          "drops": 25,
+          "duplicate_retries": 25,
+          "wrap_confirmed": true,
+          "reset_wrapper_tested": true,
+          "wrapper_clears_pending": false,
+          "full_hardware_reconnect": false
+        },
+        {
+          "rate": 128,
+          "epoch": 0,
+          "ordinary_received": 26,
+          "drops": 25,
+          "duplicate_retries": 25,
+          "wrap_confirmed": true,
+          "reset_wrapper_tested": true,
+          "wrapper_clears_pending": false,
+          "full_hardware_reconnect": false
+        },
+        {
+          "rate": 128,
+          "epoch": 1,
+          "ordinary_received": 26,
+          "drops": 25,
+          "duplicate_retries": 25,
+          "wrap_confirmed": true,
+          "reset_wrapper_tested": true,
+          "wrapper_clears_pending": false,
+          "full_hardware_reconnect": false
+        }
+      ]
+    },
+    "existing_full_firmware": {
+      "mouse": {
+        "spi_cases": 96,
+        "recipe_abi_cases": 42,
+        "downshift_sites": 14,
+        "phase_probe": {
+          "status_cases": 256,
+          "output_pins": [
+            7,
+            4
+          ],
+          "usb_spi_capture_instructions": [
+            21,
+            15
+          ]
+        }
+      },
+      "advanced": {
+        "fps_cases": 54,
+        "lock_cases": 6,
+        "smoothing_cases": 165,
+        "snapshot_cases": 5,
+        "persistence_cases": 13,
+        "debounce_cases": 7,
+        "path_cases": 9,
+        "wired_sof_cases": {
+          "ideal_cases": 48,
+          "simulated_peak_error_us": {
+            "1": 3,
+            "2": 4,
+            "4": 4,
+            "8": 4
+          },
+          "native_motion_dma": true
+        },
+        "native_lock_cases": 26,
+        "native_motion_cases": 3,
+        "paired_abs_cases": 12,
+        "cold_boot_resume_cases": 4,
+        "fine_record_bounds_cases": 7
+      },
+      "receiver_cpurad": {
+        "sof_callback_cases": 1080,
+        "sof_irq_cases": 7,
+        "sof_pair_cases": 7,
+        "schedule": {
+          "rate_cases": 256,
+          "gate_instructions": [
+            {
+              "16": 20,
+              "32": 15,
+              "64": 17,
+              "128": 19
+            },
+            {
+              "16": 16,
+              "32": 13,
+              "64": 16,
+              "128": 15
+            }
+          ],
+          "compare_cases": 112,
+          "sof_startup": {
+            "unarmed_callbacks": 80,
+            "explicit_start_acquires": true
+          }
+        },
+        "state6": {
+          "cases": 660,
+          "rate_codes": 4,
+          "instructions_saved": {
+            "min": 1,
+            "max": 5,
+            "mean": 2.667
+          }
+        },
+        "phase_chain": {
+          "motion_callback": "0xe072d65",
+          "burst_decoder": "0xe07eee0",
+          "consumer_loop": "0xe07ef64",
+          "sof_init_caller": "0xe0b1d96",
+          "sof_start_static_xrefs": 0,
+          "sof_start_flag": "0x23004568",
+          "sof_state": "0x23004790"
+        }
+      },
+      "receiver_cpuapp": {
+        "stock_unchanged": true
+      }
+    },
+    "prior_r4_unit_tests": 78,
+    "hardware_measured": false,
+    "physical_flash_tested": false
+  },
+  "protected_files": 124,
+  "source": {
+    "phase_spi_tx_init_candidate.py": "26768b0d7ab3a463852926436f9929d67680e478596ac5ce2ecdc719b718e1c8",
+    "phase_spi_tx_init_package.py": "f3c1adf1da83d8b23d50d75c969981fb7ae4deae28bb316b7bdf5d2cba0cd590"
+  }
+}

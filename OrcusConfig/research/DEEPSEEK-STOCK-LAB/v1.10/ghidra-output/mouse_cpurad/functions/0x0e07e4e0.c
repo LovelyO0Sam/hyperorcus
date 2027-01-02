@@ -1,0 +1,13 @@
+
+void FUN_0e07e4e0(void)
+
+{
+  undefined4 *in_stack_00000008;
+  
+  FUN_0e07dfa8();
+  if (in_stack_00000008 != (undefined4 *)0x0) {
+    *in_stack_00000008 = *(undefined4 *)(*(int *)(DAT_0e07e500 + 8) + 0x10);
+  }
+  return;
+}
+

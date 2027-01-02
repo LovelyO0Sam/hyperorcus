@@ -1,0 +1,15 @@
+ORCUS whole-readable-firmware verification
+fixed source HEX images verified: 3
+raw inputs match HEX payloads: 3/3
+Ghidra functions: 3231
+decompiled C files: 3231
+instructions: 111295
+instruction bytes: 287006
+unresolved code references: 0
+unassigned instruction clusters: 1 (receiver_cpurad 0xe0c3200, 5 data-like instructions, 10 bytes)
+V5 entries as final function starts: 236/236
+first-round helper candidates as final function starts: 268/268
+input provenance: 2 factory installers / 3 embedded HEX verified; 53 HEX, 168 ZIP, 1401 EXE audited
+factory mouse installer embedded firmware: 1 CPURAD, 0 mouse CPUAPP
+mouse CPUAPP readable stock input present: no
+manifest verification: checked if present

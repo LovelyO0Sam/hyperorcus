@@ -1,0 +1,25 @@
+{
+  "auto_flash": false,
+  "files": {
+    "ORCUS-H20-W112-HOTPATH-MOUSE.exe": "63e3535d9ea326887cb8ca1caa0c71fa3500e070d9e248ca867b0db3232c6e33",
+    "RECOVERY.md": "a7379e184cdf83fa6592f67eff6cc1d362e3ab44f7ef6270d41d748bc7251854",
+    "Read112.exe": "ac6eed7f03b384bee23ec60fccf776c5ea61f5d56b32d1057605eeee6efa72f8",
+    "STOCK-mouse.exe": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "W112-manifest.json": "dcb2155b51f46bd843390806add87440f9b02eae107a50cfdd202663eacbf220"
+  },
+  "known_rollback": {
+    "file": "ORCUS-H20-W112-HOTPATH-MOUSE.exe",
+    "previously_installed": true,
+    "schema": "0x0112",
+    "sha256": "63e3535d9ea326887cb8ca1caa0c71fa3500e070d9e248ca867b0db3232c6e33"
+  },
+  "manufacturer": {
+    "file": "STOCK-mouse.exe",
+    "sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c"
+  },
+  "readback_tool": {
+    "file": "Read112.exe",
+    "sha256": "ac6eed7f03b384bee23ec60fccf776c5ea61f5d56b32d1057605eeee6efa72f8"
+  },
+  "receiver_changed": false
+}

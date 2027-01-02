@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W259-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W259 0x0247. Takeover SPI END runs the stock RF pump at the exit (stock handler order: body first, pump last) so a busy RF callback list can no longer delay the sensor read past the TIMER130 compare; fixed 0x20 IPR both transports, deadline guard, SOF/Crystal ACK. Fixes W258 residual merged deltas (110 stalls, max gap 0.712 ms). Experimental, offline tests only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W259-LAB\\W259.hex",
+    "label": "W259-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W259-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

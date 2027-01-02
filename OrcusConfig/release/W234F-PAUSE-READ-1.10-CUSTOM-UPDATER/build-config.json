@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W234F-PAUSE-READ",
+  "note": "W234F: W234E gate-train plus op9 pause-before/after-read Motion_Burst probe; wired only, stock replay on exit, not hardware-verified, not SensorLock",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W234F-PAUSE-READ-LAB\\W234f.hex",
+    "label": "W234F-PAUSE-READ",
+    "title": "LAMZU ORCUS H20 8K Mouse W234F-PAUSE-READ EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

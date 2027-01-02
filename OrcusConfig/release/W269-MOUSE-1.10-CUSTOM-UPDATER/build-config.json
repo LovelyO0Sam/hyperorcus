@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W269-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W269 (0x0251), wired SOF and Crystal E1. Deadline guard never aborts the chain (field telemetry: reads 8242 = wraps 8241 = skips 8243, current U 0 over 2 s -> every cycle walked abort+realignment = 4 kHz); first wired SOF self-seeds the cadence anchor so the reference loop can bootstrap; everything else inherited from W268. Experimental offline build. No receiver update. Physical exposure timing and 8 kHz delivery unverified.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W269-LAB\\W269.hex",
+    "label": "W269-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W269-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

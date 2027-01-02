@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W239-MOUSE",
+  "note": "W239 R1 恢复 CPI降档/平滑/死区/高DPI 滤波旧调节，未实机验证",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W239-LAB\\W239.hex",
+    "label": "W239-R1-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W239-R1-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

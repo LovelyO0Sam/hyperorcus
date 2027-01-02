@@ -1,0 +1,14 @@
+{
+  "schema": "0x0250",
+  "version": 268,
+  "firmware_sha256": "541c61c408f18dbd9a59c7a55c1311c213e492f6a73fd56cce7c5042f7ac720e",
+  "configurator_sha256": "c2a954d395b2d01290c41906fa255bf0dd8f32ce90bb57d811d5b00f8b84add6",
+  "updater_sha256": "477352a1cdd9288ec16a961ceec46c20fa42d6a5541f19db0f532481b54943b0",
+  "fixes": [
+    "07:40 stop/release restart route unreachable in every mode (W234 L~100-105us -> 4kHz; W250 freeze)",
+    "classic pause scheduling removed; marker reads available in gate-only mode",
+    "vote map, queue retention, parity-gated 07:42 writes, CC5 8-poll settling inherited from W267"
+  ],
+  "verification": "test268 full suite PASS (test253 120 motion/192 factory_equal, events 128/128x6, kick 15, budget all phases within 20x margin, model steady-state clean, delivery 256/256 both links, deferred-stall 64/64, spare retained)",
+  "not_field_verified": "host-side 8 kHz rate, frame-lock quality, marker validity % on real hardware"
+}

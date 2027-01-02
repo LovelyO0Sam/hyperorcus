@@ -1,0 +1,99 @@
+{
+  "abba_schedule": [
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    56,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54,
+    54
+  ],
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "3edd04e78840f238a82f86cf73beeca1f4d8eea35a928993cb58f9bd6fe8cbb5"
+    }
+  },
+  "automatic_flash": false,
+  "based_on": "W92 independent bench; W86 prior daily baseline untouched",
+  "compare_gap_us": [
+    37,
+    35
+  ],
+  "enabled_by_default": false,
+  "files": {
+    "GateBench97.cs": "a016ff7640940f41b94048946394dec4df1af4ca87a3fb5f74050315e8a7050d",
+    "GateBench97.exe": "c09cfc1c7e099a1c1acf271fe6390ad726eadb183461a8f3517c261074ccf780",
+    "NativeProtocol97.cs": "1cd1164e664b9c5f1c8c84f9ce42b1944df688fdd2771e3c6c2c1f0fc5bb5715",
+    "ORCUS-H20-W97-A-DUAL-GUARD-TRACE-MOUSE-BENCH.exe": "279e0eef91ac9f0b4ab3ccb69e761b346a03664335c607e519faafae4637abc3",
+    "README.md": "2d7fb15c08c714e807fdb0add6467d3b0629e1b03c0116165118b2f78dcee632",
+    "abba97.py": "0868dc8c63a5f58ca725f8fec50b0aae7e75eee13bbf5157cae6c00bebca024e",
+    "arm97-results.json": "c65d38c8d72981a7e9301685cae4a45363e8de63cebe8e998438cb1c41d3ab48",
+    "arm97.py": "4f3f27de59b92e15f98c018a0c5a2b1893bd06571ff44e0706900c2c86e051a8",
+    "dual97.py": "1067b43f1d342fb6099cec62079f768df5ff9c8e91f5a27450182b2e04753958",
+    "fault97.py": "7683f26b939667d9d56680d24fbc059d4477143399a476ac3b3cae9b245e3f4f",
+    "gate97_safety.py": "c4174e8f9f4aec0618bbdacd86b9fc784dd0d143325b8d50767404d89ad64110",
+    "normal97.py": "7c8f07c0dffdcbb4bbfc09bb693299b100b6d99bcbaf5095d3d87f45b43c7f75",
+    "results.json": "a7c1e604f8cadb22f37b9c16815553efc3e88a6944201753bab3da6775d3e0b2",
+    "trace97-results.json": "a96c3d7ecaf6ed0bf6dc06f6bf84485aafc67faaa7d3908bdb6a9ec5a2c37db1",
+    "verification.json": "187ee4499b3dba17f9ad818ca29ae2cb82ea04b7ec2439bb07bf8c7a8514281a",
+    "verify97.py": "ff42ac5fbe165ec31cfaa7cc43793394a520b9c7e6c5734feb9dfe957e32c2f4",
+    "verify_trace97.py": "7fc0ff5163a2bd92950fa658c0f1affa168cf39e543b0d98519186dd3f48a271"
+  },
+  "gate_b": [
+    54,
+    56
+  ],
+  "hardware_tested": false,
+  "max_experimental_frames": 32,
+  "mode_allowlist": [
+    0,
+    1,
+    11,
+    13,
+    15,
+    17,
+    19
+  ],
+  "model_only": true,
+  "motion_observation": "before B and before SPI burst OR 64/74/84us pre-burst triplet",
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W97-A-DUAL-GUARD-TRACE-MOUSE-BENCH.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "279e0eef91ac9f0b4ab3ccb69e761b346a03664335c607e519faafae4637abc3"
+  },
+  "receiver_changed": false,
+  "sensorlock_verified": false,
+  "spi_read": 91
+}

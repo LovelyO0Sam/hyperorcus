@@ -1,0 +1,29 @@
+{
+  "artifacts": {
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "3e0a047630c39e3b9e4fea7dd58bf23c3f2f0a281260646825043b504098c4e8"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "hardware_tested": false,
+  "automatic_flash": false,
+  "enabled_by_default": true,
+  "time_reference": "Boot-time CRCOK capture attempt, experimental DPPI channel 3, correction requires explicit W19 opt-in",
+  "exposure_verified": false,
+  "receiver": {
+    "file": "CRYSTAL-8K-R17C-CRCOK-RECEIVER-ONLY.exe",
+    "sha256": "cc4906273b3d130ae5a9f98562cdfa475ac121fefd759c37f95bf0db9229cab0",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  }
+}

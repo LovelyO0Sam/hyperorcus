@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W241-MOUSE",
+  "note": "W241: R1 arm writes the W234C-verified sensor sync configuration (0D:48=FC, 06:53/62=03, 06:6D=8F, 06:6E=70, 07:40=40, 07:42=0x19) with checked writes; dynamic-U controller retired (sync config governs frame rate); legacy tuning persisted at 0x1A72E0; protocol 0x0236, not yet hardware-verified",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W241-LAB\\W241.hex",
+    "label": "W241-R1-SYNC-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W241-R1-SYNC-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

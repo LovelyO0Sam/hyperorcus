@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "label": "W229-R45",
+  "note": "W229 修复无线页 8 SET 的 16 字节中继封包，保留 W228 的 07:40 A/B 对照；无线修改传感器配置需要驱动 1.14。",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\W229.hex",
+    "label": "W229",
+    "title": "LAMZU ORCUS H20 8K Mouse W229 WIRELESS CONFIG EXPERIMENTAL UPDATER"
+  },
+  "receiver": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\rx\\R45.hex",
+    "label": "R45",
+    "title": "LAMZU Crystal 8K Receiver R45 EXPERIMENTAL UPDATER",
+    "cpuapp_path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\DEEPSEEK-STOCK-LAB\\v1.10\\inputs\\receiver_cpuapp.hex",
+    "cpuapp_origin": "stock"
+  }
+}

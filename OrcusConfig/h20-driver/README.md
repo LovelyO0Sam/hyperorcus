@@ -1,3 +1,144 @@
+# W269 有线与无线 SensorLock · 配置器 1.51（实验版）
+
+[鼠标更新器、设置与回退](../research/W269-LAB/README.md) · [配置器](OrcusH20Config-W269.exe) · [离线验证](../research/W269-LAB/RESULTS.md)
+
+协议 0x0251。实机遥测定位（读取 8242 = 跨拍 8241 = 跳过 8243，当前 U 恒 0）：截止守卫每拍走完整 abort+重对齐级联，每两拍才送达一读 = 4 kHz；仿真手动清 CC2/锁存 CC5 掩盖了该路径。W269 守卫不再中止链路（超时/跨拍/迟到只计诊断），ref208 首个有线 SOF 直接锚定使参考闭环可自举。停启对不可达、队列保留、写入限频、8 次捕获等待、投票映射与全部驱动选项继承 W268。
+
+[默认配置器](OrcusH20Config.exe) 已更新到 W269。[切换前的默认配置器](OrcusH20Config-Previous-E13E9778.exe) 和 [W268 版本化配置器](OrcusH20Config-W268.exe) 均保留。以下为历史记录。
+
+# W268 有线与无线 SensorLock · 配置器 1.50（实验版）
+
+[鼠标更新器、设置与回退](../research/W268-LAB/README.md) · [配置器](OrcusH20Config-W268.exe) · [离线验证](../research/W268-LAB/RESULTS.md)
+
+协议 0x0250。结构性 4 kHz 修复：07:40 停启重启路径在所有模式下不可达（W234 实测重启延迟 L≈100-105 µs，是门控/自适应模式回报率减半与 W250 冻结的根源），经典暂停调度删除，门控单独模式改读帧标记。投票映射、队列保留、写入限频与全部既有选项继承 W267。未实机验证主机侧 8 kHz 与标记质量。
+
+[默认配置器](OrcusH20Config.exe) 已更新到 W268。[切换前的默认配置器](OrcusH20Config-Previous-E13E9778.exe) 和 [W267 版本化配置器](OrcusH20Config-W267.exe) 均保留。以下为历史记录。
+
+# W267 有线与无线 SensorLock · 配置器 1.49（实验版）
+
+[鼠标更新器、设置与回退](../research/W267-LAB/README.md) · [配置器](OrcusH20Config-W267.exe) · [离线验证](../research/W267-LAB/RESULTS.md)
+
+协议 0x024F。保留所有非抬鼠待解码样本，避免解码延迟时隔拍丢报与合并 delta；`07:42` 写入隔拍限频以减少双帧间隙；CC5 捕获等待放宽至 8 次读取。原有相位、U、增益、门槛、逐拍/自适应和高级选项全部保留。未实机验证，尚不能确认 8 kHz 主机送达或逐帧曝光锁定。
+
+[默认配置器](OrcusH20Config.exe) 已更新到 W267。[切换前的默认配置器](OrcusH20Config-Previous-E13E9778.exe) 和 [W266 版本化配置器](OrcusH20Config-W266.exe) 均保留。以下为历史记录。
+
+## W265 有线与无线 SensorLock · 配置器 1.47（历史版本）
+
+[W265 资料](../research/W265-LAB/README.md) · [离线记录](../research/W265-LAB/RESULTS.md)
+
+更正：W265 存档镜像实际使用未加固的捕获守卫，原说明中关于 DSB 已生效和反向成因的断言缺乏依据。W266 的核对以实际镜像为准。
+
+# W264 有线与无线 SensorLock · 配置器 1.46（历史版本）
+
+[鼠标更新器及使用说明](../research/W264-LAB/README.md) · [配置器](OrcusH20Config-W264.exe) · [离线对照与限制](../research/W264-LAB/RESULTS.md)
+
+针对 W263 有线无线标记全部跳过及无线读取掉速，改为两组标记，允许有界后移。驱动显示超时阶段、回调、跨拍和本机无线提交结果，修正 Raw Input 到达通知误判。保留原配置选项。未实机验证，重负载仍可能全部跳过。
+
+[默认驱动](OrcusH20Config.exe) 已切换到 1.47/W265；W264 版本化驱动为 [OrcusH20Config-W264.exe](OrcusH20Config-W264.exe)，1.46 备份为 [OrcusH20Config-Previous-W264.exe](OrcusH20Config-Previous-W264.exe)。以下为历史记录。
+
+# ORCUS H20 8K 配置器 1.45 · W263 实验版
+
+[1.45 版本化驱动](OrcusH20Config-W263.exe)。保留 [W262 备份](OrcusH20Config-Previous-W262.exe)。[W263 鼠标更新器、参数说明和退出方法](../research/W263-LAB/README.md) · [离线结果和限制](../research/W263-LAB/RESULTS.md)
+
+支持 W263 协议 `0x024B`。有线和无线均检查 SPI 标记配对和超时，更新了普通门控释放时间显示。驱动升级不会改变旧固件时序。仅离线验证，未确认真机曝光锁定或端到端延迟。以下为历史记录。
+
+# ORCUS H20 8K 配置器 1.44 · W262 启用死机热修（历史版本）
+
+[默认驱动](OrcusH20Config.exe)（切换前先用 [W262 版本化驱动](OrcusH20Config-W262.exe)）。W262（协议 0x024A）修复 **W261 实机确认的启用死机**：W261 重写 deadline 守卫时把定时器基址放进 r7，而接管 ISR 只保存 r0–r6（`push {r0-r6,lr}`）——启用 SensorLock 后第一拍就把被打断代码的 r7 覆盖成 0x5f9a3000，被打断流解引用即 HardFault，整机挂死（驱动报「诊断命令发送失败」、光标冻结）。W262 守卫改回保存集内的 r5（W256–W260 实机验证过的写法），回绕推进语义不变；新增 r7–r11 下毒回归（在 W261 hex 上精确复现失败）。仅离线验证，未实机刷写；详见 [W262 说明](../research/W262-LAB/README.md) 与 [离线结果](../research/W262-LAB/RESULTS.md)。**1.43 / W261 已停用**，驱动备份为 [OrcusH20Config-Previous-W261.exe](OrcusH20Config-Previous-W261.exe)；W260 驱动为 [OrcusH20Config-Previous-W260.exe](OrcusH20Config-Previous-W260.exe)。
+
+
+# ORCUS H20 8K 配置器 1.43 · W261 SensorLock 修复版（已停用）
+
+[默认驱动](OrcusH20Config.exe)（切换前先用 [W261 版本化驱动](OrcusH20Config-W261.exe)）。W261（协议 0x0249）修复了 W260 面板暴露的核心问题：**deadline 守卫在实机上每拍放弃整拍**（辅助跳过 ≈ 每拍、有效标记 0.0%、锁定从未生效，有线无线同病）。守卫改为回绕感知 + 跳过推进：标记窗口错过时推进到下一个仍可达的相位而不是放弃，探针恢复发射、观察恢复、锁定恢复。exit 完整泵对、0x20 IPR、自适应与全部既有选项不变。**实机发现启用 SensorLock 即死机（r7 覆盖），已被 W262 取代，不要刷写**；本段保留作对照，详见 [W261 说明](../research/W261-LAB/README.md) 与 [离线结果](../research/W261-LAB/RESULTS.md)。1.42 / W260 驱动为 [OrcusH20Config-Previous-W260.exe](OrcusH20Config-Previous-W260.exe)（备份在默认 exe 切换后生成）。
+
+
+[默认驱动](OrcusH20Config.exe) 与 [W260 版本化驱动](OrcusH20Config-W260.exe) 一致。W260（协议 0x0248）基于 W259，修复其实测回归（卡顿 110→555、送达 8.7/10、启动卡顿簇）：W259 为省池空间把每次 END 出口的调度 poke 去掉了，RTOS 线程切换在配置高峰期被饿死。W260 出口尾块恢复完整泵对 `bl 泵; bl poke; pop`（与原厂逐指令一致），同时保留 W259 的"先处理后泵"次序（修 W258 读样被泵拖延的问题）。自适应、deadline 守卫、三次帧标记与全部驱动选项不变。仅离线验证，未实机刷写；详见 [W260 说明](../research/W260-LAB/README.md) 与 [离线结果](../research/W260-LAB/RESULTS.md)。1.41 / W259 备份为 [OrcusH20Config-Previous-W259.exe](OrcusH20Config-Previous-W259.exe)。
+
+
+[默认驱动](OrcusH20Config.exe) 与 [W259 版本化驱动](OrcusH20Config-W259.exe) 一致。W259（协议 0x0247）基于 W258，用 W258 实机数据定位并修复残余合并 delta：反汇编证实原厂专用处理器是在**末尾**运行射频泵（SPI END `0x0e06d810 bl 0xe075880` 后 pop；TIMER130 同），而 W258 把泵放进了 ISR 入口——射频繁忙时泵先跑完回调清单，把传感器读样拖过 TIMER130 比较点，该拍无 decode、运动量并入下一报（实测：110 次卡顿、最大间隙 0.712 ms、counts 散布带过宽、规律性 0.25 ms 尖刺）。W259 把全部接管出口汇入一个 `bl 泵; pop` 尾块，泵序与原厂逐指令一致；调度 poke 仍由 TIMER130 原厂尾部每拍执行。自适应、deadline 守卫、三次帧标记与全部驱动选项与 W258 相同。仅离线验证，未实机刷写；详见 [W259 说明](../research/W259-LAB/README.md) 与 [离线结果](../research/W259-LAB/RESULTS.md)。1.40 / W258 默认驱动备份为 [OrcusH20Config-Previous-W258.exe](OrcusH20Config-Previous-W258.exe)。
+
+
+[默认驱动](OrcusH20Config.exe) 与 [W258 版本化驱动](OrcusH20Config-W258.exe) 一致。W258（协议 0x0246）基于 W256，修复无线模式每报告位移增量（delta）偏高：反编译证实原厂**每个**中断处理器末尾都运行一对"泵"（`FUN_0e075880` 清挂起标志并回调清单——RF 发送环出队/发包状态机由它驱动；`FUN_0e0753c0` 内核配额错位时 pend PendSV），W256 接管后的 SPI END 是全镜像唯一跳过这对泵的向量，无线下每拍 4–8 次 SPI END 全部不再泵，发送环积压后运动回调持续累加到 `0x2300e044/e042`，主机看到合并后的大 delta。W258 在接管 SPI END 进入点内联这对原厂函数（与共享桩同序）；TIMER130 侧本就落入原厂尾部，无需改动。SPI END 中断优先级有线/无线均保持 0x20（W256 行为），停止恢复原值；W257 的"无线降优先级"路线维持撤回。自适应控制器、deadline 守卫、三次帧标记与全部驱动选项与 W256 相同；「采样 2 秒」保留「单事件 Δ」。本版仅离线验证，未实机刷写；详见 [W258 说明](../research/W258-LAB/README.md) 与 [离线结果](../research/W258-LAB/RESULTS.md)。1.38 / W256 默认驱动备份为 [OrcusH20Config-Previous-52352C7E.exe](OrcusH20Config-Previous-52352C7E.exe)。
+
+# ORCUS H20 8K 配置器 1.38 · W256 实验版
+
+[默认驱动](OrcusH20Config.exe) 与 [W256 版本化驱动](OrcusH20Config-W256.exe) 曾一致；默认现为 1.40 / W258。**1.39 / W257 已因实机反馈变差撤回，不再推荐**：无线与有线间隙增多，无线 delta 未改善。在默认 exe 被占用替换前，请直接运行 [OrcusH20Config-W256.exe](OrcusH20Config-W256.exe)。
+
+
+实机反馈 W257 有线与无线的间隙均比 W256 多，无线 delta 也未改善；默认已回退到 1.38 / W256。以下为原发布说明，仅作存档：
+
+W257 协议 0x0245，支持有线 SOF 和 Crystal ACK。它在 W256 基础上修复无线模式每报告位移增量（delta）偏高：**无线传输下 SPI 结束中断保持接管前的原厂优先级**，不再以 0x20 抢占射频/报告定时器中断；有线仍使用 0x20，停止接管时恢复原优先级。自适应控制器、deadline 守卫、三次帧标记与全部驱动选项与 W256 相同。「采样 2 秒」新增「单事件 Δ」（平均 |dx|+|dy| / 最大单事件），便于对比无线 delta 分布；优先级调整后无线「辅助跳过」可能增加、有效标记比例下降，位移读取仍每拍优先完成。本版仅离线验证，未实机刷写；详见 [W257 说明](../research/W257-LAB/README.md) 与 [离线结果](../research/W257-LAB/RESULTS.md)。
+
+# ORCUS H20 8K 配置器 1.38 · W256 实验版
+
+[默认驱动](OrcusH20Config.exe) 和 [W256 版本化驱动](OrcusH20Config-W256.exe) 一致。保留 [W255 驱动](OrcusH20Config-W255.exe)。下方旧版的默认文件说明只适用于当时发布的版本。
+
+W256 协议 0x0244，支持有线 SOF 和 Crystal ACK。自适应模式将周期写入移到第一组标记后，时间不足时优先保留下一次位移读取。使用「采样 2 秒」时保持窗口在前台并快速移动鼠标。W255、W256 可同时对比固件与主机位移事件，W256 还可查看辅助跳过计数。建议从 8000 Hz、相位 20 µs、U 91、增益 2、净分 24 开始。只更新驱动不会更换鼠标内的调度。真机回报率和曝光同步仍待验证。[有线降速排查和退出方法](../research/W256-LAB/README.md) · [离线对照报告](../research/W256-LAB/RESULTS.md)
+
+# ORCUS H20 8K 配置器 1.37 · W255 实验版
+
+[默认驱动](OrcusH20Config.exe) 与 [W255 版本化驱动](OrcusH20Config-W255.exe) 相同。保留 [W254 驱动](OrcusH20Config-W254.exe)。下方旧版的默认文件说明只适用于当时发布的版本。
+
+W255 协议 0x0243，支持有线 SOF 和 Crystal ACK。自适应模式每拍三次标记、一次位移。建议从 8000 Hz、相位 20 µs、U 91、增益 2、净分 24 开始。增益 0 固定 U，保留标记统计。旧协议沿用各自的控制器。只有更新鼠标固件后才会使用 W255 算法。尚未验证实际曝光同步和延迟。[实验步骤与退出](../research/W255-LAB/README.md) · [含启动与突变的压力回放](../research/W255-LAB/RESULTS.md)
+
+# ORCUS H20 8K 配置器 1.36 · W254 实验版
+
+[默认驱动](OrcusH20Config.exe) 与 [W254 版本化驱动](OrcusH20Config-W254.exe) 相同。支持 W235–W254。下方旧版的默认文件说明只适用于当时发布的版本。
+
+[鼠标更新器、使用与回退](../research/W254-LAB/README.md) · [离线结果与限制](../research/W254-LAB/RESULTS.md) · [校验摘要](../research/W254-LAB/summary.json)
+
+W254 以有线 SOF 或 Crystal ACK 为参考，提前安排双标记读取。连续同向时加快周期修正，标记重复时最多维持两拍原命令。建议 8000 Hz、逐拍控制、自适应帧同步、相位 20 µs、U 91、增益 2、门槛 24。增益 0 可作固定周期对照。高级调节、Motion Sync、Ripple 和恢复方向均保留。已验证 540 组模式与高级选项及 310 组增益与门槛。离线模型的突变滑差减少，稳态帧龄与抖动有所增加。尚未实测曝光或主机收包。
+
+# ORCUS H20 8K 配置器 1.35 · W253 实验版
+
+[驱动 1.35](OrcusH20Config-W253.exe) 与默认 OrcusH20Config.exe 一致。W253（协议 0x0241）把 W252 的自适应帧同步重构为有线 SOF 与 Crystal ACK 共用的双标记控制器：每拍一次完整位移读加两段帧标记读取，周期写入生效延迟折算进比较点，同向第 6 次起投票按 4 分计，连续 12 拍无法判断时从起始 U 重新捕获。修复 W252 投票平衡与队列 dispatch 计数（HW+108）冲突、X 轴反向两处成因（轴寄存器写入失败重试读回、RF 携带位移溢出改饱和）、接管前 SPI/配置档/互斥门控。SensorLock 页新增「填入建议值」（相位 20、U 91、增益 2、门槛 24）与「恢复方向」（重新初始化传感器并重新接管，配置保留）。建议先试相位 20、U 91、增益 2、净偏差门槛 24。仅离线实验，尚未验证逐帧曝光和主机收包。[更新器、模型、修复明细与退出方法](../research/W253-LAB/RESULTS.md)。
+
+# ORCUS H20 8K 配置器 1.34 · W252 实验版
+
+[驱动 1.34](OrcusH20Config-W252.exe) 与默认 OrcusH20Config.exe 一致。W252 的自适应帧同步改用每拍两次帧标记读取，保留连续、普通逐拍和高级调节。建议先试相位 20、U 91、增益 2、净偏差门槛 24。仅离线实验，尚未验证逐帧曝光和主机收包。[更新器、模型、回归与退出方法](../research/W252-LAB/RESULTS.md)。下方默认 EXE 说明仅对应历史版本。
+
+# ORCUS H20 8K 配置器 1.33 · W251 实验版
+
+[驱动 1.33](OrcusH20Config-W251.exe) 与默认 OrcusH20Config.exe 一致。W251 改回倍率 1，并在空读或抬鼠时跳过暂停，保留连续、逐拍、自适应和高级调节。仅离线验证，未确认主机 8 kHz 或曝光锁定。[更新器、测试结果及退出方法](../research/W251-LAB/RESULTS.md) · [原默认驱动备份](../backups/OrcusH20Config-before-W251-87A2734F.exe)。以下默认驱动说明仅对应历史版本。
+
+# ORCUS H20 8K 配置器 1.32 · W248 实验版
+
+[驱动 1.32](OrcusH20Config-W248.exe) 与默认 OrcusH20Config.exe 一致，支持 W235–W248。新增最近 END 相位偏差显示，修复开关关闭时异常回复被判成功的问题。W248 改进有线 SOF 与无线 ACK 异常恢复。仅离线验证，详见[测试、固件和退出方法](../research/W248-LAB/RESULTS.md)。下文默认 EXE 均指对应历史版本。
+
+## W249 抬鼠标光标不动修复（2026-12-31）
+
+用户实机反馈 W248 复发「抬起鼠标后光标不动，按键/滚轮正常」（W218 曾出现，W219 以 dispatch 屏蔽修复）。离线探针定位：R1 接管的 `hw_deferred` 把 ISR 快照直接交给运动 producer，其中 lift 样本的状态字节（bit3=1）未被队列 dispatch 屏蔽覆盖，可进入原厂抬起状态机（0xE06A0A4）并卡死运动投递。修复在 ISR 投递点就地清除该位（`ldrb/bic/strb` 三条指令，快照 sp+1），与 dispatch 屏蔽一致；真实 lift 状态仍由 ISR 记入 HW+0x6a 驱动暂停门控，XY/gate 字节不变。修复后探针确认 lift 样本 `AC BF…`→`A4 BF…`，仅 bit3 清零。test248 全绿（192 项原厂对照、50 次启停）、逐拍 26 组、自适应 104 组、恢复 180 组、有线/无线 × 连续/逐拍/自适应抬鼠序列投递存活。新 HEX SHA256 `955ccf74…`；鼠标更新器已用修复后 HEX 重打包（`ORCUS-H20-W248-ADAPTIVE-LAB-MOUSE-ONLY.exe`，EXE SHA256 `7e866880…`，内嵌明文校验 `955ccf74…`，Lab 模式不自动刷写）。附带发现：当前源码下 W247/W246 对照构建因 `hw167_body` 代码池不足无法复现（预先存在，与本次无关），对照以历史 JSON 为准。
+
+# ORCUS H20 8K 配置器 1.31 · W247 实验版
+
+[驱动 1.31](OrcusH20Config-W247.exe) 与当前 OrcusH20Config.exe 一致，支持 W235–W247。W247 修复有线和无线自适应窗口上限的恢复等待，启动前复核 8 kHz 和活动档。仅离线验证，突变场景多帧减少、空读增加。详见[实验报告、更新器与退出方法](../research/W247-LAB/RESULTS.md)。下方旧版本介绍中的默认 EXE 指当时的版本。
+
+# ORCUS H20 8K 配置器 1.30 · W246 实验版
+
+[驱动 1.30](OrcusH20Config-W246.exe) 与当前 OrcusH20Config.exe 一致。支持 W235–W246。W246 在有线及无线自适应模式中增加缩窗失败回退和连续运动下的快速搜索，采样时显示回退窗口及剩余等待组数。仅离线验证，部分场景仍有空读和多帧。详见 [测试报告与退出方法](../research/W246-LAB/RESULTS.md)。以下历史版本的 EXE 对应各自发布时的文件。
+
+# ORCUS H20 8K 配置器 1.29 · W245 实验版
+
+[驱动 1.29](OrcusH20Config-W245.exe) 与本目录 OrcusH20Config.exe 一致，兼容 W235–W245。[W245 实验说明、测试与退出方式](../research/W245-LAB/RESULTS.md) · [鼠标更新器](../release/W245-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W245-SYNC-LAB-MOUSE-ONLY.exe)。仅离线验证，未刷写。下文各版默认 EXE 说明仅对应当时发布的版本。
+
+W245 在有线 SOF 和无线 ACK 两条路径上提前安排下一笔 SPI 事务，修复抬鼠后残留的无线校正和恢复时的计数跳变。选择 8000 Hz，勾选允许接管，选择模式并 APPLY。增益为 0 时门槛置灰，保留原值。连续、逐拍和自适应下均验证了四项高级调节的仿真寄存器写入。尚未测量真实曝光或 USB 延迟。
+
+# ORCUS H20 8K 配置器 1.28 · W244 实验版
+
+[版本化驱动](OrcusH20Config-W244.exe) 与本目录 OrcusH20Config.exe 一致。W244 需要在 8000 Hz 下手动接管。保留连续与 W243 逐拍模式，新增自适应窗口，先释放、后暂停、下一拍读位移。仅经仿真，依赖暂停后位移锁存。详见 [测试结果与失败条件](../research/W244-LAB/RESULTS.md)。
+
+# ORCUS H20 8K 配置器 1.27 · W243 实验版
+
+[驱动](OrcusH20Config-W243.exe) 与本目录 OrcusH20Config.exe 一致。W243 增加可选的 8 kHz 逐拍门控，支持有线 SOF 与 Crystal R45 无线 ACK。默认连续模式，门控下 U 改为控制释放时刻。仅通过离线仿真，尚未确认真机逐帧曝光。详见 [模式说明、失败条件与离线测试](../research/W243-LAB/RESULTS.md)。
+
+# ORCUS H20 8K 配置器 1.26 · W242 实验版
+
+驱动 [OrcusH20Config-W242.exe](OrcusH20Config-W242.exe) 与本目录 OrcusH20Config.exe 相同。支持 W235–W242。配套 [W242 鼠标更新器](../release/W242-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W242-R1-SYNC-LAB-MOUSE-ONLY.exe) 基于 H20 8K 1.10，仅离线验证，未刷写。无线仿真使用 Crystal R45，更新包不改接收器。
+
+W242 恢复周期基值、增益和连续位移门槛的实际固件控制。W241 只存储这三个值，1.26 连接 W241 时会禁用对应控件。W239 及以上的高级选项读取失败时停止应用，不再用全零覆盖。W239 主机预设仅在已接管且 8 kHz 时自动重放。详细行为、构建与验证见 [W242 实验记录](../research/W242-LAB/RESULTS.md)。
+
+## 历史版本
+
 # ORCUS H20 8K 配置器 1.24 · Crystal R45
 
 1.24 新增 **W240（0x0235）** 支持，并把 W240 旧调节字持久化到鼠标固件 MRAM 槽 `0x1A72E0`：固件启动时 `legacy_load` 读回 RAM（页 8 w11 可见），arm 时再校验并写传感器寄存器。驱动对 W240 只使用页 8：`R1Reference()` 把 w2/w9 与 accepted(w3) 规范化为旧页 7 数组，`R1LegacyWord()` 读 w11；`MeasureR1` 显示“接受参考”而非“错误”，旧调节字显示标签为 W240。**W240 下驱动 1.23 的 `w239-preset.txt` 自动重放不启用**，旧调节以固件 NVM 为主，避免主机预设覆盖；R1 相位/U/增益/门槛仍需 APPLY。W240 仅离线构建与测试，**未刷写、未实机验证**；详见 [W240 结果](../research/W240-LAB/RESULTS.md)。1.24 文件 `OrcusH20Config-W240-1.24.exe`（`h20-driver/OrcusH20Config.exe`、`OrcusH20Config-W240.exe` 与发布目录同步），SHA-256 `90d79a81273223966489f2d5dd004ca566edc6b2db4b5f01fb42af8d1511a0f9`。**W240B**（同协议 0x0235）是 W240 的 PRIMASK 热修复版，推荐刷 [W240B 更新器](../release/W240B-MOUSE-1.10-CUSTOM-UPDATER/ORCUS-H20-W240B-R1-NVM-LAB-MOUSE-ONLY.exe)，修复 SET 后中断被禁用导致的“应用后传感器配置或接管状态不符”；驱动 1.24 无需更新。
@@ -128,3 +269,5 @@ python test_driver.py --w230
 ~~~
 
 离线截图使用 --screenshot out.png --tab 0 到 3。截图强制使用演示数据。详见 [W226 验证记录](../research/W225-LAB/W226.md)。
+
+

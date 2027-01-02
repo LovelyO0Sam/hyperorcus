@@ -1,0 +1,64 @@
+{
+  "totals": {
+    "warning_files": 587,
+    "warning_lines": 1177,
+    "warning_categories": {
+      "Could not recover switch/jump table": 380,
+      "Treating indirect jump as call": 380,
+      "Globals overlap smaller symbols": 154,
+      "Do-nothing infinite loop block": 82,
+      "Bad instruction data in control flow": 71,
+      "Bad instruction truncation": 71,
+      "Removing unreachable block": 21,
+      "Does not return */": 15,
+      "Type propagation not settling": 2,
+      "Possible PIC construction": 1
+    }
+  },
+  "roles": {
+    "mouse_cpurad": {
+      "warning_files": 332,
+      "warning_lines": 737,
+      "warning_categories": {
+        "Could not recover switch/jump table": 242,
+        "Treating indirect jump as call": 242,
+        "Globals overlap smaller symbols": 112,
+        "Bad instruction data in control flow": 55,
+        "Bad instruction truncation": 55,
+        "Removing unreachable block": 12,
+        "Does not return */": 10,
+        "Do-nothing infinite loop block": 7,
+        "Type propagation not settling": 2
+      }
+    },
+    "receiver_cpuapp": {
+      "warning_files": 46,
+      "warning_lines": 109,
+      "warning_categories": {
+        "Could not recover switch/jump table": 35,
+        "Treating indirect jump as call": 35,
+        "Globals overlap smaller symbols": 22,
+        "Bad instruction data in control flow": 5,
+        "Bad instruction truncation": 5,
+        "Do-nothing infinite loop block": 3,
+        "Does not return */": 2,
+        "Removing unreachable block": 2
+      }
+    },
+    "receiver_cpurad": {
+      "warning_files": 209,
+      "warning_lines": 331,
+      "warning_categories": {
+        "Could not recover switch/jump table": 103,
+        "Treating indirect jump as call": 103,
+        "Do-nothing infinite loop block": 72,
+        "Globals overlap smaller symbols": 20,
+        "Bad instruction data in control flow": 11,
+        "Bad instruction truncation": 11,
+        "Removing unreachable block": 7,
+        "Does not return */": 3,
+        "Possible PIC construction": 1
+      }
+    }
+  }
+}

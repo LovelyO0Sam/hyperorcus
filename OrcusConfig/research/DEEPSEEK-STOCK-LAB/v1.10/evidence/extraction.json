@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "scope": "ORCUS H20 8K Mouse / Crystal 8K Receiver stock 1.10 installers",
+  "extraction": "PE RCDATA HSTXVI01 -> XVIH host blob -> XVIZ-wrapped ZIP -> XVI1-wrapped Intel HEX; all HMACs verified; AES-256-CBC decrypted",
+  "source_directory": "D:\\Orcus\\1.10",
+  "master_secret_sha256": "7d90596dcdb669f91b610848f617c4ad3ff8345b7d21253e98aef51212107311",
+  "updater_text_sha256": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+  "updater_sdata_sha256": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3",
+  "packages": {
+    "mouse": {
+      "installer": {
+        "path": "D:/Orcus/1.10/LAMZU ORCUS H20 8K Mouse 00.00.01.10 Fac 37B0 0042 37B0 0043 1 20261207_14_16_16.exe",
+        "bytes": 1254400,
+        "sha256": "a0a1d69f7ed81afe9b389ae91c44cdfa1cc9dc9d8e65c81fcecd75ce8e31818f",
+        "format": "Windows PE resource container (not an SFX archive)",
+        "executed": false
+      },
+      "updater_sections": {
+        ".text_sha256": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+        ".sdata_sha256": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3"
+      },
+      "resource": {
+        "name": "HSTXVI01",
+        "bytes": 717377,
+        "sha256": "8777e73c33b04f3f8e45e3cb6bda365a7038c5420182d4466b46aceeb5e80a3d"
+      },
+      "host_blob": {
+        "magic": "XVIH",
+        "version": 1,
+        "compression": "raw DEFLATE inside HSZ1 wrapper",
+        "salt": "ad6b2316542cbeeb0c6ac9283211aba5",
+        "mac": "81d51c65a49ce406fc363cb403e3fa5298edf1505dfcd5e8f6ff26e9518ec25e",
+        "mac_ok": true,
+        "host_blob_sha256": "8777e73c33b04f3f8e45e3cb6bda365a7038c5420182d4466b46aceeb5e80a3d",
+        "encrypted_host_payload_sha256": "f2545b1befd558f39c817bb40b38268d32013a4e8dac670a87ae9112891f85c0",
+        "inflated_size": 980141
+      },
+      "host_files": {
+        "HidSharp.dll": {
+          "bytes": 205296,
+          "sha256": "3173f160cc0823dca816b461b0b95553a9ffc6241cc1b1a980fd38b1063f2ec0"
+        },
+        "ICSharpCode.SharpZipLib.dll": {
+          "bytes": 212856,
+          "sha256": "ebe31aeb782eeb093ef0fad95c32dbe057ee512e53bef2b1200d82ab02ae9226"
+        },
+        "INIFileParser.dll": {
+          "bytes": 40824,
+          "sha256": "628079154ea7ca04511c51a37d9e2e66e777d3c57604c69b98c57c38189d40a1"
+        },
+        "SmoothProgressBar.dll": {
+          "bytes": 18928,
+          "sha256": "678838a3f8370919cdd114755696be6fdb13ca91ab79ad1352919b9299eea869"
+        },
+        "XVI.meta": {
+          "bytes": 104,
+          "sha256": "3ee3668076408044e839c682f1fbb4385feb08586309f98beb3612b8682814d9"
+        },
+        "XVI.zip": {
+          "bytes": 501989,
+          "sha256": "1b8728c90f9f3c47004f081cf074aed1a72d8b3360247580b615c0cade3fa09e"
+        }
+      },
+      "meta": {
+        "ver": "2",
+        "model": "LAMZU ORCUS H20 8K",
+        "fw": "00.00.01.10",
+        "salt": "ad6b2316542cbeeb0c6ac9283211aba5",
+        "files": "1.hex"
+      },
+      "zip": {
+        "sealed_magic": "XVIZ",
+        "sealed_version": 2,
+        "sealed_sha256": "1b8728c90f9f3c47004f081cf074aed1a72d8b3360247580b615c0cade3fa09e",
+        "unwrapped_bytes": 501933,
+        "unwrapped_sha256": "6bb0fea8e871cbaa49006dcdea6adeb402b65e6e9c2fd05e1da2c81cc8ecd4de",
+        "derived_password": "hF8byVyy4MUaKjuRThCt5wrIvABwHLaKhwpBW8kkxlQ=",
+        "members": [
+          "Config.ini",
+          "logo.ico",
+          "1.hex",
+          "XVI.meta"
+        ]
+      },
+      "firmware": [
+        {
+          "zip_member": "1.hex",
+          "role": "mouse_cpurad",
+          "output": "inputs/mouse_cpurad.hex",
+          "raw_output": "inputs/mouse_cpurad.bin",
+          "plaintext_bytes": 495249,
+          "sha256": "1fc5cfc8803edb9d79aa001f13b43ff52ffb90067386a07d0c4fd5468a972244",
+          "base": "0xe067000",
+          "end_exclusive": "0xe091f94",
+          "span_bytes": 176020,
+          "raw_bytes": 176020,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac": "c8d38e1614e09b71eb03a9d75c3819cf192559b22343a9e0fb4eea8c8d24ad29",
+          "mac_ok": true,
+          "encrypted_sha256": "90dcc3b6668f2681c7a162cbd5e1a7bda33d6227ddbd311ad80e8dcc06737c6f",
+          "encrypted_bytes": 495317
+        }
+      ],
+      "config": {
+        "title": "LAMZU ORCUS H20 8K Mouse Firmware Updater",
+        "chip": "00052840",
+        "fw_version": "00.00.01.10",
+        "fwfile": "1.hex",
+        "fwfile2": ""
+      }
+    },
+    "receiver": {
+      "installer": {
+        "path": "D:/Orcus/1.10/LAMZU Crystal 8K Receiver 00.00.01.10 Fac 37B0 0036 37B0 0037 2 20261207_14_17_42.exe",
+        "bytes": 1143808,
+        "sha256": "5d4f40cf70d5bce7d9b16dcfc8b3dd87eeea207fe75429e8b606b29047a5df1f",
+        "format": "Windows PE resource container (not an SFX archive)",
+        "executed": false
+      },
+      "updater_sections": {
+        ".text_sha256": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+        ".sdata_sha256": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3"
+      },
+      "resource": {
+        "name": "HSTXVI01",
+        "bytes": 606897,
+        "sha256": "3ec6319e5e490744bbb4b8cb866634e2a317abb0d47103230dc24229ada03169"
+      },
+      "host_blob": {
+        "magic": "XVIH",
+        "version": 1,
+        "compression": "raw DEFLATE inside HSZ1 wrapper",
+        "salt": "cc6abfc577017ab05a13ee712bdca048",
+        "mac": "35d13151f83f28214032a6faddf71e655d3d97c91bf9bbbb7960586c2391e62e",
+        "mac_ok": true,
+        "host_blob_sha256": "3ec6319e5e490744bbb4b8cb866634e2a317abb0d47103230dc24229ada03169",
+        "encrypted_host_payload_sha256": "30c465a205c08704808d36d666d7c784c407dc6d7ec6fee28170cccbfdc326e8",
+        "inflated_size": 869697
+      },
+      "host_files": {
+        "HidSharp.dll": {
+          "bytes": 205296,
+          "sha256": "3173f160cc0823dca816b461b0b95553a9ffc6241cc1b1a980fd38b1063f2ec0"
+        },
+        "ICSharpCode.SharpZipLib.dll": {
+          "bytes": 212856,
+          "sha256": "ebe31aeb782eeb093ef0fad95c32dbe057ee512e53bef2b1200d82ab02ae9226"
+        },
+        "INIFileParser.dll": {
+          "bytes": 40824,
+          "sha256": "628079154ea7ca04511c51a37d9e2e66e777d3c57604c69b98c57c38189d40a1"
+        },
+        "SmoothProgressBar.dll": {
+          "bytes": 18928,
+          "sha256": "678838a3f8370919cdd114755696be6fdb13ca91ab79ad1352919b9299eea869"
+        },
+        "XVI.meta": {
+          "bytes": 108,
+          "sha256": "9f48f832b188703f320e8d43cb87baf4394fc4e9a80c75f3b373f39e78ca07b5"
+        },
+        "XVI.zip": {
+          "bytes": 391541,
+          "sha256": "61a9baa91e1d8a5571e4ec505e1113106f237a0a8558543db9a90f363fd3fba5"
+        }
+      },
+      "meta": {
+        "ver": "2",
+        "model": "LAMZU Crystal 8K",
+        "fw": "00.00.01.10",
+        "salt": "cc6abfc577017ab05a13ee712bdca048",
+        "files": "1.hex|2.hex"
+      },
+      "zip": {
+        "sealed_magic": "XVIZ",
+        "sealed_version": 2,
+        "sealed_sha256": "61a9baa91e1d8a5571e4ec505e1113106f237a0a8558543db9a90f363fd3fba5",
+        "unwrapped_bytes": 391477,
+        "unwrapped_sha256": "1523e2afc51882c48c6d25e3c54a8858db66e9818f9905a559837091c20133db",
+        "derived_password": "0HuAG4AaA9WkMto9Zy/V7c8DA13hf20ouVvi8cAZUis=",
+        "members": [
+          "Config.ini",
+          "logo.ico",
+          "1.hex",
+          "2.hex",
+          "XVI.meta"
+        ]
+      },
+      "firmware": [
+        {
+          "zip_member": "1.hex",
+          "role": "receiver_cpuapp",
+          "output": "inputs/receiver_cpuapp.hex",
+          "raw_output": "inputs/receiver_cpuapp.bin",
+          "plaintext_bytes": 121267,
+          "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+          "base": "0xe03a800",
+          "end_exclusive": "0xe045044",
+          "span_bytes": 43076,
+          "raw_bytes": 43076,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac": "ee75b8e1f37bad83e5e3134bee292bc21431ba1a913790ee029a2518e35e2c49",
+          "mac_ok": true,
+          "encrypted_sha256": "addb09ebe27fab8126096044d6a4de3ef0f98235528d1253f8b89f1ac3bd4602",
+          "encrypted_bytes": 121333
+        },
+        {
+          "zip_member": "2.hex",
+          "role": "receiver_cpurad",
+          "output": "inputs/receiver_cpurad.hex",
+          "raw_output": "inputs/receiver_cpurad.bin",
+          "plaintext_bytes": 263337,
+          "sha256": "c174d9113ed525d817dd82282fb9d02282babfd1f259f374b8f1df4ff6e9b53a",
+          "base": "0xe0b1000",
+          "end_exclusive": "0xe0c7d84",
+          "span_bytes": 93572,
+          "raw_bytes": 93572,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac": "0cd137646d610b137fe96a56381e6c2185b7667fb8755245f7570c812aa58b01",
+          "mac_ok": true,
+          "encrypted_sha256": "248d429e4226f3c843367510921bb06fec16965a473086306d3a98071ecd284b",
+          "encrypted_bytes": 263397
+        }
+      ],
+      "config": {
+        "title": "LAMZU Crystal 8K Receiver Firmware Updater",
+        "chip": "00052840",
+        "fw_version": "00.00.01.10",
+        "fwfile": "1.hex",
+        "fwfile2": "2.hex"
+      }
+    }
+  },
+  "roles": {
+    "mouse_cpurad": {
+      "hex": "D:/code/ViperV4Pro-OpenConfig/OrcusConfig/research/DEEPSEEK-STOCK-LAB/v1.10/inputs/mouse_cpurad.hex",
+      "bin": "D:/code/ViperV4Pro-OpenConfig/OrcusConfig/research/DEEPSEEK-STOCK-LAB/v1.10/inputs/mouse_cpurad.bin",
+      "sha256": "1fc5cfc8803edb9d79aa001f13b43ff52ffb90067386a07d0c4fd5468a972244",
+      "hex_bytes": 495249,
+      "base": "0xe067000",
+      "end_exclusive": "0xe091f94",
+      "span_bytes": 176020,
+      "raw_bytes": 176020
+    },
+    "receiver_cpuapp": {
+      "hex": "D:/code/ViperV4Pro-OpenConfig/OrcusConfig/research/DEEPSEEK-STOCK-LAB/v1.10/inputs/receiver_cpuapp.hex",
+      "bin": "D:/code/ViperV4Pro-OpenConfig/OrcusConfig/research/DEEPSEEK-STOCK-LAB/v1.10/inputs/receiver_cpuapp.bin",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "hex_bytes": 121267,
+      "base": "0xe03a800",
+      "end_exclusive": "0xe045044",
+      "span_bytes": 43076,
+      "raw_bytes": 43076
+    },
+    "receiver_cpurad": {
+      "hex": "D:/code/ViperV4Pro-OpenConfig/OrcusConfig/research/DEEPSEEK-STOCK-LAB/v1.10/inputs/receiver_cpurad.hex",
+      "bin": "D:/code/ViperV4Pro-OpenConfig/OrcusConfig/research/DEEPSEEK-STOCK-LAB/v1.10/inputs/receiver_cpurad.bin",
+      "sha256": "c174d9113ed525d817dd82282fb9d02282babfd1f259f374b8f1df4ff6e9b53a",
+      "hex_bytes": 263337,
+      "base": "0xe0b1000",
+      "end_exclusive": "0xe0c7d84",
+      "span_bytes": 93572,
+      "raw_bytes": 93572
+    }
+  }
+}

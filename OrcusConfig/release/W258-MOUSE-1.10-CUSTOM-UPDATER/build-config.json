@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W258-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W258 0x0246. Takeover SPI END restores the stock RF pump/scheduler pair (wireless send-ring drain), fixed 0x20 IPR both transports, deadline guard, SOF/Crystal ACK. Experimental, offline tests only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W258-LAB\\W258.hex",
+    "label": "W258-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W258-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

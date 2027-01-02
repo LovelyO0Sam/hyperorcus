@@ -1,0 +1,132 @@
+{
+  "schema": "orcus-xa25-public-package-audit/1",
+  "date": "2026-12-26",
+  "method": "Read downloaded bytes only. Standard-library entropy/histogram, block-repeat, cross-version XOR/common-substring, and a limited DEFLATE screen. No HID/device/bootloader access and no key attempts.",
+  "packages": {
+    "old_test_xa25v1699": {
+      "path": "D:\\code\\xa25\\test_sites\\xa25v1699.fw",
+      "bytes": 20864,
+      "sha256": "e386bec93b5d8590fb3be9ece09467671b566558fa2971ccf7eff6a8ae243754",
+      "entropy_bits_per_byte": 7.99025,
+      "chi_square_256_bins": 280.52,
+      "mod_8": 0,
+      "mod_16": 0,
+      "aligned_8_blocks": 2608,
+      "duplicate_8_blocks": 0,
+      "aligned_16_blocks": 1304,
+      "duplicate_16_block_occurrences": 0,
+      "zero_bytes": 83,
+      "ff_bytes": 76,
+      "printable_ascii_bytes": 7722,
+      "min_512B_window_entropy": 7.52401,
+      "max_512B_window_entropy": 7.69572,
+      "raw_or_gzip_deflate_hits_in_first_128_offsets": []
+    },
+    "stable_v2.02": {
+      "path": "D:\\code\\xa25\\pub_xa25v0202.fw",
+      "bytes": 20680,
+      "sha256": "78776743b65ed59d48d98cba93f719195de57e69302ab1294d743a250904eaab",
+      "entropy_bits_per_byte": 7.99148,
+      "chi_square_256_bins": 243.72,
+      "mod_8": 0,
+      "mod_16": 8,
+      "aligned_8_blocks": 2585,
+      "duplicate_8_blocks": 0,
+      "aligned_16_blocks": 1292,
+      "duplicate_16_block_occurrences": 0,
+      "zero_bytes": 76,
+      "ff_bytes": 85,
+      "printable_ascii_bytes": 7548,
+      "min_512B_window_entropy": 7.52574,
+      "max_512B_window_entropy": 7.6501,
+      "raw_or_gzip_deflate_hits_in_first_128_offsets": []
+    },
+    "new_test_v3.03": {
+      "path": "D:\\code\\xa25\\beta_v303\\pub_xa25v0303.fw",
+      "bytes": 22904,
+      "sha256": "cc76278275f189d7eea91acc3a5adb958b51a3e19a6c3b53b1db0c1fc4e44a3e",
+      "entropy_bits_per_byte": 7.99149,
+      "chi_square_256_bins": 269.61,
+      "mod_8": 0,
+      "mod_16": 8,
+      "aligned_8_blocks": 2863,
+      "duplicate_8_blocks": 0,
+      "aligned_16_blocks": 1431,
+      "duplicate_16_block_occurrences": 0,
+      "zero_bytes": 100,
+      "ff_bytes": 86,
+      "printable_ascii_bytes": 8399,
+      "min_512B_window_entropy": 7.50453,
+      "max_512B_window_entropy": 7.64953,
+      "raw_or_gzip_deflate_hits_in_first_128_offsets": []
+    }
+  },
+  "cross_version": [
+    {
+      "pair": [
+        "new_test_v3.03",
+        "old_test_xa25v1699"
+      ],
+      "same_offset_equal_bytes": 83,
+      "same_offset_compared_bytes": 20864,
+      "same_offset_equal_fraction": 0.00398,
+      "same_offset_xor_zero_fraction": 0.00398,
+      "same_offset_xor_entropy": 7.9914,
+      "end_aligned_xor_zero_fraction": 0.00451,
+      "longest_common_substring_bytes": 3,
+      "longest_common_substring_offsets": [
+        111,
+        11527
+      ]
+    },
+    {
+      "pair": [
+        "new_test_v3.03",
+        "stable_v2.02"
+      ],
+      "same_offset_equal_bytes": 63,
+      "same_offset_compared_bytes": 20680,
+      "same_offset_equal_fraction": 0.00305,
+      "same_offset_xor_zero_fraction": 0.00305,
+      "same_offset_xor_entropy": 7.9905,
+      "end_aligned_xor_zero_fraction": 0.00353,
+      "longest_common_substring_bytes": 4,
+      "longest_common_substring_offsets": [
+        4686,
+        5823
+      ]
+    },
+    {
+      "pair": [
+        "old_test_xa25v1699",
+        "stable_v2.02"
+      ],
+      "same_offset_equal_bytes": 80,
+      "same_offset_compared_bytes": 20680,
+      "same_offset_equal_fraction": 0.00387,
+      "same_offset_xor_zero_fraction": 0.00387,
+      "same_offset_xor_entropy": 7.9902,
+      "end_aligned_xor_zero_fraction": 0.00474,
+      "longest_common_substring_bytes": 4,
+      "longest_common_substring_offsets": [
+        19397,
+        6853
+      ]
+    }
+  ],
+  "interpretation": {
+    "facts": [
+      "All three packages are byte-for-byte different and have near-uniform byte histograms.",
+      "No aligned 16-byte block repeats inside any package.",
+      "Cross-version XOR output remains near-uniform; no shared plaintext run or reusable keystream was exposed by these tests.",
+      "No raw/gzip DEFLATE stream was found in the tested first-128-byte offsets."
+    ],
+    "not_established": [
+      "The cipher, key length, nonce/tag layout, signature algorithm, manifest layout, or plaintext.",
+      "That every possible weak encoding/compression has been ruled out.",
+      "Any SensorLock algorithm or capability beyond the vendor's public statements."
+    ]
+  },
+  "hardware_touched": false,
+  "firmware_modified": false
+}

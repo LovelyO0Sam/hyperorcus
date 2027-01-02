@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W234C-SYNC",
+  "note": "W234C: W234b probe plus sync configuration test (flags bit3 / --sync), 07:40 pulse; wired only, replay on exit, not hardware-verified",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W234C-SYNC-LAB\\W234c.hex",
+    "label": "W234C-SYNC-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W234C-SYNC-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

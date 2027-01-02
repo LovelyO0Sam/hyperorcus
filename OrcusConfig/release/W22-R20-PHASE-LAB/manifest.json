@@ -1,0 +1,54 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "7d3aa21dbd08d7638b61356d093a3e14da52bbcbd96c4a6390c43b1b0ab80af6"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "0a2e93990186d7ab95a81bccdfc800092a671e724fcb096ec53511655dd4a1b8"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "hardware_tested": false,
+  "automatic_flash": false,
+  "enabled_by_default": false,
+  "time_reference": "DSTS.SOFFN + GRTC lower envelope at SOF IRQ and idle ACK construction",
+  "exposure_verified": false,
+  "hardware_sof_capture": false,
+  "hardware_crc_capture": false,
+  "crc_irq_model_only": true,
+  "mouse": {
+    "file": "ORCUS-H20-W22-MOUSE-ONLY.exe",
+    "sha256": "96b9bd95d0b32f51405678b9cac41fd15e5a1eb137ec4434491915d8716e82ae",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "receiver": {
+    "file": "CRYSTAL-8K-R20-RECEIVER-ONLY.exe",
+    "sha256": "8a98f228e9ae56ff17037a713527d37aba9b5b95fa20996ead4e5957ed51e88c",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  },
+  "files": {
+    "CRYSTAL-8K-R20-RECEIVER-ONLY.exe": "8a98f228e9ae56ff17037a713527d37aba9b5b95fa20996ead4e5957ed51e88c",
+    "offline.json": "42b265611926738c5589770a5a3f18ae1bbeef04beaff93948518c3986bcf956",
+    "ORCUS-H20-W22-MOUSE-ONLY.exe": "96b9bd95d0b32f51405678b9cac41fd15e5a1eb137ec4434491915d8716e82ae",
+    "README.md": "1006d15e1312f1fa885692c5544d0e814144fdbf297f04e72af69c9f3a1b420e",
+    "W22-Control.exe": "6648b1968f911c9193d238d1ceb3d14ad141970117cec1d0fcc4be1f547fed4d"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W268-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W268 (0x0250), wired SOF and Crystal E1. Makes the 07:40 stop/release restart route unreachable in every mode (W234: restart latency L~100-105 us caused every-other-beat 4 kHz; W250 field freeze); marker reads available in all modes; vote map and queue retention unchanged from W267. Experimental offline build. No receiver update. Physical exposure timing and 8 kHz delivery unverified.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W268-LAB\\W268.hex",
+    "label": "W268-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W268-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

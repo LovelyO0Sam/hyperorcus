@@ -1,0 +1,90 @@
+{
+  "stock_spi_traces": 96,
+  "changed_recipe_abi_cases": 42,
+  "stock_0742_values_sorted": [
+    20,
+    37,
+    40
+  ],
+  "sof": 288,
+  "joint": [
+    432,
+    14
+  ],
+  "ring": [
+    208,
+    208
+  ],
+  "targets": {
+    "cases": 100,
+    "model": {
+      "75": {
+        "model_only": true,
+        "phase_cases": 625,
+        "fault_cases": 256,
+        "max_error_after_40_us": 3.200000000000557,
+        "target": 75,
+        "lease_ticks": 16384,
+        "physical_tested": false
+      },
+      "81": {
+        "model_only": true,
+        "phase_cases": 625,
+        "fault_cases": 256,
+        "max_error_after_40_us": 3.200000000000557,
+        "target": 81,
+        "lease_ticks": 16384,
+        "physical_tested": false
+      },
+      "87": {
+        "model_only": true,
+        "phase_cases": 625,
+        "fault_cases": 256,
+        "max_error_after_40_us": 3.200000000000557,
+        "target": 87,
+        "lease_ticks": 16384,
+        "physical_tested": false
+      },
+      "90": {
+        "model_only": true,
+        "phase_cases": 625,
+        "fault_cases": 256,
+        "max_error_after_40_us": 3.200000000000557,
+        "target": 90,
+        "lease_ticks": 16384,
+        "physical_tested": false
+      }
+    },
+    "physical_tested": false,
+    "model_only": true
+  },
+  "leases": 12,
+  "rate": [
+    {
+      "request_us": 0,
+      "compare": 43947,
+      "ticks": 154
+    },
+    {
+      "request_us": 125,
+      "compare": 115,
+      "ticks": 8
+    },
+    {
+      "request_us": 250,
+      "compare": 250,
+      "ticks": 4
+    },
+    {
+      "request_us": 500,
+      "compare": 500,
+      "ticks": 2
+    },
+    {
+      "request_us": 1000,
+      "compare": 1000,
+      "ticks": 1
+    }
+  ],
+  "legacy_rejections": 35
+}

@@ -1,0 +1,136 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "firmware_generated": false,
+  "early": [
+    {
+      "case": "no_sof",
+      "trace": [
+        255,
+        0,
+        0,
+        0
+      ],
+      "started": [],
+      "restored_model": true
+    },
+    {
+      "case": "late_first",
+      "trace": [
+        129,
+        1,
+        0,
+        3
+      ],
+      "started": [],
+      "restored_model": true
+    },
+    {
+      "case": "late_second",
+      "trace": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "started": [
+        "c041"
+      ],
+      "restored_model": true
+    },
+    {
+      "case": "late64",
+      "trace": [
+        1,
+        6,
+        1,
+        0
+      ],
+      "started": [
+        "c041",
+        "c040"
+      ],
+      "restored_model": true
+    },
+    {
+      "case": "missing_first_end",
+      "trace": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "started": [
+        "c041"
+      ],
+      "restored_model": true
+    },
+    {
+      "case": "missing_second_end",
+      "trace": [
+        1,
+        6,
+        0,
+        1
+      ],
+      "started": [
+        "c041",
+        "c040"
+      ],
+      "restored_model": true
+    }
+  ],
+  "reset": [
+    {
+      "label": "original",
+      "prior_frames": 1,
+      "restart_frames": 1,
+      "restart_trace": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "candidate",
+      "prior_frames": 1,
+      "restart_frames": 0,
+      "restart_trace": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "budget": {
+    "completed_frames": 32,
+    "trace": [
+      1,
+      5,
+      1,
+      0
+    ],
+    "histogram": [
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      16,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "restored_model": true
+  },
+  "remaining_pool": 54
+}

@@ -1,0 +1,9 @@
+{
+  "cases": 396,
+  "guard_ticks": 995,
+  "publish_steps": [
+    89,
+    89
+  ],
+  "physical_tested": false
+}

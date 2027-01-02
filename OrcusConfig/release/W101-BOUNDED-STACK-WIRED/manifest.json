@@ -1,0 +1,47 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "ec7ecdb4433a648d14e4d2dcd123a5dab0b3b3658dc35860b2b2e3c178437f60"
+    }
+  },
+  "automatic_flash": false,
+  "core_register_values_injected_in_model": true,
+  "enabled_by_default": false,
+  "files": {
+    "ORCUS-H20-W101-BOUNDED-STACK-MOUSE.exe": "7c71dbf87ebcf3ef2d95b2a1d7d776c24a58aa433980ae3afe35a458c6d890c4",
+    "README.md": "e82c79c56c2218c4a9dc80e07b4db171eb32dd76fe5f0860f8e4155dfb6f85cb",
+    "REPORT.md": "4ad9cc44abc77ee6dd8c7eb9bdb8e55df35c7f82d1dd9f5e457420e47c797ac5",
+    "StackBench101.cs": "9f6c7e0120e899ef47c44a37454f5c12e77b40bcd9da07e283de1c30c69225ca",
+    "StackBench101.exe": "68a911e4c7db34ca25bab0e816d420248ca71854d7460ec9d3c8db356fa71e77",
+    "aggregate-results.json": "5884b8c8f10f879be1ec5b3bf2fa922add53002633e5a83d64d17990fde6e812",
+    "aggregate101.py": "8277437391c19c5c177f5a65499f2050fb29c6ce294ef11e66bc2a78fffbe615",
+    "headroom-results.json": "c532155dc9344cd83d512f83eed014a4f78505a5efe77afa0549295a133a36c7",
+    "normal-results.json": "efe44731b90188b3ff22790775f95f0dbdced509fe5cd9ce87a6aa0b8337264c",
+    "release101.py": "2bc8900646dca867b05dd3205667e0c2ea10659ff26611619efa6b91fda8d016",
+    "stack_probe101.py": "083d3bf578107730ac6a2a2f3362bd41c06635e9408ab8a25a1d2758b3132542",
+    "unittest.log": "9d3d936d0a6fe6e914031c64b84161d8cf2d28fa094189bba79271031bdc44f9",
+    "verification.json": "6d57e6d376110757aade63a26a78e2ab905cdd429a471228dbe5cc0604286c7f",
+    "verify_headroom101.py": "90dc337861e6beb7db2e6827b9fffa362d190eae55d7d11e08c0e16906c6786a",
+    "verify_normal101.py": "cb3f0097118d7e5c8efd700057f382d25a9b1a23c7353d565c470c2ea89bb6d3"
+  },
+  "hardware_tested": false,
+  "model_only": true,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W101-BOUNDED-STACK-MOUSE.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "7c71dbf87ebcf3ef2d95b2a1d7d776c24a58aa433980ae3afe35a458c6d890c4"
+  },
+  "no_extra_stack": true,
+  "privileged_entry_budget": 16384,
+  "receiver_changed": false,
+  "schema": "0x0101",
+  "scope": "sampled native CPI SPI entry stack margin",
+  "sensorlock_verified": false
+}

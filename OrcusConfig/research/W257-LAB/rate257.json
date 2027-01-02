@@ -1,0 +1,74 @@
+[
+  {
+    "version": 257,
+    "radio": 0,
+    "profile": "normal",
+    "periods": 256,
+    "reads": 256,
+    "submitted": 256,
+    "sim_hz": 8000.0,
+    "markers": 768,
+    "writes": 15,
+    "skips": 0
+  },
+  {
+    "version": 257,
+    "radio": 0,
+    "profile": "slow_address",
+    "periods": 256,
+    "reads": 256,
+    "submitted": 256,
+    "sim_hz": 8000.0,
+    "markers": 768,
+    "writes": 15,
+    "skips": 0
+  },
+  {
+    "version": 257,
+    "radio": 0,
+    "profile": "contention",
+    "periods": 256,
+    "reads": 256,
+    "submitted": 256,
+    "sim_hz": 8000.0,
+    "markers": 682,
+    "writes": 44,
+    "skips": 43
+  },
+  {
+    "version": 257,
+    "radio": 1,
+    "profile": "normal",
+    "periods": 256,
+    "reads": 256,
+    "submitted": 256,
+    "sim_hz": 8000.0,
+    "markers": 768,
+    "writes": 15,
+    "skips": 0
+  },
+  {
+    "version": 257,
+    "radio": 1,
+    "profile": "slow_address",
+    "periods": 256,
+    "reads": 256,
+    "submitted": 256,
+    "sim_hz": 8000.0,
+    "markers": 768,
+    "writes": 15,
+    "skips": 0
+  },
+  {
+    "version": 257,
+    "radio": 1,
+    "profile": "contention",
+    "periods": 256,
+    "reads": 256,
+    "submitted": 256,
+    "sim_hz": 8000.0,
+    "markers": 682,
+    "writes": 44,
+    "skips": 43
+  }
+]

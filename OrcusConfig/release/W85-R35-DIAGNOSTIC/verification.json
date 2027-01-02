@@ -1,0 +1,7514 @@
+{
+  "boundary85": {
+    "ack_mmio_writes": 0,
+    "cases": 180,
+    "faults": [
+      "expired",
+      "link",
+      "rate",
+      "mode",
+      "external_pending",
+      "companion",
+      "dynamic",
+      "duplicate",
+      "gap"
+    ],
+    "model_only": true,
+    "only_cc3_write": true,
+    "physical_tested": false,
+    "repeated_applied": 8,
+    "scenarios": [
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 121,
+        "queue": 126,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 9,
+        "queue": 124,
+        "restored": 0
+      }
+    ]
+  },
+  "cost": {
+    "W84_early": {
+      "apply_irq": [
+        252,
+        118
+      ],
+      "default_ack": [
+        10,
+        0
+      ],
+      "idle_boundary": [
+        132,
+        0
+      ],
+      "queue_tag": [
+        123,
+        0
+      ],
+      "restore_irq": [
+        203,
+        69
+      ]
+    },
+    "W85_early": {
+      "apply_irq": [
+        249,
+        115
+      ],
+      "default_ack": [
+        10,
+        0
+      ],
+      "idle_boundary": [
+        132,
+        0
+      ],
+      "queue_tag": [
+        124,
+        0
+      ],
+      "restore_irq": [
+        203,
+        69
+      ]
+    },
+    "W85_late": {
+      "apply_irq": [
+        247,
+        113
+      ],
+      "default_ack": [
+        10,
+        0
+      ],
+      "idle_boundary": [
+        132,
+        0
+      ],
+      "queue_tag": [
+        128,
+        0
+      ],
+      "restore_irq": [
+        201,
+        67
+      ]
+    },
+    "fields": [
+      "instructions",
+      "primask_masked"
+    ],
+    "model_only": true
+  },
+  "directions": {
+    "faults": 34,
+    "mixed": [
+      126,
+      124,
+      126,
+      124,
+      126,
+      124,
+      126,
+      124
+    ],
+    "model_only": true
+  },
+  "discriminator": {
+    "cases": [
+      {
+        "latch": true,
+        "period": 50,
+        "result": {
+          "actuator_verified": false,
+          "events": {
+            "exposure_end": 10002,
+            "motion_fall": 4001,
+            "rf_slot": 0,
+            "sof": 4002,
+            "spi_end": 0,
+            "spi_start": 4002
+          },
+          "excluded_gap_cells": 0,
+          "exposures_per_sof": {
+            "2": 2001,
+            "3": 2000
+          },
+          "motion_edges_per_cell": {
+            "0": 6000,
+            "1": 4000
+          },
+          "motion_one_per_cell_10k": false,
+          "motion_per_sof": {
+            "1": 4001
+          },
+          "nearest_optical_distance_us": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "n": 4001,
+            "p99": 2.0
+          },
+          "nearest_spi_distance_us": {
+            "max": 37.0,
+            "median": 12.0,
+            "min": 12.0,
+            "n": 4001,
+            "p99": 37.0
+          },
+          "optical_period_us": 50.0,
+          "phase_vs_8k_sof": {
+            "exposure_end": {
+              "concentration": 6.179104066679955e-05,
+              "mean_cycle": 0.27999999999999864,
+              "n": 10002
+            },
+            "spi_start": {
+              "concentration": 1.0,
+              "mean_cycle": 0.0,
+              "n": 4001
+            }
+          },
+          "sensorlock_verified": false,
+          "unique_offset_us": {
+            "motion_fall": {
+              "max": 2.0,
+              "median": 2.0,
+              "min": 2.0,
+              "n": 4000,
+              "p99": 2.0
+            },
+            "rf_slot": null,
+            "sof": {
+              "max": 15.0,
+              "median": 2.5,
+              "min": -10.0,
+              "n": 4000,
+              "p99": 15.0
+            },
+            "spi_end": null,
+            "spi_start": {
+              "max": 15.0,
+              "median": 2.5,
+              "min": -10.0,
+              "n": 4000,
+              "p99": 15.0
+            }
+          }
+        }
+      },
+      {
+        "latch": false,
+        "period": 50,
+        "result": {
+          "actuator_verified": false,
+          "events": {
+            "exposure_end": 10002,
+            "motion_fall": 10002,
+            "rf_slot": 0,
+            "sof": 4002,
+            "spi_end": 0,
+            "spi_start": 4002
+          },
+          "excluded_gap_cells": 0,
+          "exposures_per_sof": {
+            "2": 2001,
+            "3": 2000
+          },
+          "motion_edges_per_cell": {
+            "1": 10000
+          },
+          "motion_one_per_cell_10k": true,
+          "motion_per_sof": {
+            "2": 2001,
+            "3": 2000
+          },
+          "nearest_optical_distance_us": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "n": 10001,
+            "p99": 2.0
+          },
+          "nearest_spi_distance_us": {
+            "max": 62.0,
+            "median": 37.0,
+            "min": 12.0,
+            "n": 10002,
+            "p99": 62.0
+          },
+          "optical_period_us": 50.0,
+          "phase_vs_8k_sof": {
+            "exposure_end": {
+              "concentration": 6.179104066679955e-05,
+              "mean_cycle": 0.27999999999999864,
+              "n": 10002
+            },
+            "spi_start": {
+              "concentration": 1.0,
+              "mean_cycle": 0.0,
+              "n": 4001
+            }
+          },
+          "sensorlock_verified": false,
+          "unique_offset_us": {
+            "motion_fall": {
+              "max": 2.0,
+              "median": 2.0,
+              "min": 2.0,
+              "n": 10000,
+              "p99": 2.0
+            },
+            "rf_slot": null,
+            "sof": {
+              "max": 15.0,
+              "median": 2.5,
+              "min": -10.0,
+              "n": 4000,
+              "p99": 15.0
+            },
+            "spi_end": null,
+            "spi_start": {
+              "max": 15.0,
+              "median": 2.5,
+              "min": -10.0,
+              "n": 4000,
+              "p99": 15.0
+            }
+          }
+        }
+      },
+      {
+        "latch": true,
+        "period": 93.75,
+        "result": {
+          "actuator_verified": false,
+          "events": {
+            "exposure_end": 10002,
+            "motion_fall": 7501,
+            "rf_slot": 0,
+            "sof": 7502,
+            "spi_end": 0,
+            "spi_start": 7502
+          },
+          "excluded_gap_cells": 0,
+          "exposures_per_sof": {
+            "1": 5000,
+            "2": 2501
+          },
+          "motion_edges_per_cell": {
+            "0": 2500,
+            "1": 7500
+          },
+          "motion_one_per_cell_10k": false,
+          "motion_per_sof": {
+            "1": 7501
+          },
+          "nearest_optical_distance_us": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "n": 7501,
+            "p99": 2.0
+          },
+          "nearest_spi_distance_us": {
+            "max": 50.5,
+            "median": 43.25,
+            "min": 12.0,
+            "n": 7501,
+            "p99": 50.5
+          },
+          "optical_period_us": 93.75,
+          "phase_vs_8k_sof": {
+            "exposure_end": {
+              "concentration": 0.00014139307762163855,
+              "mean_cycle": 0.954999999999952,
+              "n": 10002
+            },
+            "spi_start": {
+              "concentration": 1.0,
+              "mean_cycle": 0.0,
+              "n": 7501
+            }
+          },
+          "sensorlock_verified": false,
+          "unique_offset_us": {
+            "motion_fall": {
+              "max": 2.0,
+              "median": 2.0,
+              "min": 2.0,
+              "n": 7500,
+              "p99": 2.0
+            },
+            "rf_slot": null,
+            "sof": {
+              "max": 21.25,
+              "median": -10.0,
+              "min": -41.25,
+              "n": 7500,
+              "p99": 21.25
+            },
+            "spi_end": null,
+            "spi_start": {
+              "max": 21.25,
+              "median": -10.0,
+              "min": -41.25,
+              "n": 7500,
+              "p99": 21.25
+            }
+          }
+        }
+      },
+      {
+        "latch": false,
+        "period": 93.75,
+        "result": {
+          "actuator_verified": false,
+          "events": {
+            "exposure_end": 10002,
+            "motion_fall": 10002,
+            "rf_slot": 0,
+            "sof": 7502,
+            "spi_end": 0,
+            "spi_start": 7502
+          },
+          "excluded_gap_cells": 0,
+          "exposures_per_sof": {
+            "1": 5000,
+            "2": 2501
+          },
+          "motion_edges_per_cell": {
+            "1": 10000
+          },
+          "motion_one_per_cell_10k": true,
+          "motion_per_sof": {
+            "1": 5000,
+            "2": 2501
+          },
+          "nearest_optical_distance_us": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "n": 10001,
+            "p99": 2.0
+          },
+          "nearest_spi_distance_us": {
+            "max": 50.5,
+            "median": 19.25,
+            "min": 12.0,
+            "n": 10002,
+            "p99": 50.5
+          },
+          "optical_period_us": 93.75,
+          "phase_vs_8k_sof": {
+            "exposure_end": {
+              "concentration": 0.00014139307762163855,
+              "mean_cycle": 0.954999999999952,
+              "n": 10002
+            },
+            "spi_start": {
+              "concentration": 1.0,
+              "mean_cycle": 0.0,
+              "n": 7501
+            }
+          },
+          "sensorlock_verified": false,
+          "unique_offset_us": {
+            "motion_fall": {
+              "max": 2.0,
+              "median": 2.0,
+              "min": 2.0,
+              "n": 10000,
+              "p99": 2.0
+            },
+            "rf_slot": null,
+            "sof": {
+              "max": 21.25,
+              "median": -10.0,
+              "min": -41.25,
+              "n": 7500,
+              "p99": 21.25
+            },
+            "spi_end": null,
+            "spi_start": {
+              "max": 21.25,
+              "median": -10.0,
+              "min": -41.25,
+              "n": 7500,
+              "p99": 21.25
+            }
+          }
+        }
+      },
+      {
+        "latch": true,
+        "period": 125,
+        "result": {
+          "actuator_verified": false,
+          "events": {
+            "exposure_end": 10002,
+            "motion_fall": 10002,
+            "rf_slot": 0,
+            "sof": 10003,
+            "spi_end": 0,
+            "spi_start": 10003
+          },
+          "excluded_gap_cells": 0,
+          "exposures_per_sof": {
+            "1": 10002
+          },
+          "motion_edges_per_cell": {
+            "1": 10000
+          },
+          "motion_one_per_cell_10k": true,
+          "motion_per_sof": {
+            "1": 10002
+          },
+          "nearest_optical_distance_us": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "n": 10001,
+            "p99": 2.0
+          },
+          "nearest_spi_distance_us": {
+            "max": 12.0,
+            "median": 12.0,
+            "min": 12.0,
+            "n": 10002,
+            "p99": 12.0
+          },
+          "optical_period_us": 125.0,
+          "phase_vs_8k_sof": {
+            "exposure_end": {
+              "concentration": 1.0,
+              "mean_cycle": 0.08000000000000003,
+              "n": 10002
+            },
+            "spi_start": {
+              "concentration": 1.0,
+              "mean_cycle": 0.0,
+              "n": 10002
+            }
+          },
+          "sensorlock_verified": false,
+          "unique_offset_us": {
+            "motion_fall": {
+              "max": 2.0,
+              "median": 2.0,
+              "min": 2.0,
+              "n": 10000,
+              "p99": 2.0
+            },
+            "rf_slot": null,
+            "sof": {
+              "max": -10.0,
+              "median": -10.0,
+              "min": -10.0,
+              "n": 10000,
+              "p99": -10.0
+            },
+            "spi_end": null,
+            "spi_start": {
+              "max": -10.0,
+              "median": -10.0,
+              "min": -10.0,
+              "n": 10000,
+              "p99": -10.0
+            }
+          }
+        }
+      },
+      {
+        "latch": false,
+        "period": 125,
+        "result": {
+          "actuator_verified": false,
+          "events": {
+            "exposure_end": 10002,
+            "motion_fall": 10002,
+            "rf_slot": 0,
+            "sof": 10003,
+            "spi_end": 0,
+            "spi_start": 10003
+          },
+          "excluded_gap_cells": 0,
+          "exposures_per_sof": {
+            "1": 10002
+          },
+          "motion_edges_per_cell": {
+            "1": 10000
+          },
+          "motion_one_per_cell_10k": true,
+          "motion_per_sof": {
+            "1": 10002
+          },
+          "nearest_optical_distance_us": {
+            "max": 2.0,
+            "median": 2.0,
+            "min": 2.0,
+            "n": 10001,
+            "p99": 2.0
+          },
+          "nearest_spi_distance_us": {
+            "max": 12.0,
+            "median": 12.0,
+            "min": 12.0,
+            "n": 10002,
+            "p99": 12.0
+          },
+          "optical_period_us": 125.0,
+          "phase_vs_8k_sof": {
+            "exposure_end": {
+              "concentration": 1.0,
+              "mean_cycle": 0.08000000000000003,
+              "n": 10002
+            },
+            "spi_start": {
+              "concentration": 1.0,
+              "mean_cycle": 0.0,
+              "n": 10002
+            }
+          },
+          "sensorlock_verified": false,
+          "unique_offset_us": {
+            "motion_fall": {
+              "max": 2.0,
+              "median": 2.0,
+              "min": 2.0,
+              "n": 10000,
+              "p99": 2.0
+            },
+            "rf_slot": null,
+            "sof": {
+              "max": -10.0,
+              "median": -10.0,
+              "min": -10.0,
+              "n": 10000,
+              "p99": -10.0
+            },
+            "spi_end": null,
+            "spi_start": {
+              "max": -10.0,
+              "median": -10.0,
+              "min": -10.0,
+              "n": 10000,
+              "p99": -10.0
+            }
+          }
+        }
+      },
+      {
+        "actuator_verified": false,
+        "crossing_residual_us": 0.0,
+        "period_change_us": -3.75,
+        "post_us": {
+          "max": 46.25,
+          "median": 46.25,
+          "min": 46.25,
+          "n": 32,
+          "p99": 46.25
+        },
+        "pre_us": {
+          "max": 50.0,
+          "median": 50.0,
+          "min": 50.0,
+          "n": 32,
+          "p99": 50.0
+        }
+      },
+      {
+        "actuator_verified": false,
+        "crossing_residual_us": 4.0,
+        "period_change_us": 0.0,
+        "post_us": {
+          "max": 50.0,
+          "median": 50.0,
+          "min": 50.0,
+          "n": 32,
+          "p99": 50.0
+        },
+        "pre_us": {
+          "max": 50.0,
+          "median": 50.0,
+          "min": 50.0,
+          "n": 32,
+          "p99": 50.0
+        }
+      },
+      {
+        "actuator_verified": false,
+        "crossing_residual_us": 0.0,
+        "period_change_us": 0.0,
+        "post_us": {
+          "max": 50.0,
+          "median": 50.0,
+          "min": 50.0,
+          "n": 32,
+          "p99": 50.0
+        },
+        "pre_us": {
+          "max": 50.0,
+          "median": 50.0,
+          "min": 50.0,
+          "n": 32,
+          "p99": 50.0
+        }
+      }
+    ],
+    "synthetic_only": true
+  },
+  "drift": {
+    "cases": [
+      {
+        "final": 1.35,
+        "free_final": -4.65,
+        "loss_every_7th": false,
+        "peak_error": 1.84,
+        "periods": [
+          126,
+          126,
+          126,
+          126,
+          126,
+          126
+        ],
+        "ppm": -240,
+        "reverse": false
+      },
+      {
+        "final": 1.35,
+        "free_final": -4.65,
+        "loss_every_7th": true,
+        "peak_error": 2.2,
+        "periods": [
+          126,
+          126,
+          126,
+          126,
+          126,
+          126
+        ],
+        "ppm": -240,
+        "reverse": false
+      },
+      {
+        "final": 4.03,
+        "free_final": 3.03,
+        "loss_every_7th": false,
+        "peak_error": 1.8600000000000003,
+        "periods": [
+          126,
+          126,
+          126,
+          124,
+          124
+        ],
+        "ppm": -240,
+        "reverse": true
+      },
+      {
+        "final": 4.03,
+        "free_final": 3.03,
+        "loss_every_7th": true,
+        "peak_error": 2.16,
+        "periods": [
+          126,
+          126,
+          126,
+          124,
+          124
+        ],
+        "ppm": -240,
+        "reverse": true
+      },
+      {
+        "final": 1.625,
+        "free_final": -3.375,
+        "loss_every_7th": false,
+        "peak_error": 1.8,
+        "periods": [
+          126,
+          126,
+          126,
+          126,
+          126
+        ],
+        "ppm": -200,
+        "reverse": false
+      },
+      {
+        "final": 1.625,
+        "free_final": -3.375,
+        "loss_every_7th": true,
+        "peak_error": 2.2,
+        "periods": [
+          126,
+          126,
+          126,
+          126,
+          126
+        ],
+        "ppm": -200,
+        "reverse": false
+      },
+      {
+        "final": 4.025,
+        "free_final": 3.025,
+        "loss_every_7th": false,
+        "peak_error": 1.8,
+        "periods": [
+          126,
+          126,
+          124
+        ],
+        "ppm": -200,
+        "reverse": true
+      },
+      {
+        "final": 4.025,
+        "free_final": 3.025,
+        "loss_every_7th": true,
+        "peak_error": 2.15,
+        "periods": [
+          126,
+          126,
+          124
+        ],
+        "ppm": -200,
+        "reverse": true
+      },
+      {
+        "final": 4.375,
+        "free_final": 9.375,
+        "loss_every_7th": false,
+        "peak_error": 1.7000000000000002,
+        "periods": [
+          124,
+          124,
+          124,
+          124,
+          124
+        ],
+        "ppm": 200,
+        "reverse": false
+      },
+      {
+        "final": 4.375,
+        "free_final": 9.375,
+        "loss_every_7th": true,
+        "peak_error": 2.0,
+        "periods": [
+          124,
+          124,
+          124,
+          124,
+          124
+        ],
+        "ppm": 200,
+        "reverse": false
+      },
+      {
+        "final": 1.975,
+        "free_final": 2.975,
+        "loss_every_7th": false,
+        "peak_error": 1.75,
+        "periods": [
+          124,
+          124,
+          126
+        ],
+        "ppm": 200,
+        "reverse": true
+      },
+      {
+        "final": 1.975,
+        "free_final": 2.975,
+        "loss_every_7th": true,
+        "peak_error": 1.7999999999999998,
+        "periods": [
+          124,
+          124,
+          126
+        ],
+        "ppm": 200,
+        "reverse": true
+      },
+      {
+        "final": 4.65,
+        "free_final": 10.65,
+        "loss_every_7th": false,
+        "peak_error": 1.8399999999999999,
+        "periods": [
+          124,
+          124,
+          124,
+          124,
+          124,
+          124
+        ],
+        "ppm": 240,
+        "reverse": false
+      },
+      {
+        "final": 4.65,
+        "free_final": 10.65,
+        "loss_every_7th": true,
+        "peak_error": 2.2,
+        "periods": [
+          124,
+          124,
+          124,
+          124,
+          124,
+          124
+        ],
+        "ppm": 240,
+        "reverse": false
+      },
+      {
+        "final": 1.97,
+        "free_final": 2.97,
+        "loss_every_7th": false,
+        "peak_error": 1.86,
+        "periods": [
+          124,
+          124,
+          124,
+          126,
+          126
+        ],
+        "ppm": 240,
+        "reverse": true
+      },
+      {
+        "final": 1.97,
+        "free_final": 2.97,
+        "loss_every_7th": true,
+        "peak_error": 2.16,
+        "periods": [
+          124,
+          124,
+          124,
+          126,
+          126
+        ],
+        "ppm": 240,
+        "reverse": true
+      }
+    ],
+    "model_only": true
+  },
+  "dual": {
+    "guards": 42,
+    "loops": [
+      {
+        "correction_slots": [
+          20,
+          40
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 0
+      },
+      {
+        "correction_slots": [
+          20,
+          44
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 0
+      },
+      {
+        "correction_slots": [
+          20,
+          40
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 0
+      },
+      {
+        "correction_slots": [
+          20,
+          44
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 0
+      },
+      {
+        "correction_slots": [
+          20,
+          40
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 0
+      },
+      {
+        "correction_slots": [
+          20,
+          44
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 0
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 1
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 1
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 1
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 1
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 1
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 1
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 2
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 2
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 2
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 2
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 2
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 2
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 3,
+        "start": 3
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 3,
+        "start": 3
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 3,
+        "start": 3
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 3,
+        "start": 3
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 3,
+        "start": 3
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 3,
+        "start": 3
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 4
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 4
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 4
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 4
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 4
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 4
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 5
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 5
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 5
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 5
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 5
+      },
+      {
+        "correction_slots": [
+          20
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 5
+      },
+      {
+        "correction_slots": [
+          20,
+          40
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 6
+      },
+      {
+        "correction_slots": [
+          20,
+          44
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 6
+      },
+      {
+        "correction_slots": [
+          20,
+          40
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 6
+      },
+      {
+        "correction_slots": [
+          20,
+          44
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 6
+      },
+      {
+        "correction_slots": [
+          20,
+          40
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 6
+      },
+      {
+        "correction_slots": [
+          20,
+          44
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 6
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 8
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 8
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 8
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 8
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 8
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 8
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 10
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 10
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 10
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 10
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 10
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 10
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 12
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156,
+          184,
+          212
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 12
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 12
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156,
+          184,
+          212
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 12
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 4,
+        "start": 12
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156,
+          184,
+          212
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 4,
+        "start": 12
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 13,
+        "start": 13
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 13,
+        "start": 13
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 13,
+        "start": 13
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 13,
+        "start": 13
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 13,
+        "start": 13
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 13,
+        "start": 13
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 64,
+        "start": 64
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 64,
+        "start": 64
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 64,
+        "start": 64
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 64,
+        "start": 64
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 64,
+        "start": 64
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 64,
+        "start": 64
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 118,
+        "start": 118
+      },
+      {
+        "correction_slots": [],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 118,
+        "start": 118
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 118,
+        "start": 118
+      },
+      {
+        "correction_slots": [],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 118,
+        "start": 118
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 118,
+        "start": 118
+      },
+      {
+        "correction_slots": [],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 118,
+        "start": 118
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 119
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156,
+          184,
+          212
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 119
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 119
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156,
+          184,
+          212
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 119
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120,
+          140,
+          160
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 119
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156,
+          184,
+          212
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 119
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 121
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 121
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 121
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 121
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60,
+          80,
+          100,
+          120
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 121
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72,
+          100,
+          128,
+          156
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 121
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60
+        ],
+        "delay": 0,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 124
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72
+        ],
+        "delay": 0,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 124
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60
+        ],
+        "delay": 16,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 124
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72
+        ],
+        "delay": 16,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 124
+      },
+      {
+        "correction_slots": [
+          20,
+          40,
+          60
+        ],
+        "delay": 56,
+        "delivered": 63,
+        "drop_every_7th": false,
+        "final": 2,
+        "start": 124
+      },
+      {
+        "correction_slots": [
+          20,
+          44,
+          72
+        ],
+        "delay": 56,
+        "delivered": 54,
+        "drop_every_7th": true,
+        "final": 2,
+        "start": 124
+      }
+    ],
+    "model_only": true,
+    "physical_tested": false,
+    "previous_epoch": 113,
+    "sweep": 750
+  },
+  "epochs": {
+    "W82": {
+      "aborts_on_reused_or_skipped_epoch": false,
+      "cases": 60,
+      "idle_timer_instructions": 16
+    },
+    "W85": {
+      "aborts_on_reused_or_skipped_epoch": true,
+      "cases": 60,
+      "idle_timer_instructions": 8
+    },
+    "model_only": true
+  },
+  "full85-29": {
+    "actual_callback_cases": 128,
+    "changed_recipe_abi_cases": 42,
+    "core": {
+      "bytes": 176,
+      "hardware_tested": false,
+      "model_only": true,
+      "native_cases": 645120,
+      "peripheral_accesses": 0
+    },
+    "integration": {
+      "hardware_gates": 9,
+      "model_only": true,
+      "physical_tested": false,
+      "timer_cases": 90
+    },
+    "joint": [
+      432,
+      14
+    ],
+    "leases": 12,
+    "max_normal_stack": 32,
+    "native_rate": [
+      {
+        "compare": 43947,
+        "request_us": 0,
+        "ticks": 154
+      },
+      {
+        "compare": 115,
+        "request_us": 125,
+        "ticks": 8
+      },
+      {
+        "compare": 250,
+        "request_us": 250,
+        "ticks": 4
+      },
+      {
+        "compare": 500,
+        "request_us": 500,
+        "ticks": 2
+      },
+      {
+        "compare": 1000,
+        "request_us": 1000,
+        "ticks": 1
+      }
+    ],
+    "receiver_usb": {
+      "busy_nonempty_instructions_saved": [
+        38
+      ],
+      "direct_cases": 600,
+      "empty_free_extra_instructions": [
+        3
+      ],
+      "interleave_cases": 225,
+      "new_duplicate_final_head_cases": 0,
+      "old_duplicate_final_head_cases": 75,
+      "ordinary_endpoint_cases": 150,
+      "physical_usb_timing": false,
+      "preemption_order_synthetic": true
+    },
+    "ring": [
+      208,
+      208
+    ],
+    "sof": 288,
+    "stock_0742_values_sorted": [
+      20,
+      37,
+      40
+    ],
+    "stock_spi_traces": 96,
+    "targets": {
+      "cases": 100,
+      "model": {
+        "75": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 75
+        },
+        "81": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 81
+        },
+        "87": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 87
+        },
+        "90": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 90
+        }
+      },
+      "model_only": true,
+      "physical_tested": false
+    }
+  },
+  "gap": {
+    "W81": {
+      "cases": 120,
+      "cross_version_rejects": 4,
+      "spi_to_callback": 13
+    },
+    "W85": {
+      "cases": 120,
+      "cross_version_rejects": 4,
+      "spi_to_callback": 6
+    },
+    "model_only": true
+  },
+  "guards": {
+    "cases": 162,
+    "model_only": true,
+    "normal_ack_instructions": [
+      10
+    ]
+  },
+  "latch": {
+    "runs": [
+      {
+        "excluded": 0,
+        "inconclusive": true,
+        "latch": false,
+        "multi_exposure_windows": 0,
+        "patterns": {},
+        "sensorlock_verified": false,
+        "step": 1
+      },
+      {
+        "excluded": 0,
+        "inconclusive": true,
+        "latch": true,
+        "multi_exposure_windows": 0,
+        "patterns": {},
+        "sensorlock_verified": false,
+        "step": 1
+      },
+      {
+        "excluded": 0,
+        "inconclusive": false,
+        "latch": false,
+        "multi_exposure_windows": 5000,
+        "patterns": {
+          "one_per_exposure": 5000
+        },
+        "sensorlock_verified": false,
+        "step": 2
+      },
+      {
+        "excluded": 0,
+        "inconclusive": false,
+        "latch": true,
+        "multi_exposure_windows": 5000,
+        "patterns": {
+          "first_only": 5000
+        },
+        "sensorlock_verified": false,
+        "step": 2
+      },
+      {
+        "excluded": 0,
+        "inconclusive": false,
+        "latch": false,
+        "multi_exposure_windows": 3333,
+        "patterns": {
+          "one_per_exposure": 3333
+        },
+        "sensorlock_verified": false,
+        "step": 3
+      },
+      {
+        "excluded": 0,
+        "inconclusive": false,
+        "latch": true,
+        "multi_exposure_windows": 3333,
+        "patterns": {
+          "first_only": 3333
+        },
+        "sensorlock_verified": false,
+        "step": 3
+      },
+      {
+        "excluded": 0,
+        "inconclusive": false,
+        "latch": false,
+        "multi_exposure_windows": 2500,
+        "patterns": {
+          "one_per_exposure": 2500
+        },
+        "sensorlock_verified": false,
+        "step": 4
+      },
+      {
+        "excluded": 0,
+        "inconclusive": false,
+        "latch": true,
+        "multi_exposure_windows": 2500,
+        "patterns": {
+          "first_only": 2500
+        },
+        "sensorlock_verified": false,
+        "step": 4
+      }
+    ],
+    "synthetic": true
+  },
+  "profiles": [
+    {
+      "closest": [
+        {
+          "a": "m3v2",
+          "b": "m4v2",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ],
+              [
+                [
+                  "write",
+                  131
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  40
+                ]
+              ],
+              [
+                [
+                  "write",
+                  37
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  16
+                ]
+              ],
+              [
+                [
+                  "write",
+                  144
+                ]
+              ]
+            ],
+            "14:63": [
+              [
+                [
+                  "write",
+                  4
+                ]
+              ],
+              [
+                [
+                  "write",
+                  6
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  16
+                ]
+              ],
+              [
+                [
+                  "write",
+                  144
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m6v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m6v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m7v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m7v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "flash4",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v2",
+          "b": "flash0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  16
+                ]
+              ]
+            ],
+            "14:63": [
+              [
+                [
+                  "write",
+                  6
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  16
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m6v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m6v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m7v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m7v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "flash4",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  0
+                ],
+                [
+                  "write",
+                  0
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "common": [
+        "07:42"
+      ],
+      "minimum_changed_registers": 5,
+      "pairs": 95,
+      "profiles": 27,
+      "read_stub": 0
+    },
+    {
+      "closest": [
+        {
+          "a": "m3v2",
+          "b": "m4v2",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ],
+              [
+                [
+                  "write",
+                  131
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  40
+                ]
+              ],
+              [
+                [
+                  "write",
+                  37
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  16
+                ]
+              ],
+              [
+                [
+                  "write",
+                  144
+                ]
+              ]
+            ],
+            "14:63": [
+              [
+                [
+                  "write",
+                  4
+                ]
+              ],
+              [
+                [
+                  "write",
+                  6
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  16
+                ]
+              ],
+              [
+                [
+                  "write",
+                  144
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m6v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m6v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m7v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m7v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "flash4",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v2",
+          "b": "flash0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  16
+                ]
+              ]
+            ],
+            "14:63": [
+              [
+                [
+                  "write",
+                  6
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  16
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m6v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m6v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m7v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m7v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "flash4",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  165
+                ],
+                [
+                  "write",
+                  164
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "common": [
+        "07:42"
+      ],
+      "minimum_changed_registers": 5,
+      "pairs": 95,
+      "profiles": 27,
+      "read_stub": 165
+    },
+    {
+      "closest": [
+        {
+          "a": "m3v2",
+          "b": "m4v2",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ],
+              [
+                [
+                  "write",
+                  131
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  40
+                ]
+              ],
+              [
+                [
+                  "write",
+                  37
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  16
+                ]
+              ],
+              [
+                [
+                  "write",
+                  144
+                ]
+              ]
+            ],
+            "14:63": [
+              [
+                [
+                  "write",
+                  4
+                ]
+              ],
+              [
+                [
+                  "write",
+                  6
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  16
+                ]
+              ],
+              [
+                [
+                  "write",
+                  144
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m6v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m6v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m7v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "m7v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v0",
+          "b": "flash4",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v2",
+          "b": "flash0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  16
+                ]
+              ]
+            ],
+            "14:63": [
+              [
+                [
+                  "write",
+                  6
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  16
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m6v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m6v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m7v0",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "m7v3",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  4
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  39
+                ]
+              ]
+            ]
+          }
+        },
+        {
+          "a": "m4v3",
+          "b": "flash4",
+          "changes": {
+            "00:40": [
+              [
+                [
+                  "write",
+                  131
+                ]
+              ],
+              [
+                [
+                  "read",
+                  255
+                ],
+                [
+                  "write",
+                  252
+                ]
+              ]
+            ],
+            "06:54": [
+              [
+                [
+                  "write",
+                  14
+                ]
+              ],
+              [
+                [
+                  "write",
+                  8
+                ]
+              ]
+            ],
+            "07:42": [
+              [
+                [
+                  "write",
+                  37
+                ]
+              ],
+              [
+                [
+                  "write",
+                  40
+                ]
+              ]
+            ],
+            "0C:4D": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ],
+            "18:54": [
+              [
+                [
+                  "write",
+                  144
+                ]
+              ],
+              [
+                [
+                  "write",
+                  19
+                ]
+              ]
+            ]
+          }
+        }
+      ],
+      "common": [
+        "07:42"
+      ],
+      "minimum_changed_registers": 5,
+      "pairs": 95,
+      "profiles": 27,
+      "read_stub": 255
+    }
+  ],
+  "raw_test": {
+    "rejected": 6,
+    "summary": {
+      "clock": "browser_performance_now",
+      "demo": true,
+      "equal_adjacent": 2,
+      "flat_frames": 5,
+      "frames": 5,
+      "longest_equal_run": 2,
+      "max_interval_us": 6500,
+      "median_interval_us": 1050.0,
+      "optical_exposure_verified": false,
+      "stall_verified": false
+    },
+    "synthetic_only": true,
+    "valid": 1
+  },
+  "rfstats85": {
+    "cases": 27,
+    "model_only": true
+  },
+  "usb35": {
+    "bad_clock_reacquire": true,
+    "default_no_tag": 255,
+    "direct_cases": 600,
+    "endpoints": 150,
+    "extra_direct_instructions": [
+      -12,
+      0
+    ],
+    "interleave_cases": 225,
+    "ordinary": 208,
+    "physical_tested": false,
+    "stock_reads": 6,
+    "submit": 144,
+    "usb_submit_R33_R35": [
+      41,
+      29
+    ]
+  }
+}

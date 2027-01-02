@@ -1,0 +1,11 @@
+{
+  "wired_phases": 125,
+  "ack_frames": 63,
+  "radio_shortened": 62,
+  "nominal_after_missing": true,
+  "stopped_recovery": true,
+  "pending_preserved": true,
+  "physical_tested": false,
+  "mouse": "d85359d446a35ca4cd092045145752a03af7909f1efd646ec548a2bbd8ec8a4a",
+  "receiver": "bfa8cc1b7adc446400f51733c3455e853ccf3d42e99d75d1588fbcda61ba494d"
+}

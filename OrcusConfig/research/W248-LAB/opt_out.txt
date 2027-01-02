@@ -1,0 +1,1 @@
+PASS 270 wired + 270 relayed UI -> register combinations

@@ -1,0 +1,62 @@
+{
+  "images": {
+    "mouse_cpurad": {
+      "hex": "inputs/mouse_cpurad.hex",
+      "bin": "inputs/mouse_cpurad.bin",
+      "sha256": "1fc5cfc8803edb9d79aa001f13b43ff52ffb90067386a07d0c4fd5468a972244",
+      "hex_bytes": 495249,
+      "base": "0xe067000",
+      "end": "0xe091f94",
+      "span_bytes": 176020,
+      "raw_bytes": 176020,
+      "copies": [
+        {
+          "source": "0xe08a660",
+          "destination": "0x23001c58",
+          "size": "0x4d88"
+        },
+        {
+          "source": "0xe08f3e8",
+          "destination": "0x230069e0",
+          "size": "0x2b98"
+        }
+      ],
+      "seed_count": 8
+    },
+    "receiver_cpuapp": {
+      "hex": "inputs/receiver_cpuapp.hex",
+      "bin": "inputs/receiver_cpuapp.bin",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "hex_bytes": 121267,
+      "base": "0xe03a800",
+      "end": "0xe045044",
+      "span_bytes": 43076,
+      "raw_bytes": 43076,
+      "copies": [],
+      "seed_count": 6
+    },
+    "receiver_cpurad": {
+      "hex": "inputs/receiver_cpurad.hex",
+      "bin": "inputs/receiver_cpurad.bin",
+      "sha256": "c174d9113ed525d817dd82282fb9d02282babfd1f259f374b8f1df4ff6e9b53a",
+      "hex_bytes": 263337,
+      "base": "0xe0b1000",
+      "end": "0xe0c7d84",
+      "span_bytes": 93572,
+      "raw_bytes": 93572,
+      "copies": [
+        {
+          "source": "0xe0c3abc",
+          "destination": "0x230017a0",
+          "size": "0x2240"
+        },
+        {
+          "source": "0xe0c5cfc",
+          "destination": "0x230039e0",
+          "size": "0x2080"
+        }
+      ],
+      "seed_count": 8
+    }
+  }
+}

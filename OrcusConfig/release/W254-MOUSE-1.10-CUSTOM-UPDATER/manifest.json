@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "label": "W254-MOUSE",
+  "base_stock": "official ORCUS/Crystal 1.10",
+  "build_type": "community experimental",
+  "provenance": "local build from user-supplied Intel HEX candidates using the upstream 1.10 updater packaging components",
+  "source_installers_modified": false,
+  "updater_copies_modified": true,
+  "authenticode_signed": false,
+  "hardware_validation": "not performed in this build",
+  "device_compatibility": "requires validation on target hardware",
+  "automatic_flash": false,
+  "build_hash": "changes between rebuilds because the upstream packer generates fresh salt and IV",
+  "updater_engine": "upstream 1.10 FirmwareUpdate 5.0.0.9 assembly; .text/.sdata/.reloc unchanged",
+  "packaging_implementation": "upstream XviProtect + ZipHelper invoked by UpdaterPackager.cs; HSTXVI01 replaced via Win32 UpdateResourceW",
+  "note": "ORCUS H20 8K 1.10 mouse only. W254 0x0242, dual marker timing and bounded holdover for wired SOF and Crystal ACK. Experimental, offline validation only. Manual 8 kHz arm. No receiver update.",
+  "sources": [
+    {
+      "input": "mouse",
+      "payload_role": "W254-EDGE-LAB-CPURAD",
+      "member": "1.hex",
+      "origin": "user",
+      "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W254-LAB\\W254.hex",
+      "name": "W254.hex",
+      "sha256": "a915fc1c2d947646833897d5d939f77b4468bef4d9b02fe21c830386595f58cb",
+      "hex_bytes": 495249,
+      "packed_sha256": "a915fc1c2d947646833897d5d939f77b4468bef4d9b02fe21c830386595f58cb",
+      "packed_bytes": 495249,
+      "line_endings_normalized": false,
+      "span_bytes": 176020,
+      "defined_bytes": 176002,
+      "hex_base": "0x0e067000",
+      "hex_end_exclusive": "0x0e091f94",
+      "stock_layout_equal": true,
+      "allowed_window": [
+        "0x0e067000",
+        "0x0e0a0000"
+      ]
+    }
+  ],
+  "packages": {
+    "mouse": {
+      "file": "ORCUS-H20-W254-EDGE-LAB-MOUSE-ONLY.exe",
+      "sha256": "9a46a7f290a614f649bf1f96d1576f87686f90d4d477e00852e4b3c3f0da3785",
+      "bytes": 1254400,
+      "resource_sha256": "a71ae347da9c358b6f317ed58fac6ad610aaeca5a81d365ff7231b30acf34bbd",
+      "resource_bytes": 717393,
+      "resource_changed": true,
+      "host_blob_sha256": "a71ae347da9c358b6f317ed58fac6ad610aaeca5a81d365ff7231b30acf34bbd",
+      "salt": "d6b68f51243e94d8e0c4c187c992ee32",
+      "meta_model": "LAMZU ORCUS H20 8K",
+      "meta_fw": "00.00.01.10",
+      "meta_files": "1.hex",
+      "zip_members": [
+        "Config.ini",
+        "1.hex",
+        "logo.ico",
+        "XVI.meta"
+      ],
+      "zip_password": "Upm+WGnwmXvjMPmwX4tC7N24jGg1kAx/tZSCNJi3c7s=",
+      "config_title": "LAMZU ORCUS H20 8K Mouse W254-EDGE-LAB EXPERIMENTAL UPDATER",
+      "factory_mode": "0",
+      "firmware_slots": {
+        "FWFile": "1.hex",
+        "FWFile2": ""
+      },
+      "payloads": [
+        {
+          "member": "1.hex",
+          "role": "W254-EDGE-LAB-CPURAD",
+          "plaintext_sha256": "a915fc1c2d947646833897d5d939f77b4468bef4d9b02fe21c830386595f58cb",
+          "plaintext_bytes": 495249,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac_ok": true,
+          "encrypted_sha256": "678b30b9d6076c148487cf5d9bb5281e5d16b037286b9469d1323a77ac3b22bb"
+        }
+      ],
+      "updater_launcher_sections_unchanged": {
+        ".text": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+        ".sdata": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3",
+        ".reloc": "89426bc0702f8be06b2cc17fa232dd22769a7dd2e6c8697cf3c91c8a29317793"
+      },
+      "source_extractor_verified": true,
+      "authenticode_signed": false,
+      "official_installer": "LAMZU ORCUS H20 8K Mouse 00.00.01.10 Fac 37B0 0042 37B0 0043 1 20261207_14_16_16.exe",
+      "official_installer_sha256": "a0a1d69f7ed81afe9b389ae91c44cdfa1cc9dc9d8e65c81fcecd75ce8e31818f",
+      "firmware": [
+        {
+          "member": "1.hex",
+          "role": "W254-EDGE-LAB-CPURAD",
+          "sha256": "a915fc1c2d947646833897d5d939f77b4468bef4d9b02fe21c830386595f58cb",
+          "bytes": 495249,
+          "packed_sha256": "a915fc1c2d947646833897d5d939f77b4468bef4d9b02fe21c830386595f58cb",
+          "packed_bytes": 495249,
+          "line_endings_normalized": false
+        }
+      ],
+      "launcher_mode": "official 1.10 updater in explicit Lab mode",
+      "automatic_flash": false,
+      "build_type": "community experimental",
+      "hardware_validation": "not performed in this build"
+    }
+  },
+  "build_config": "build-config.json",
+  "wrapper": "Build-W254-MOUSE-Updater.ps1",
+  "not_included": [
+    "hardware validation results"
+  ]
+}

@@ -1,0 +1,2 @@
+block	start	end	size	function_body_bytes	instruction_bytes	other_bytes
+ram	0xe03a800	0xe045044	43076	31442	31442	11634

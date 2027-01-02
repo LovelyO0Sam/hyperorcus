@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "011db7d2a8ce8941052fab1968c319a1e79db7a2529ee13f5ab734c630e09707"
+    }
+  },
+  "authorization_confirmed": false,
+  "automatic_flash": false,
+  "capture_enabled": false,
+  "enabled_by_default": false,
+  "files": {
+    "ORCUS-H20-W106-RESOURCE-MOUSE.exe": "e143a1614c857a8605c1a8f8297c6642fc8ae695db90b77fc8601c3e60d52faf",
+    "README.md": "56d463123c06242466be4a4c6398713f9d628ee3dab0fe999e90955151714010",
+    "Read106.cs": "6cc7ca18dc397c784563c92a5edcf4d9aa7ac107b581de4ff48946655f8d087f",
+    "Read106.exe": "5076fa9b9759dcc33a468f621e34bc94d3548309187f093cb025e02c96fdc203",
+    "checks64.py": "6457137d80d9e08f18900d9d9b30f26310444f8fe87137b7546c8f80aa4fffa1",
+    "detail.bin": "ec9dcd321a57fe57bccf45b28bb5b5f628a1a5d46e3ee67b016c740bf894b744",
+    "firmware.py": "9d53d272d86fd76428f4eed29659a0c11cfdf1154fd689280d21ca6e22819c96",
+    "host.log": "83b93cbd9952cbf0c7b7f4b0ea7186f392d8aaf4000a980d6df78a7f4f4836eb",
+    "mock.bin": "533fa351fb742439f190d659b242b156c1bc85eaa9c0a5d8792c4c5632dfd14b",
+    "release106.py": "1b8e3ce3bf23950c8ceb5bc05d102b6efb8a28aab0bee18c766017396c11d40c",
+    "tests.json": "dd291e53feef0e956e1bbf0912a2a4811a1416ea7a22175c701dad26f0d9cfc4",
+    "unittest.log": "0d39ffabf4f7e772b994531a756c0dd6bcf94cfcef7b254953b9b0f89ed841ae",
+    "verification.json": "bf31324dfcdde9a0df4659ad7c480826b145bd6068d8c563a929182663fa401f",
+    "verify106.py": "565c39fa52e0caee8e3c09042db2ca50a82195d8f4e890ae573df4a6635ee584"
+  },
+  "hardware_tested": false,
+  "model_only": true,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W106-RESOURCE-MOUSE.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "e143a1614c857a8605c1a8f8297c6642fc8ae695db90b77fc8601c3e60d52faf"
+  },
+  "receiver_changed": false,
+  "schema": "0x0106",
+  "scope": "fixed GET for software resources and cached status",
+  "sensorlock_verified": false
+}

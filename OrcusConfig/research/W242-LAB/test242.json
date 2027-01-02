@@ -1,0 +1,20 @@
+{
+  "feedback": 12,
+  "failures": 4,
+  "legacy_test": 4,
+  "boot_init": 2,
+  "auto_test": 8,
+  "takeover": 6,
+  "register_guards239": 27,
+  "repeated_stop": 50,
+  "wrap_stats": 8,
+  "realign": 9,
+  "route_order": 5,
+  "watchdog": 1,
+  "hw_feed": 7,
+  "real_pipeline": 4,
+  "bench": 6,
+  "diagnostics240": 2,
+  "factory_equal": 192,
+  "sha256": "47470c152302f77e936e6b350fdc42575c9fee84c60041e3853dedc63c7e09fb"
+}

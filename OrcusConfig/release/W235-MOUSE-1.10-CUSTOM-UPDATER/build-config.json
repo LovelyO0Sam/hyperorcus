@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W235-MOUSE",
+  "note": "W235 R1 鼠标实验固件，协议 0x0230。Bank 7 单次 7B 读，运动门控调节 07:42。默认自动接管，未实机验证，未证明零丢帧。",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W235-LAB\\W235.hex",
+    "label": "W235-R1-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W235-R1-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

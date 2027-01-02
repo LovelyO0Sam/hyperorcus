@@ -1,5 +1,27 @@
 # ORCUS OpenConfig ZERO β10 · MOTION/SOF 相位研究与接收器调度优化
 
+## W266 有线与无线 SensorLock · 配置器 1.48（实验版）
+
+[鼠标更新器、设置与回退](research/W266-LAB/README.md) · [配置器](h20-driver/OrcusH20Config-W266.exe) · [离线验证](research/W266-LAB/RESULTS.md)
+
+协议 0x024E。辅助读取延迟时调整标记窗口，保护下一拍位移读取。增加一份待解码缓存，过滤抬鼠残留位移，恢复方向后验证轴寄存器。原有相位、U、增益、门槛和高级选项保留。未实机验证，尚不能确认 8 kHz 主机送达或逐帧曝光锁定。
+
+## W264 有线与无线 SensorLock · 配置器 1.46（实验版）
+
+[鼠标更新器及使用说明](research/W264-LAB/README.md) · [配置器](h20-driver/OrcusH20Config-W264.exe) · [离线对照与限制](research/W264-LAB/RESULTS.md)
+
+针对 W263 有线无线标记全部跳过及无线读取掉速，改为两组标记，允许有界后移。驱动显示超时阶段、回调、跨拍和本机无线提交结果，修正 Raw Input 到达通知误判。保留原配置选项。未实机验证，重负载仍可能全部跳过。
+
+## W263 有线与无线 SensorLock · 驱动 1.45（实验版）
+
+[版本说明与更新器](research/W263-LAB/README.md) · [驱动](h20-driver/OrcusH20Config-W263.exe) · [验证结果](research/W263-LAB/RESULTS.md)
+
+修复自适应标记缺地址仍读数据、超时未释放片选和周期写入未重试的问题。普通逐拍门控重新安排暂停和释放。保留相位、U、增益、门槛和高级调节。仅离线验证，启动阶段仍可能出现零帧或多帧，实机移动延迟和曝光同步待测。
+
+## W248 有线和无线 SensorLock 实验 · 配置器 1.32
+
+[验证范围、鼠标更新器与退出方法](research/W248-LAB/RESULTS.md) · [配置器](h20-driver/OrcusH20Config-W248.exe)。修复过期 SOF 与无线校正残留，保留高级调节。仅离线验证，尚未实测曝光和延迟。
+
 ## W233 有线固定脉宽实验 · 配置器 1.18
 
 [实验说明和回退](research/W225-LAB/W233.md) · [驱动](h20-driver/OrcusH20Config-W233.exe)

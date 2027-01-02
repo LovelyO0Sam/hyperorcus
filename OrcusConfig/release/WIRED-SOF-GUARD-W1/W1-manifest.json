@@ -1,0 +1,883 @@
+{
+  "release": "ZERO-WIRED-SOF-GUARD-W1",
+  "experimental": true,
+  "mouse_only": true,
+  "manual_update_mode": true,
+  "automatic_update_or_flash": false,
+  "hardware_flash_tested": false,
+  "measured_latency": false,
+  "ordinary_beta10_functionality": true,
+  "original_default_wired_sync_off": true,
+  "existing_saved_settings_not_forcibly_reset": true,
+  "e1_e2_experimental_get_not_present": true,
+  "native_sensorlock": false,
+  "no_new_hardware_resources": true,
+  "wireless_instruction_counts_unchanged": true,
+  "installer": {
+    "file": "ORCUS-H20-8K-WIRED-SOF-GUARD-W1-MOUSE-ONLY.exe",
+    "sha256": "56fa4b095deddf892ec55ab32603639fc6eed15b8a3e3e794c4e40fc6ffddbb6",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "firmware": {
+    "mouse": {
+      "file": "W1_MOUSE.hex",
+      "sha256": "5ec501908e1b0db3949b0949f637dc1f201f07c0a726bba9c0cc18a7035b1c34",
+      "changed_bytes": 7743,
+      "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+      "bytes_different_from_beta10": 243
+    }
+  },
+  "recovery": {
+    "e2": {
+      "file": "recovery-e2/ORCUS-H20-8K-RESOURCE-AUDIT-E2-MOUSE-ONLY.exe",
+      "sha256": "ea9c2d359520bdeed9dd3089cb45b8ea29cce9f403ca0730a59c3a7366e77a00",
+      "embedded_hex_sha256": "460ac574dda86aba2da5c6f88b70c486b8de853ad99c6c535654829f3b9c753d",
+      "archive_test": true,
+      "manual_update_config_verified": true,
+      "actual_downgrade_from_w1_tested": false
+    },
+    "e1": {
+      "file": "recovery-e1/ORCUS-H20-8K-MOTION-OBS-E1-MOUSE-ONLY.exe",
+      "sha256": "6dc8555387da150fe73eba14de7edde1052def209a00954030a1e7bbd4c9e013",
+      "embedded_hex_sha256": "6b84e0e3c83451490c3525e61a06640bfb8a4c99479bf77ea798a5b64069f412",
+      "archive_test": true,
+      "manual_update_config_verified": true,
+      "actual_downgrade_from_w1_tested": false
+    },
+    "beta7": {
+      "file": "recovery-beta7/02-SuperLamzu-ORCUS-H20-8K-Mouse-0.0.1.9-ZERO-beta7.exe",
+      "sha256": "2cedb91912d54a46837ef5b8a3922e4151b4b081d23c12cdbf7b5cff59638067",
+      "embedded_hex_sha256": "9b87ffbd07ce7b37f07b723ed5810e5de4606c92f859a92185ddb742404ae7bf",
+      "archive_test": true,
+      "manual_update_config_verified": true,
+      "actual_downgrade_from_w1_tested": false
+    }
+  },
+  "baseline_beta10_unchanged": {
+    "mouse": "d8cc5ea40cb2dec31dcae5ad412e45d99f08ea23610867ed1b2586bd33571f8b",
+    "receiver_cpuapp": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+    "receiver_cpurad": "f37e9ae0765e561f8b923a41bacce868986a364d5a650fe4eb57eece0b33482a"
+  },
+  "protected_sha256_count": 40,
+  "vendor_updater_sha256": "6d6cc5e96d93cdef089e309539ddff0bac6ea64b023498ddaabd4fe3f24564e7",
+  "changed_allocations": [
+    {
+      "name": "zero_sof_trim",
+      "baseline": "0x0E087760",
+      "candidate": "0x0E087760",
+      "baseline_bytes": 352,
+      "candidate_bytes": 364
+    },
+    {
+      "name": "orcus_resume_saved",
+      "baseline": "0x0E0878C0",
+      "candidate": "0x0E0878CC",
+      "baseline_bytes": 20,
+      "candidate_bytes": 20
+    }
+  ],
+  "unit_test_count": 78,
+  "guard_verification": {
+    "experiment": "opt-in wired SOF modulo-counter freshness guard",
+    "flash_written": false,
+    "hardware_measured": false,
+    "receiver_images_unchanged": true,
+    "cases": 288,
+    "unchanged_cases": 128,
+    "ambiguous_cases_rejected": 160,
+    "legacy_false_accepts": 128,
+    "proven_flash_pool_remaining_bytes": 30,
+    "largest_contiguous_free_bytes": 14,
+    "existing_verification": {
+      "mouse": {
+        "spi_cases": 96,
+        "recipe_abi_cases": 42,
+        "downshift_sites": 14,
+        "phase_probe": {
+          "status_cases": 256,
+          "output_pins": [
+            7,
+            4
+          ],
+          "usb_spi_capture_instructions": [
+            21,
+            16
+          ]
+        }
+      },
+      "advanced": {
+        "fps_cases": 54,
+        "lock_cases": 6,
+        "smoothing_cases": 165,
+        "snapshot_cases": 5,
+        "persistence_cases": 13,
+        "debounce_cases": 7,
+        "path_cases": 9,
+        "wired_sof_cases": {
+          "ideal_cases": 48,
+          "simulated_peak_error_us": {
+            "1": 3,
+            "2": 4,
+            "4": 4,
+            "8": 4
+          },
+          "native_motion_dma": true
+        },
+        "native_lock_cases": 26,
+        "native_motion_cases": 3,
+        "paired_abs_cases": 12,
+        "cold_boot_resume_cases": 4,
+        "fine_record_bounds_cases": 7
+      },
+      "receiver_cpurad": {
+        "sof_callback_cases": 1080,
+        "sof_irq_cases": 7,
+        "sof_pair_cases": 7,
+        "schedule": {
+          "rate_cases": 256,
+          "gate_instructions": [
+            {
+              "16": 20,
+              "32": 15,
+              "64": 17,
+              "128": 19
+            },
+            {
+              "16": 16,
+              "32": 13,
+              "64": 16,
+              "128": 15
+            }
+          ],
+          "compare_cases": 112,
+          "sof_startup": {
+            "unarmed_callbacks": 80,
+            "explicit_start_acquires": true
+          }
+        },
+        "state6": {
+          "cases": 660,
+          "rate_codes": 4,
+          "instructions_saved": {
+            "min": 1,
+            "max": 5,
+            "mean": 2.667
+          }
+        },
+        "phase_chain": {
+          "motion_callback": "0xe072d65",
+          "burst_decoder": "0xe07eee0",
+          "consumer_loop": "0xe07ef64",
+          "sof_init_caller": "0xe0b1d96",
+          "sof_start_static_xrefs": 0,
+          "sof_start_flag": "0x23004568",
+          "sof_state": "0x23004790"
+        }
+      },
+      "receiver_cpuapp": {
+        "stock_unchanged": true
+      }
+    }
+  },
+  "cost_verification": {
+    "results": [
+      {
+        "rate_khz": 1,
+        "case": "default_off",
+        "original": {
+          "instructions": 11,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 1000,
+          "status": 0
+        },
+        "candidate": {
+          "instructions": 11,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 1000,
+          "status": 0
+        },
+        "instruction_delta": 0
+      },
+      {
+        "rate_khz": 1,
+        "case": "wireless_unchanged",
+        "original": {
+          "instructions": 23,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 1000,
+          "status": 4
+        },
+        "candidate": {
+          "instructions": 23,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 1000,
+          "status": 4
+        },
+        "instruction_delta": 0
+      },
+      {
+        "rate_khz": 1,
+        "case": "valid_one_each",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 992,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 106,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 992,
+          "status": 2
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 1,
+        "case": "wrap_valid",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 992,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 106,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 992,
+          "status": 2
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 1,
+        "case": "missing_sof",
+        "original": {
+          "instructions": 80,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 1000,
+          "status": 1
+        },
+        "candidate": {
+          "instructions": 86,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 1000,
+          "status": 1
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 1,
+        "case": "multiple_sof",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 992,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 86,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 1000,
+          "status": 1
+        },
+        "instruction_delta": -14
+      },
+      {
+        "rate_khz": 1,
+        "case": "multiple_spi",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 992,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 78,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 1000,
+          "status": 3
+        },
+        "instruction_delta": -22
+      },
+      {
+        "rate_khz": 1,
+        "case": "both_multiple",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 992,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 78,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 1000,
+          "status": 3
+        },
+        "instruction_delta": -22
+      },
+      {
+        "rate_khz": 2,
+        "case": "default_off",
+        "original": {
+          "instructions": 11,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 500,
+          "status": 0
+        },
+        "candidate": {
+          "instructions": 11,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 500,
+          "status": 0
+        },
+        "instruction_delta": 0
+      },
+      {
+        "rate_khz": 2,
+        "case": "wireless_unchanged",
+        "original": {
+          "instructions": 23,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 500,
+          "status": 4
+        },
+        "candidate": {
+          "instructions": 23,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 500,
+          "status": 4
+        },
+        "instruction_delta": 0
+      },
+      {
+        "rate_khz": 2,
+        "case": "valid_one_each",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 492,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 106,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 492,
+          "status": 2
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 2,
+        "case": "wrap_valid",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 492,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 106,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 492,
+          "status": 2
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 2,
+        "case": "missing_sof",
+        "original": {
+          "instructions": 80,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 500,
+          "status": 1
+        },
+        "candidate": {
+          "instructions": 86,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 500,
+          "status": 1
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 2,
+        "case": "multiple_sof",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 492,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 86,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 500,
+          "status": 1
+        },
+        "instruction_delta": -14
+      },
+      {
+        "rate_khz": 2,
+        "case": "multiple_spi",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 492,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 78,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 500,
+          "status": 3
+        },
+        "instruction_delta": -22
+      },
+      {
+        "rate_khz": 2,
+        "case": "both_multiple",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 492,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 78,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 500,
+          "status": 3
+        },
+        "instruction_delta": -22
+      },
+      {
+        "rate_khz": 4,
+        "case": "default_off",
+        "original": {
+          "instructions": 11,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 250,
+          "status": 0
+        },
+        "candidate": {
+          "instructions": 11,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 250,
+          "status": 0
+        },
+        "instruction_delta": 0
+      },
+      {
+        "rate_khz": 4,
+        "case": "wireless_unchanged",
+        "original": {
+          "instructions": 23,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 250,
+          "status": 4
+        },
+        "candidate": {
+          "instructions": 23,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 250,
+          "status": 4
+        },
+        "instruction_delta": 0
+      },
+      {
+        "rate_khz": 4,
+        "case": "valid_one_each",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 242,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 106,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 242,
+          "status": 2
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 4,
+        "case": "wrap_valid",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 242,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 106,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 242,
+          "status": 2
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 4,
+        "case": "missing_sof",
+        "original": {
+          "instructions": 80,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 250,
+          "status": 1
+        },
+        "candidate": {
+          "instructions": 86,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 250,
+          "status": 1
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 4,
+        "case": "multiple_sof",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 242,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 86,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 250,
+          "status": 1
+        },
+        "instruction_delta": -14
+      },
+      {
+        "rate_khz": 4,
+        "case": "multiple_spi",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 242,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 78,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 250,
+          "status": 3
+        },
+        "instruction_delta": -22
+      },
+      {
+        "rate_khz": 4,
+        "case": "both_multiple",
+        "original": {
+          "instructions": 100,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 242,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 78,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 250,
+          "status": 3
+        },
+        "instruction_delta": -22
+      },
+      {
+        "rate_khz": 8,
+        "case": "default_off",
+        "original": {
+          "instructions": 11,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 115,
+          "status": 0
+        },
+        "candidate": {
+          "instructions": 11,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 115,
+          "status": 0
+        },
+        "instruction_delta": 0
+      },
+      {
+        "rate_khz": 8,
+        "case": "wireless_unchanged",
+        "original": {
+          "instructions": 23,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 125,
+          "status": 4
+        },
+        "candidate": {
+          "instructions": 23,
+          "stack_bytes": 32,
+          "selected_timer_writes": 0,
+          "cc0_writes": 0,
+          "interval": 125,
+          "status": 4
+        },
+        "instruction_delta": 0
+      },
+      {
+        "rate_khz": 8,
+        "case": "valid_one_each",
+        "original": {
+          "instructions": 105,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 117,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 111,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 117,
+          "status": 2
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 8,
+        "case": "wrap_valid",
+        "original": {
+          "instructions": 105,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 117,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 111,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 117,
+          "status": 2
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 8,
+        "case": "missing_sof",
+        "original": {
+          "instructions": 85,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 125,
+          "status": 1
+        },
+        "candidate": {
+          "instructions": 91,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 125,
+          "status": 1
+        },
+        "instruction_delta": 6
+      },
+      {
+        "rate_khz": 8,
+        "case": "multiple_sof",
+        "original": {
+          "instructions": 105,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 117,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 91,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 125,
+          "status": 1
+        },
+        "instruction_delta": -14
+      },
+      {
+        "rate_khz": 8,
+        "case": "multiple_spi",
+        "original": {
+          "instructions": 105,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 117,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 83,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 115,
+          "status": 3
+        },
+        "instruction_delta": -22
+      },
+      {
+        "rate_khz": 8,
+        "case": "both_multiple",
+        "original": {
+          "instructions": 105,
+          "stack_bytes": 32,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 117,
+          "status": 2
+        },
+        "candidate": {
+          "instructions": 83,
+          "stack_bytes": 36,
+          "selected_timer_writes": 2,
+          "cc0_writes": 1,
+          "interval": 115,
+          "status": 3
+        },
+        "instruction_delta": -22
+      }
+    ],
+    "default_off_and_wireless_unchanged": true,
+    "remaining_pool_bytes": 30,
+    "largest_remaining_pool": 14,
+    "no_new_hardware_access": true,
+    "physical_latency_measured": false,
+    "firmware_written": false,
+    "frame_clock_verified": false
+  },
+  "gui_protocol_verification": {
+    "emulate_only": true,
+    "physical_hid_access": false,
+    "protocol_requests": 2606,
+    "ratio_recipe_cases": 120
+  },
+  "source_reproduction": {
+    "phase_guard.py": "8790ab7bdc70466a680e852eca0dafa5dfa5558305ef0e472cdb320ffe35e795",
+    "phase_wired_guard_cost.py": "6993bedd3bcd63da9f9d0f35e7b1c13f7cae4c6de8788059aac765c6e239c012",
+    "phase_wired_guard_package.py": "bdd893d88504d751cd49f0d4210b3465ba4ece2a10d236ae91909c26414db2e7",
+    "WIRED-SOF-GUARD-W1-README.md": "03aed2dd52943b92fa94219f8b8240fa1bcc7e6267da05f5553d394ce02f302f"
+  }
+}

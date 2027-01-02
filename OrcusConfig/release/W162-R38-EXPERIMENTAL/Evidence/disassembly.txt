@@ -1,0 +1,307 @@
+stock mouse_cpurad	0x0e07eee0	FUN_0e07eee0	102	0xe07eee0-0xe07ef46	false	true	0		ghidra-output/mouse_cpurad/functions/0x0e07eee0.c
+0e07eee0 13b5 push {r0, r1, r4, lr}
+0e07eee2 194b ldr r3, [pc, #0x64]
+0e07eee4 0446 mov r4, r0
+0e07eee6 1b78 ldrb r3, [r3]
+0e07eee8 3bb3 cbz r3, #0xe07ef3a
+0e07eeea 30b3 cbz r0, #0xe07ef3a
+0e07eeec 29b3 cbz r1, #0xe07ef3a
+0e07eeee 0021 movs r1, #0
+0e07eef0 1648 ldr r0, [pc, #0x58]
+0e07eef2 08f049ff bl #0xe087d88
+0e07eef6 6278 ldrb r2, [r4, #1]
+0e07eef8 154b ldr r3, [pc, #0x54]
+0e07eefa 1649 ldr r1, [pc, #0x58]
+0e07eefc 1a70 strb r2, [r3]
+0e07eefe 2278 ldrb r2, [r4]
+0e07ef00 6fea5213 mvn.w r3, r2, lsr #5
+0e07ef04 03f00103 and r3, r3, #1
+0e07ef08 0b70 strb r3, [r1]
+0e07ef0a 134b ldr r3, [pc, #0x4c]
+0e07ef0c d209 lsrs r2, r2, #7
+0e07ef0e 1a70 strb r2, [r3]
+0e07ef10 2278 ldrb r2, [r4]
+0e07ef12 c2f3c002 ubfx r2, r2, #3, #1
+0e07ef16 5a70 strb r2, [r3, #1]
+0e07ef18 6288 ldrh r2, [r4, #2]
+0e07ef1a 5a80 strh r2, [r3, #2]
+0e07ef1c a288 ldrh r2, [r4, #4]
+0e07ef1e 9a80 strh r2, [r3, #4]
+0e07ef20 0e4b ldr r3, [pc, #0x38]
+0e07ef22 1b68 ldr r3, [r3]
+0e07ef24 4bb1 cbz r3, #0xe07ef3a
+0e07ef26 ff23 movs r3, #0xff
+0e07ef28 0d4c ldr r4, [pc, #0x34]
+0e07ef2a 0193 str r3, [sp, #4]
+0e07ef2c 0022 movs r2, #0
+0e07ef2e 0023 movs r3, #0
+0e07ef30 2046 mov r0, r4
+0e07ef32 01a9 add r1, sp, #4
+0e07ef34 08f026ff bl #0xe087d84
+0e07ef38 08b9 cbnz r0, #0xe07ef3e
+0e07ef3a 02b0 add sp, #8
+0e07ef3c 10bd pop {r4, pc}
+0e07ef3e 2046 mov r0, r4
+0e07ef40 08f011ff bl #0xe087d66
+0e07ef44 f2e7 b #0xe07ef2c
+W162 mouse_cpurad	0x0e07eee0	FUN_0e07eee0	102	0xe07eee0-0xe07ef46	false	true	0		ghidra-output/mouse_cpurad/functions/0x0e07eee0.c
+0e07eee0 13b5 push {r0, r1, r4, lr}
+0e07eee2 194b ldr r3, [pc, #0x64]
+0e07eee4 0446 mov r4, r0
+0e07eee6 1b78 ldrb r3, [r3]
+0e07eee8 3bb3 cbz r3, #0xe07ef3a
+0e07eeea 30b3 cbz r0, #0xe07ef3a
+0e07eeec 29b3 cbz r1, #0xe07ef3a
+0e07eeee 0021 movs r1, #0
+0e07eef0 1648 ldr r0, [pc, #0x58]
+0e07eef2 08f049ff bl #0xe087d88
+0e07eef6 6278 ldrb r2, [r4, #1]
+0e07eef8 154b ldr r3, [pc, #0x54]
+0e07eefa 1649 ldr r1, [pc, #0x58]
+0e07eefc 1a70 strb r2, [r3]
+0e07eefe 2278 ldrb r2, [r4]
+0e07ef00 6fea5213 mvn.w r3, r2, lsr #5
+0e07ef04 03f00103 and r3, r3, #1
+0e07ef08 0b70 strb r3, [r1]
+0e07ef0a d109 lsrs r1, r2, #7
+0e07ef0c c2f3c002 ubfx r2, r2, #3, #1
+0e07ef10 41ea4201 orr.w r1, r1, r2, lsl #1
+0e07ef14 0431 adds r1, #4
+0e07ef16 0091 str r1, [sp]
+0e07ef18 6188 ldrh r1, [r4, #2]
+0e07ef1a a288 ldrh r2, [r4, #4]
+0e07ef1c 41ea0241 orr.w r1, r1, r2, lsl #16
+0e07ef20 0191 str r1, [sp, #4]
+0e07ef22 0e4b ldr r3, [pc, #0x38]
+0e07ef24 1b68 ldr r3, [r3]
+0e07ef26 43b1 cbz r3, #0xe07ef3a
+0e07ef28 0d4c ldr r4, [pc, #0x34]
+0e07ef2a 00bf nop 
+0e07ef2c 0022 movs r2, #0
+0e07ef2e 0023 movs r3, #0
+0e07ef30 2046 mov r0, r4
+0e07ef32 01a9 add r1, sp, #4
+0e07ef34 07f040fd bl #0xe0869b8
+0e07ef38 08b9 cbnz r0, #0xe07ef3e
+0e07ef3a 02b0 add sp, #8
+0e07ef3c 10bd pop {r4, pc}
+0e07ef3e 2046 mov r0, r4
+0e07ef40 08f011ff bl #0xe087d66
+0e07ef44 f2e7 b #0xe07ef2c
+stock mouse_cpurad	0x0e07d3e0	FUN_0e07d3e0	174	0xe07d3e0-0xe07d48e	false	true	0		ghidra-output/mouse_cpurad/functions/0x0e07d3e0.c
+0e07d3e0 2de9f341 push.w {r0, r1, r4, r5, r6, r7, r8, lr}
+0e07d3e4 0446 mov r4, r0
+0e07d3e6 0e46 mov r6, r1
+0e07d3e8 00f10808 add.w r8, r0, #8
+0e07d3ec eff31187 mrs r7, basepri
+0e07d3f0 6021 movs r1, #0x60
+0e07d3f2 81f31288 msr basepri_max, r1
+0e07d3f6 bff36f8f isb sy
+0e07d3fa 006a ldr r0, [r0, #0x20]
+0e07d3fc e168 ldr r1, [r4, #0xc]
+0e07d3fe 8842 cmp r0, r1
+0e07d400 34d2 bhs #0xe07d46c
+0e07d402 2568 ldr r5, [r4]
+0e07d404 ac42 cmp r4, r5
+0e07d406 1ad0 beq #0xe07d43e
+0e07d408 cdb1 cbz r5, #0xe07d43e
+0e07d40a 2846 mov r0, r5
+0e07d40c 08f0e9f8 bl #0xe0855e2
+0e07d410 05f11800 add.w r0, r5, #0x18
+0e07d414 08f008fc bl #0xe085c28
+0e07d418 a268 ldr r2, [r4, #8]
+0e07d41a 0024 movs r4, #0
+0e07d41c 3146 mov r1, r6
+0e07d41e 2869 ldr r0, [r5, #0x10]
+0e07d420 0bf0ecf8 bl #0xe0885fc
+0e07d424 2846 mov r0, r5
+0e07d426 c5f88840 str.w r4, [r5, #0x88]
+0e07d42a 08f01cfb bl #0xe085a66
+0e07d42e 4046 mov r0, r8
+0e07d430 3946 mov r1, r7
+0e07d432 00f031fe bl #0xe07e098
+0e07d436 2046 mov r0, r4
+0e07d438 02b0 add sp, #8
+0e07d43a bde8f081 pop.w {r4, r5, r6, r7, r8, pc}
+0e07d43e a268 ldr r2, [r4, #8]
+0e07d440 3146 mov r1, r6
+0e07d442 e069 ldr r0, [r4, #0x1c]
+0e07d444 0bf0daf8 bl #0xe0885fc
+0e07d448 0020 movs r0, #0
+0e07d44a e369 ldr r3, [r4, #0x1c]
+0e07d44c a268 ldr r2, [r4, #8]
+0e07d44e 1344 add r3, r2
+0e07d450 6269 ldr r2, [r4, #0x14]
+0e07d452 e361 str r3, [r4, #0x1c]
+0e07d454 9342 cmp r3, r2
+0e07d456 04bf itt eq
+0e07d458 2369 ldreq r3, [r4, #0x10]
+0e07d45a e361 streq r3, [r4, #0x1c]
+0e07d45c 236a ldr r3, [r4, #0x20]
+0e07d45e 0133 adds r3, #1
+0e07d460 2362 str r3, [r4, #0x20]
+0e07d462 87f31188 msr basepri, r7
+0e07d466 bff36f8f isb sy
+0e07d46a e5e7 b #0xe07d438
+0e07d46c 52ea0301 orrs.w r1, r2, r3
+0e07d470 0ad0 beq #0xe07d488
+0e07d472 0749 ldr r1, [pc, #0x1c]
+0e07d474 4046 mov r0, r8
+0e07d476 8968 ldr r1, [r1, #8]
+0e07d478 0e61 str r6, [r1, #0x10]
+0e07d47a cde90023 strd r2, r3, [sp]
+0e07d47e 3946 mov r1, r7
+0e07d480 2246 mov r2, r4
+0e07d482 00f075fd bl #0xe07df70
+0e07d486 d7e7 b #0xe07d438
+0e07d488 6ff02200 mvn r0, #0x22
+0e07d48c e9e7 b #0xe07d462
+W162 mouse_cpurad	0x0e07d3e0	FUN_0e07d3e0	174	0xe07d3e0-0xe07d48e	false	true	0		ghidra-output/mouse_cpurad/functions/0x0e07d3e0.c
+0e07d3e0 2de9f341 push.w {r0, r1, r4, r5, r6, r7, r8, lr}
+0e07d3e4 0446 mov r4, r0
+0e07d3e6 0e46 mov r6, r1
+0e07d3e8 00f10808 add.w r8, r0, #8
+0e07d3ec eff31187 mrs r7, basepri
+0e07d3f0 6021 movs r1, #0x60
+0e07d3f2 81f31288 msr basepri_max, r1
+0e07d3f6 bff36f8f isb sy
+0e07d3fa 006a ldr r0, [r0, #0x20]
+0e07d3fc e168 ldr r1, [r4, #0xc]
+0e07d3fe 8842 cmp r0, r1
+0e07d400 34d2 bhs #0xe07d46c
+0e07d402 2568 ldr r5, [r4]
+0e07d404 ac42 cmp r4, r5
+0e07d406 1ad0 beq #0xe07d43e
+0e07d408 cdb1 cbz r5, #0xe07d43e
+0e07d40a 2846 mov r0, r5
+0e07d40c 08f0e9f8 bl #0xe0855e2
+0e07d410 05f11800 add.w r0, r5, #0x18
+0e07d414 08f008fc bl #0xe085c28
+0e07d418 a268 ldr r2, [r4, #8]
+0e07d41a 0024 movs r4, #0
+0e07d41c 3146 mov r1, r6
+0e07d41e 2869 ldr r0, [r5, #0x10]
+0e07d420 0bf0ecf8 bl #0xe0885fc
+0e07d424 2846 mov r0, r5
+0e07d426 c5f88840 str.w r4, [r5, #0x88]
+0e07d42a 08f01cfb bl #0xe085a66
+0e07d42e 4046 mov r0, r8
+0e07d430 3946 mov r1, r7
+0e07d432 00f031fe bl #0xe07e098
+0e07d436 2046 mov r0, r4
+0e07d438 02b0 add sp, #8
+0e07d43a bde8f081 pop.w {r4, r5, r6, r7, r8, pc}
+0e07d43e a268 ldr r2, [r4, #8]
+0e07d440 3146 mov r1, r6
+0e07d442 e069 ldr r0, [r4, #0x1c]
+0e07d444 0bf0daf8 bl #0xe0885fc
+0e07d448 0020 movs r0, #0
+0e07d44a e369 ldr r3, [r4, #0x1c]
+0e07d44c a268 ldr r2, [r4, #8]
+0e07d44e 1344 add r3, r2
+0e07d450 6269 ldr r2, [r4, #0x14]
+0e07d452 e361 str r3, [r4, #0x1c]
+0e07d454 9342 cmp r3, r2
+0e07d456 04bf itt eq
+0e07d458 2369 ldreq r3, [r4, #0x10]
+0e07d45a e361 streq r3, [r4, #0x1c]
+0e07d45c 236a ldr r3, [r4, #0x20]
+0e07d45e 0133 adds r3, #1
+0e07d460 2362 str r3, [r4, #0x20]
+0e07d462 87f31188 msr basepri, r7
+0e07d466 bff36f8f isb sy
+0e07d46a e5e7 b #0xe07d438
+0e07d46c 52ea0301 orrs.w r1, r2, r3
+0e07d470 0ad0 beq #0xe07d488
+0e07d472 0749 ldr r1, [pc, #0x1c]
+0e07d474 4046 mov r0, r8
+0e07d476 8968 ldr r1, [r1, #8]
+0e07d478 0e61 str r6, [r1, #0x10]
+0e07d47a cde90023 strd r2, r3, [sp]
+0e07d47e 3946 mov r1, r7
+0e07d480 2246 mov r2, r4
+0e07d482 00f075fd bl #0xe07df70
+0e07d486 d7e7 b #0xe07d438
+0e07d488 6ff02200 mvn r0, #0x22
+0e07d48c e9e7 b #0xe07d462
+stock mouse_cpurad	0x0e06d7a0	FUN_0e06d7a0	100	0xe06d7a0-0xe06d804	false	true	0		ghidra-output/mouse_cpurad/functions/0x0e06d7a0.c
+0e06d7a0 6846 mov r0, sp
+0e06d7a2 20f00701 bic r1, r0, #7
+0e06d7a6 8d46 mov sp, r1
+0e06d7a8 19b5 push {r0, r3, r4, lr}
+0e06d7aa 164b ldr r3, [pc, #0x58]
+0e06d7ac 1b68 ldr r3, [r3]
+0e06d7ae d3f80821 ldr.w r2, [r3, #0x108]
+0e06d7b2 dab1 cbz r2, #0xe06d7ec
+0e06d7b4 0022 movs r2, #0
+0e06d7b6 144c ldr r4, [pc, #0x50]
+0e06d7b8 c3f80821 str.w r2, [r3, #0x108]
+0e06d7bc 2278 ldrb r2, [r4]
+0e06d7be eab1 cbz r2, #0xe06d7fc
+0e06d7c0 0122 movs r2, #1
+0e06d7c2 0720 movs r0, #7
+0e06d7c4 5a60 str r2, [r3, #4]
+0e06d7c6 12f024fe bl #0xe080412
+0e06d7ca 104b ldr r3, [pc, #0x40]
+0e06d7cc 5b68 ldr r3, [r3, #4]
+0e06d7ce d3f84730 ldr.w r3, [r3, #0x47]
+0e06d7d2 2bb1 cbz r3, #0xe06d7e0
+0e06d7d4 0e4a ldr r2, [pc, #0x38]
+0e06d7d6 1068 ldr r0, [r2]
+0e06d7d8 0e4a ldr r2, [pc, #0x38]
+0e06d7da 0130 adds r0, #1
+0e06d7dc 1178 ldrb r1, [r2]
+0e06d7de 9847 blx r3
+0e06d7e0 0023 movs r3, #0
+0e06d7e2 0121 movs r1, #1
+0e06d7e4 0c48 ldr r0, [pc, #0x30]
+0e06d7e6 2370 strb r3, [r4]
+0e06d7e8 12f041fe bl #0xe08046e
+0e06d7ec 08f034f8 bl #0xe075858
+0e06d7f0 07f0d2fd bl #0xe075398
+0e06d7f4 bde81940 pop.w {r0, r3, r4, lr}
+0e06d7f8 8546 mov sp, r0
+0e06d7fa 7047 bx lr
+0e06d7fc 0748 ldr r0, [pc, #0x1c]
+0e06d7fe 0ff0a7ff bl #0xe07d750
+0e06d802 f3e7 b #0xe06d7ec
+W162 mouse_cpurad	0x0e06d7a0	FUN_0e06d7a0	100	0xe06d7a0-0xe06d804	false	true	0		ghidra-output/mouse_cpurad/functions/0x0e06d7a0.c
+0e06d7a0 6846 mov r0, sp
+0e06d7a2 20f00701 bic r1, r0, #7
+0e06d7a6 8d46 mov sp, r1
+0e06d7a8 19b5 push {r0, r3, r4, lr}
+0e06d7aa 164b ldr r3, [pc, #0x58]
+0e06d7ac 1b68 ldr r3, [r3]
+0e06d7ae d3f80821 ldr.w r2, [r3, #0x108]
+0e06d7b2 dab1 cbz r2, #0xe06d7ec
+0e06d7b4 0022 movs r2, #0
+0e06d7b6 144c ldr r4, [pc, #0x50]
+0e06d7b8 c3f80821 str.w r2, [r3, #0x108]
+0e06d7bc 2278 ldrb r2, [r4]
+0e06d7be eab1 cbz r2, #0xe06d7fc
+0e06d7c0 0122 movs r2, #1
+0e06d7c2 0720 movs r0, #7
+0e06d7c4 5a60 str r2, [r3, #4]
+0e06d7c6 12f024fe bl #0xe080412
+0e06d7ca 104b ldr r3, [pc, #0x40]
+0e06d7cc 5b68 ldr r3, [r3, #4]
+0e06d7ce d3f84730 ldr.w r3, [r3, #0x47]
+0e06d7d2 2bb1 cbz r3, #0xe06d7e0
+0e06d7d4 0e4a ldr r2, [pc, #0x38]
+0e06d7d6 1068 ldr r0, [r2]
+0e06d7d8 0e4a ldr r2, [pc, #0x38]
+0e06d7da 0130 adds r0, #1
+0e06d7dc 19f05cbc b.w #0xe087098
+0e06d7e0 0023 movs r3, #0
+0e06d7e2 0121 movs r1, #1
+0e06d7e4 0c48 ldr r0, [pc, #0x30]
+0e06d7e6 2370 strb r3, [r4]
+0e06d7e8 12f041fe bl #0xe08046e
+0e06d7ec 08f034f8 bl #0xe075858
+0e06d7f0 07f0d2fd bl #0xe075398
+0e06d7f4 bde81940 pop.w {r0, r3, r4, lr}
+0e06d7f8 8546 mov sp, r0
+0e06d7fa 7047 bx lr
+0e06d7fc 0748 ldr r0, [pc, #0x1c]
+0e06d7fe 0ff0a7ff bl #0xe07d750
+0e06d802 f3e7 b #0xe06d7ec

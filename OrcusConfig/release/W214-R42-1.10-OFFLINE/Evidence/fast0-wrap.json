@@ -1,0 +1,391 @@
+{
+  "cases": 48,
+  "exact_same_virtual_peripheral_access_order": true,
+  "exact_same_ram_and_registers": true,
+  "rows": [
+    {
+      "case": [
+        0,
+        0,
+        0
+      ],
+      "saved_virtual_instructions": 4
+    },
+    {
+      "case": [
+        0,
+        0,
+        254
+      ],
+      "saved_virtual_instructions": 4
+    },
+    {
+      "case": [
+        0,
+        0,
+        255
+      ],
+      "saved_virtual_instructions": 4
+    },
+    {
+      "case": [
+        0,
+        1,
+        0
+      ],
+      "saved_virtual_instructions": 5
+    },
+    {
+      "case": [
+        0,
+        1,
+        254
+      ],
+      "saved_virtual_instructions": 5
+    },
+    {
+      "case": [
+        0,
+        1,
+        255
+      ],
+      "saved_virtual_instructions": 5
+    },
+    {
+      "case": [
+        1,
+        0,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        1,
+        0,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        1,
+        0,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        1,
+        1,
+        0
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        1,
+        1,
+        254
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        1,
+        1,
+        255
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        2,
+        0,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        2,
+        0,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        2,
+        0,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        2,
+        1,
+        0
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        2,
+        1,
+        254
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        2,
+        1,
+        255
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        3,
+        0,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        3,
+        0,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        3,
+        0,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        3,
+        1,
+        0
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        3,
+        1,
+        254
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        3,
+        1,
+        255
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        4,
+        0,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        4,
+        0,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        4,
+        0,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        4,
+        1,
+        0
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        4,
+        1,
+        254
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        4,
+        1,
+        255
+      ],
+      "saved_virtual_instructions": -2
+    },
+    {
+      "case": [
+        5,
+        0,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        5,
+        0,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        5,
+        0,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        5,
+        1,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        5,
+        1,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        5,
+        1,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        6,
+        0,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        6,
+        0,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        6,
+        0,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        6,
+        1,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        6,
+        1,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        6,
+        1,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        7,
+        0,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        7,
+        0,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        7,
+        0,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        7,
+        1,
+        0
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        7,
+        1,
+        254
+      ],
+      "saved_virtual_instructions": -1
+    },
+    {
+      "case": [
+        7,
+        1,
+        255
+      ],
+      "saved_virtual_instructions": -1
+    }
+  ]
+}

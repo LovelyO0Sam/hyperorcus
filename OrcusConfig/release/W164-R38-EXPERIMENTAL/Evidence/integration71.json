@@ -1,0 +1,6 @@
+{
+  "timer_cases": 90,
+  "hardware_gates": 9,
+  "physical_tested": false,
+  "model_only": true
+}

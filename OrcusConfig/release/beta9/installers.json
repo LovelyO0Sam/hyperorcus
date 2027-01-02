@@ -1,0 +1,125 @@
+{
+  "device": "LAMZU ORCUS H20 8K / Crystal 8K Receiver 54H20 0.0.1.9",
+  "stock_version": "0.0.1.9",
+  "release": "ZERO-beta9",
+  "update_mode": "explicit Update button",
+  "hardware_flash_tested": false,
+  "vendor_updater_sha256": "6d6cc5e96d93cdef089e309539ddff0bac6ea64b023498ddaabd4fe3f24564e7",
+  "installers": {
+    "receiver": {
+      "file": "01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta9.exe",
+      "sha256": "5f7e204a148095d317d7dd107c3a1d7497c651a586a11d8d65f902b826ae82ba",
+      "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+      "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+      "app_usb_id": "37B0:0036",
+      "bootloader_usb_id": "37B0:0037",
+      "images_in_order": [
+        "receiver_cpuapp",
+        "receiver_cpurad"
+      ]
+    },
+    "mouse": {
+      "file": "02-SuperLamzu-ORCUS-H20-8K-Mouse-0.0.1.9-ZERO-beta9.exe",
+      "sha256": "9b72dc6770a05cde639e127162edeec0f354eb9cd38063fc331cc3939ea1541c",
+      "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+      "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+      "app_usb_id": "37B0:0042",
+      "bootloader_usb_id": "37B0:0043",
+      "images_in_order": [
+        "mouse"
+      ]
+    }
+  },
+  "firmware": {
+    "mouse": {
+      "file": "ORCUS_MOUSE_ZERO-beta9_0.0.1.9.hex",
+      "sha256": "7531688ba11903e0a2156cd82c4cd715b54bc3a0eeb5290179bf3ae6dead4077",
+      "changed_bytes": 7727,
+      "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+    },
+    "receiver_cpuapp": {
+      "file": "CRYSTAL_8K_CPUAPP_STOCK_0.0.1.9.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "changed_bytes": 0,
+      "stock_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    },
+    "receiver_cpurad": {
+      "file": "CRYSTAL_8K_CPURAD_PREVIEW_0.0.1.9.hex",
+      "sha256": "4df6b3345b77dbaef412e61d2690ccc547ad81e1f93ae468f2510ff64fa2acc3",
+      "changed_bytes": 563,
+      "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3"
+    }
+  },
+  "offline_verification": {
+    "mouse": {
+      "spi_cases": 96,
+      "recipe_abi_cases": 42,
+      "downshift_sites": 14,
+      "phase_probe": {
+        "status_cases": 256,
+        "output_pins": [
+          7,
+          4
+        ],
+        "usb_spi_capture_instructions": [
+          21,
+          16
+        ]
+      }
+    },
+    "advanced": {
+      "fps_cases": 54,
+      "lock_cases": 6,
+      "smoothing_cases": 165,
+      "snapshot_cases": 5,
+      "persistence_cases": 13,
+      "debounce_cases": 7,
+      "path_cases": 9,
+      "wired_sof_cases": {
+        "ideal_cases": 48,
+        "simulated_peak_error_us": {
+          "1": 3,
+          "2": 4,
+          "4": 4,
+          "8": 4
+        },
+        "native_motion_dma": true
+      },
+      "native_lock_cases": 26,
+      "native_motion_cases": 3,
+      "paired_abs_cases": 12,
+      "cold_boot_resume_cases": 4,
+      "fine_record_bounds_cases": 7
+    },
+    "receiver_cpurad": {
+      "sof_callback_cases": 1080,
+      "sof_irq_cases": 7,
+      "sof_pair_cases": 7,
+      "schedule": {
+        "rate_cases": 256,
+        "gate_instructions": [
+          {
+            "16": 20,
+            "32": 15,
+            "64": 17,
+            "128": 19
+          },
+          {
+            "16": 16,
+            "32": 13,
+            "64": 16,
+            "128": 15
+          }
+        ],
+        "compare_cases": 112,
+        "sof_startup": {
+          "unarmed_callbacks": 80,
+          "explicit_start_acquires": true
+        }
+      }
+    },
+    "receiver_cpuapp": {
+      "stock_unchanged": true
+    }
+  }
+}

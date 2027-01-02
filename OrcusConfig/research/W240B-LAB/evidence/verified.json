@@ -1,8 +1,12 @@
 {
-  "hex": "c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b",
-  "exe": "95ce4f445950da2fc5ae4a002e1b64bce48f431701d2ae9f691633a49b197434",
+  "hex": "21997f2b4568d879945b24b38a832076a0a8fea8b5521a08c0adb3fbfbc7f58d",
+  "exe": "a57384339d2dd17cb9e4851b54351add23ddff2991e6ca217dcd9e60a47612a8",
+  "hex_buggy": "c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b",
+  "exe_buggy": "95ce4f445950da2fc5ae4a002e1b64bce48f431701d2ae9f691633a49b197434",
+  "hex_buggy_v0": "f5b091cdb1752f7abe7b45cf0581b319c2ee770cdf191272871e53831b638cc6",
+  "exe_buggy_v0": "b497c69d80bbb3b254ce9b64a54565d577cfb49a1aa4b89fe143ba8f0aecdb89",
   "driver": "90d79a81273223966489f2d5dd004ca566edc6b2db4b5f01fb42af8d1511a0f9",
-  "packed_sha256": "c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b",
+  "packed_sha256": "21997f2b4568d879945b24b38a832076a0a8fea8b5521a08c0adb3fbfbc7f58d",
   "stock_layout_equal": true,
   "hardware_validation": "not performed in this build",
   "automatic_flash": false,
@@ -10,6 +14,7 @@
   "schema": "0x0235",
   "test240": {
     "legacy": 4,
+    "legacy_guards": 7,
     "boot_init": 2,
     "hw_pages": 9,
     "diagnostics": 2,

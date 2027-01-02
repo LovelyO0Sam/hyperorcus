@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "label": "W229-R45",
+  "base_stock": "official ORCUS/Crystal 1.10",
+  "build_type": "community experimental",
+  "provenance": "local build from user-supplied Intel HEX candidates using the upstream 1.10 updater packaging components",
+  "source_installers_modified": false,
+  "updater_copies_modified": true,
+  "authenticode_signed": false,
+  "hardware_validation": "not performed in this build",
+  "device_compatibility": "requires validation on target hardware",
+  "automatic_flash": false,
+  "build_hash": "changes between rebuilds because the upstream packer generates fresh salt and IV",
+  "updater_engine": "upstream 1.10 FirmwareUpdate 5.0.0.9 assembly; .text/.sdata/.reloc unchanged",
+  "packaging_implementation": "upstream XviProtect + ZipHelper invoked by UpdaterPackager.cs; HSTXVI01 replaced via Win32 UpdateResourceW",
+  "note": "W229 修复无线页 8 SET 的 16 字节中继封包，保留 W228 的 07:40 A/B 对照；无线修改传感器配置需要驱动 1.14。",
+  "sources": [
+    {
+      "input": "mouse",
+      "payload_role": "W229-CPURAD",
+      "member": "1.hex",
+      "origin": "user",
+      "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\W229.hex",
+      "name": "W229.hex",
+      "sha256": "00cdfb5638c16c8a2197b6fc05b10d5c6e9fb2e56855242dd45be9602f946715",
+      "hex_bytes": 495249,
+      "packed_sha256": "00cdfb5638c16c8a2197b6fc05b10d5c6e9fb2e56855242dd45be9602f946715",
+      "packed_bytes": 495249,
+      "line_endings_normalized": false,
+      "span_bytes": 176020,
+      "defined_bytes": 176002,
+      "hex_base": "0x0e067000",
+      "hex_end_exclusive": "0x0e091f94",
+      "stock_layout_equal": true,
+      "allowed_window": [
+        "0x0e067000",
+        "0x0e0a0000"
+      ]
+    },
+    {
+      "input": "cpuapp",
+      "payload_role": "CPUAPP-1.10",
+      "member": "1.hex",
+      "origin": "stock",
+      "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\DEEPSEEK-STOCK-LAB\\v1.10\\inputs\\receiver_cpuapp.hex",
+      "name": "receiver_cpuapp.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "hex_bytes": 121267,
+      "packed_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "packed_bytes": 121267,
+      "line_endings_normalized": false,
+      "span_bytes": 43076,
+      "defined_bytes": 43056,
+      "hex_base": "0x0e03a800",
+      "hex_end_exclusive": "0x0e045044",
+      "stock_layout_equal": true,
+      "allowed_window": [
+        "0x0e030000",
+        "0x0e050000"
+      ]
+    },
+    {
+      "input": "receiver",
+      "payload_role": "R45-CPURAD",
+      "member": "2.hex",
+      "origin": "user",
+      "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\rx\\R45.hex",
+      "name": "R45.hex",
+      "sha256": "474ac22ecac55151b729d6e029e7a387b36a1853c80e0422d1ab99624b81031a",
+      "hex_bytes": 259192,
+      "packed_sha256": "91158d367132dd324023b3538d392eadab00954a632daceea61fc02e3c793834",
+      "packed_bytes": 265092,
+      "line_endings_normalized": true,
+      "span_bytes": 94208,
+      "defined_bytes": 94188,
+      "hex_base": "0x0e0b1000",
+      "hex_end_exclusive": "0x0e0c8000",
+      "stock_layout_equal": false,
+      "allowed_window": [
+        "0x0e0b1000",
+        "0x0e0e0000"
+      ]
+    }
+  ],
+  "packages": {
+    "mouse": {
+      "file": "ORCUS-H20-W229-MOUSE-ONLY.exe",
+      "sha256": "64b8a463526f562faf08e26af57980af22fa580b240d6fe27d092baf0f567d0b",
+      "bytes": 1254400,
+      "resource_sha256": "2e78bfd4d08213b8eb9912b13d6b13dd39578119dfbabb4c8f39d1eb50f47717",
+      "resource_bytes": 717409,
+      "resource_changed": true,
+      "host_blob_sha256": "2e78bfd4d08213b8eb9912b13d6b13dd39578119dfbabb4c8f39d1eb50f47717",
+      "salt": "0e56e7bdcf399658f6788f8e105c3bda",
+      "meta_model": "LAMZU ORCUS H20 8K",
+      "meta_fw": "00.00.01.10",
+      "meta_files": "1.hex",
+      "zip_members": [
+        "Config.ini",
+        "1.hex",
+        "logo.ico",
+        "XVI.meta"
+      ],
+      "zip_password": "r4nHSVM3mGUIkzp4Tz8HCIOlSXR82aDHAnjIO4yMGvg=",
+      "config_title": "LAMZU ORCUS H20 8K Mouse W229 WIRELESS CONFIG EXPERIMENTAL UPDATER",
+      "factory_mode": "0",
+      "firmware_slots": {
+        "FWFile": "1.hex",
+        "FWFile2": ""
+      },
+      "payloads": [
+        {
+          "member": "1.hex",
+          "role": "W229-CPURAD",
+          "plaintext_sha256": "00cdfb5638c16c8a2197b6fc05b10d5c6e9fb2e56855242dd45be9602f946715",
+          "plaintext_bytes": 495249,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac_ok": true,
+          "encrypted_sha256": "a7a6057baee8d35a2fe7a590e49c70b6a979b68c930c0e6f6f2e7f2bcc5c97c1"
+        }
+      ],
+      "updater_launcher_sections_unchanged": {
+        ".text": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+        ".sdata": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3",
+        ".reloc": "89426bc0702f8be06b2cc17fa232dd22769a7dd2e6c8697cf3c91c8a29317793"
+      },
+      "source_extractor_verified": true,
+      "authenticode_signed": false,
+      "official_installer": "LAMZU ORCUS H20 8K Mouse 00.00.01.10 Fac 37B0 0042 37B0 0043 1 20261207_14_16_16.exe",
+      "official_installer_sha256": "a0a1d69f7ed81afe9b389ae91c44cdfa1cc9dc9d8e65c81fcecd75ce8e31818f",
+      "firmware": [
+        {
+          "member": "1.hex",
+          "role": "W229-CPURAD",
+          "sha256": "00cdfb5638c16c8a2197b6fc05b10d5c6e9fb2e56855242dd45be9602f946715",
+          "bytes": 495249,
+          "packed_sha256": "00cdfb5638c16c8a2197b6fc05b10d5c6e9fb2e56855242dd45be9602f946715",
+          "packed_bytes": 495249,
+          "line_endings_normalized": false
+        }
+      ],
+      "launcher_mode": "official 1.10 updater in explicit Lab mode",
+      "automatic_flash": false,
+      "build_type": "community experimental",
+      "hardware_validation": "not performed in this build"
+    },
+    "receiver": {
+      "file": "CRYSTAL-8K-R45-RECEIVER-ONLY.exe",
+      "sha256": "b0690dc057d7f3ae7a688f38624a473272fa1a8d45cfe95e32e2f73615dfc7a3",
+      "bytes": 1145344,
+      "resource_sha256": "1254052907a6d5ffe58c60e7b3e4c9c4aaeca4918dfae4fa535d3d9fe7f0a726",
+      "resource_bytes": 608673,
+      "resource_changed": true,
+      "host_blob_sha256": "1254052907a6d5ffe58c60e7b3e4c9c4aaeca4918dfae4fa535d3d9fe7f0a726",
+      "salt": "c1ab16d9102cb3e33fce88d6f37aeca8",
+      "meta_model": "LAMZU Crystal 8K",
+      "meta_fw": "00.00.01.10",
+      "meta_files": "1.hex|2.hex",
+      "zip_members": [
+        "Config.ini",
+        "1.hex",
+        "2.hex",
+        "logo.ico",
+        "XVI.meta"
+      ],
+      "zip_password": "+CQCrqavn4/D0eNwOFc28M1AgoEtXZAv13xWA6E74qQ=",
+      "config_title": "LAMZU Crystal 8K Receiver R45 EXPERIMENTAL UPDATER",
+      "factory_mode": "0",
+      "firmware_slots": {
+        "FWFile": "1.hex",
+        "FWFile2": "2.hex"
+      },
+      "payloads": [
+        {
+          "member": "1.hex",
+          "role": "CPUAPP-1.10",
+          "plaintext_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+          "plaintext_bytes": 121267,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac_ok": true,
+          "encrypted_sha256": "aa0ef29c9af4dc5885099d55a9fac4b0d85cc6c65bede7f502b88736701649dc"
+        },
+        {
+          "member": "2.hex",
+          "role": "R45-CPURAD",
+          "plaintext_sha256": "91158d367132dd324023b3538d392eadab00954a632daceea61fc02e3c793834",
+          "plaintext_bytes": 265092,
+          "xvi_magic": "XVI1",
+          "xvi_version": 2,
+          "mac_ok": true,
+          "encrypted_sha256": "0e9f28521f5e3cf8f55638a14ef6f0d69e1cb0f80849a5e5c096fbd82ff24f5c"
+        }
+      ],
+      "updater_launcher_sections_unchanged": {
+        ".text": "d2ec3df6ef3cd0fa7de5b8a779b72324a1af988fe6a8cc00e6d08e5b770d852e",
+        ".sdata": "4560bda7c8514e8d84af680714c7b9f9257cdd5dcdeabe793c9720fe72ddd8c3",
+        ".reloc": "89426bc0702f8be06b2cc17fa232dd22769a7dd2e6c8697cf3c91c8a29317793"
+      },
+      "source_extractor_verified": true,
+      "authenticode_signed": false,
+      "official_installer": "LAMZU Crystal 8K Receiver 00.00.01.10 Fac 37B0 0036 37B0 0037 2 20261207_14_17_42.exe",
+      "official_installer_sha256": "5d4f40cf70d5bce7d9b16dcfc8b3dd87eeea207fe75429e8b606b29047a5df1f",
+      "firmware": [
+        {
+          "member": "1.hex",
+          "role": "CPUAPP-1.10",
+          "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+          "bytes": 121267,
+          "packed_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+          "packed_bytes": 121267,
+          "line_endings_normalized": false
+        },
+        {
+          "member": "2.hex",
+          "role": "R45-CPURAD",
+          "sha256": "474ac22ecac55151b729d6e029e7a387b36a1853c80e0422d1ab99624b81031a",
+          "bytes": 259192,
+          "packed_sha256": "91158d367132dd324023b3538d392eadab00954a632daceea61fc02e3c793834",
+          "packed_bytes": 265092,
+          "line_endings_normalized": true
+        }
+      ],
+      "launcher_mode": "official 1.10 updater in explicit Lab mode",
+      "automatic_flash": false,
+      "build_type": "community experimental",
+      "hardware_validation": "not performed in this build"
+    }
+  },
+  "build_config": "build-config.json",
+  "wrapper": "Build-W229-R45-Updater.ps1",
+  "not_included": [
+    "hardware validation results"
+  ]
+}

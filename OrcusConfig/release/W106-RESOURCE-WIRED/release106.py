@@ -1,0 +1,54 @@
+from pathlib import Path
+import ctypes,sys,json,tempfile
+ctypes.windll.kernel32.SetPriorityClass(ctypes.windll.kernel32.GetCurrentProcess(),0x4000)
+from firmware import build
+LAB=Path(__file__).resolve().parent
+sys.path.insert(0,str(LAB.parent/'W63-V3-DPLL-LAB'))
+from pair import P,S,T,Image,ROOT,SEVEN,sha
+sys.path.append(str(LAB.parent/'W76-R29-WIRELESS-PLL-LAB'))
+from release76 import digest,js,sums,folder
+def get(n):return json.loads((LAB/n).read_text(encoding='utf-8-sig'))
+def make_release():
+ rel=ROOT/'release';d=rel/'W106-RESOURCE-WIRED';recovery=rel/'W106-RESOURCE-RECOVERY'
+ assert not d.exists() and not recovery.exists()
+ native=get('tests.json')
+ assert native['valid']==64 and native['detail_valid']==256 and native['stock_spi_traces']==96
+ assert native['calibration']==47 and native['cs']==7 and native['recovery']==112 and native['diagnostic_mmio_writes']==native['detail_mmio_reads']==0
+ assert (LAB/'host.log').read_text().startswith('PASS')
+ assert (LAB/'unittest.log').read_text(encoding='utf-8-sig').strip().endswith('OK')
+ a,im=build()
+ rep=dict(artifacts={},model_only=True,hardware_tested=False,automatic_flash=False,enabled_by_default=False,receiver_changed=False,sensorlock_verified=False,scope='fixed GET for software resources and cached status',schema='0x0106',capture_enabled=False,authorization_confirmed=False)
+ with tempfile.TemporaryDirectory(dir=LAB) as td:
+  tmp=Path(td);fact=T.IMAGES['mouse'];assert sha(fact.path)==fact.sha256
+  file=tmp/fact.filename;a.write(file);parsed=Image(file);stock=Image(fact.path)
+  assert parsed.mem==im.mem and parsed.entry==stock.entry and parsed.mem.keys()==stock.mem.keys()
+  b,im2=build();again=tmp/'repeat.hex';b.write(again);assert sha(again)==sha(file)
+  rep['artifacts']['mouse']=dict(file=file.name,sha256=sha(file))
+  spec=dict(P.PACKAGES['mouse'],name='ORCUS-H20-W106-RESOURCE-MOUSE.exe',title='ORCUS-H20-W106 RESOURCE WIRED')
+  original,=[x for x in (ROOT/'bin/stock').glob('*.exe') if sha(x)==spec['stock_sha256']]
+  rep['mouse']=P._package(original,P._sfx_prefix(original.read_bytes()),spec,tmp,rep,SEVEN,tmp)
+  package=(tmp/spec['name']).read_bytes();assert digest(package)==rep['mouse']['sha256']
+  names=['README.md','Read106.exe','Read106.cs','firmware.py','checks64.py','verify106.py','tests.json','mock.bin','detail.bin','host.log','unittest.log','release106.py']
+  pub={name:(LAB/name).read_bytes() for name in names};pub[spec['name']]=package;pub['verification.json']=js(native)
+  rep['files']={k:digest(v) for k,v in pub.items()};pub['manifest.json']=js(rep)
+  back={'RECOVERY.md':(LAB/'RECOVERY.md').read_bytes(),'STOCK-mouse.exe':original.read_bytes()}
+  prev=folder(rel/'W102-ZERO-STACK-PREP-WIRED')
+  fname=json.loads(prev['manifest.json'])['mouse']['file']
+  assert digest(prev[fname])=='1d536c00ca7ee71d74a7800a07f8df37e119468c6bbe0baad21027d61efb785a'
+  back[fname]=prev[fname]
+  for ver in ('W81-R31','W86-R36'):
+   prev=folder(rel/(ver+'-DIAGNOSTIC'));meta=json.loads(prev['manifest.json']);fname=meta['mouse']['file'];back[fname]=prev[fname];assert digest(back[fname])==meta['mouse']['sha256']
+  files={}
+  for target,items in ((d,pub),(recovery,back)):
+   target.mkdir()
+   for k,v in dict(items,**{'SHA256SUMS.txt':sums(items)}).items():
+    assert Path(k).name==k
+    with (target/k).open('xb') as out:out.write(v)
+    assert (target/k).read_bytes()==v;files[target.name+'/'+k]=v
+   assert folder(target)==items
+  assert len(files)==len(pub)+len(back)+2
+  print(rep['mouse'],rep['artifacts']);return rep
+if __name__=='__main__':
+ if not __debug__:raise RuntimeError()
+ make_release()
+

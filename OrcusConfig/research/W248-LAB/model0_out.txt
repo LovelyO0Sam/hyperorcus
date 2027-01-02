@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "D:\code\ViperV4Pro-OpenConfig\OrcusConfig\research\W248-LAB\model248.py", line 100, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "D:\code\ViperV4Pro-OpenConfig\OrcusConfig\research\W248-LAB\model248.py", line 83, in main
+    b,im=B.firmware87.build(extended=v)
+         ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "D:\code\ViperV4Pro-OpenConfig\OrcusConfig\research\W225-LAB\firmware87.py", line 50, in build
+    b,image=integrate(b,sync_handler,extended,sync_after=sync_after)
+            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\code\ViperV4Pro-OpenConfig\OrcusConfig\research\W225-LAB\mouse166.py", line 138, in integrate
+    install_hw(b,sync_handler,sync_handler,None,None,extended,sync_after=sync_after)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\code\ViperV4Pro-OpenConfig\OrcusConfig\research\W225-LAB\hw167.py", line 399, in install_hw
+    body=b.code('hw167_body',body_ops)
+  File "D:\code\ViperV4Pro-OpenConfig\OrcusConfig\bin\source\superlamzu\common.py", line 122, in code
+    raise ValueError(f"no proven code pool fits {name}")
+ValueError: no proven code pool fits hw167_body

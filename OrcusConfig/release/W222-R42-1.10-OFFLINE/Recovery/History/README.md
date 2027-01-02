@@ -1,0 +1,5 @@
+# ORCUS W206/R39 recovery inventory
+
+This folder consolidates byte-identical existing recovery executables. Nothing was built, flashed or changed on the mouse/receiver. The original releases remain unchanged. W204 operation was reported successful by the owner; W205 is a subsequent candidate, not independently hardware validated. R38 is the existing receiver rollback candidate; the currently installed receiver version and W206/R39 pair are not independently verified. The STOCK-named project wrappers are not identical to the separate OEM-original installers. Do not infer authenticity or safety from hashes alone. Use only the supported OEM recovery process for the correct target: mouse 37B0:0042 or receiver 37B0:0036. Do not flash both at once, do not repeatedly retry an updater failure, and preserve the known working device. No executable has been launched.
+
+See PROVENANCE.json for exact source paths and SHA256SUMS.txt for all seven executables. In the separate research/DOT-W206-R39-RELEASE-CHECK directory, the read-only verifier audits the original four releases and their known documentation omissions. No ZIP is needed.

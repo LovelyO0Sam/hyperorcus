@@ -1,0 +1,7 @@
+program	receiver_cpuapp.bin
+functions	442
+instructions	11957
+instruction_bytes	31442
+instruction_bytes_outside_functions	0
+function_body_bytes	31442
+unresolved_code_references	0

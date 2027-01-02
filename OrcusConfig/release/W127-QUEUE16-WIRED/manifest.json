@@ -1,0 +1,23 @@
+{
+  "hardware_tested": false,
+  "receiver_changed": false,
+  "sensorlock": false,
+  "schema": "0x0127",
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "2cdb7c5491bc9d338e6f2b104dc23b9740a6603f993b9c7a4e6bb1d3053c03ff"
+    }
+  },
+  "mouse": {
+    "file": "ORCUS-H20-W127-QUEUE16-MOUSE.exe",
+    "sha256": "ff6c9fa09dbe7273df33a7aa96340f1e0dbf3de00a807474909884046a9a2c99",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  }
+}

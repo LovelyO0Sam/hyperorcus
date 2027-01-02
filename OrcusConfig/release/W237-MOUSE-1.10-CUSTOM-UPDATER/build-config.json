@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W237-MOUSE",
+  "note": "W237 鼠标实验，协议 0x0232，按接收器 ACK 重建参考，支持无线修改 R1 参数。未实机验证，无需更新 Crystal。",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W237-LAB\\W237.hex",
+    "label": "W237-RF-R1-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W237-RF-R1-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

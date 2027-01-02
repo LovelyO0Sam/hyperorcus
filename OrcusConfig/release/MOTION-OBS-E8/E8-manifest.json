@@ -1,0 +1,240 @@
+{
+  "release": "ZERO-MOTION-OBS-E8",
+  "mouse_only": true,
+  "manual_update_mode": true,
+  "automatic_update_or_flash": false,
+  "hardware_flash_tested": false,
+  "native_usb_id": "37B0:0042",
+  "bootloader_usb_id": "37B0:0043",
+  "installer": {
+    "file": "ORCUS-H20-8K-MOTION-OBS-E8-MOUSE-ONLY.exe",
+    "sha256": "5ab8e26d2ae262527f8187c62b00155271a5fae75bc1e46aeda5676bb2aa0fe5",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "firmware": {
+    "mouse": {
+      "file": "E8_MOUSE.hex",
+      "sha256": "d8266a58d0077ff8ce007d89e833733bba3d830566b65497503b9461f8008c29",
+      "changed_bytes": 7718,
+      "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+    }
+  },
+  "recovery_beta7": {
+    "file": "recovery-beta7/02-SuperLamzu-ORCUS-H20-8K-Mouse-0.0.1.9-ZERO-beta7.exe",
+    "sha256": "2cedb91912d54a46837ef5b8a3922e4151b4b081d23c12cdbf7b5cff59638067",
+    "embedded_hex_sha256": "9b87ffbd07ce7b37f07b723ed5810e5de4606c92f859a92185ddb742404ae7bf",
+    "registered_manual_package_verified": true,
+    "archive_test": true
+  },
+  "original_stock_updater": {
+    "file": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "factory_mode_caution": true
+  },
+  "baseline_beta10_unchanged": {
+    "mouse": "d8cc5ea40cb2dec31dcae5ad412e45d99f08ea23610867ed1b2586bd33571f8b",
+    "receiver_cpuapp": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+    "receiver_cpurad": "f37e9ae0765e561f8b923a41bacce868986a364d5a650fe4eb57eece0b33482a"
+  },
+  "vendor_updater_sha256": "6d6cc5e96d93cdef089e309539ddff0bac6ea64b023498ddaabd4fe3f24564e7",
+  "offline_verification": {
+    "release": "ZERO-MOTION-OBS-E8",
+    "addresses": {
+      "handler": "0xe0878ec",
+      "record": "0xe08746e",
+      "sample": "0xe08784c",
+      "entry": "0xe087d3a"
+    },
+    "pools": {
+      "total": 34,
+      "largest": 10,
+      "pool_sizes": [
+        6,
+        2,
+        6,
+        8,
+        10,
+        2
+      ]
+    },
+    "checks": {
+      "cases": 20,
+      "zero_mmio_writes": true,
+      "gpio_reads_only": true,
+      "ram_tail_unchanged": true,
+      "thread_stack_restored": true,
+      "direct_max_stack_bytes": 60,
+      "event_clock_verified": false
+    },
+    "native_gpio_preserved": {
+      "group": 1,
+      "opcode": "0x9d",
+      "selector": 1,
+      "payload_bytes": 47,
+      "cases": 4,
+      "emulated_gpio_read_count": 8,
+      "emulated_mmio_writes": 0,
+      "non_gpio_getters_stubbed": true
+    },
+    "steady_model": {
+      "capture_counts": [
+        [
+          21,
+          16
+        ],
+        [
+          21,
+          16
+        ]
+      ],
+      "radio_counts": [
+        34,
+        32
+      ],
+      "wired_identical": {
+        "1": {
+          "adjusted": 251,
+          "mean_abs_trim_us": 0.555,
+          "mean_abs_error_us": 1.119,
+          "peak_error_us": 5
+        },
+        "2": {
+          "adjusted": 253,
+          "mean_abs_trim_us": 0.552,
+          "mean_abs_error_us": 1.151,
+          "peak_error_us": 4
+        },
+        "4": {
+          "adjusted": 270,
+          "mean_abs_trim_us": 0.593,
+          "mean_abs_error_us": 1.151,
+          "peak_error_us": 4
+        },
+        "8": {
+          "adjusted": 279,
+          "mean_abs_trim_us": 0.604,
+          "mean_abs_error_us": 1.139,
+          "peak_error_us": 4
+        }
+      }
+    },
+    "existing_verification": {
+      "mouse": {
+        "spi_cases": 96,
+        "recipe_abi_cases": 42,
+        "downshift_sites": 14,
+        "phase_probe": {
+          "status_cases": 256,
+          "output_pins": [
+            7,
+            4
+          ],
+          "usb_spi_capture_instructions": [
+            21,
+            16
+          ]
+        }
+      },
+      "advanced": {
+        "fps_cases": 54,
+        "lock_cases": 6,
+        "smoothing_cases": 165,
+        "snapshot_cases": 5,
+        "persistence_cases": 13,
+        "debounce_cases": 7,
+        "path_cases": 9,
+        "wired_sof_cases": {
+          "ideal_cases": 48,
+          "simulated_peak_error_us": {
+            "1": 3,
+            "2": 4,
+            "4": 4,
+            "8": 4
+          },
+          "native_motion_dma": true
+        },
+        "native_lock_cases": 26,
+        "native_motion_cases": 3,
+        "paired_abs_cases": 12,
+        "cold_boot_resume_cases": 4,
+        "fine_record_bounds_cases": 7
+      },
+      "receiver_cpurad": {
+        "sof_callback_cases": 1080,
+        "sof_irq_cases": 7,
+        "sof_pair_cases": 7,
+        "schedule": {
+          "rate_cases": 256,
+          "gate_instructions": [
+            {
+              "16": 20,
+              "32": 15,
+              "64": 17,
+              "128": 19
+            },
+            {
+              "16": 16,
+              "32": 13,
+              "64": 16,
+              "128": 15
+            }
+          ],
+          "compare_cases": 112,
+          "sof_startup": {
+            "unarmed_callbacks": 80,
+            "explicit_start_acquires": true
+          }
+        },
+        "state6": {
+          "cases": 660,
+          "rate_codes": 4,
+          "instructions_saved": {
+            "min": 1,
+            "max": 5,
+            "mean": 2.667
+          }
+        },
+        "phase_chain": {
+          "motion_callback": "0xe072d65",
+          "burst_decoder": "0xe07eee0",
+          "consumer_loop": "0xe07ef64",
+          "sof_init_caller": "0xe0b1d96",
+          "sof_start_static_xrefs": 0,
+          "sof_start_flag": "0x23004568",
+          "sof_state": "0x23004790"
+        }
+      },
+      "receiver_cpuapp": {
+        "stock_unchanged": true
+      }
+    },
+    "recipe_compaction": {
+      "register_count": 136,
+      "value_families": 2,
+      "entries": 7,
+      "early_cached_read": [
+        6
+      ],
+      "compact_descriptor_delta_bytes_saved": 69,
+      "exceptional_register_override": [
+        [
+          1,
+          64,
+          74,
+          68
+        ]
+      ],
+      "experimental": true
+    },
+    "receiver_unchanged": true,
+    "installed": false,
+    "flash_written": false
+  },
+  "important": "Experimental observation-only mouse package; not SensorLock; actual device not flashed."
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W257-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W257 0x0245. Wireless SPI IRQ priority fix, deadline guard, SOF/Crystal ACK. Experimental, offline tests only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W257-LAB\\W257.hex",
+    "label": "W257-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W257-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

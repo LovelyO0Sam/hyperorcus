@@ -1,0 +1,90 @@
+PASS Track restore 131
+PASS Track restore 132
+PASS Track restore 133
+PASS Track restore 134
+PASS read-only False
+PASS rate-only no factory writes
+PASS mode command False/0
+PASS active start blocked
+PASS active factory write blocked
+PASS no factory write while active
+PASS stop roundtrip
+PASS mode command False/1
+PASS active start blocked
+PASS active factory write blocked
+PASS no factory write while active
+PASS stop roundtrip
+PASS mode command False/2
+PASS active start blocked
+PASS active factory write blocked
+PASS no factory write while active
+PASS stop roundtrip
+PASS mode command False/3
+PASS active start blocked
+PASS active factory write blocked
+PASS no factory write while active
+PASS stop roundtrip
+PASS factory readback
+PASS non-8k blocked
+PASS W49 Track legacy ACK
+PASS W49 stop
+PASS wrong firmware
+PASS wrong firmware native write blocked
+PASS no wrong version writes
+PASS fault blocks enable
+PASS fault can stop
+PASS LOD roundtrip
+PASS DPI stage
+PASS DPI X/Y roundtrip
+PASS all native feature flags
+PASS independent XY
+PASS angle sleep click profile
+PASS read-only True
+PASS rate-only no factory writes
+PASS R27 manual confirmation
+PASS mode command True/0
+PASS active start blocked
+PASS active factory write blocked
+PASS no factory write while active
+PASS stop roundtrip
+PASS mode command True/1
+PASS active start blocked
+PASS active factory write blocked
+PASS no factory write while active
+PASS stop roundtrip
+PASS mode command True/2
+PASS active start blocked
+PASS active factory write blocked
+PASS no factory write while active
+PASS stop roundtrip
+PASS mode command True/3
+PASS active start blocked
+PASS active factory write blocked
+PASS no factory write while active
+PASS stop roundtrip
+PASS mode command True/4
+PASS active start blocked
+PASS active factory write blocked
+PASS no factory write while active
+PASS stop roundtrip
+PASS factory readback
+PASS non-8k blocked
+PASS W49 Track legacy ACK
+PASS W49 stop
+PASS wrong firmware
+PASS wrong firmware native write blocked
+PASS no wrong version writes
+PASS fault blocks enable
+PASS fault can stop
+PASS LOD roundtrip
+PASS DPI stage
+PASS DPI X/Y roundtrip
+PASS all native feature flags
+PASS independent XY
+PASS angle sleep click profile
+PASS wrong paired mouse
+PASS invalid target
+PASS invalid wired mode
+PASS 36 live popup open/close/select cycles; modal filter closed 12 outside clicks
+PASS UI initial, active, connection switch, R27 confirmation, wireless rate gates
+Panel checks 87

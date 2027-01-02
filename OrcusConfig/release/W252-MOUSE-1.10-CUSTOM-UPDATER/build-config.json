@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W252-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W252 0x0240 adaptive dual frame-marker feedback. Experimental, offline validation only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W252-LAB\\W252.hex",
+    "label": "W252-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W252-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

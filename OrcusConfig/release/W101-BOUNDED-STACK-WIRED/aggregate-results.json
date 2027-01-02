@@ -1,0 +1,14 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "entries": 80,
+  "samples": 5,
+  "valid": 4,
+  "invalid": 1,
+  "msp_min": 64,
+  "msp_max": 512,
+  "psp_min": 100,
+  "psp_max": 300,
+  "context_mask": 7,
+  "budget_zero_no_more_writes": true
+}

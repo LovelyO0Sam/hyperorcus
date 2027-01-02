@@ -1,0 +1,163 @@
+{
+  "phase": {
+    "boundary_cases": 392,
+    "first_action_callback_zero_based": [
+      9,
+      9
+    ],
+    "near_threshold_callback": [
+      3,
+      3
+    ]
+  },
+  "lock": 26,
+  "ack": {
+    "scenarios": 8,
+    "ordinary_acks": 208,
+    "dropped_acks": 200,
+    "duplicate_retries": 200,
+    "native_queue_wrap_and_reset_same": true,
+    "aa_sender_ownership_not_implemented": true,
+    "hardware_measured": false,
+    "details": [
+      {
+        "rate": 16,
+        "epoch": 0,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 16,
+        "epoch": 1,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 32,
+        "epoch": 0,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 32,
+        "epoch": 1,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 64,
+        "epoch": 0,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 64,
+        "epoch": 1,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 128,
+        "epoch": 0,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      },
+      {
+        "rate": 128,
+        "epoch": 1,
+        "ordinary_received": 26,
+        "drops": 25,
+        "duplicate_retries": 25,
+        "wrap_confirmed": true,
+        "reset_wrapper_tested": true,
+        "wrapper_clears_pending": false,
+        "full_hardware_reconnect": false
+      }
+    ]
+  },
+  "queue_cases": 5400,
+  "pipeline_cases": 192,
+  "hardware_tested": false,
+  "cross_device_pll": false,
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "fba9f1b8e53f6c1a99342850a5d2803a0f0d8be7922e5211728eda9c9caf35d1"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "e71f0c96b97bb56dec048f649628bf3a8cee3b5eb1a9ca984d653f1f607c96a7"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "mouse": {
+    "file": "ORCUS-H20-W17-MOUSE-ONLY.exe",
+    "sha256": "07021aa2277571b512beec35a2e79107249a3467d3638998a745d7468f68c010",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "receiver": {
+    "file": "CRYSTAL-8K-R15-RECEIVER-ONLY.exe",
+    "sha256": "c9d3e90f5e712c2e91d3fe38858a7028881501b6beb57ba1b39c67ff0023d61e",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  },
+  "files": {
+    "CRYSTAL-8K-R15-RECEIVER-ONLY.exe": "c9d3e90f5e712c2e91d3fe38858a7028881501b6beb57ba1b39c67ff0023d61e",
+    "ORCUS-H20-W17-MOUSE-ONLY.exe": "07021aa2277571b512beec35a2e79107249a3467d3638998a745d7468f68c010",
+    "README.md": "d89c01e43e1b321fc7531a3fa686f9dd6ad981e596f36bab4f5752f005a6778c",
+    "RECOVERY-CRYSTAL-8K-R14-RECEIVER-ONLY.exe": "c82e888caa15b2ebff7483fa65aeb69a69e23bd7efeaa103249eea159d12f595",
+    "RECOVERY-ORCUS-H20-8K-W15-MOUSE-ONLY.exe": "5216d811a70bdac34324b608244b7bfad337f47fb4e4d9d53c77c4921ffa2ee2",
+    "RECOVERY-STOCK-mouse.exe": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "RECOVERY-STOCK-receiver.exe": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93"
+  }
+}

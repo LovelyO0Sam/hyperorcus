@@ -1,0 +1,106 @@
+{
+  "aggregate": {
+    "budget_zero_no_more_writes": true,
+    "context_mask": 7,
+    "entries": 80,
+    "invalid": 1,
+    "model_only": true,
+    "msp_max": 512,
+    "msp_min": 64,
+    "physical_tested": false,
+    "psp_max": 300,
+    "psp_min": 100,
+    "samples": 5,
+    "valid": 4
+  },
+  "headroom": {
+    "accepted": 18,
+    "cases": 448,
+    "injected_core_register_values": true,
+    "invalid": 24,
+    "model_only": true,
+    "no_extra_stack": true,
+    "no_peripheral_access": true,
+    "physical_tested": false,
+    "registers_flags_mask_preserved": true,
+    "special_instructions": {
+      "0xe0863b2": [
+        "r6",
+        "ipsr"
+      ],
+      "0xe0863ba": [
+        "r6",
+        "control"
+      ],
+      "0xe0863e4": [
+        "r5",
+        "ipsr"
+      ],
+      "0xe0863f0": [
+        "r5",
+        "control"
+      ],
+      "0xe0863fc": [
+        "r7",
+        "msplim"
+      ],
+      "0xe086404": [
+        "r7",
+        "psplim"
+      ]
+    }
+  },
+  "normal": {
+    "callback_cases": 64,
+    "core_register_values_injected": true,
+    "fallback_cases": 509,
+    "invalid_control_cases": 32,
+    "launch_cases": 72,
+    "lifecycle_cases": 2,
+    "max_stack": 32,
+    "model_only": true,
+    "native_mmio_equal": true,
+    "native_rate": [
+      {
+        "compare": 43947,
+        "request_us": 0,
+        "ticks": 154
+      },
+      {
+        "compare": 115,
+        "request_us": 125,
+        "ticks": 8
+      },
+      {
+        "compare": 250,
+        "request_us": 250,
+        "ticks": 4
+      },
+      {
+        "compare": 500,
+        "request_us": 500,
+        "ticks": 2
+      },
+      {
+        "compare": 1000,
+        "request_us": 1000,
+        "ticks": 1
+      }
+    ],
+    "physical_tested": false,
+    "recipes": {
+      "changed_recipe_abi_cases": 18,
+      "stock_0742_values_sorted": [
+        20,
+        37,
+        40
+      ],
+      "stock_spi_traces": 96
+    },
+    "ring": [
+      208,
+      208
+    ],
+    "stack_equal_at_launch": true
+  }
+}

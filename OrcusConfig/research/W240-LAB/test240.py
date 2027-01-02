@@ -128,6 +128,11 @@ def takeover(b,im):
             count+=1
     return count
 
+def motion_latch(m,b):
+    # Model the next END latch after slew restored CC5's idle value.
+    if 'abort263' in b.symbols and not m.byte(HW+1) and m.u32(TIMER+0x554)==1616:
+        m.put32(TIMER+0x554,169)
+
 def repeated_stop(b,im):
     with Arm(im,layout=S.LAYOUT) as m:
         init_hw(m)
@@ -139,6 +144,7 @@ def repeated_stop(b,im):
             assert call(m,setpkt(0x7f5a))[0]==0xa0
             for n in (7,2,7,7)[:k%5]:
                 m.put32(SPIM+0x70c,n);m.put32(SPIM+0x744,n);m.put32(SPIM+0x108,1)
+                motion_latch(m,b)
                 m.run(b.symbols['hw_isr']);drain(m,b)
             assert call(m,setpkt(0x7f59))[0]==0xa0 and m.byte(HW)==0
             assert not any(m.u32(TIMER+0x1c0+4*i) for i in range(6))
@@ -178,6 +184,7 @@ def realign(b,im):
         for fn in (0xe07ef18,0xe075880,0xe0753c0):m.stub(fn,value=0)
         def end(r,t):
             m.put32(SPIM+0x70c,r);m.put32(SPIM+0x744,t);m.put32(SPIM+0x108,1)
+            motion_latch(m,b)
             m.run(b.symbols['hw_isr']);drain(m,b)
         def good(i):
             assert m.byte(HW+1)==i
@@ -229,6 +236,7 @@ def route_order(b,im):
 
         def end(r,t,target):
             trace.clear()
+            motion_latch(m,b)
             m.put32(SPIM+0x70c,r);m.put32(SPIM+0x744,t);m.put32(SPIM+0x108,1)
             m.run(b.symbols['hw_isr']);drain(m,b)
             assert trace==[(a,[]) for a in (SPIM+0x73c,SPIM+0x740,SPIM+0x708,GPIO+8,TIMER+0x1c0+target*4)],trace
@@ -457,6 +465,99 @@ def legacy_test(b, im):
     return 4
 
 
+def legacy_guards(b, im):
+    # W240C: every bank switch, run_tab pair and the final bank-7 restore is
+    # checked. A failed bank switch aborts the arm cleanly (status 0x12),
+    # leaves no stray writes in the wrong bank and restores bank 0 so the
+    # stock mode-0 motion path stays coherent. A failed data-value write
+    # (06:6B/0D:4F/00:47) is benign: that one value is skipped and the arm
+    # continues with coherent banks. flags: downshift fix + smooth +
+    # deadzone 0x3F, highDpi 3 (0x81) -> the full five-phase write sequence.
+    flags = (1 << 2) | 0x20 | (2 << 6)
+    nvm = {}
+    def install_nvm(m):
+        def wr(c):
+            off=c.reg('r0'); buf=c.reg('r1'); n=c.reg('r2')
+            nvm[off]=bytes(c.uc.mem_read(buf,n)); return 0
+        def rd(c):
+            off=c.reg('r0'); buf=c.reg('r1'); n=c.reg('r2')
+            c.uc.mem_write(buf,(nvm.get(off,b'\0'*n))[:n]); return 0
+        m.stub(0x0E0735C4,effect=rd)
+        m.stub(0x0E0735E0,effect=wr)
+    def prep(fail_pair, sticky=False):
+        nvm.clear()
+        m=Arm(im, layout=S.LAYOUT).__enter__()
+        init_hw(m)
+        install_nvm(m)
+        m.put32(HW + 0xA0, 0)
+        cfg = bytearray(setpkt(0x7f58))
+        cfg[14:19] = bytes([20, 90, 1, flags, 3])
+        assert call(m, bytes(cfg))[0] == 160
+        seen = []
+        def wr(c):
+            p = (c.reg('r0'), c.reg('r1'))
+            seen.append(p)
+            if p == fail_pair or (sticky and p == (127, 7) and len(seen) > 1):
+                return 0
+            return c.fake_sensor.wr(c)
+        m.stub(0xe06dae0, effect=wr)
+        return m, seen
+    count = 0
+    # Abort cases: failed bank switches / run_tab pairs / final restore.
+    abort_cases = [
+        ((127, 13), [(13, 0x4f), (0, 0x47)], [(0, 0x4e), (12, 0x4d), (6, 0x6b)]),
+        ((0x54, 2), [(24, 0x54), (6, 0x6b), (13, 0x4f), (0, 0x47)], [(0, 0x4e), (12, 0x4d)]),
+        ((0x4e, 3), [(0, 0x4e), (0, 0x4f), (0, 0x51), (0, 0x52), (6, 0x6b), (13, 0x4f), (0, 0x47)], []),
+        ((127, 0), [(0, 0x4e), (0, 0x4f), (0, 0x51), (0, 0x52), (6, 0x6b), (13, 0x4f), (0, 0x47)], []),
+    ]
+    for fail_pair, forbidden, must in abort_cases:
+        m, seen = prep(fail_pair)
+        r = call(m, setpkt(0x7f5a))
+        assert r[0] == 0xa3, (fail_pair, hex(r[0]))
+        assert m.byte(HW + 3) == 0x12 and m.byte(HW) == 0, (fail_pair, m.byte(HW + 3))
+        assert not m.u32(0x2300df78) and not m.u32(DPPIC + 0x500), fail_pair
+        # (127,0) is also the abort-path restore pair, so failing it leaves the
+        # bank at the arm prologue's bank 7: a documented boundary, no
+        # further writes. Every other abort restores bank 0.
+        expect_bank = 7 if fail_pair == (127, 0) else 0
+        assert m.fake_sensor.bank == expect_bank, (fail_pair, m.fake_sensor.bank)
+        for f in forbidden:
+            assert f not in m.fake_sensor.regs, (fail_pair, f)
+        for w in must:
+            assert w in m.fake_sensor.regs, (fail_pair, w)
+        rec = nvm.get(0x1A72E0)
+        assert rec is not None and rec[2] == flags and rec[3] == 3, fail_pair
+        m.__exit__(None, None, None)
+        count += 1
+    # Partial-apply cases: data-value write failures only skip that value.
+    partial_cases = [
+        ((0x6b, 0x3f), [(6, 0x6b)], [(13, 0x4f), (0, 0x47), (0, 0x4e), (12, 0x4d), (24, 0x54)]),
+        ((0x47, 1), [(0, 0x47)], [(13, 0x4f), (0, 0x4e), (12, 0x4d), (6, 0x6b)]),
+    ]
+    for fail_pair, forbidden, must in partial_cases:
+        m, seen = prep(fail_pair)
+        r = call(m, setpkt(0x7f5a))
+        assert r[0] == 0xa0 and m.byte(HW) == 3, (fail_pair, hex(r[0]), m.byte(HW))
+        assert m.fake_sensor.bank == 7 and m.u32(0x2300df78), fail_pair
+        for f in forbidden:
+            assert f not in m.fake_sensor.regs, (fail_pair, f)
+        for w in must:
+            assert w in m.fake_sensor.regs, (fail_pair, w)
+        assert call(m, setpkt(0x7f59))[0] == 0xa0 and m.byte(HW) == 0
+        count += 1
+    # The final bank-7 restore failing must abort with bank 0 and no stock
+    # replay: the sensor ends in the stock resting state.
+    m, seen = prep(None, sticky=True)
+    replays = []
+    m.stub(0xe07f348, effect=lambda c: replays.append(1) or 1)
+    r = call(m, setpkt(0x7f5a))
+    assert r[0] == 0xa3 and m.byte(HW + 3) == 0x12 and m.byte(HW) == 0, (hex(r[0]), m.byte(HW + 3))
+    assert not replays and m.fake_sensor.bank == 0 and not m.u32(0x2300df78)
+    assert (m.fake_sensor.regs.get((13, 0x4f)), m.fake_sensor.regs.get((0, 0x47))) == (0x81, 1)
+    m.__exit__(None, None, None)
+    count += 1
+    return count
+
 def main(builder=B.build, artifact='W240.hex', output=B.LAB/'test240.json'):
     b,im=builder()
     res={}
@@ -495,6 +596,7 @@ def main(builder=B.build, artifact='W240.hex', output=B.LAB/'test240.json'):
     res['real_pipeline']=real_pipeline(b,im)
     res['sync_fail']=sync_fail(b,im)
     res['legacy']=legacy_test(b,im)
+    res['legacy_guards']=legacy_guards(b,im)
     res['vector421']=hex(im.u32(0x0e067000+4*(16+421)))
     res['spi_start']=im.get(0xe06dc58,4).hex()
     res['sha256']=hashlib.sha256((B.LAB/artifact).read_bytes()).hexdigest()
@@ -514,6 +616,7 @@ def end(m,b,n,service=True):
     if service:drain(m,b)
 
 def frame(m,b,status=0x24,gate=191,service=True,xy=(513,1027)):
+    motion_latch(m,b)
     assert m.byte(HW+1)==0 and m.u32(SPIM+0x73c)==tx
     assert m.u32(SPIM+0x740)==m.u32(SPIM+0x708)==7
     m.uc.mem_write(rx,struct.pack('<BBBhh',255,status,gate,*xy))
@@ -628,6 +731,7 @@ def wrap_stats(b,im):
         assert call(m,setpkt(0x7f5a))[0]==160
         for n,w in [(7,0),(2,1),(7,1)]:
             m.put32(TIMER+0x148,1)
+            motion_latch(m,b)
             end(m,b,n)
             assert m.u32(HW+100)==w and not m.u32(TIMER+0x148)
         for target,phase,period in [(32,29,2003),(32,34,1997),(32,35,1991),(0,124,1997),(124,3,1991)]:
@@ -664,3 +768,5 @@ def watchdog(b,im):
     return 1
 
 if __name__=='__main__':main()
+
+

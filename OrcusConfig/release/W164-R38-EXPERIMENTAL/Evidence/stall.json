@@ -1,0 +1,8 @@
+{
+  "total": 128,
+  "release_and_next": 80,
+  "held": 48,
+  "foreign": 12,
+  "baseline_synthetic_failure_pairs": 32,
+  "device": false
+}

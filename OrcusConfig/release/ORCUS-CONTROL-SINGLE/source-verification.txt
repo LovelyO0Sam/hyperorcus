@@ -1,0 +1,13 @@
+OperationGate.cs: IDENTICAL to CTRL-BATTERY-READOUT 7faba850c0631ce4647b2e9663e21f04fb94f0a33c0c24da63353171d39eb752
+FactoryProtocol.cs: IDENTICAL to CTRL-BATTERY-READOUT 625d7aebb1bd3bf86d8620459caf482589673b3328f3922f4e6aacd2f97721d3
+WiredFactoryTransport.cs: IDENTICAL to CTRL-BATTERY-READOUT ff7977f3609895a1254ead222b8658cc31eaa93c92f82e62402b52feb2fbdf4d
+W140Tests.cs: IDENTICAL to CTRL-BATTERY-READOUT a95e70ef4410ea4750d35032a9fad8eab918f14334ccab9cf9902c022505205c
+BatteryTests.cs: IDENTICAL to CTRL-BATTERY-READOUT e64c55f457a7ca6034103fd5934f6e831c81ca91a20c22cf146526974cd5fc16
+W112-mock.bin: IDENTICAL to CTRL-BATTERY-READOUT ab20e9024f97427ffa44aeb3fa5945b099ecc97e005d18b1f94f06f235590741
+W118-mock.bin: IDENTICAL to CTRL-BATTERY-READOUT d5f27569be8231989d638106be8df3655349502e6733beaf77f43d68d19bff6b
+W127-mock.bin: IDENTICAL to CTRL-BATTERY-READOUT a85dbb52b47fa41463f405ff1cc825e38f0099d2ff7b19f2726fb3bc6ff94327
+W131-mock.bin: IDENTICAL to CTRL-BATTERY-READOUT 97871ef4e0aaa5c2916378c027aedf575fa1ff38287bf0e3580146e7fa6921b5
+W134-mock.bin: IDENTICAL to CTRL-BATTERY-READOUT d439e12c3264821a811aee73198f374994ef7d867a6d0b73c1e6556664e80353
+FactoryForm.cs: LoadState through final state-machine/UI gates, drafts, identity/epoch, one-setting Change, battery-only read, preview tests: verbatim unchanged (normalized text). Only layout/display construction changed.
+FactoryTests.cs: existing FactoryTests body verbatim unchanged. FactoryMock reads exact embedded resources rather than sidecar; Program extends startup/selftest entry.
+root: OrcusControl.exe only executable; no .exe.config.

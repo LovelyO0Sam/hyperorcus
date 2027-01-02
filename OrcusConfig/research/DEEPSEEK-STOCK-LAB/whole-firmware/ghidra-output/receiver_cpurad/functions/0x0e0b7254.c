@@ -1,0 +1,16 @@
+
+void FUN_0e0b7254(int param_1)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(*(int *)(param_1 + 4) + 0x10);
+  *(uint *)(iVar2 + 0xe00) = *(uint *)(iVar2 + 0xe00) & 0xfffffffd;
+  puVar1 = DAT_0e0b7278;
+  *DAT_0e0b7278 = 1;
+  puVar1[800] = 0;
+  puVar1[0x321] = 0;
+  return;
+}
+

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W261-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W261 0x0249. Field-proven SensorLock fix: the deadline guard is wrap-aware and advances to the next reachable marker window instead of abandoning the tick - W256-W260 skipped every launch on hardware (辅助跳过 ~1/tick, 有效标记 0.0%, lock never engaged). Full exit pump+poke epilogue and fixed 0x20 IPR kept. Experimental, offline tests only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W261-LAB\\W261.hex",
+    "label": "W261-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W261-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

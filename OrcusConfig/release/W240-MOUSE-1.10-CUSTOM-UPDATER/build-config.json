@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W240-MOUSE",
+  "note": "W240 hotfix: restore PRIMASK after NVM save; legacy tuning persisted at 0x1A72E0, not yet hardware-verified",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W240-LAB\\W240.hex",
+    "label": "W240-R1-NVM-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W240-R1-NVM-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

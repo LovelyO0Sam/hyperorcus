@@ -1,0 +1,157 @@
+﻿param([switch]$Packets,[switch]$TimingPackets)
+$ErrorActionPreference='Stop'
+$asm=[Reflection.Assembly]::LoadFile((Resolve-Path .\OrcusH20Config-W256.exe).Path)
+$form=[Activator]::CreateInstance($asm.GetType('OrcusH20Config.DriverForm'),[object[]]@('demo'))
+function Get-PrivateField($name){$form.GetType().GetField($name,[Reflection.BindingFlags]'Instance,NonPublic')}
+function Get-FieldValue($name){(Get-PrivateField $name).GetValue($form)}
+try {
+    $deviceType=$asm.GetType('OrcusH20Config.OrcusDevice')
+    foreach ($v in 0,1,2,255) {
+        $decoded=-1
+        try { $decoded=$deviceType::DecodeFlag([byte[]]@(1,$v)) } catch [IO.InvalidDataException] {}
+        if (($v -lt 2 -and $decoded -ne $v) -or ($v -gt 1 -and $decoded -ne -1)) {throw 'bad flag'}
+    }
+    $ui=$form.GetType()
+    if ($ui::DeadlineSkips(-65536,131072) -ne 3) { throw '16-bit deadline wrap' }
+    $raw=$asm.GetType('OrcusH20Config.PulseStudy+MotionRate')
+    $filter=$raw.GetMethod('RelativeMotion',[Reflection.BindingFlags]'NonPublic,Static')
+    $mem=[Runtime.InteropServices.Marshal]::AllocHGlobal(64)
+    try {
+        [Runtime.InteropServices.Marshal]::Copy((New-Object byte[] 64),0,$mem,64)
+        [Runtime.InteropServices.Marshal]::WriteIntPtr($mem,8,[IntPtr]7)
+        foreach ($case in @(@(7,48,0,0,0,0),@(7,48,0,1,0,1),@(7,48,0,0,-1,1),@(8,48,0,0,1,0),@(7,47,0,1,1,0),@(7,48,1,1,1,0))) {
+            [Runtime.InteropServices.Marshal]::WriteInt16($mem,24,[int16]$case[2])
+            [Runtime.InteropServices.Marshal]::WriteInt32($mem,36,[int]$case[3])
+            [Runtime.InteropServices.Marshal]::WriteInt32($mem,40,[int]$case[4])
+            $result=$filter.Invoke($null,@($mem,[uint32]$case[1],[IntPtr]$case[0]))
+            if ($result -ne [bool]$case[5]) {throw 'wrong host movement classification'}
+        }
+    } finally {[Runtime.InteropServices.Marshal]::FreeHGlobal($mem)}
+    foreach ($target in 0,20,124) {
+        foreach ($errorUs in -62..62) {
+            if ($ui::EndError((125+$target+$errorUs)%125,$target) -ne $errorUs) {throw 'phase wrap'}
+        }
+    }
+    $form.SelectTab(4)
+    $cfg=$asm.GetType('OrcusH20Config.SensorCfg')
+    (Get-PrivateField 'canWrite').SetValue($form,$true)
+    (Get-PrivateField 'preview').SetValue($form,$false)
+    (Get-PrivateField 'loading').SetValue($form,$true)
+    foreach($schema in 560,561,562,563,564,565,566,567,568,569,570,571,572,573,574,575,576,577,578,579,580){
+        foreach($rf in $false,$true) {
+            $c=$cfg::ParseR1($schema,[int[]]@(0x015a1400,3,0,0,0,0,0,0,0,0,0,0))
+            (Get-FieldValue 'st').Cfg=$c
+            (Get-FieldValue 'dev').Receiver=$rf
+            (Get-FieldValue 'chkSensorLock').Checked=$true
+            $null=$form.GetType().GetMethod('SetCfgControlsEnabled',[Reflection.BindingFlags]'Instance,NonPublic').Invoke($form,@($true))
+            $null=$form.GetType().GetMethod('LoadR1',[Reflection.BindingFlags]'Instance,NonPublic').Invoke($form,@($c))
+            if ((Get-FieldValue 'rGate').Enabled -ne ($schema -ge 568)) {throw 'gate availability'}
+            if ((Get-FieldValue 'rAdaptive').Enabled -ne ($schema -ge 569)) {throw 'adaptive gate'}
+            if ((Get-FieldValue 'rRestoreAxis').Enabled -ne ($schema -ge 577)) {throw 'axis recovery gate'}
+            if ((Get-FieldValue 'rPreset').Enabled -ne ($schema -ge 577)) {throw 'preset gate'}
+            if ($schema -eq 576) {
+                (Get-FieldValue 'rAdaptive').Checked=$true
+                if ($c.R1Name -ne 'W252' -or !(Get-FieldValue 'rRunTitle').Text.Contains('(拍)')) {throw 'old frame marker mode'}
+                (Get-FieldValue 'rGate').Checked=$false
+            }
+            if ($schema -ge 577) {
+                (Get-FieldValue 'rAdaptive').Checked=$true
+                if ($c.R1Name -ne ("W"+($schema-324)) -or !(Get-FieldValue 'rNote').Text.Contains('帧标记')) {throw 'edge mode'}
+                (Get-FieldValue 'rGain').Value=2
+                if (!(Get-FieldValue 'rRunTitle').Text.Contains('净偏差门槛 (分)')) {throw 'edge threshold'}
+                (Get-FieldValue 'rGain').Value=1
+                if (!(Get-FieldValue 'rGate').Checked) {throw 'gate dependency'}
+                (Get-FieldValue 'rGate').Checked=$true
+                $device=$asm.GetType('OrcusH20Config.OrcusDevice')
+                $payload=$form.GetType().GetMethod('R1Payload',[Reflection.BindingFlags]'Instance,NonPublic')
+                $load=$form.GetType().GetMethod('LoadR1',[Reflection.BindingFlags]'Instance,NonPublic')
+                foreach($level in 0..4) {
+                    (Get-FieldValue 'rGain').Value=$level
+                    foreach($ix in 0..30) {
+                        (Get-FieldValue 'rRun').SelectedIndex=$ix
+                        $bytes=$payload.Invoke($form,@())
+                        $want=if ($ix -eq 4) {0} else {8*($ix+1)}
+                        if ($TimingPackets -and $schema -eq 580) {
+                            [Convert]::ToBase64String($device::DiagRequest(2*[int]$rf,8,$true,$bytes,1,$rf))
+                        }
+                        if ($bytes[2] -ne ($want+$level)) { throw 'gain/threshold encoding' }
+                    }
+                }
+                (Get-FieldValue 'rGain').Value=1
+                (Get-FieldValue 'rRun').SelectedIndex=4
+                foreach($ds in 0..2){foreach($smooth in 0..1){foreach($dead in 0..2){foreach($high in 0..4){
+                    (Get-FieldValue 'cboDownshift').SelectedIndex=$ds
+                    (Get-FieldValue 'cboSmoothFix').SelectedIndex=$smooth
+                    (Get-FieldValue 'cboDead').SelectedIndex=$dead
+                    (Get-FieldValue 'cboHigh').SelectedIndex=$high
+                    $p=$payload.Invoke($form,@())
+                    $word=4*$ds+32*$smooth+64*$dead+256*$high
+                    if ($p[0] -ne 148 -or $p[1] -ne 218 -or $p.Length -ne 5 -or $p[3]+256*$p[4] -ne $word) {throw 'packing'}
+                    $back=$cfg::ParseR1($schema,[int[]]@(0x01da9400,3,0,0,0,0,0,0,0,0,0,$word))
+                    $load.Invoke($form,@($back))
+                    if (($payload.Invoke($form,@()) -join ',') -ne ($p -join ',')) {throw 'UI readback'}
+                    if ($Packets -and $schema -eq 580) {
+                        foreach($mode in 0,1,2) {
+                            (Get-FieldValue 'rGate').Checked=($mode -gt 0)
+                            (Get-FieldValue 'rAdaptive').Checked=($mode -eq 2)
+                            $data=$payload.Invoke($form,@())
+                            [Convert]::ToBase64String($device::DiagRequest(2*[int]$rf,8,$true,$data,1,$rf))
+                        }
+                    }
+                }}}}
+                $load.Invoke($form,@($c))
+                if ($payload.Invoke($form,@())[0] -ne 20) {throw 'gate cleared'}
+                (Get-FieldValue 'rRun').SelectedIndex=30
+                (Get-FieldValue 'rGain').Value=0
+                if ((Get-FieldValue 'rRun').Enabled -or $payload.Invoke($form,@())[2] -ne 248) {throw 'fixed gain threshold'}
+                (Get-FieldValue 'rGain').Value=4
+                if (!(Get-FieldValue 'rRun').Enabled -or $payload.Invoke($form,@())[2] -ne 252) {throw 'restore threshold'}
+                $load.Invoke($form,@($c))
+                foreach($phase in 0,124){
+                    (Get-FieldValue 'rPhase').Value=$phase
+                    (Get-FieldValue 'rGate').Checked=$true
+                    $p=$payload.Invoke($form,@())
+                    if($p[0] -ne (128+$phase)) {throw 'gate phase'}
+                    $back=$cfg::ParseR1($schema,[int[]]@((0x015a0000+256*$p[0]),3,0,0,0,0,0,0,0,0,0,0))
+                    if(!$back.Gate -or $back.Phase -ne $phase -or $back.SameR1($c)) {throw 'gate readback'}
+                }
+                $load.Invoke($form,@($c))
+            }
+            $canEdit=(!$rf -or $schema -ge 562)
+            if ((Get-FieldValue 'rPhase').Enabled -ne $canEdit -or (Get-FieldValue 'rRun').Enabled -ne ($canEdit -and $schema -gt 560 -and $schema -ne 566)) {throw 'edit gate'}
+            foreach($n in 'chkForceFps','chkSham','btnTiming','btnStudy'){
+                if ((Get-FieldValue $n).Enabled){throw "legacy enabled $n"}
+            }
+            $legacy=($schema -ge 564)
+            foreach($n in 'cboDownshift','cboSmoothFix','cboDead','cboHigh'){
+                if ((Get-FieldValue $n).Enabled -ne $legacy){throw "legacy gate $n"}
+            }
+            if (!(Get-FieldValue 'rEnable').Checked -or !(Get-FieldValue 'rMeasure').Enabled){throw 'controls'}
+            if (!$form.GetType().GetMethod('MatchesR1',[Reflection.BindingFlags]'Instance,NonPublic').Invoke($form,@($c))){throw 'readback'}
+        }
+    }
+    $rate=[byte[]]@(1,$device::HzToCode(8000))
+    if (!$device::ReadyForR1(1,[byte[]]@(1),$rate)) {throw '8k profile'}
+    if ($device::ReadyForR1(1,[byte[]]@(2),$rate) -or
+        $device::ReadyForR1(1,[byte[]]@(1),[byte[]]@(1,$device::HzToCode(4000))) -or
+        $device::ReadyForR1(1,[byte[]]@(1),[byte[]]@(1))) {throw 'unsafe arm'}
+    $ref=$cfg::R1ReferenceFromPage8([int[]]@(0x015a1400,3,524,129,2,3,4,5,90,(0x17 -shl 24),99,0x03A4))
+    if ($ref[1] -ne 524 -or $ref[3] -ne 524 -or $ref[5] -ne (0x17 -shl 24) -or $ref[8] -ne 129) {throw 'W250 page8 reference mapping'}
+    # W250: reply word 4 carries the live gate stall depth (HW+116).
+    $cw=$cfg::ParseR1(574,[int[]]@(0x015a1400,3,0,0,0x102,0,0,0,0,0,0,0))
+    if ($cw.WatchStreak -ne 0x102 -or $cw.R1Name -ne 'W250') {throw 'W250 watchdog parse'}
+    $c12=$cfg::ParseR1(574,[int[]]@(0x015a1400,3,0,0,0,0,0,0,0,0,0,0))
+    if ($c12.WatchStreak -ne 0) {throw 'W250 zero streak parse'}
+    (Get-PrivateField 'loading').SetValue($form,$false)
+    (Get-FieldValue 'rEnable').Checked=$false
+    if((Get-FieldValue 'chkSensorLock').Checked -or !(Get-FieldValue 'btnApply').Enabled){throw 'disable'}
+    (Get-FieldValue 'cboDownshift').SelectedIndex=2
+    (Get-FieldValue 'cboHigh').SelectedIndex=3
+    $form.GetType().GetMethod('FillR1Preset',[Reflection.BindingFlags]'Instance,NonPublic').Invoke($form,@())
+    if (($payload.Invoke($form,@()) -join ',') -ne '148,219,26,8,3' -or (Get-FieldValue 'rEnable').Checked) {throw 'preset changed unrelated options'}
+    (Get-FieldValue 'rEnable').Checked=$true
+    (Get-FieldValue 'cboPolling').SelectedIndex=1
+    if((Get-FieldValue 'rEnable').Enabled -or (Get-FieldValue 'rEnable').Checked -or (Get-FieldValue 'rPreset').Enabled){throw '4k'}
+    if((Get-FieldValue 'dev').IsOpen){throw 'unexpected HID'}
+    if (!$Packets -and !$TimingPackets) { 'PASS R1 UI cases (schema 560-580 wired/wireless incl. W250 watchdog word), toggle, apply and polling guard and 720 UI roundtrips' }
+} finally {$form.Dispose()}

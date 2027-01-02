@@ -1,0 +1,38 @@
+[
+  {
+    "version": 102,
+    "budget": 0,
+    "start": 102,
+    "total": 116
+  },
+  {
+    "version": 102,
+    "budget": 16383,
+    "start": 125,
+    "total": 139
+  },
+  {
+    "version": 102,
+    "budget": 16384,
+    "start": 154,
+    "total": 229
+  },
+  {
+    "version": 104,
+    "budget": 0,
+    "start": 97,
+    "total": 111
+  },
+  {
+    "version": 104,
+    "budget": 16383,
+    "start": 122,
+    "total": 136
+  },
+  {
+    "version": 104,
+    "budget": 16384,
+    "start": 151,
+    "total": 226
+  }
+]

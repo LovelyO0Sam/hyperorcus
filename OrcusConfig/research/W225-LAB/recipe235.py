@@ -10,20 +10,38 @@ DMA=['cmp r3,#5','beq bank7','cmp r3,#1','beq period','movs r2,#7','b program',
 DEADZONE=['ldrb r6,[r4,#125]','subs r0,r0,r6','it mi','addmi r0,#125',
           'cmp r0,#2','bls commit','cmp r0,#123','bhs commit','cmp r0,#62','bhi later']
 
-def protocol(b,copy,packed=False,legacy=False,legacy_save=0,page8_240=False):
+def protocol(b,copy,packed=False,legacy=False,legacy_save=0,page8_240=False,atomic=False,gate=False,adaptive=False,words13=False):
+    # The first table byte is the word count; snapshot_words reads it.
+    # W250 appends a 13th word (HW word 29 = gate stall depth/flags).
     get=b.code('cfg_get8',['ldr r6,=0x23024000','adr r2,table',f'b.w #{copy:#x}',
         '.ltorg','.align 2','table:',
-        ('.byte 31,0,1,24,16,17,18,19,20,9,13,40' if page8_240 else '.byte 31,0,1,2,16,17,18,19,20,9,13,30')])
+        # W250: entry 4 repointed from HW word 16 (busy counter, unused by
+        # the driver) to word 29 = HW+116 live gate stall depth. The reply
+        # stays 12 words / 58 bytes - the HID report cannot carry 13.
+        ('.byte 12,31,0,1,24,29,17,18,19,20,9,13,40' if words13 else
+         '.byte 12,31,0,1,24,16,17,18,19,20,9,13,40' if page8_240 else '.byte 12,31,0,1,2,16,17,18,19,20,9,13,30')])
     set8=b.code('cfg_set8',[
         *(['push {r3,lr}'] if legacy_save else []),
-        'ldr r2,=0x23024000','ldrb r0,[r4,#14]','cmp r0,#125','bhs bad',
-        'ldrb r1,[r4,#15]','subs r1,#80','cmp r1,#25','bhi bad','adds r1,#80',
+        'ldr r2,=0x23024000','ldrb r0,[r4,#14]',*(['and r5,r0,#127','cmp r5,#125'] if gate else ['cmp r0,#125']),'bhs bad',
+        'ldrb r1,[r4,#15]',
+        *(['cmp r1,#128','blo normal','cmp r0,#128','blo bad','normal:',
+           'and r5,r1,#127','subs r5,#80','cmp r5,#25','bhi bad'] if adaptive else
+          ['subs r1,#80','cmp r1,#25','bhi bad','adds r1,#80']),
         'ldrb r5,[r4,#16]',*(['and r6,r5,#7','cmp r6,#4'] if packed else ['cmp r5,#4']),'bhi bad',
         'orr r1,r0,r1,lsl #8','orr r1,r1,r5,lsl #16','lsls r1,#8',
-        '.hword 0xf3ef,0x8310','cpsid i','ldrb r0,[r2]','ldr r5,[r2,#112]',
-        'orrs r0,r5','bne locked','str r1,[r2,#124]',
-        *(['ldrb r0,[r4,#17]','strb r0,[r2,#0xa0]','ldrb r0,[r4,#18]','strb r0,[r2,#0xa1]'] if legacy else []),
-        *([f'bl #{legacy_save:#x}','cbnz r0,locked'] if legacy_save else []),
+        '.hword 0xf3ef,0x8310','cpsid i','ldrb r0,[r2]',
+        *(['cbnz r0,locked'] if adaptive else ['ldr r5,[r2,#112]','orrs r0,r5','bne locked']),
+        # W242 stages both words in callee-saved registers. Commit only
+        # after the stock NVM wrapper succeeds; r2 is caller-saved.
+        *(['mov r5,r1','ldrb r6,[r4,#18]','cmp r6,#4','bhi locked',
+           'ldrb r0,[r4,#17]','tst r0,#0x13','bne locked',
+           'and r1,r0,r0,lsr #1','tst r1,#0x44','bne locked',
+           'orr r6,r0,r6,lsl #8',
+           'ldrh r0,[r2,#160]','cmp r0,r6','beq commit',
+           'mov r0,r6',f'bl #{legacy_save:#x}','cbnz r0,locked','ldr r2,=0x23024000',
+           'commit:','strh r6,[r2,#160]','str r5,[r2,#124]'] if atomic else ['str r1,[r2,#124]']),
+        *(['ldrb r0,[r4,#17]','strb r0,[r2,#0xa0]','ldrb r0,[r4,#18]','strb r0,[r2,#0xa1]'] if legacy and not atomic else []),
+        *([f'bl #{legacy_save:#x}','cbnz r0,locked'] if legacy_save and not atomic else []),
         'movs r0,#1','b out',
         'locked:','movs r0,#0','out:','.hword 0xf383,0x8810',
         *(['pop {r3,pc}'] if legacy_save else ['bx lr']),

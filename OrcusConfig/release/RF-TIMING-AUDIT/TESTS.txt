@@ -1,0 +1,14 @@
+test_cli (__main__.Regression.test_cli) ... ok
+test_ids_and_wrong_epoch (__main__.Regression.test_ids_and_wrong_epoch) ... ok
+test_in_ambiguous_sof_boundary (__main__.Regression.test_in_ambiguous_sof_boundary) ... ok
+test_legacy_clean_guard (__main__.Regression.test_legacy_clean_guard) ... ok
+test_legacy_corrupted_modes (__main__.Regression.test_legacy_corrupted_modes) ... ok
+test_legacy_false_positive (__main__.Regression.test_legacy_false_positive) ... ok
+test_metadata (__main__.Regression.test_metadata) ... ok
+test_uncertainty_bound_and_ties (__main__.Regression.test_uncertainty_bound_and_ties) ... ok
+test_wrapped_phase_not_false_stable (__main__.Regression.test_wrapped_phase_not_false_stable) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.065s
+
+OK

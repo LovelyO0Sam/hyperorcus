@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W255-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W255 0x0243, three markers, wired SOF and Crystal ACK. Experimental, offline validation only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W255-LAB\\W255.hex",
+    "label": "W255-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W255-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

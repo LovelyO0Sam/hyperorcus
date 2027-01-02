@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W233S-SYNC",
+  "note": "W233S: W233 frame-trigger path with public sync table moved after cfg_apply; wired experimental, not flashed, not SensorLock",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W233S-SYNC-LAB\\W233S.hex",
+    "label": "W233S-SYNC-ORDER",
+    "title": "LAMZU ORCUS H20 8K Mouse W233S-SYNC-ORDER EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

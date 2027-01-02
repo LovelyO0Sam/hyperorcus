@@ -1,0 +1,52 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "a68764687ad8a55415908f9ab1710f16bae8342200d0760d9a188bacd791ecec"
+    }
+  },
+  "automatic_flash": false,
+  "budget_native_start_opportunities": 16384,
+  "enabled_by_default": false,
+  "files": {
+    "ORCUS-H20-W99-BOUNDED-PASSIVE-SPI-MOUSE.exe": "62282ffd477f350f4860c7011e84eb2e62b7d36bc46b3087ab63479beb0c75f9",
+    "PLAN.md": "f17b2fe494f1df98f7ac23811de4a090ac6703ae5c7c7e021ec52f318cc0df0f",
+    "PassiveBench99.cs": "da4371def7f9ffd2c70b30e5b65f47b2d01cd70856cd03f72d4f7fa0c83ac995",
+    "PassiveBench99.exe": "68bc1ab3a0c77ce706c9ec03c1486a71d8cd6803b247c515718e754edd1ddf8f",
+    "README.md": "bbf6cf45a68283995feb2927318378258ce356913caae9de44f5ef45eb2f01b9",
+    "bounded-normal-results.json": "9872a4adbe132bea94f3c52245944a78d89947f0a3b05cf951c97064871daeb3",
+    "bounded-results.json": "cd583de348f694386ad69ccaf262d259b4bda2a844641f859c8cc4042619518d",
+    "bounded_observer.py": "def596210ed169440fd1aba2ffa7671a22b00bc7e4b68a198b7566d858dd5de8",
+    "pairing-results.json": "5d5cf8b8de9dc62737e02cb32d7d338d7b8c2bc607fdd1e0d4bf55577060d0f6",
+    "release99.py": "759cf1f35453d97e1531a63ffbfae02795400bba096fa76360d3d9c146dd1725",
+    "ring-rate-results.json": "a20cb27681d4f25c900a72751f100297a9b2005765bec3128db9796ea4830af9",
+    "start_observer.py": "bf56d82d5b50758b284d18a059801632a3ff186ea23f3511180c52984f250ef5",
+    "unittest.log": "3463a3f03c41301e42ccc4b41cff288da78dcea969e88b613ccd6563bd3beb05",
+    "verification.json": "d7f876f010d93ef750d41fc27fe8f8957dc63a9c031c9899ba5359c13da9911d",
+    "verify_bounded.py": "10f737a42e22cf97e5ea9bf141725358e469bd5c7330e792fcd61b8d20fd5fcf",
+    "verify_bounded_normal.py": "356c0d2811a6ce65efe7f35b116bd5a5523cb77fdc4a089ffb6b0266e78e245d",
+    "verify_observer.log": "f38b34dbc8cabf27673b5024d76fbc9a224b2a52062d3eb9c77f1d5ada7703e2",
+    "verify_observer.py": "050b7d5af4b00d5b2c06a356abd229358ea65e5d4d5ac2bb1a1a947b4431aa49",
+    "verify_pairing.py": "76926eba3604a5f899495fdfcec58d8343e15529a8a78e0305d02f4fc9a6a0bc",
+    "verify_ring_rate.py": "48203c03b94cd1ea39954639ad2568ad0702f94107c6af34b7c11bbaeb67d644"
+  },
+  "hardware_tested": false,
+  "measurement": "software time from post-START qualification to native motion callback",
+  "model_only": true,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W99-BOUNDED-PASSIVE-SPI-MOUSE.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "62282ffd477f350f4860c7011e84eb2e62b7d36bc46b3087ab63479beb0c75f9"
+  },
+  "observer_base": "stock W70 passive observer with START anchor, bounded RAM-only control",
+  "physical_timestamp": false,
+  "receiver_changed": false,
+  "schema": "0x0299",
+  "sensorlock_verified": false
+}

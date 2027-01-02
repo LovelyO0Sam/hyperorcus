@@ -1,0 +1,82 @@
+{
+  "title": "ORCUS Factory Config 123 (wired W112 / W118)",
+  "host_only": true,
+  "firmware_included": false,
+  "device_access": false,
+  "physical_acceptance": false,
+  "schema_supported": [
+    "0x0112",
+    "0x0118"
+  ],
+  "native_thumb_transactions": 576,
+  "host_mock_assertions": 130,
+  "updater": false,
+  "receiver_support": false,
+  "files": [
+    {
+      "file": "build.ps1",
+      "bytes": 1127,
+      "sha256": "9d6b9761539ee162794aba3e7d9ac8dcbcb3a304f42c65fc4a8c502f630834ec"
+    },
+    {
+      "file": "FactoryForm.cs",
+      "bytes": 13046,
+      "sha256": "426495a8f534e4a91f592329d77d5808a14fde3221d3a0ec6f9f7e9a3bd15475"
+    },
+    {
+      "file": "FactoryProtocol.cs",
+      "bytes": 13488,
+      "sha256": "e27af9233d88a24a246c149f0db1689910edd660fef9655ecfd64a6f1e698f95"
+    },
+    {
+      "file": "FactoryTests.cs",
+      "bytes": 11991,
+      "sha256": "cc3672f5a0166b55c2823e84a8a315cdb4b145b255437e078bb9ce27f2c60ae4"
+    },
+    {
+      "file": "native_differential.py",
+      "bytes": 4986,
+      "sha256": "85911aad6fcbb188d828182befe4328625a26af7e986dca2b4281169b2e2f27c"
+    },
+    {
+      "file": "native-differential.json",
+      "bytes": 1690,
+      "sha256": "9c1c9a27568dba39b33483d926869866462083db98d00a4e668a901a11be1b7d"
+    },
+    {
+      "file": "offline-preview.png",
+      "bytes": 50445,
+      "sha256": "a9221d0976559390fa35cc8caa95a071ecec48c001ba3180a060d4d42363d7e4"
+    },
+    {
+      "file": "OrcusFactory123.exe",
+      "bytes": 50688,
+      "sha256": "2a6f157d02bd7eef236b06c2ed2ed03e6e9232a4f5f3deae6c3238297bb3ba7f"
+    },
+    {
+      "file": "README.md",
+      "bytes": 6822,
+      "sha256": "9c8da1c246a6a72ac9a8cf7f980196a75f47af4f7437b5dcaab90a310f32fd29"
+    },
+    {
+      "file": "selftest.log",
+      "bytes": 234,
+      "sha256": "baace22cdcdc1b15e59ed6c5135d9d70b6c8b5f2c076483d0fba1a574c17c8ff"
+    },
+    {
+      "file": "W112-mock.bin",
+      "bytes": 64,
+      "sha256": "ab20e9024f97427ffa44aeb3fa5945b099ecc97e005d18b1f94f06f235590741"
+    },
+    {
+      "file": "W118-mock.bin",
+      "bytes": 64,
+      "sha256": "d5f27569be8231989d638106be8df3655349502e6733beaf77f43d68d19bff6b"
+    },
+    {
+      "file": "WiredFactoryTransport.cs",
+      "bytes": 8404,
+      "sha256": "a7bb58d4c453cdee5cc1673c838806fdc7a5b31247c3f6441d921761e7e05a9b"
+    }
+  ]
+}

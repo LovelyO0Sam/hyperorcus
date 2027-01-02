@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
@@ -15,7 +15,7 @@ namespace OrcusH20Config {
  [StructLayout(LayoutKind.Sequential)] struct Item { public IntPtr Handle; public uint Type; }
  [DllImport("user32.dll",SetLastError=true)] static extern bool RegisterRawInputDevices(Device[] d,uint n,uint s);
  [DllImport("user32.dll",SetLastError=true)] static extern uint GetRawInputDeviceList([Out] Item[] d,ref uint n,uint s);
- [DllImport("user32.dll",CharSet=CharSet.Unicode,SetLastError=true)] static extern uint GetRawInputDeviceInfoW(IntPtr h,uint cmd,StringBuilder name,ref uint n);
+ [DllImport("user32.dll",CharSet=CharSet.Unicode,ExactSpelling=true,SetLastError=true)] static extern uint GetRawInputDeviceInfoW(IntPtr h,uint cmd,StringBuilder name,ref uint n);
  [DllImport("user32.dll",SetLastError=true)] static extern uint GetRawInputData(IntPtr r,uint c,IntPtr p,ref uint n,uint h);
  const uint Input=0x10000003;
  const int WM_INPUT=0xff,WM_CHANGE=0xfe;
@@ -36,6 +36,66 @@ namespace OrcusH20Config {
   }
   if(matches.Count!=1)throw new InvalidOperationException("Expected one target mouse collection, found "+matches.Count);
   return matches[0];
+ }
+
+ // Count only this mouse's relative motion on the foreground UI thread.
+ // This is a Windows event rate, not a USB transaction counter.
+ internal sealed class MotionRate : NativeWindow, IDisposable {
+  IntPtr target,buffer;
+  bool registered,invalid;
+  long begin;
+  int count,deltaMax;
+  long deltaSum;
+  readonly Form owner;
+  public MotionRate(Form form,bool receiver) {
+   owner=form;
+   try {
+    target=Find(receiver?"0036":"0042");
+    buffer=Marshal.AllocHGlobal(64);
+    CreateHandle(new CreateParams { Parent=new IntPtr(-3) });
+    registered=RegisterRawInputDevices(new[]{new Device{Page=1,Usage=2,Flags=0x2000,Target=Handle}},1,(uint)Marshal.SizeOf(typeof(Device)));
+    owner.Deactivate+=LostFocus;
+    invalid=Form.ActiveForm!=owner;
+    begin=Stopwatch.GetTimestamp();
+   } catch(Exception) { invalid=true; }
+  }
+  void LostFocus(object sender,EventArgs args){invalid=true;}
+  internal static bool Removed(IntPtr change,IntPtr device,IntPtr expected) {
+   return change==new IntPtr(2) && device==expected;
+  }
+  internal static bool RelativeMotion(IntPtr data,uint bytes,IntPtr expected) {
+   return bytes>=48 && bytes<=64 && Marshal.ReadInt32(data)==0 && Marshal.ReadIntPtr(data,8)==expected
+     && (Marshal.ReadInt16(data,24)&1)==0 && (Marshal.ReadInt32(data,36)!=0 || Marshal.ReadInt32(data,40)!=0);
+  }
+  protected override void WndProc(ref Message m){
+   // GIDC_ARRIVAL (1) also fires for devices present at registration.
+   if(registered && m.Msg==WM_CHANGE && Removed(m.WParam,m.LParam,target)) invalid=true;
+   if(registered && !invalid && m.Msg==WM_INPUT && m.WParam==IntPtr.Zero) {
+    uint n=64;
+    uint bytes=GetRawInputData(m.LParam,Input,buffer,ref n,24);
+    if(bytes==uint.MaxValue) invalid=true;
+    else if(RelativeMotion(buffer,bytes,target)) {
+    count++;
+    int dx=Marshal.ReadInt32(buffer,36),dy=Marshal.ReadInt32(buffer,40);
+    int d=Math.Abs(dx)+Math.Abs(dy);deltaSum+=d;if(d>deltaMax)deltaMax=d;
+   }
+   }
+   base.WndProc(ref m);
+  }
+  public string Result() {
+   double seconds=(Stopwatch.GetTimestamp()-begin)/(double)Stopwatch.Frequency;
+   return !registered || invalid || seconds<=0 ? "不可用" : (count/seconds).ToString("F0")+" Hz";
+  }
+  public string Delta() {
+   return !registered || invalid || count<=0 ? "不可用" : (deltaSum/(double)count).ToString("F1")+" / "+deltaMax;
+  }
+  public void Dispose(){
+   owner.Deactivate-=LostFocus;
+   if(registered) RegisterRawInputDevices(new[]{new Device{Page=1,Usage=2,Flags=1}},1,(uint)Marshal.SizeOf(typeof(Device)));
+   registered=false;
+   if(Handle!=IntPtr.Zero) DestroyHandle();
+   if(buffer!=IntPtr.Zero){Marshal.FreeHGlobal(buffer);buffer=IntPtr.Zero;}
+  }
  }
 
  readonly OrcusDevice device;

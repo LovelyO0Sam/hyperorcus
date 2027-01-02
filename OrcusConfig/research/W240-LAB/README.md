@@ -2,7 +2,7 @@
 
 **当前源码/W240B 修复版仅离线构建与测试，未刷写、未实机验证。** 协议 **0x0235**，仅鼠标，Crystal 接收器无需更新。最初的 W240 已由用户实机刷写并实测确认了下面的 PRIMASK 问题。
 
-**2026-12-30 热修复（W240B）**：最初的 W240（HEX `f5b091cd…` / 更新器 `b497c69d…`）在 SET 后把 PRIMASK 恢复值保存在 r3，但 `legacy_save` 里的原厂 `NVM_WRITE` 会把 r3 改成奇数 MRAM 地址，`msr primask, r3` 因此把中断禁用，导致 APPLY 后驱动报“应用后传感器配置或接管状态不符”/“诊断读取失败”，鼠标一段时间不响应。修复版让 `legacy_save` 保存/恢复 r3，`cfg_set8` 用 `push {r3,lr}`/`pop {r3,pc}` 保持栈对齐，并在 NVM 写失败时也走 PRIMASK 恢复路径。**请刷 W240B 更新器；不要使用旧的 W240 `b497c69d…` 更新器。** W240 协议仍是 0x0235，驱动 1.24 不变。
+**2026-12-30 热修复（W240B，两轮）**：最初的 W240（HEX `f5b091cd…` / 更新器 `b497c69d…`）在 SET 后把 PRIMASK 恢复值保存在 r3，但 `legacy_save` 里的原厂 `NVM_WRITE` 会把 r3 改成奇数 MRAM 地址，`msr primask, r3` 因此把中断禁用，导致 APPLY 后驱动报“应用后传感器配置或接管状态不符”/“诊断读取失败”，鼠标一段时间不响应。第一轮修复让 `legacy_save` 保存/恢复 r3，`cfg_set8` 用 `push {r3,lr}`/`pop {r3,pc}` 保持栈对齐，并在 NVM 写失败时也走 PRIMASK 恢复路径。**第二轮修复（同日晚）**为 `legacy_apply` 补上 bank 切换/表写/最终恢复的全量返回值检查，失败恢复 bank 0 并报 0x12，消除“错误 bank 写”（偶发左右反向的头号嫌疑）。**请刷当前 W240B 更新器（EXE `a5738433…`）；不要使用旧 W240 `b497c69d…`/`bca69703…` 更新器或旧 HEX `f5b091cd…`/`c35f08cf…`。** W240 协议仍是 0x0235，驱动 1.24 不变。
 
 ## 目的
 
@@ -40,7 +40,7 @@ W239 的 CPI Downshift、Set-down 平滑、停后抗抖/死区、高 DPI 滤波�
 - 死区：07F→6；06:6B=00（1）或 3F（2、3）。
 - 高 DPI（1–4）：07F→13；0D:4F=00/80/81/82；07F→0；00:47=01；结束恢复到 bank 7。
 
-**与 W239 的差异**：W240 为代码池压缩，`legacy_apply` 不再检查旧调节逐项写寄存器的返回值（`run_tab` 的表写路径以及 0D:4F、00:47、恢复 bank 7 的 WR 都未检查）。只检查 NVM 读取/记录校验和 SET 时的 NVM 写入返回值。实际效果与失败行为未实机验证。
+**与 W239 的差异（2026-12-30 晚更新）**：W240 现在与 W239 一样检查旧调节写入：每个 bank 切换、每个 `run_tab` 表写对和最终 bank 7 恢复都验证返回值，失败即恢复 bank 0（stock mode-0 resting bank）并报 `first_failed (0x12)`，不再出现“bank 切换失败后写到错误 bank”的半写状态。数据值写（06:6B、0D:4F、00:47）仍不检查以适配代码池预算，失败只跳过该值，且前面是已检查的 bank 切换。`legacy_load/save` 已压缩为半字读写 + 0x5AA5 字异或校验；`legacy_apply` 复用 `hw_sync_enter` 序言存活的 r6=WR|1；故障注入用例见 `test240.legacy_guards`。实际效果与失败行为仍未实机验证。
 
 ## 驱动 1.24
 
@@ -71,10 +71,10 @@ python -B test_driver.py --w240
 powershell -NoProfile -File test_r1.ps1
 ```
 
-- 修复后 W240.hex / W240B.hex SHA-256 `c35f08cf0aa3e131044699f65270c40cb1d205b91403e074eaf2dfe5c646039b`。
-- 修复后 W240 更新器 SHA-256 `bca69703343a73b655daab8c1aec8d0f2a8c072143d17e34f493bddff1b7a4f9`；**推荐 W240B 更新器** `95ce4f445950da2fc5ae4a002e1b64bce48f431701d2ae9f691633a49b197434`。
+- 修复后 W240.hex / W240B.hex SHA-256 `21997f2b4568d879945b24b38a832076a0a8fea8b5521a08c0adb3fbfbc7f58d`（含 PRIMASK 修复 + legacy 写校验，两轮）。
+- 修复后 W240 更新器 SHA-256 `c8af5bcc40439e47b4cf8c6be0a62fee1882f46d405c6f39108f46ca853e69a7`；**推荐 W240B 更新器** `a57384339d2dd17cb9e4851b54351add23ddff2991e6ca217dcd9e60a47612a8`（salt/IV 每次重建变化，EXE 哈希随构建变化，载荷 HEX 一致）。
 - 驱动 1.24 SHA-256 `90d79a81273223966489f2d5dd004ca566edc6b2db4b5f01fb42af8d1511a0f9`。
-- `test240.py`：legacy=4（5 字节 SET 写 16 字节记录；断电新 RAM 启动后 hw_init 立即载入 HW+0xA0/A1；arm 写寄存器；默认零记录跳过；真实 stock NVM 写路径后 PRIMASK=0 且 NVM 记录正确）；`boot_init=2` 验证启动钩子返回值与状态清除；`hw_pages=9` 验证页 2/3/4/5/6/7/11 拒绝、页 8 为 0x0235；`factory_equal=192`、`ordinary=768`、`hard_recovery=16` 等全通过。
+- `test240.py`：legacy=4（5 字节 SET 写 16 字节记录；断电新 RAM 启动后 hw_init 立即载入 HW+0xA0/A1；arm 写寄存器；默认零记录跳过；真实 stock NVM 写路径后 PRIMASK=0 且 NVM 记录正确）；legacy_guards=7（bank 切换/表写/最终恢复失败 → 0xa3+0x12、无错误 bank 残留写、恢复 bank 0；数据值写失败 → 良性部分应用）；`boot_init=2` 验证启动钩子返回值与状态清除；`hw_pages=9` 验证页 2/3/4/5/6/7/11 拒绝、页 8 为 0x0235；`factory_equal=192`、`ordinary=768`、`hard_recovery=16` 等全通过。
 - `test_wireless240.py`：12 组界面 R1 载荷（schema 560–565）、5 字节旧调节载荷经中继、524 拍/送达 130/接受 129、页 8 w2=524/w3=129/w11 回读；页 2/3/4/5/6/7/11 拒绝。
 - `test_driver.py --w240` 与 `test_r1.ps1` 12 组（schema 560–565，有线/无线）通过；W236–W239 重建 SHA 分别仍为 `c9200cb3…`、`dc79f934…`、`0914de0d…`、`d74e89c7…`。
 

@@ -1,0 +1,51 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "3b5037f23a29ae870146d751d228197c837630627935182fa74255e5e20001d3"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "ba0cb0e6070b5a39f8e7a96c895c19fa0c80ba858fc5d804702e8830ccbe94af"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "hardware_tested": false,
+  "automatic_flash": false,
+  "enabled_by_default": false,
+  "time_reference": "GRTC at SOF IRQ and idle ACK construction",
+  "exposure_verified": false,
+  "mouse": {
+    "file": "ORCUS-H20-W19-MOUSE-ONLY.exe",
+    "sha256": "bcc629ec29b4786d23870b3fcf401edc56c0a6db4b855524be07fa727b8d77a4",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "receiver": {
+    "file": "CRYSTAL-8K-R17-RECEIVER-ONLY.exe",
+    "sha256": "161550bfc5ad69fdc620d048981ed5da9cda914664c321e856ec4aa58e5c6960",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  },
+  "files": {
+    "CRYSTAL-8K-R17-RECEIVER-ONLY.exe": "161550bfc5ad69fdc620d048981ed5da9cda914664c321e856ec4aa58e5c6960",
+    "offline.json": "327db37a25324461f247dd806b5e3ca45cbeecd141e975148430feeaa3a894ea",
+    "ORCUS-H20-W19-MOUSE-ONLY.exe": "bcc629ec29b4786d23870b3fcf401edc56c0a6db4b855524be07fa727b8d77a4",
+    "README.md": "dab716275387ba2413fceca69f1d9e4248b9d6f041fce6d029c23c0dcc18385b",
+    "W19-Control.exe": "d4f011a059196585664b4b08459c606f689e496960ba7533ab1ef063b2bb15b0"
+  }
+}

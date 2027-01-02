@@ -1,0 +1,46 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "6f54d0f1b99d4bea135ef81d616cc9c1648aecdf81afd389975628968a56f76b"
+    }
+  },
+  "automatic_flash": false,
+  "based_on": "W63 independent bench; W88 daily baseline untouched",
+  "compare_gap_us": 37,
+  "enabled_by_default": false,
+  "files": {
+    "GateBench.cs": "13f5183c75e623791cb778b06862e1ea783d8ea06a2c1f599539c0df09c9f979",
+    "GateBench89.exe": "9d8403261254e601dfc8f2ecb44b508f4068284f6892b52c00ab41647d5aabc6",
+    "ORCUS-H20-W89-G37-MOUSE-BENCH.exe": "89a50ec505b38caac2117cd6b15a17f8d0290038fdf21d577e04c0ef4a41d3a6",
+    "README.md": "6cdc9053e0914b4b446bb54a1f304eac1af7e35cb2035d34ee18749333b817ae",
+    "bounded_gate_sense.py": "fd41b018e5c02c57c60c4116d662bf952c1f45f6a41d82acc253674e5b6e6464",
+    "gate_safety.py": "4323a775b3a6b75435b4df1b7570f50439f21bb7ac519fe2f81d706693e2d1a8",
+    "gate_window.py": "3a9cb0c7e64e383f9882db4006d45a3215aa5dbbe2905717b87d65ebae52b5aa",
+    "normal89.py": "8467f251bd21cfaf77bc7fd03d9b71f318612df2ef02f0f34547f74bccb54711",
+    "verification.json": "04ab3a1080aabc538808bd80d36e6c0ef93255ac64e0bcf0f027ab72a73e5941"
+  },
+  "gate_b": 54,
+  "hardware_tested": false,
+  "max_experimental_frames": 32,
+  "mode_allowlist": [
+    0,
+    1,
+    11
+  ],
+  "model_only": true,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W89-G37-MOUSE-BENCH.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "89a50ec505b38caac2117cd6b15a17f8d0290038fdf21d577e04c0ef4a41d3a6"
+  },
+  "receiver_changed": false,
+  "sensorlock_verified": false,
+  "spi_read": 91
+}

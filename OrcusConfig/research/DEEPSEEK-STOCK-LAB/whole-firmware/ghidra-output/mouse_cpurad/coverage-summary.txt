@@ -1,0 +1,7 @@
+program	mouse_cpurad.bin
+functions	1663
+instructions	67388
+instruction_bytes	172770
+instruction_bytes_outside_functions	0
+function_body_bytes	172774
+unresolved_code_references	0

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W234G-CYCLE-READ",
+  "note": "W234G: W234F plus op10 multi-cycle gate+Motion_Burst read; wired only, stock replay on exit, not hardware-verified, not SensorLock",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W234G-CYCLE-READ-LAB\\W234g.hex",
+    "label": "W234G-CYCLE-READ",
+    "title": "LAMZU ORCUS H20 8K Mouse W234G-CYCLE-READ EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

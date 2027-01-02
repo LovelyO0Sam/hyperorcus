@@ -1,0 +1,17 @@
+{
+  "generated": 512,
+  "dropped_groups": 90,
+  "published": 421,
+  "age_us": [
+    31,
+    32
+  ],
+  "service_ticks": [
+    0,
+    319
+  ],
+  "false_corrections": 0,
+  "wrap_reseed": true,
+  "stall_reseed": true,
+  "physical_tested": false
+}

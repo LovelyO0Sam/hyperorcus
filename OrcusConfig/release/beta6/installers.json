@@ -1,0 +1,91 @@
+{
+  "device": "LAMZU ORCUS H20 8K / Crystal 8K Receiver 54H20 0.0.1.9",
+  "stock_version": "0.0.1.9",
+  "release": "ZERO-beta6",
+  "update_mode": "explicit Update button",
+  "hardware_flash_tested": false,
+  "vendor_updater_sha256": "6d6cc5e96d93cdef089e309539ddff0bac6ea64b023498ddaabd4fe3f24564e7",
+  "installers": {
+    "receiver": {
+      "file": "01-SuperLamzu-Crystal-8K-Receiver-0.0.1.9-ZERO-beta6.exe",
+      "sha256": "374d164c98946b7402b0a5da2dce9e8897c722f57a5dc348a64ac3bc5493af90",
+      "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+      "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+      "app_usb_id": "37B0:0036",
+      "bootloader_usb_id": "37B0:0037",
+      "images_in_order": [
+        "receiver_cpuapp",
+        "receiver_cpurad"
+      ]
+    },
+    "mouse": {
+      "file": "02-SuperLamzu-ORCUS-H20-8K-Mouse-0.0.1.9-ZERO-beta6.exe",
+      "sha256": "c60c30f35f1473ae3ab7ed7b11fa102ba23860787c37168e202e4abc56ea0790",
+      "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+      "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+      "app_usb_id": "37B0:0042",
+      "bootloader_usb_id": "37B0:0043",
+      "images_in_order": [
+        "mouse"
+      ]
+    }
+  },
+  "firmware": {
+    "mouse": {
+      "file": "ORCUS_MOUSE_ZERO-beta6_0.0.1.9.hex",
+      "sha256": "960892f7fa93fdbc6f14a4f60bb6fe40e3a5f5d4261189f6430b6ea4b12453a2",
+      "changed_bytes": 7742,
+      "stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed"
+    },
+    "receiver_cpuapp": {
+      "file": "CRYSTAL_8K_CPUAPP_STOCK_0.0.1.9.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "changed_bytes": 0,
+      "stock_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    },
+    "receiver_cpurad": {
+      "file": "CRYSTAL_8K_CPURAD_PREVIEW_0.0.1.9.hex",
+      "sha256": "6c477f7e7d2a458508bdd65b79c7006e7ccb5f3291839017b1df4e7a4110ab1d",
+      "changed_bytes": 532,
+      "stock_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3"
+    }
+  },
+  "offline_verification": {
+    "mouse": {
+      "spi_cases": 96,
+      "recipe_abi_cases": 42,
+      "downshift_sites": 14
+    },
+    "advanced": {
+      "fps_cases": 54,
+      "lock_cases": 6,
+      "smoothing_cases": 165,
+      "snapshot_cases": 5,
+      "persistence_cases": 13,
+      "debounce_cases": 7,
+      "path_cases": 9,
+      "wired_sof_cases": {
+        "ideal_cases": 48,
+        "simulated_peak_error_us": {
+          "1": 4,
+          "2": 3,
+          "4": 4,
+          "8": 4
+        },
+        "native_motion_dma": true
+      },
+      "native_lock_cases": 26,
+      "native_motion_cases": 3,
+      "paired_abs_cases": 12,
+      "cold_boot_resume_cases": 4,
+      "fine_record_bounds_cases": 7
+    },
+    "receiver_cpurad": {
+      "sof_callback_cases": 1080,
+      "sof_irq_cases": 7
+    },
+    "receiver_cpuapp": {
+      "stock_unchanged": true
+    }
+  }
+}

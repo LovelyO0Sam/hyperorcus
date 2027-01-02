@@ -1,0 +1,175 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "1722ac46e309f66de39782ce610e48bc90def61632ac7fdb8ef3ff875a588716"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "37d9b47b1dea5f33a4e5f17aa95ce59b7db4a86b14f28cabebed024d211c18a1"
+    }
+  },
+  "automatic_flash": false,
+  "files": {
+    "CRYSTAL-8K-R29-RECEIVER-ONLY.exe": "2a498b3c758b66a8328ec6af127b8d619c60f0bb73f75e06d10007bda541bed7",
+    "CrystalR29W80PLL.exe": "e79726698fa729d63155041737f31cbfd07a30f7dfa79262ddd914d47b447d93",
+    "ORCUS-H20-W80-MOUSE-ONLY.exe": "6a63bb896f0594a6e61cdaee72d93cdf72c656aaefb85b07c00f5d75fcf579ab",
+    "OrcusW80Diagnostics.exe": "eb17b48c1b071af64c99988fed2cf49a6bd0736c1d847e050caab9c08a89ee70",
+    "README.md": "81f369be8ccf7349be3aed252beabfe3a08c648bbfe883b508d509fd2bd51004",
+    "Read80Diag.exe": "d4811db4de46d3717bdbb7770456c88457588ba36ca4a914866a460df9ff403f",
+    "ReadR29W80.exe": "7d0958ac8ac598945412fec9b7cbf45666518a2ca75e344ca9109d404c217260",
+    "ReadW80.exe": "0de616319781a5dd5ac454218a507b90e80df646df656ab6372dcc510a79f3d4",
+    "diag-tests.txt": "c9bbcd50c313db19265472b930c0375380def09c3be393b07602ef8806723800",
+    "rf-tests.txt": "f09a40ce3027bc02f31ef45ce4012f8eeca574d2eafb240392982cfa5bdd7b9a",
+    "unittest.log": "7b3044b4f332d9a69d0af2840e628353338281a1995653a91f021f964d63174e",
+    "verification.json": "f017301fd3c1d7fb8f46bee19b9072f68ea717b806bd42c1124de8116f1d0dd9",
+    "wired-tests.txt": "d938fa189912f8776c3deb31a6bec42f403f57b9c8e3ed936bdb076caf6bd61c"
+  },
+  "hardware_sof_capture": false,
+  "hardware_tested": false,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W80-MOUSE-ONLY.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "6a63bb896f0594a6e61cdaee72d93cdf72c656aaefb85b07c00f5d75fcf579ab"
+  },
+  "mouse_allocations": [
+    {
+      "address": "0x0E085EF8",
+      "bytes": 132,
+      "name": "stock_pairs0"
+    },
+    {
+      "address": "0x0E085F7C",
+      "bytes": 132,
+      "name": "stock_pairs1"
+    },
+    {
+      "address": "0x0E086000",
+      "bytes": 132,
+      "name": "stock_pairs2"
+    },
+    {
+      "address": "0x0E086350",
+      "bytes": 132,
+      "name": "stock_pairs3"
+    },
+    {
+      "address": "0x0E0863D4",
+      "bytes": 132,
+      "name": "stock_pairs4"
+    },
+    {
+      "address": "0x0E086458",
+      "bytes": 132,
+      "name": "stock_pairs5"
+    },
+    {
+      "address": "0x0E0867A8",
+      "bytes": 130,
+      "name": "stock_pairs_rmw_tail"
+    },
+    {
+      "address": "0x0E086084",
+      "bytes": 40,
+      "name": "init65"
+    },
+    {
+      "address": "0x0E0864DC",
+      "bytes": 72,
+      "name": "stats"
+    },
+    {
+      "address": "0x0E08682A",
+      "bytes": 176,
+      "name": "core71"
+    },
+    {
+      "address": "0x0E086C00",
+      "bytes": 312,
+      "name": "timer_control71"
+    },
+    {
+      "address": "0x0E0860AC",
+      "bytes": 40,
+      "name": "native_rate_release71"
+    },
+    {
+      "address": "0x0E0868DA",
+      "bytes": 118,
+      "name": "sof_stamp69"
+    },
+    {
+      "address": "0x0E086D38",
+      "bytes": 98,
+      "name": "spi_phase72"
+    },
+    {
+      "address": "0x0E086950",
+      "bytes": 64,
+      "name": "spi_sample72"
+    },
+    {
+      "address": "0x0E087058",
+      "bytes": 124,
+      "name": "spi_entry72"
+    },
+    {
+      "address": "0x0E086D9A",
+      "bytes": 30,
+      "name": "push_bounds"
+    },
+    {
+      "address": "0x0E0870D4",
+      "bytes": 84,
+      "name": "arm71"
+    },
+    {
+      "address": "0x0E0874D4",
+      "bytes": 340,
+      "name": "read_only"
+    },
+    {
+      "address": "0x0E087128",
+      "bytes": 188,
+      "name": "strict80"
+    },
+    {
+      "address": "0x0E08790C",
+      "bytes": 208,
+      "name": "shadow80"
+    },
+    {
+      "address": "0x0E0879DC",
+      "bytes": 272,
+      "name": "passive80"
+    }
+  ],
+  "optical_exposure_verified": false,
+  "passive_circular_shadow": true,
+  "receiver": {
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "file": "CRYSTAL-8K-R29-RECEIVER-ONLY.exe",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ],
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "sha256": "2a498b3c758b66a8328ec6af127b8d619c60f0bb73f75e06d10007bda541bed7"
+  },
+  "receiver_feedback_default_enabled": false,
+  "receiver_unchanged": true,
+  "rf_phase_actuator_enabled_at_boot": false,
+  "rf_phase_actuator_present": false
+}

@@ -1,0 +1,25 @@
+{
+  "calibration": 47,
+  "changed_recipe_abi_cases": 6,
+  "cs": 7,
+  "detail_invalid_page": 253,
+  "detail_mmio_reads": 7,
+  "detail_valid": 256,
+  "diagnostic_mmio_writes": 0,
+  "experiment_set_rejected": 2,
+  "fallbacks": 255,
+  "guard_failures": 9,
+  "hardware_tested": false,
+  "recovery": 112,
+  "rejected": 129,
+  "revoked": 4,
+  "stack": 40,
+  "stock_0742_values_sorted": [
+    20,
+    37,
+    40
+  ],
+  "stock_spi_traces": 96,
+  "valid": 64,
+  "window_cases": 26
+}

@@ -1,0 +1,61 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "b3d78245d9b850603311bae1a9c0926bcc8fb532d0fb625783ee0e3cb1b5f132"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "9e172007318fbc07b661c695469d67a087bc419bba25307a5cc30d3317afe564"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "hardware_tested": false,
+  "automatic_flash": false,
+  "enabled_by_default": false,
+  "time_reference": "DSTS.SOFFN + GRTC lower envelope at SOF IRQ; stock RADIO ADDRESS-reset TIMER020 CC5 snapshot at qualified ACK",
+  "exposure_verified": false,
+  "hardware_sof_capture": false,
+  "hardware_crc_capture": false,
+  "crc_irq_model_only": true,
+  "hardware_address_reset_reconstruction": true,
+  "physical_validation": false,
+  "mouse": {
+    "file": "ORCUS-H20-W53-MOUSE-ONLY.exe",
+    "sha256": "f9b4fb2841ba705da100d3a6b80efd191824e67f55d2db4e894b16b5a05f214f",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "receiver": {
+    "file": "CRYSTAL-8K-R27-RECEIVER-ONLY.exe",
+    "sha256": "3d707d14dd9a0902a780029c0d032b73c65d4594c6755d724637c086bab0b6db",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  },
+  "files": {
+    "ATK-REFERENCE-EVIDENCE.md": "094226a9545c9994c1f6b943cc67e4f61d4ad6870132c3308a31b230c2cbc1b5",
+    "CRYSTAL-8K-R27-RECEIVER-ONLY.exe": "3d707d14dd9a0902a780029c0d032b73c65d4594c6755d724637c086bab0b6db",
+    "dppic133_audit.json": "630d0447634415573bc2e095803c3139480065685b2e889f4c3425915db700e3",
+    "offline.json": "22b54b18a314feba7b57493daad5be54652520eaef516756308c9de4707d15c8",
+    "ORCUS-H20-W53-MOUSE-ONLY.exe": "f9b4fb2841ba705da100d3a6b80efd191824e67f55d2db4e894b16b5a05f214f",
+    "QY-UPSTREAM-FRAMESYNC.md": "f00aa92dcc165beece0b16702019bbd738508ea287e7c178437415a194ceda3f",
+    "README.md": "ee774aaafd32c66b34bb2a655f3ecb6a7eeb8fc8c5730bd068a94ee14a1427aa",
+    "UPSTREAM-W53.md": "06afb4b4a778ec44c3a23a2c21112a5b8a684adc8ed8db31da99a302f1ece426",
+    "V3-UPSTREAM-EVIDENCE.md": "b23797de90c2ce882e785f24a16e8d36be0d5d02a8fccd0ed2c6ee97bcdfd49e",
+    "W53-Control.exe": "f9235f6ef1320a4eb60934d965d351ac3e7b7042987eef1f61256c4f1cde0acd"
+  }
+}

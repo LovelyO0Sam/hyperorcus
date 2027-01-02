@@ -1,0 +1,266 @@
+{
+  "radio0_mode0": {
+    "move1": {
+      "produced": [
+        "a4bf0500fdff"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "lift": {
+      "produced": [
+        "a4bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "lift2": {
+      "produced": [
+        "24bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "land": {
+      "produced": [
+        "a4bf07000700"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move2": {
+      "produced": [
+        "a4bf08000800"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move3": {
+      "produced": [
+        "a4bf09000900"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    }
+  },
+  "radio0_mode1": {
+    "move1": {
+      "produced": [
+        "a4bf0500fdff"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "lift": {
+      "produced": [
+        "a4bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "lift2": {
+      "produced": [
+        "24bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "land": {
+      "produced": [
+        "a4bf07000700"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move2": {
+      "produced": [
+        "a4bf08000800"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move3": {
+      "produced": [
+        "a4bf09000900"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    }
+  },
+  "radio0_mode2": {
+    "move1": {
+      "produced": [
+        "a4bf0500fdff"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "lift": {
+      "produced": [
+        "a4bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "lift2": {
+      "produced": [
+        "24bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "land": {
+      "produced": [
+        "a4bf07000700"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move2": {
+      "produced": [
+        "a4bf08000800"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move3": {
+      "produced": [
+        "a4bf09000900"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    }
+  },
+  "radio1_mode0": {
+    "move1": {
+      "produced": [
+        "a4bf0500fdff"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "lift": {
+      "produced": [
+        "a4bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "lift2": {
+      "produced": [
+        "24bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "land": {
+      "produced": [
+        "a4bf07000700"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move2": {
+      "produced": [
+        "a4bf08000800"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move3": {
+      "produced": [
+        "a4bf09000900"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    }
+  },
+  "radio1_mode1": {
+    "move1": {
+      "produced": [
+        "a4bf0500fdff"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "lift": {
+      "produced": [
+        "a4bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "lift2": {
+      "produced": [
+        "24bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "land": {
+      "produced": [
+        "a4bf07000700"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move2": {
+      "produced": [
+        "a4bf08000800"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move3": {
+      "produced": [
+        "a4bf09000900"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    }
+  },
+  "radio1_mode2": {
+    "move1": {
+      "produced": [
+        "a4bf0500fdff"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "lift": {
+      "produced": [
+        "a4bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "lift2": {
+      "produced": [
+        "24bf00000000"
+      ],
+      "pause": 1,
+      "queue_depth": 0
+    },
+    "land": {
+      "produced": [
+        "a4bf07000700"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move2": {
+      "produced": [
+        "a4bf08000800"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    },
+    "move3": {
+      "produced": [
+        "a4bf09000900"
+      ],
+      "pause": 0,
+      "queue_depth": 0
+    }
+  }
+}

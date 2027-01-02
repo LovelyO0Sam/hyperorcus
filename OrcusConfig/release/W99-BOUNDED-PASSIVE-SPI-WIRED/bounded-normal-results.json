@@ -1,0 +1,20 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "phase_cases": 864,
+  "phase_accepted": 12,
+  "callback_cases": 128,
+  "max_stock_stack": 32,
+  "max_default_off_stack": 32,
+  "max_armed_stack": 72,
+  "fallback_cases": 509,
+  "recipes": {
+    "stock_spi_traces": 96,
+    "changed_recipe_abi_cases": 18,
+    "stock_0742_values_sorted": [
+      20,
+      37,
+      40
+    ]
+  }
+}

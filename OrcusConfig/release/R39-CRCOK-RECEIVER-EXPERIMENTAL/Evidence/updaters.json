@@ -1,0 +1,41 @@
+{
+  "artifacts": {
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "a919ee91888254f4af8a09bff34a77cc94bcd3ae82d595add9010e37d1aaff8b"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "automatic_flash": false,
+  "hardware_tested": false,
+  "model_only": true,
+  "receiver_layout": {
+    "tag": 587215960,
+    "host": 235689866,
+    "sizes": [
+      90,
+      22,
+      94,
+      88,
+      78,
+      148
+    ],
+    "marker": 222,
+    "setup": 235608912
+  },
+  "receiver": {
+    "file": "CRYSTAL-8K-R39-RECEIVER-ONLY.exe",
+    "sha256": "60c2be1da725814355126d71953d3fa2ed574c90e8422c4502ab8817f8f1ee02",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  }
+}

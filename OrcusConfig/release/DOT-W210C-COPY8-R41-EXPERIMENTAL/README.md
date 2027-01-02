@@ -1,0 +1,9 @@
+# DOT-W210C-COPY8 / R41 (experimental raw image)
+
+New mouse CPURAD HEX, based on W210C. R41 receiver image byte-identical to the already existing release. The only new mouse executable-byte change is the ordinary private 8-byte forward-copy helper and its call site: 59 differing defined bytes, 56-byte helper. 152 fixed-size cases: -15 virtual instructions; 288 other-size cases: +3 instructions. No changed SPI/IRQ/RF timing, no changed bootloader, no changed hardware grants. This is an offline-build candidate, not a measured wireless latency improvement.
+
+Regressions: 440 exact ordered-access/ABI/data differential cases, 192 factory, 768 ordinary, full existing test210/compare/loop/extra/diag, real native ordinary heap FIFO capacity 254 plus failure and exact reuse, previous R41 750 phase cases and 63 ACKs, R41 expiry and USB tests. Additional historical W158 USB fixture was attempted and fails on the unmodified W210C baseline because that fixture pins the older SOF callback; it has not been treated as a PASS, nor modified to suppress that assertion. Tests are virtual, no hardware tests. Original experimental phase references are not optical proof.
+
+The new mouse HEX is an unflashed raw candidate ONLY. No new signed or wrapped updater has been generated, and the candidate should not be manually flashed as if it were an existing validated release. Previous/ and Recovery/ contain existing original verified artifacts; the unchanged Panel uses the original W210C schema and cannot uniquely identify this candidate. Tools/ contains the separate host-only monitor fix, not a changed firmware component; original test_host.py is reproducible in its original research folder. No device actions taken. No ZIP.
+
+Source folder: research/DOT-W210C-COPY8-LAB. Receiver test copy: research/DOT-R41-COPY8-REGRESSION. Baseline: release/W210C-R41-EXPERIMENTAL. Keep this candidate distinct from any other agent's numbered release.

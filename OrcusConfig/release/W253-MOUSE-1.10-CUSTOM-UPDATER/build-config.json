@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W253-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W253 0x0241 dual frame-marker adaptive frame sync shared by wired SOF and Crystal ACK, axis write guard, RF carry saturation. Experimental, offline validation only. Manual 8 kHz arm. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W253-LAB\\W253.hex",
+    "label": "W253-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W253-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

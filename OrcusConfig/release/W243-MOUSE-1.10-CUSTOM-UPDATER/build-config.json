@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W243-MOUSE",
+  "note": "W243 experimental 0x0238, H20 1.10. Optional 8 kHz read-pause-release gate. Default continuous. Offline only, no physical exposure or USB latency measurements.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W243-LAB\\W243.hex",
+    "label": "W243-R1-GATE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W243-R1-GATE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

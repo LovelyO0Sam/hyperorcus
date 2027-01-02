@@ -1,0 +1,9 @@
+PASS: original W140 native transport, operation gate, mock fixtures, manifest and runtime config unchanged.
+PASS: original FactorySession ordinary Call/Read/Change/Has source equal; only existing battery GET is added to allowlist and separate read function.
+PASS: original ordinary FactoryForm.ReadDevice and FactoryForm.Change source equal; battery reads not included in ordinary configuration operations.
+PASS: existing FactoryTests preserved; one independent test suite appended to test runner.
+Known ordinary GET source: control-studio-v3/NativeProtocol.cs (e5da3c8dd1c41c8058f209b9258450607e1a7a6e83a0a6d287c1591642a1adb5).
+Existing normal battery source evidence: research/STOCK-BATTERY-STATUS-DETAIL/REPORT.md (44405ee56e82e2ff98b5dad9e923e7bcc5c36eb0a59df5333e8c05604ef6ccc4).
+Original battery source and tests remain in project. No protected or new transport operation.
+PASS: second mock run identical to initial selftest; no actual HID/device operation.
+EXE SHA256 69feaff30a6aed7c13cbcd52c79ad5afbe359372cc7e1ac815fda3348f8a1556

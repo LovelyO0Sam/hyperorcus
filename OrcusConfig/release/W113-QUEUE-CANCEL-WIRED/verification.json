@@ -1,0 +1,108 @@
+{
+  "diag": {
+    "calibration": 47,
+    "changed_recipe_abi_cases": 6,
+    "cs": 7,
+    "detail_invalid_page": 253,
+    "detail_mmio_reads": 7,
+    "detail_valid": 256,
+    "diagnostic_mmio_writes": 0,
+    "experiment_set_rejected": 2,
+    "fallbacks": 255,
+    "guard_failures": 9,
+    "hardware_tested": false,
+    "mixed_window_cases": 36,
+    "recovery": 112,
+    "rejected": 129,
+    "revoked": 4,
+    "stack": 40,
+    "stock_0742_values_sorted": [
+      20,
+      37,
+      40
+    ],
+    "stock_spi_traces": 96,
+    "valid": 64,
+    "window_cases": 26
+  },
+  "native": {
+    "candidate_sha256": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137",
+    "hardware_tested": false,
+    "known_limitation": "stock notification queue still repeats the latest sample under backlog; this patch only fixes canceled/failed get, not sample buffering or exposure feedback",
+    "native_callback_abi": "same pointer, data, stack location, masks and NZCV; private worker r4 no longer caches global pointer",
+    "native_purge_tcb_status": "0xffffffdd",
+    "new": {
+      "cases": 48,
+      "reacquired_after_valid": 48,
+      "stale_callbacks": 0
+    },
+    "normal_queue_cases": 512,
+    "old": {
+      "cases": 48,
+      "reacquired_after_valid": 0,
+      "stale_callbacks": 48
+    },
+    "parent_sha256": "59caff9a5fdefc7620b4578dcc307af2d3485a1ed7728bb0442dfdce431e8d2e",
+    "patch": {
+      "changed_bytes": 22,
+      "direct_interior_entries": 0,
+      "entry_pointer": "0xe07f2e4",
+      "queue_layout_unchanged": true,
+      "span_bytes": 36,
+      "start": "0xe07ef64"
+    },
+    "physical_io": false,
+    "schema": "0x0113",
+    "schema_patch": {
+      "address": "0xe08616c",
+      "changed_bytes": 1,
+      "now": "40f21310",
+      "prior": "40f21210"
+    },
+    "stock_overflow_policy": "unchanged 8 slots; ninth purges"
+  },
+  "spi": {
+    "abi_note": "LR volatile before a subsequent BL on early rejects; all callee-saved registers, r0-r12, SP, APSR, BASEPRI, PRIMASK compared; original LR on stack returned via POP PC.",
+    "accepted_motion_lifecycles": 96,
+    "candidate_hex_sha256": "78f588d4780a3f8f0378079b4fffb200c4db71834b3ef9c4b36761fb12b97137",
+    "cases": 320,
+    "flash": false,
+    "foreground_irq_interleavings": 36,
+    "instructions_removed_histogram": {
+      "2": 250,
+      "4": 70
+    },
+    "mouse_stock_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+    "ordinary_6B": {
+      "cs_to_start_both": 67,
+      "w108_to_cs": 40,
+      "w108_to_start": 107,
+      "w108_total": 112,
+      "w111_to_cs": 36,
+      "w111_to_start": 103,
+      "w111_total": 108
+    },
+    "parent_source_sha256": "4da085099a2c0b561e432d443cdd345948b4ca666b8990515bb3757c40a0cac7",
+    "real_device_io": false,
+    "real_latency_measured": false,
+    "successful_SPI_starts": 35,
+    "w108_to_w112_spi_changes": [
+      {
+        "address": "0x0e06dc3e",
+        "after": "d0e8af0f",
+        "before": "12f013fc"
+      },
+      {
+        "address": "0x0e06dc5c",
+        "after": "d0e8af0f",
+        "before": "12f004fc"
+      }
+    ]
+  },
+  "usb": {
+    "hardware_tested": false,
+    "lifecycles": 32,
+    "native_queue_cases": 2304,
+    "unchanged_control_routes": 8
+  }
+}

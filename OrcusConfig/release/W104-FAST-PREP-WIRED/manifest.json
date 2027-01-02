@@ -1,0 +1,55 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "d8b6cac496c0fd6e8df1e669c753163a241f041c873cb5884c3e517d1be4ee25"
+    }
+  },
+  "automatic_flash": false,
+  "enabled_by_default": false,
+  "entry_budget": 16384,
+  "files": {
+    "ORCUS-H20-W104-FAST-PREP-MOUSE.exe": "77361c230e97073f07b73c74ea934b8a7fecf0ff8dbd9a85fad739587a864e71",
+    "PrepBench104.cs": "00cfae80946b968509db5d7553d826e77bb0c422cb7b47a93d98728e79b7dbd3",
+    "PrepBench104.exe": "2c9b8e48ff9022e05ee1d265cae3581a52f75dcefa95daf213becc2e2bc4c168",
+    "README.md": "523124fe6c186d0c4ff01ede80d34c8af782b462299b5546c832c3c24934b398",
+    "View104.cs": "083eca3ab8f3b4c33e67b63ae58f74d68cbfbd5e00fe7950a747cd7cf6a6599a",
+    "View104.exe": "7a14deeaee199716e88f12c82e0f829000a7d6dbf8c20644c065dbfc90f394bf",
+    "checks.log": "618465bd62444dafff3287911a800c8a4f6d60d63f14c32aa1a11a29f4bcacea",
+    "counts.json": "a78710b582b9058e8529ef0ada626de0f6fc2002f5038a950b61b787641c8596",
+    "counts.py": "07bc3f48b363bd6551ef2ca2990ffed2c35a845d17370e65ec143d14d7386e62",
+    "latch.py": "31d0caa99d3681f550eb8d616a9c0d1b14ba8c1d980bc21ae4d67379e45e1c42",
+    "nested-results.json": "ae936c86062125f40af9f9afd48fbc30408ce9901a00e4a0ab13a17237829ea3",
+    "nested104.py": "c9fb210981bcc30cf93ab19102a3d0ae5f38a4cfb34d50e6a6b19a7be17d2f34",
+    "normal-results.json": "fc222fb00115fc60eafc62676698cecfc8b6a25d014c9be032ddefdb58034f2c",
+    "normal104.py": "e008385bb36ff5881e981b032dd90bae34ccd6af0cc535daf49fae596b8b26e7",
+    "prep104.py": "9a5560ee097cfedc5d70bf002b31eb9ceee2ff543ee0cbed9613e7710b66078b",
+    "release104.py": "cd566227742e3c0a524fd8b1580b72975c87a4303383abae35e27fe1c08f8995",
+    "results104.json": "66e18236222a07f51695935ad76c7bf62d70f9089ee4b3b6026c9c1003ab1cb4",
+    "rf_gap.json": "37ed1f9e3fe21e5c7b1d908799a9d33b7793f6b021481636fa5b5439c3605603",
+    "rf_gap.py": "d2e61be316f0ed41bc700979103d2048931b764b179e44cac3cfb4646a809c42",
+    "scope104.py": "b7aaa7e5d91f26bebff2fafa90b50f50ae702b8e739327ff90851f01258fb16d",
+    "status102.txt": "521af8d5bab3912fcf186b3d9384212c1b9acd7f684edd347d95bd89f193d77e",
+    "unittest.log": "caeebe49bc1db49822b5e5ec754d1b09cfe90688592d05c28fe9e3244c355aa0",
+    "verification.json": "5eb1f87da81dab80bcc38104891619177a0db7960b8bb92eaac932090bd02d9d",
+    "verify104.py": "8c77a5bbd8e6e12c61286c5677718521d6a05c628c9dd86ce8626a15e437255b"
+  },
+  "hardware_tested": false,
+  "model_only": true,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W104-FAST-PREP-MOUSE.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "77361c230e97073f07b73c74ea934b8a7fecf0ff8dbd9a85fad739587a864e71"
+  },
+  "no_extra_stack": true,
+  "receiver_changed": false,
+  "schema": "0x0104",
+  "scope": "same invocation software entry-to-START mark, not optical data",
+  "sensorlock_verified": false
+}

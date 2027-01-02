@@ -1,0 +1,15 @@
+time_us,event,endpoint,token_id,report_id,expected_token_id,clock_id
+993,ready,motion,,a,0,test-clock
+1000,sof,,,,,test-clock
+1003,host_in,motion,0,,,test-clock
+1004.5,data_ack,motion,0,a,,test-clock
+1118,ready,motion,,b,1,test-clock
+1125,sof,,,,,test-clock
+1128,host_in,motion,1,,,test-clock
+1129.5,data_ack,motion,1,b,,test-clock
+1243,ready,motion,,c,2,test-clock
+1250,sof,,,,,test-clock
+1253,host_in,motion,2,,,test-clock
+1254.5,data_ack,motion,2,c,,test-clock
+1375,sof,,,,,test-clock
+1378,host_in,motion,guard,,,test-clock

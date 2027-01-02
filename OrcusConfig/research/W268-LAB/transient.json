@@ -1,0 +1,902 @@
+[
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.36,
+    "seed": 5,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.39,
+    "stale": 16,
+    "slips": [
+      [
+        4,
+        2
+      ],
+      [
+        515,
+        0
+      ],
+      [
+        530,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 1,
+    "multi": 1,
+    "last_slip": 530,
+    "center": 90,
+    "age_median": 37.47,
+    "age_sd": 12.47
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.36,
+    "seed": 61,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.39,
+    "stale": 16,
+    "slips": [
+      [
+        517,
+        0
+      ],
+      [
+        526,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 1,
+    "multi": 1,
+    "last_slip": 526,
+    "center": 90,
+    "age_median": 37.33,
+    "age_sd": 10.66
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.36,
+    "seed": 112,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.39,
+    "stale": 16,
+    "slips": [
+      [
+        512,
+        0
+      ],
+      [
+        529,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 1,
+    "multi": 1,
+    "last_slip": 529,
+    "center": 90,
+    "age_median": 37.25,
+    "age_sd": 13.15
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.39,
+    "seed": 5,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.36,
+    "stale": 16,
+    "slips": [
+      [
+        13,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "last_slip": 13,
+    "center": 92,
+    "age_median": 37.54,
+    "age_sd": 8.22
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.39,
+    "seed": 61,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.36,
+    "stale": 16,
+    "slips": [],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "last_slip": null,
+    "center": 92,
+    "age_median": 37.77,
+    "age_sd": 7.97
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.39,
+    "seed": 112,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.36,
+    "stale": 16,
+    "slips": [],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "last_slip": null,
+    "center": 92,
+    "age_median": 38.08,
+    "age_sd": 7.53
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.33,
+    "seed": 5,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.42,
+    "stale": 16,
+    "slips": [
+      [
+        1,
+        2
+      ],
+      [
+        506,
+        0
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 1,
+    "multi": 0,
+    "last_slip": 506,
+    "center": 88,
+    "age_median": 37.17,
+    "age_sd": 10.16
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.33,
+    "seed": 61,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.42,
+    "stale": 16,
+    "slips": [
+      [
+        505,
+        0
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 1,
+    "multi": 0,
+    "last_slip": 505,
+    "center": 89,
+    "age_median": 38.04,
+    "age_sd": 8.8
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.33,
+    "seed": 112,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.42,
+    "stale": 16,
+    "slips": [
+      [
+        506,
+        0
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 1,
+    "multi": 0,
+    "last_slip": 506,
+    "center": 88,
+    "age_median": 37.66,
+    "age_sd": 8.87
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.42,
+    "seed": 5,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.33,
+    "stale": 16,
+    "slips": [
+      [
+        28,
+        0
+      ],
+      [
+        44,
+        2
+      ],
+      [
+        512,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 1,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 0,
+    "multi": 1,
+    "last_slip": 512,
+    "center": 94,
+    "age_median": 37.3,
+    "age_sd": 8.84
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.42,
+    "seed": 61,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.33,
+    "stale": 16,
+    "slips": [
+      [
+        21,
+        0
+      ],
+      [
+        25,
+        2
+      ],
+      [
+        512,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 1,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 0,
+    "multi": 1,
+    "last_slip": 512,
+    "center": 94,
+    "age_median": 38.13,
+    "age_sd": 9.43
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 0,
+    "step": 1.42,
+    "seed": 112,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 1200,
+    "step_after": 1.33,
+    "stale": 16,
+    "slips": [
+      [
+        5,
+        0
+      ],
+      [
+        25,
+        2
+      ],
+      [
+        511,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 1,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 0,
+    "multi": 1,
+    "last_slip": 511,
+    "center": 94,
+    "age_median": 38.72,
+    "age_sd": 7.55
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.36,
+    "seed": 5,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.39,
+    "stale": 16,
+    "slips": [
+      [
+        3,
+        2
+      ],
+      [
+        515,
+        0
+      ],
+      [
+        530,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 1,
+    "multi": 1,
+    "last_slip": 530,
+    "center": 90,
+    "age_median": 37.19,
+    "age_sd": 12.74
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.36,
+    "seed": 61,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.39,
+    "stale": 16,
+    "slips": [
+      [
+        512,
+        0
+      ],
+      [
+        529,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 1,
+    "multi": 1,
+    "last_slip": 529,
+    "center": 90,
+    "age_median": 37.29,
+    "age_sd": 12.95
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.36,
+    "seed": 112,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.39,
+    "stale": 16,
+    "slips": [
+      [
+        513,
+        0
+      ],
+      [
+        530,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 1,
+    "multi": 1,
+    "last_slip": 530,
+    "center": 90,
+    "age_median": 37.45,
+    "age_sd": 12.74
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.39,
+    "seed": 5,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.36,
+    "stale": 16,
+    "slips": [
+      [
+        12,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "last_slip": 12,
+    "center": 92,
+    "age_median": 37.42,
+    "age_sd": 8.25
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.39,
+    "seed": 61,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.36,
+    "stale": 16,
+    "slips": [],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "last_slip": null,
+    "center": 92,
+    "age_median": 37.74,
+    "age_sd": 7.73
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.39,
+    "seed": 112,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.36,
+    "stale": 16,
+    "slips": [],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "last_slip": null,
+    "center": 92,
+    "age_median": 37.94,
+    "age_sd": 6.11
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.33,
+    "seed": 5,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.42,
+    "stale": 16,
+    "slips": [
+      [
+        1,
+        2
+      ],
+      [
+        506,
+        0
+      ],
+      [
+        528,
+        0
+      ],
+      [
+        532,
+        2
+      ],
+      [
+        533,
+        0
+      ],
+      [
+        536,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 3,
+    "multi": 2,
+    "last_slip": 536,
+    "center": 88,
+    "age_median": 37.17,
+    "age_sd": 12.55
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.33,
+    "seed": 61,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.42,
+    "stale": 16,
+    "slips": [
+      [
+        505,
+        0
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 1,
+    "multi": 0,
+    "last_slip": 505,
+    "center": 88,
+    "age_median": 37.45,
+    "age_sd": 10.09
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.33,
+    "seed": 112,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.42,
+    "stale": 16,
+    "slips": [
+      [
+        504,
+        0
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 0,
+    "warm_multi": 0,
+    "samples": 800,
+    "empty": 1,
+    "multi": 0,
+    "last_slip": 504,
+    "center": 88,
+    "age_median": 37.32,
+    "age_sd": 9.75
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.42,
+    "seed": 5,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.33,
+    "stale": 16,
+    "slips": [
+      [
+        28,
+        0
+      ],
+      [
+        44,
+        2
+      ],
+      [
+        512,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 1,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 0,
+    "multi": 1,
+    "last_slip": 512,
+    "center": 94,
+    "age_median": 38.26,
+    "age_sd": 8.36
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.42,
+    "seed": 61,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.33,
+    "stale": 16,
+    "slips": [
+      [
+        21,
+        0
+      ],
+      [
+        25,
+        2
+      ],
+      [
+        510,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 1,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 0,
+    "multi": 1,
+    "last_slip": 510,
+    "center": 94,
+    "age_median": 38.48,
+    "age_sd": 7.73
+  },
+  {
+    "version": 268,
+    "worker": true,
+    "radio": 1,
+    "step": 1.42,
+    "seed": 112,
+    "threshold": 24,
+    "base": 91,
+    "gain": 2,
+    "delay": 2,
+    "drop": 0.28,
+    "extra": false,
+    "latch": 4,
+    "references": 262,
+    "step_after": 1.33,
+    "stale": 16,
+    "slips": [
+      [
+        5,
+        0
+      ],
+      [
+        25,
+        2
+      ],
+      [
+        511,
+        2
+      ]
+    ],
+    "initial_frames": 0,
+    "warm_samples": 399,
+    "warm_empty": 1,
+    "warm_multi": 1,
+    "samples": 800,
+    "empty": 0,
+    "multi": 1,
+    "last_slip": 511,
+    "center": 94,
+    "age_median": 38.27,
+    "age_sd": 8.27
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W267-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W267 (0x024F), wired SOF and Crystal E1. Retains non-lift spare motion samples, halves 07:42 write cadence, widens CC5 capture settling to 8 reads; preserves axis restore and pump/poke. Experimental offline build. No receiver update. Physical exposure timing and 8 kHz delivery unverified.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W267-LAB\\W267.hex",
+    "label": "W267-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W267-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

@@ -1,0 +1,112 @@
+{
+  "offline": true,
+  "ordinary": 768,
+  "wake": 64,
+  "late": 192,
+  "nested": [
+    {
+      "kind": "reset",
+      "resets": 1,
+      "callbacks": [
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "reset",
+      "resets": 2,
+      "callbacks": [
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "reset",
+      "resets": 8,
+      "callbacks": [
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "reset",
+      "resets": 256,
+      "callbacks": [
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "overflow",
+      "resets": 0,
+      "callbacks": [
+        [
+          "native",
+          "01010b00ebff"
+        ],
+        [
+          "native",
+          "01010d00e9ff"
+        ],
+        [
+          "native",
+          "01000e00e8ff"
+        ],
+        [
+          "native",
+          "01010f00e7ff"
+        ],
+        [
+          "native",
+          "01001000e6ff"
+        ],
+        [
+          "native",
+          "01011100e5ff"
+        ],
+        [
+          "native",
+          "01001200e4ff"
+        ],
+        [
+          "native",
+          "01011300e3ff"
+        ],
+        [
+          "native",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": true,
+      "boundary_canaries": true
+    },
+    {
+      "kind": "newcallback",
+      "resets": 1,
+      "callbacks": [
+        [
+          "new-config",
+          "01011300e3ff"
+        ]
+      ],
+      "first_pre_reset_sample": false,
+      "boundary_canaries": true
+    }
+  ]
+}

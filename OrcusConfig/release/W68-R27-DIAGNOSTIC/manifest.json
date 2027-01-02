@@ -1,0 +1,106 @@
+{
+  "allocations": [
+    {
+      "address": "0x0E085EF8",
+      "bytes": 132,
+      "name": "stock_pairs0"
+    },
+    {
+      "address": "0x0E085F7C",
+      "bytes": 132,
+      "name": "stock_pairs1"
+    },
+    {
+      "address": "0x0E086000",
+      "bytes": 132,
+      "name": "stock_pairs2"
+    },
+    {
+      "address": "0x0E086084",
+      "bytes": 40,
+      "name": "init65"
+    },
+    {
+      "address": "0x0E086350",
+      "bytes": 72,
+      "name": "stats"
+    },
+    {
+      "address": "0x0E086910",
+      "bytes": 118,
+      "name": "adjacent_period"
+    },
+    {
+      "address": "0x0E086398",
+      "bytes": 168,
+      "name": "spi_end_sample"
+    },
+    {
+      "address": "0x0E086440",
+      "bytes": 160,
+      "name": "spi_end_entry"
+    },
+    {
+      "address": "0x0E0860AC",
+      "bytes": 28,
+      "name": "push_bounds"
+    },
+    {
+      "address": "0x0E0867A8",
+      "bytes": 360,
+      "name": "read_only"
+    }
+  ],
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "269f54845d380309cbee3a35b88fea397e6dd1a97943e5a98ad4eed89de56778"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "9e172007318fbc07b661c695469d67a087bc419bba25307a5cc30d3317afe564"
+    }
+  },
+  "automatic_flash": false,
+  "capture_enabled": false,
+  "files": {
+    "CRYSTAL-8K-R27-RECEIVER-ONLY.exe": "e46d9baf588d9a58c61b562a347dd09416508fa006f85a18b2558793b5fa483a",
+    "ORCUS-H20-W68-MOUSE-ONLY.exe": "fcfc9e2daa9f868aec7019d83dedac26d73827bf7f5a4a3668515bf85a58b3cf",
+    "OrcusW68Diagnostics.exe": "4a52a01b3c0279c7ec0ace2c6df79ee77d61be46b12ad72e9796028e574f5c63",
+    "README.md": "ca7a2b327dbebe498590d4a29532787b5513e59d2be42807340fd9fc33c044c6",
+    "segments.json": "82540d04644b65f27a7d506033f9c3034c77e163ff03636049fd681e429cab34",
+    "synthetic.csv": "7db4bfebffd7e27f90ac1f49ae785640bc1c296d789f31353131adc5b4c98b9d",
+    "tests.txt": "9f29d348211f22c9d3a5250b109dbccc684178a16acaa0854a0f6f151d0c2c3e",
+    "unittest.log": "d9651a5e70cfc49982bb8c13773d6fa95a2d4482fb95da958e8859e14c012227",
+    "verification.json": "7bb8050593c715b54654a1986dc3be64cbfdc6b3d2e9615b6eeaf1bf13761d59"
+  },
+  "hardware_tested": false,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W68-MOUSE-ONLY.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "fcfc9e2daa9f868aec7019d83dedac26d73827bf7f5a4a3668515bf85a58b3cf"
+  },
+  "receiver": {
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "file": "CRYSTAL-8K-R27-RECEIVER-ONLY.exe",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ],
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "sha256": "e46d9baf588d9a58c61b562a347dd09416508fa006f85a18b2558793b5fa483a"
+  },
+  "sensorlock": false
+}

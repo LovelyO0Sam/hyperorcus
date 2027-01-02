@@ -1,0 +1,170 @@
+[
+  {
+    "seed": 37,
+    "drop": 0.14,
+    "radio": 0,
+    "base": 91,
+    "step": 1.36,
+    "gain": 2,
+    "threshold": 24,
+    "delay": 0,
+    "references": 1200,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "age_median": 28.54,
+    "age_sd": 4.27,
+    "u_range": [
+      89,
+      95
+    ],
+    "last_center": 93
+  },
+  {
+    "seed": 37,
+    "drop": 0.14,
+    "radio": 0,
+    "base": 91,
+    "step": 1.39,
+    "gain": 2,
+    "threshold": 24,
+    "delay": 1,
+    "references": 1200,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "age_median": 28.22,
+    "age_sd": 5.62,
+    "u_range": [
+      88,
+      93
+    ],
+    "last_center": 90
+  },
+  {
+    "seed": 37,
+    "drop": 0.14,
+    "radio": 0,
+    "base": 91,
+    "step": 1.33,
+    "gain": 2,
+    "threshold": 24,
+    "delay": 1,
+    "references": 1200,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "age_median": 27.98,
+    "age_sd": 5.56,
+    "u_range": [
+      89,
+      97
+    ],
+    "last_center": 94
+  },
+  {
+    "seed": 37,
+    "drop": 0.14,
+    "radio": 0,
+    "base": 91,
+    "step": 1.42,
+    "gain": 2,
+    "threshold": 24,
+    "delay": 2,
+    "references": 1200,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "age_median": 28.48,
+    "age_sd": 7.41,
+    "u_range": [
+      86,
+      93
+    ],
+    "last_center": 88
+  },
+  {
+    "seed": 37,
+    "drop": 0.14,
+    "radio": 1,
+    "base": 91,
+    "step": 1.36,
+    "gain": 2,
+    "threshold": 24,
+    "delay": 0,
+    "references": 262,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "age_median": 28.54,
+    "age_sd": 4.08,
+    "u_range": [
+      89,
+      95
+    ],
+    "last_center": 92
+  },
+  {
+    "seed": 37,
+    "drop": 0.14,
+    "radio": 1,
+    "base": 91,
+    "step": 1.39,
+    "gain": 2,
+    "threshold": 24,
+    "delay": 1,
+    "references": 262,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "age_median": 28.44,
+    "age_sd": 5.79,
+    "u_range": [
+      88,
+      93
+    ],
+    "last_center": 90
+  },
+  {
+    "seed": 37,
+    "drop": 0.14,
+    "radio": 1,
+    "base": 91,
+    "step": 1.33,
+    "gain": 2,
+    "threshold": 24,
+    "delay": 1,
+    "references": 262,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "age_median": 28.47,
+    "age_sd": 5.57,
+    "u_range": [
+      89,
+      97
+    ],
+    "last_center": 94
+  },
+  {
+    "seed": 37,
+    "drop": 0.14,
+    "radio": 1,
+    "base": 91,
+    "step": 1.42,
+    "gain": 2,
+    "threshold": 24,
+    "delay": 2,
+    "references": 262,
+    "samples": 800,
+    "empty": 0,
+    "multi": 0,
+    "age_median": 28.48,
+    "age_sd": 7.4,
+    "u_range": [
+      86,
+      93
+    ],
+    "last_center": 88
+  }
+]

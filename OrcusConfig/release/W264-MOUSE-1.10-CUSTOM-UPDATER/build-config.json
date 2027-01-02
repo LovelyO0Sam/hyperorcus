@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W264-MOUSE",
+  "note": "ORCUS H20 8K 1.10 mouse only. W264 0x024C. Dual frame markers, bounded early pair deferral and delivery counters. Experimental offline build. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W264-LAB\\W264.hex",
+    "label": "W264-EDGE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W264-EDGE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

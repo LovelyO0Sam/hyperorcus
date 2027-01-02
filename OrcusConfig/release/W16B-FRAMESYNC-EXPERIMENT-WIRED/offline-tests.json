@@ -1,0 +1,109 @@
+{
+  "config_worker_replay": {
+    "normal": 3,
+    "capture_failure": 13,
+    "apply_failure": 20,
+    "restore_failure": 21,
+    "wireless_rejected": 1,
+    "capture_double_failure_lockout": 1,
+    "restore_busy_rejected": 2,
+    "allocated": [
+      [
+        "w16_lab_init",
+        40
+      ],
+      [
+        "w16_lab_spi_prepare",
+        100
+      ],
+      [
+        "w16_lab_done_guard",
+        36
+      ],
+      [
+        "w16_snap_table",
+        56
+      ],
+      [
+        "w16_apply_table",
+        84
+      ],
+      [
+        "w16_restore_table",
+        88
+      ],
+      [
+        "w16_config_table_exec",
+        144
+      ],
+      [
+        "w16_restore_worker",
+        64
+      ],
+      [
+        "w16_capture_worker",
+        64
+      ],
+      [
+        "w16_apply_worker",
+        56
+      ]
+    ],
+    "remaining_pool_total": 6258,
+    "native_abi_stubs_only": true,
+    "hardware_tested": false,
+    "firmware_generated": false
+  },
+  "split_burst_replay": {
+    "valid_split": 3,
+    "fault_routes": 6,
+    "remaining_pool_total": 4898,
+    "physical_gap_measured": false,
+    "hardware_tested": false,
+    "firmware_generated": false
+  },
+  "split_timer_replay": {
+    "clean_cycles": 11,
+    "fault_routes": 8,
+    "remaining_pool_total": 4522,
+    "physical_gap_measured": false,
+    "hardware_tested": false,
+    "firmware_generated": false
+  },
+  "sof_timebase_replay": {
+    "timebase_acquire_restore": 2,
+    "acquire_rejected": 6,
+    "fault_routes": 3,
+    "remaining_pool_total": 3770,
+    "mmio_mocked": true,
+    "hardware_tested": false,
+    "firmware_generated": false
+  },
+  "lifecycle_replay": {
+    "native_transition_cases": 8,
+    "worker_event_cases": 2,
+    "remaining_pool_total": 2442,
+    "native_transition_calls_stubbed": true,
+    "hardware_tested": false,
+    "firmware_generated": false
+  },
+  "final_image_sessions": {
+    "full_sessions": 3,
+    "rejected": 5,
+    "queue_retry": 1,
+    "deferred_fault_restore": 1,
+    "actual_event_dispatch": 1,
+    "bounded_recovery_lockout": 1,
+    "no_sof": 1,
+    "stale_rate": 1,
+    "idle": 1,
+    "lift": 1,
+    "bad_quality": 1,
+    "mode": 1,
+    "remaining_pool_total": 2442,
+    "native_worker_and_queue_mocked": true,
+    "physical_timing_measured": false,
+    "hardware_tested": false,
+    "firmware_generated": false
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "radio": 0,
+    "beats": 256,
+    "submitted": 256,
+    "u_writes": 1,
+    "max_u_step": 3,
+    "votes": 0
+  },
+  {
+    "radio": 1,
+    "beats": 256,
+    "submitted": 256,
+    "u_writes": 1,
+    "max_u_step": 3,
+    "votes": 0
+  },
+  {
+    "radio": 0,
+    "reads": 64,
+    "submitted": 64,
+    "stall_ticks": 2
+  },
+  {
+    "radio": 1,
+    "reads": 64,
+    "submitted": 64,
+    "stall_ticks": 2
+  },
+  {
+    "radio": 0,
+    "reads": 32,
+    "capture_reads": 3,
+    "skips": 0,
+    "votes": 0
+  },
+  {
+    "radio": 1,
+    "reads": 32,
+    "capture_reads": 3,
+    "skips": 0,
+    "votes": 0
+  },
+  {
+    "radio": 0,
+    "spare_retained": true
+  },
+  {
+    "radio": 1,
+    "spare_retained": true
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W247-MOUSE",
+  "note": "H20 8K 1.10 mouse only. W247 0x023C experimental adaptive recovery. Manual 8 kHz arm. Offline validation only. No receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W247-LAB\\W247.hex",
+    "label": "W247-ADAPTIVE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W247-ADAPTIVE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

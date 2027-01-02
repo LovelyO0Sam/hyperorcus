@@ -1,0 +1,11 @@
+{
+  "model_only": true,
+  "physical_tested": false,
+  "injected_context_and_clock": true,
+  "native_calls": 192,
+  "fault_cases": 5,
+  "wrap_cases": 60,
+  "no_extra_stack": true,
+  "maximum_stack": 32,
+  "unchanged_mmio_and_all_return_registers": true
+}

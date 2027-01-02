@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W244-MOUSE",
+  "note": "W244 0x0239 experimental. H20 1.10 mouse only. Manual arm at 8 kHz. Optional adaptive release-pause gate requires motion retention through pause. Offline tests only.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W244-LAB\\W244.hex",
+    "label": "W244-ADAPTIVE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W244-ADAPTIVE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

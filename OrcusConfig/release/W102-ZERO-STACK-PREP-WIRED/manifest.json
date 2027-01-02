@@ -1,0 +1,45 @@
+{
+  "artifacts": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "cdb937c618461a4379a35a9d630c5b7480cf94a7de71a9658e4d06ebf1d6b7ad"
+    }
+  },
+  "automatic_flash": false,
+  "enabled_by_default": false,
+  "entry_budget": 16384,
+  "files": {
+    "ORCUS-H20-W102-ZERO-STACK-PREP-MOUSE.exe": "1d536c00ca7ee71d74a7800a07f8df37e119468c6bbe0baad21027d61efb785a",
+    "PrepBench102.cs": "74badbc3186022d68a6cc3688e2cafd3dbd205adb5274a86a5fe081fabafba9e",
+    "PrepBench102.exe": "2dc76c760bbbbf8cf272cf06069a450d30cb8ac67f4774a26be472ef16175c53",
+    "README.md": "de5cce920a7f76e33e3418baf53ac1a1d32a3b076b5c00d43d5ffa8517996c63",
+    "nested-results.json": "ae936c86062125f40af9f9afd48fbc30408ce9901a00e4a0ab13a17237829ea3",
+    "nested102.py": "3bfc280e2cf915dad3db6251862caf78517b85ae557b4d3749b71676037dd1d7",
+    "normal-results.json": "fc222fb00115fc60eafc62676698cecfc8b6a25d014c9be032ddefdb58034f2c",
+    "normal102.py": "4948e386dc181f0682ff7d30d3c320298c49b08632891a702c53f7fd3a490d3b",
+    "prep102.py": "2b4abd0a1cc3abf6aca7813f723be091aa176c7af8700f1c43bffd2de3446915",
+    "release102.py": "41b38a4c82e6826088aaebb948f88baf575ded666a501e74974d24e0a38f8abf",
+    "results102.json": "66e18236222a07f51695935ad76c7bf62d70f9089ee4b3b6026c9c1003ab1cb4",
+    "unittest.log": "76cefd1d9924ce068548220ea922468ea96a6403a627fd72ddfb38f40cc2d444",
+    "verification.json": "5eb1f87da81dab80bcc38104891619177a0db7960b8bb92eaac932090bd02d9d",
+    "verify102.py": "cfc848eebe508f65a6462ddc305548358e332769165bf094793b91ddac3d11b8"
+  },
+  "hardware_tested": false,
+  "model_only": true,
+  "mouse": {
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "file": "ORCUS-H20-W102-ZERO-STACK-PREP-MOUSE.exe",
+    "images_in_order": [
+      "mouse"
+    ],
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "sha256": "1d536c00ca7ee71d74a7800a07f8df37e119468c6bbe0baad21027d61efb785a"
+  },
+  "no_extra_stack": true,
+  "receiver_changed": false,
+  "schema": "0x0102",
+  "scope": "same invocation software entry-to-START mark, not optical data",
+  "sensorlock_verified": false
+}

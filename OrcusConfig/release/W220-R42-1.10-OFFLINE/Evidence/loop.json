@@ -1,0 +1,17 @@
+{
+  "capture_cases": 5,
+  "irq_delay_us": 4,
+  "rf_rollover": true,
+  "started_stop": true,
+  "wired_phases": 125,
+  "ack_frames": 63,
+  "radio_shortened": 62,
+  "nominal_after_missing": true,
+  "stopped_recovery": true,
+  "pending_preserved": true,
+  "transport_reset": true,
+  "lift_sample_masked": true,
+  "physical_tested": false,
+  "mouse": "3137eacedb33e0e248086825df0e2200db6be3665e11c4f3adacef011f4f4c31",
+  "receiver": "214218a288a8c68f2b58df67d8dffc175557140a703d19ccf92b52520b7da0f0"
+}

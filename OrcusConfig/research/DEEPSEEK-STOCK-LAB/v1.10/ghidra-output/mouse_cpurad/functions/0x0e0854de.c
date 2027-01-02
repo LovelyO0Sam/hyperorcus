@@ -1,0 +1,52 @@
+
+void FUN_0e0854de(int param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4,int param_5,
+                 int param_6,code *param_7)
+
+{
+  bool bVar1;
+  uint uVar2;
+  int iVar3;
+  int iVar4;
+  undefined4 uVar5;
+  undefined8 uVar6;
+  int local_30;
+  int iStack_2c;
+  
+  FUN_0e085d12(&local_30,param_2,param_5,param_6);
+  iVar4 = iStack_2c;
+  iVar3 = local_30;
+  uVar5 = 0;
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    uVar5 = getBasePriority();
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if ((bVar1) && (uVar2 = getBasePriority(), uVar2 == 0 || 0x60 < uVar2)) {
+    setBasePriority(0x60);
+  }
+  InstructionSynchronizationBarrier(0xf);
+  while ((uVar6 = (*param_7)(param_1,param_2,param_3), (int)uVar6 == 0 &&
+         (param_5 != 0 || param_6 != 0))) {
+    FUN_0e085d5a(&local_30,(int)((ulonglong)uVar6 >> 0x20),iVar3,iVar4);
+    param_6 = iStack_2c;
+    param_5 = local_30;
+    FUN_0e07dfa8(param_1 + 0x14,uVar5,param_1 + 0xc);
+    uVar5 = 0;
+    bVar1 = (bool)isCurrentModePrivileged();
+    if (bVar1) {
+      uVar5 = getBasePriority();
+    }
+    bVar1 = (bool)isCurrentModePrivileged();
+    if ((bVar1) && (uVar2 = getBasePriority(), uVar2 == 0 || 0x60 < uVar2)) {
+      setBasePriority(0x60);
+    }
+    InstructionSynchronizationBarrier(0xf);
+  }
+  bVar1 = (bool)isCurrentModePrivileged();
+  if (bVar1) {
+    setBasePriority(uVar5);
+  }
+  InstructionSynchronizationBarrier(0xf);
+  return;
+}
+

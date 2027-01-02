@@ -1,0 +1,64 @@
+{
+  "interval": {
+    "frames": 48049,
+    "decoded": 48049,
+    "callbacks": 48049,
+    "errors": 0,
+    "seconds": 6.015815,
+    "estimated_frame_hz": 7987.1,
+    "rejected_reads": 0
+  },
+  "start": {
+    "auto_remaining": 0,
+    "auto_retries_left": 0,
+    "auto_busy": false,
+    "mode": 3,
+    "phase": 1,
+    "mask": "0x7",
+    "status": "0x11",
+    "frames": 406820,
+    "errors": 0,
+    "last": "00FF0707",
+    "decoded": 406820,
+    "callbacks": 406820,
+    "pending": 0,
+    "lift_pause": 0,
+    "lifts_mod256": 1,
+    "saved_priority": "0x60",
+    "wraps_p1_to_p4": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "last_bad_amount": "00000000",
+    "feed_rx": "FF 24 BF 00 00 00 00"
+  },
+  "finish": {
+    "auto_remaining": 0,
+    "auto_retries_left": 0,
+    "auto_busy": false,
+    "mode": 3,
+    "phase": 4,
+    "mask": "0x7",
+    "status": "0x11",
+    "frames": 454869,
+    "errors": 0,
+    "last": "00FF0707",
+    "decoded": 454869,
+    "callbacks": 454869,
+    "pending": 0,
+    "lift_pause": 0,
+    "lifts_mod256": 1,
+    "saved_priority": "0x60",
+    "wraps_p1_to_p4": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "last_bad_amount": "00000000",
+    "feed_rx": "FF 24 BF 00 00 00 00"
+  },
+  "kept_active": true
+}

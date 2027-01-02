@@ -1,0 +1,177 @@
+"""ORCUS W194 wired DMA + sync-config diagnostics. No automatic flashing."""
+import argparse,ctypes,ctypes.wintypes as wt,struct,sys,time,json,os
+from ctypes import wintypes
+
+hid=ctypes.WinDLL('hid.dll',use_last_error=True)
+setup=ctypes.WinDLL('setupapi.dll',use_last_error=True)
+k32=ctypes.WinDLL('kernel32.dll',use_last_error=True)
+
+class GUID(ctypes.Structure):
+    _fields_=[('Data1',wintypes.DWORD),('Data2',wintypes.WORD),('Data3',wintypes.WORD),('Data4',ctypes.c_ubyte*8)]
+class SP_DEVICE_INTERFACE_DATA(ctypes.Structure):
+    _fields_=[('cbSize',wintypes.DWORD),('InterfaceClassGuid',GUID),('Flags',wintypes.DWORD),('Reserved',ctypes.c_void_p)]
+class HIDD_ATTRIBUTES(ctypes.Structure):
+    _fields_=[('Size',wintypes.ULONG),('VendorID',wintypes.USHORT),('ProductID',wintypes.USHORT),('VersionNumber',wintypes.USHORT)]
+class HIDP_CAPS(ctypes.Structure):
+    _fields_=[('Usage',wintypes.USHORT),('UsagePage',wintypes.USHORT),('InputLen',wintypes.USHORT),('OutputLen',wintypes.USHORT),('FeatureLen',wintypes.USHORT)]+[(f'r{i}',wintypes.USHORT) for i in range(17)]
+
+hid.HidD_GetHidGuid.argtypes=[ctypes.POINTER(GUID)]
+hid.HidD_GetAttributes.argtypes=[wintypes.HANDLE,ctypes.POINTER(HIDD_ATTRIBUTES)]
+hid.HidD_GetPreparsedData.argtypes=[wintypes.HANDLE,ctypes.POINTER(ctypes.c_void_p)]
+hid.HidD_FreePreparsedData.argtypes=[ctypes.c_void_p]
+hid.HidP_GetCaps.argtypes=[ctypes.c_void_p,ctypes.POINTER(HIDP_CAPS)]
+hid.HidD_SetFeature.argtypes=[wintypes.HANDLE,ctypes.c_char_p,wintypes.ULONG]
+hid.HidD_GetFeature.argtypes=[wintypes.HANDLE,ctypes.c_char_p,wintypes.ULONG]
+setup.SetupDiGetClassDevsW.argtypes=[ctypes.POINTER(GUID),wintypes.LPCWSTR,wintypes.HWND,wintypes.DWORD]
+setup.SetupDiGetClassDevsW.restype=wintypes.HANDLE
+setup.SetupDiEnumDeviceInterfaces.argtypes=[wintypes.HANDLE,ctypes.c_void_p,ctypes.POINTER(GUID),wintypes.DWORD,ctypes.POINTER(SP_DEVICE_INTERFACE_DATA)]
+setup.SetupDiGetDeviceInterfaceDetailW.argtypes=[wintypes.HANDLE,ctypes.POINTER(SP_DEVICE_INTERFACE_DATA),ctypes.c_void_p,wintypes.DWORD,ctypes.POINTER(wintypes.DWORD),ctypes.c_void_p]
+setup.SetupDiDestroyDeviceInfoList.argtypes=[wintypes.HANDLE]
+k32.CreateFileW.argtypes=[wintypes.LPCWSTR,wintypes.DWORD,wintypes.DWORD,ctypes.c_void_p,wintypes.DWORD,wintypes.DWORD,wintypes.HANDLE]
+k32.CreateFileW.restype=wintypes.HANDLE
+k32.CloseHandle.argtypes=[wintypes.HANDLE]
+INVALID=wintypes.HANDLE(-1).value
+
+def find_mouse():
+    g=GUID();hid.HidD_GetHidGuid(ctypes.byref(g))
+    info=setup.SetupDiGetClassDevsW(ctypes.byref(g),None,None,0x12)
+    out=[]
+    if info==INVALID:return out
+    try:
+        i=0
+        while True:
+            iface=SP_DEVICE_INTERFACE_DATA();iface.cbSize=ctypes.sizeof(SP_DEVICE_INTERFACE_DATA)
+            if not setup.SetupDiEnumDeviceInterfaces(info,None,ctypes.byref(g),i,ctypes.byref(iface)):break
+            i+=1;req=wintypes.DWORD()
+            setup.SetupDiGetDeviceInterfaceDetailW(info,ctypes.byref(iface),None,0,ctypes.byref(req),None)
+            if req.value<6 or req.value>65536:continue
+            buf=ctypes.create_string_buffer(req.value)
+            ctypes.c_uint32.from_buffer(buf).value=8 if ctypes.sizeof(ctypes.c_void_p)==8 else 6
+            if not setup.SetupDiGetDeviceInterfaceDetailW(info,ctypes.byref(iface),buf,req.value,ctypes.byref(req),None):continue
+            path=ctypes.wstring_at(ctypes.addressof(buf)+4)
+            if 'VID_37B0&PID_0042&MI_02' not in path.upper():continue
+            h=k32.CreateFileW(path,0,3,None,3,0,None)
+            if h==INVALID:continue
+            try:
+                attr=HIDD_ATTRIBUTES();attr.Size=ctypes.sizeof(attr);pp=ctypes.c_void_p()
+                if hid.HidD_GetAttributes(h,ctypes.byref(attr)) and attr.VendorID==0x37B0 and attr.ProductID==0x0042 and hid.HidD_GetPreparsedData(h,ctypes.byref(pp)):
+                    caps=HIDP_CAPS();ok=hid.HidP_GetCaps(pp,ctypes.byref(caps))==0x00110000 and caps.FeatureLen==65
+                    hid.HidD_FreePreparsedData(pp)
+                    if ok and caps.UsagePage==0xFFFF and caps.Usage==0:out.append(path)
+            finally:k32.CloseHandle(h)
+    finally:setup.SetupDiDestroyDeviceInfoList(info)
+    return out
+
+def request(nonce,set_,page):
+    q=bytearray(65);q[4]=8;q[5]=1;q[6]=0x16 if set_ else 0x96;q[8]=0x7a
+    q[9:13]=struct.pack('<I',nonce)
+    magic=0x7f50+page
+    q[13]=magic&255;q[14]=(magic>>8)&255
+    return bytes(q)
+
+def decode(a,nonce,set_,page):
+    want=10 if set_ else 58
+    if len(a)!=65:raise RuntimeError('HID 帧长度异常')
+    for s in (0,1):
+        if a[s] not in (0xa0,0xa1,0xa3):continue
+        if a[s+5]!=(0x16 if set_ else 0x96) or a[s+7]!=0x7a:continue
+        if struct.unpack_from('<I',a,s+8)[0]!=nonce:continue
+        if a[s+12]!=(request(nonce,set_,page)[13]) or a[s+13]!=request(nonce,set_,page)[14]:continue
+        if a[s]==0xa3:return a[s],struct.unpack_from('<12I',a,s+16)
+        if a[s+3]!=want:continue
+        schema=struct.unpack_from('<H',a,s+14)[0]
+        if schema!=0x0166:raise RuntimeError(f'固件 schema 不符: 0x{schema:04X}')
+        return a[s],struct.unpack_from('<12I',a,s+16)
+    return None
+
+class Mouse:
+    def __init__(self):
+        paths=find_mouse()
+        if len(paths)!=1:raise RuntimeError(f'需要唯一的有线 ORCUS H20 8K (37B0:0042)，当前匹配 {len(paths)} 个')
+        self.h=k32.CreateFileW(paths[0],0,3,None,3,0,None)
+        if self.h==INVALID:raise RuntimeError('无法打开 HID 配置接口')
+    def close(self):k32.CloseHandle(self.h)
+    def once(self,set_,page):
+        nonce=0
+        while nonce==0:nonce=struct.unpack('<I',__import__('os').urandom(4))[0]
+        q=request(nonce,set_,page)
+        if not hid.HidD_SetFeature(self.h,q,65):raise RuntimeError('HidD_SetFeature 失败')
+        for _ in range(10):
+            time.sleep(0.03);a=ctypes.create_string_buffer(65)
+            if not hid.HidD_GetFeature(self.h,a,65):raise RuntimeError('HidD_GetFeature 失败')
+            r=decode(a.raw,nonce,set_,page)
+            if r is not None:return r
+        raise RuntimeError('响应超时；不会自动重复 ARM/探测命令')
+
+PAGES={5:'ENABLE PRESCALER CONFIG RXDELAY CSNDUR CSNPOL ORC SCK MOSI MISO CSN STALLSTAT',
+       6:'RX_PTR RX_MAX RX_AMOUNT TX_PTR TX_MAX TX_AMOUNT INTENSET SHORTS SUBSCRIBE_START P0_OUT P0_PIN_CNF7 P0_IN'}
+
+def read(m,page,write=False):
+    st,w=m.once(write,page)
+    if st not in (0xa0,0xa1):raise RuntimeError(f'page {page} rejected ({st:02x})')
+    return w
+
+def stats(m):
+    w=read(m,3)
+    return dict(mode=w[0]&255,phase=w[0]>>8&255,mask=hex(w[0]>>16&255),status=hex(w[0]>>24),
+                frames=w[1],errors=w[2],last=f'{w[3]:08X}',decoded=w[9],
+                feed_rx=struct.pack('<2I',*w[7:9])[:7].hex(' ').upper())
+
+def snapshot(m):
+    w=read(m,4)
+    data=struct.pack('<6I',*w[2:8])
+    regs={k:hex(v) for page,names in PAGES.items() for k,v in zip(names.split(),read(m,page))}
+    return dict(stock_rx_amount=w[0],stock_tx_amount=w[1],
+                stock_tx=data[:min(9,w[1])].hex(' ').upper(),
+                stock_rx=data[12:12+min(9,w[0])].hex(' ').upper(),
+                registers=regs,stats=stats(m))
+
+def compare(m):
+    before=snapshot(m)
+    if before['stats']['mode']!=0 or not before['stock_rx']:
+        raise RuntimeError('Move mouse in stock mode first')
+    try:
+        read(m,10,True)
+        time.sleep(.1)
+        start=stats(m)
+        time.sleep(2)
+        after=snapshot(m)
+    finally:
+        read(m,9,True)
+    stopped=stats(m)
+    if stopped['mode']:raise RuntimeError('stop failed, disconnect mouse')
+    diff={k:[v,after['registers'][k]] for k,v in before['registers'].items() if after['registers'][k]!=v}
+    return dict(before=before,start=start,feed=after,changed=diff,stopped=stopped)
+
+def main():
+    ap=argparse.ArgumentParser(description='W193 DMA diagnostics')
+    ap.add_argument('cmd',choices=['probe','stats','feed','stop','reinit','snapshot','compare'])
+    ap.add_argument('--yes',action='store_true')
+    ap.add_argument('--json',action='store_true',help='compact JSON')
+    a=ap.parse_args()
+    if a.cmd in ('probe','feed','reinit','compare') and not a.yes:
+        msg={'probe':'Write DPPIC CHENSET/CLR','feed':'Take over SPI until stop, cursor may freeze',
+             'reinit':'Replay sensor configuration','compare':'Take over SPI for 2 seconds then stop, move mouse during capture'}[a.cmd]
+        if input(msg+' [y/N] ').strip().lower()!='y':return 1
+    m=Mouse()
+    try:
+        if a.cmd=='snapshot':result=snapshot(m)
+        elif a.cmd=='compare':result=compare(m)
+        elif a.cmd=='probe':
+            if stats(m)['mode']:raise RuntimeError('stop first')
+            result=dict(before_enabled_after=read(m,2)[:3])
+        else:
+            if a.cmd!='stats':
+                if a.cmd=='feed':read(m,4)
+                read(m,dict(feed=10,stop=9,reinit=15)[a.cmd],True)
+                time.sleep(.05)
+            result=stats(m)
+        print(json.dumps(result,indent=None if a.json else 2))
+    finally:m.close()
+    return 0
+
+if __name__=='__main__':
+    try:rc=main()
+    except Exception as e:print('ERROR:',e,file=sys.stderr);rc=2
+    sys.stdout.flush();sys.stderr.flush()
+    os._exit(rc)

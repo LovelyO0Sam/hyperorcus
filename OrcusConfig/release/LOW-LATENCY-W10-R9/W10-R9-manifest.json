@@ -1,0 +1,176 @@
+{
+  "release": "LOW-LATENCY-W10-R9",
+  "experimental": true,
+  "manual_only": true,
+  "hardware_flash_tested": false,
+  "physical_latency_measured": false,
+  "native_sensorlock": false,
+  "firmware": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "9a0f46730405f33187aa114866c403cbeb1bc2ed31dec3e4d38bd7817e4f3acf"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "875158d37216e6917ada8f0d1426a1e0faa57d77cb90cfe65eac9cdd5929735c"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "mouse_installer": {
+    "file": "ORCUS-H20-8K-W10-MOUSE-ONLY.exe",
+    "sha256": "7885954542f2406b0825557b06fd1f7de468cf5d4cfab6b1ee6b85c86e168821",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "receiver_installer": {
+    "file": "CRYSTAL-8K-R9-RECEIVER-ONLY.exe",
+    "sha256": "9ee324120f282bcb4e564da85d3240daafc8a089b9114c08d2cf5a27b188ccca",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  },
+  "recoveries": {
+    "w5_mouse": {
+      "sha256": "0d5f400730c96f3796cef7a34434667648b3821de9569b6b2fca7ee356780516"
+    },
+    "r4_receiver": {
+      "sha256": "aa840b4dd147d82b410df1bd2aaa8842dc234fe5c8c7cae3a11d1429f81ec809"
+    },
+    "w9_mouse": {
+      "sha256": "51c137d1071c8a2a18b6530de46063cd98dcf49a862d12408b54923b354d4ddd"
+    },
+    "r8_receiver": {
+      "sha256": "4b8819e15173d5afbfe62c21197ada8a114cbd5be6ba1fbdfdf992f190d4cdd2"
+    }
+  },
+  "validation": {
+    "mouse": {
+      "baseline_sha256": "fce7594bdce9cbca6c3abb21b7e6434d31b15f01d6ebb4f9c616d62933c2727f",
+      "hex_sha256": "9a0f46730405f33187aa114866c403cbeb1bc2ed31dec3e4d38bd7817e4f3acf",
+      "changed_bytes": 29,
+      "trim_cases": 9375,
+      "guard_cases": 576,
+      "stable_slot_spacing": 33,
+      "native_lock_checks": 26,
+      "synthetic_six_seeds": {
+        "1": [
+          {
+            "original_seed": {
+              "adjusted": 234,
+              "mean_abs_trim_us": 0.238,
+              "mean_abs_error_us": 1.09,
+              "peak_error_us": 5
+            },
+            "mean_abs_error_us": 1.0941666666666667,
+            "mean_abs_trim_us": 0.23550000000000001,
+            "peak_error_us": 5
+          },
+          {
+            "original_seed": {
+              "adjusted": 222,
+              "mean_abs_trim_us": 0.257,
+              "mean_abs_error_us": 1.062,
+              "peak_error_us": 5
+            },
+            "mean_abs_error_us": 1.074,
+            "mean_abs_trim_us": 0.2551666666666667,
+            "peak_error_us": 5
+          }
+        ],
+        "2": [
+          {
+            "original_seed": {
+              "adjusted": 223,
+              "mean_abs_trim_us": 0.225,
+              "mean_abs_error_us": 1.084,
+              "peak_error_us": 5
+            },
+            "mean_abs_error_us": 1.0903333333333334,
+            "mean_abs_trim_us": 0.22816666666666666,
+            "peak_error_us": 5
+          },
+          {
+            "original_seed": {
+              "adjusted": 208,
+              "mean_abs_trim_us": 0.239,
+              "mean_abs_error_us": 1.063,
+              "peak_error_us": 4
+            },
+            "mean_abs_error_us": 1.0703333333333334,
+            "mean_abs_trim_us": 0.24550000000000002,
+            "peak_error_us": 5
+          }
+        ],
+        "4": [
+          {
+            "original_seed": {
+              "adjusted": 217,
+              "mean_abs_trim_us": 0.221,
+              "mean_abs_error_us": 1.085,
+              "peak_error_us": 5
+            },
+            "mean_abs_error_us": 1.1015,
+            "mean_abs_trim_us": 0.2316666666666667,
+            "peak_error_us": 5
+          },
+          {
+            "original_seed": {
+              "adjusted": 204,
+              "mean_abs_trim_us": 0.239,
+              "mean_abs_error_us": 1.045,
+              "peak_error_us": 5
+            },
+            "mean_abs_error_us": 1.0716666666666665,
+            "mean_abs_trim_us": 0.24983333333333335,
+            "peak_error_us": 5
+          }
+        ],
+        "8": [
+          {
+            "original_seed": {
+              "adjusted": 214,
+              "mean_abs_trim_us": 0.215,
+              "mean_abs_error_us": 1.049,
+              "peak_error_us": 4
+            },
+            "mean_abs_error_us": 1.0743333333333334,
+            "mean_abs_trim_us": 0.226,
+            "peak_error_us": 5
+          },
+          {
+            "original_seed": {
+              "adjusted": 200,
+              "mean_abs_trim_us": 0.227,
+              "mean_abs_error_us": 1.027,
+              "peak_error_us": 4
+            },
+            "mean_abs_error_us": 1.0473333333333332,
+            "mean_abs_trim_us": 0.24050000000000002,
+            "peak_error_us": 5
+          }
+        ]
+      }
+    },
+    "receiver": {
+      "baseline_sha256": "9154814e33cf6c4de16d00eff4d0a4fe3afeb05cbfa5f95e720b5dae700dd9b4",
+      "hex_sha256": "875158d37216e6917ada8f0d1426a1e0faa57d77cb90cfe65eac9cdd5929735c",
+      "changed_bytes": 13,
+      "staging_cases": 192,
+      "lifecycle": 24,
+      "rf_cases": 88
+    }
+  }
+}

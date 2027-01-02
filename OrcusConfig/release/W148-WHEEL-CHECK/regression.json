@@ -1,0 +1,43 @@
+{
+  "tool": "OrcusWheel148.exe",
+  "exe_sha256": "50a8192f7e4cfb1331551b98b4a59d793b8d6aa5c0284ad66aba98a754d867b7",
+  "app_config_sha256": "aeed7df0440782c4984a495cc8843f84f675400891e85c32da856fe6162ee026",
+  "source_identity_with_W144": {
+    "Check144.cs": "2b5a138c7b1989c7420dfa8e3189ee733d9a6195dd94d93e2401701fed900355",
+    "CueGuard.cs": "d0dfdfe65977f9255a2be602dc5a5d35f3e3cad8a255e9991c208a15abcf997d",
+    "CueSession.cs": "ec1c30f6f184c6600637707eca0331300ffe6eea53915192167238245bb63ef1",
+    "CueSessionTests.cs": "f294bcffba69d1805f18c4b03c8e97c5fc4ec23bef490bb653d29d091edb2af9",
+    "Recovery.cs": "66ffff82e9e86dffc1499b66de16476e1aba8fea50af796c5927a2a1671000d5",
+    "Protocol.cs": "85e50c4c85c5a883bb71fe7542ace8bfe3d05da592a3d8c40142ee41cbc643b5",
+    "WiredGetTransport.cs": "1485ae826352681d0e9c1c4d0c8f784a9f4522c52b76323cd069334795b17faa"
+  },
+  "old_W144_exe_sha256": "d3ca3bdcb9b7852ada02f9cbbf1a27ccee4e404e592653f4b8c768e39f2c3a77",
+  "actual_new_and_old_test_entry_passed": true,
+  "new_W148_assertions": 79696,
+  "all_signed_short_values_decoded": 65536,
+  "complete_synthetic_rounds": 32,
+  "W137_assertions": 3155,
+  "W144_assertions": 11439,
+  "ordinary_recovery_regression_passed": true,
+  "nonshown_layout_smoke": true,
+  "nonshown_initial_previews": [
+    {
+      "size": "900x700",
+      "png_sha256": "e8440f311c304144cb3e14e188560bf2d3fabf246d7c7a186030acec2dea862c"
+    },
+    {
+      "size": "730x570",
+      "png_sha256": "358a642a275745de52616541673cf4c49661701a83b1eca58677d80b6e69fc70"
+    }
+  ],
+  "preview_notes": "Native ComboBox selected text not drawn in hidden preview; default selected items and text verified from controls. No real test window launched.",
+  "privacy": "Foreground only after manual Start. Non-target header only; no individual input storage or log.",
+  "test_fixture_only": true,
+  "physical_device_access": false,
+  "raw_input_registration_in_tests": false,
+  "actual_physical_wheel_count_measured": false,
+  "actual_host_load_at_8k_measured": false,
+  "firmware_modified": false,
+  "flash": false,
+  "sensorlock_verified": false
+}

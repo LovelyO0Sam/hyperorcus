@@ -1,0 +1,4 @@
+block	start	end	size	function_body_bytes	instruction_bytes	other_bytes
+ram	0xe0b1000	0xe0c7d84	93572	74492	74502	19070
+BOOTCOPY_230017a0	0x230017a0	0x230039e0	8768	7598	7598	1170
+BOOTCOPY_230039e0	0x230039e0	0x23005a60	8320	694	694	7626

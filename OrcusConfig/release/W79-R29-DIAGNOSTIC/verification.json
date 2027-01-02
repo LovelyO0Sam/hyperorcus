@@ -1,0 +1,1768 @@
+{
+  "boundary": {
+    "ack_mmio_writes": 0,
+    "cases": 120,
+    "faults": [
+      "expired",
+      "link",
+      "rate",
+      "mode",
+      "external_pending",
+      "companion",
+      "dynamic",
+      "duplicate",
+      "gap"
+    ],
+    "model_only": true,
+    "only_cc3_write": true,
+    "physical_tested": false,
+    "repeated_applied": 8,
+    "scenarios": [
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 0,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 1,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 1,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 1
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 54,
+        "queue": 1,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          0,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          25,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          84,
+          62
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": false,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": false,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      },
+      {
+        "applied": 0,
+        "disconnect": true,
+        "dispatch": true,
+        "dynamic": [
+          124,
+          0
+        ],
+        "n": 2,
+        "phase": 72,
+        "queue": 0,
+        "restored": 0
+      }
+    ]
+  },
+  "diagnostics": {
+    "cases": 7,
+    "model_only": true,
+    "scenarios": [
+      {
+        "attempted": 1,
+        "case": "success",
+        "dynamic": 0,
+        "last_reject": 0,
+        "queued": 1,
+        "votes": 4
+      },
+      {
+        "attempted": 0,
+        "case": "late",
+        "dynamic": 0,
+        "last_reject": 0,
+        "queued": 0,
+        "votes": 4
+      },
+      {
+        "attempted": 1,
+        "case": "link",
+        "dynamic": 0,
+        "last_reject": 2,
+        "queued": 1,
+        "votes": 4
+      },
+      {
+        "attempted": 1,
+        "case": "expired",
+        "dynamic": 0,
+        "last_reject": 3,
+        "queued": 1,
+        "votes": 4
+      },
+      {
+        "attempted": 1,
+        "case": "owner",
+        "dynamic": 0,
+        "last_reject": 4,
+        "queued": 1,
+        "votes": 4
+      },
+      {
+        "attempted": 1,
+        "case": "event",
+        "dynamic": 0,
+        "last_reject": 5,
+        "queued": 1,
+        "votes": 4
+      },
+      {
+        "attempted": 1,
+        "case": "dynamic",
+        "dynamic": 124,
+        "last_reject": 6,
+        "queued": 1,
+        "votes": 4
+      }
+    ]
+  },
+  "full": {
+    "actual_callback_cases": 128,
+    "changed_recipe_abi_cases": 42,
+    "core": {
+      "bytes": 176,
+      "hardware_tested": false,
+      "model_only": true,
+      "native_cases": 645120,
+      "peripheral_accesses": 0
+    },
+    "integration": {
+      "hardware_gates": 9,
+      "model_only": true,
+      "physical_tested": false,
+      "timer_cases": 90
+    },
+    "joint": [
+      432,
+      14
+    ],
+    "leases": 12,
+    "max_normal_stack": 32,
+    "native_rate": [
+      {
+        "compare": 43947,
+        "request_us": 0,
+        "ticks": 154
+      },
+      {
+        "compare": 115,
+        "request_us": 125,
+        "ticks": 8
+      },
+      {
+        "compare": 250,
+        "request_us": 250,
+        "ticks": 4
+      },
+      {
+        "compare": 500,
+        "request_us": 500,
+        "ticks": 2
+      },
+      {
+        "compare": 1000,
+        "request_us": 1000,
+        "ticks": 1
+      }
+    ],
+    "receiver_usb": {
+      "busy_nonempty_instructions_saved": [
+        38
+      ],
+      "direct_cases": 600,
+      "empty_free_extra_instructions": [
+        3
+      ],
+      "interleave_cases": 225,
+      "new_duplicate_final_head_cases": 0,
+      "old_duplicate_final_head_cases": 75,
+      "ordinary_endpoint_cases": 150,
+      "physical_usb_timing": false,
+      "preemption_order_synthetic": true
+    },
+    "ring": [
+      208,
+      208
+    ],
+    "sof": 288,
+    "stock_0742_values_sorted": [
+      20,
+      37,
+      40
+    ],
+    "stock_spi_traces": 96,
+    "targets": {
+      "cases": 100,
+      "model": {
+        "75": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 75
+        },
+        "81": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 81
+        },
+        "87": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 87
+        },
+        "90": {
+          "fault_cases": 256,
+          "lease_ticks": 16384,
+          "max_error_after_40_us": 3.200000000000557,
+          "model_only": true,
+          "phase_cases": 625,
+          "physical_tested": false,
+          "target": 90
+        }
+      },
+      "model_only": true,
+      "physical_tested": false
+    }
+  },
+  "relay": {
+    "cases": 27,
+    "model_only": true
+  }
+}

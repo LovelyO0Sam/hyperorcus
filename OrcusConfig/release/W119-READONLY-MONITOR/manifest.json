@@ -1,0 +1,39 @@
+{
+  "HID_startup_access": false,
+  "compatible_schema": [
+    "0x0112",
+    "0x0118"
+  ],
+  "device_configuration_writes": false,
+  "executable": "OrcusMonitor119.exe",
+  "files": {
+    "FunctionalCheck.cs": "e1009c27f1561826d9ad4af8d58f9cd4ece81a4668fd9a2afa1547c05cbf8afe",
+    "MonitorForm.cs": "bb95012c775cd588203417408fffb87ef9f7e876a49e602eeda47e0fe0be451f",
+    "OrcusMonitor119.exe": "f252d014c2a3b5e850580dafdc38a2cc242e7f1f5b5af869f85e8dae412bac97",
+    "Protocol.cs": "f49ab00f4384321110e81aef4599e5456915eb44721244e2d8d80906f908db0f",
+    "README.md": "4ce848e8e1813f6559f5b31a71b193428b73f169cac2e103094cb0350d5d3e28",
+    "SelfTests.cs": "1a3facf631937bfaa5b592ab9571f9b9a3dddd73b421ab137a07bb6881a33fca",
+    "W112-detail.bin": "1b85b2b11872c572baad29a04823d83ba1bc8f5a26cc66c1b8a1f2eef03bc948",
+    "W112-mock.bin": "ab20e9024f97427ffa44aeb3fa5945b099ecc97e005d18b1f94f06f235590741",
+    "W112-samples.bin": "743e1e6d4e73d740acf2e3761a0d1c04f7ff43955916586492c8047da40c12dc",
+    "W118-detail.bin": "bfe406024b56f3a760d7da334ea07889ff7f65556155b8f8ecc22f97a2f4f05c",
+    "W118-mock.bin": "d5f27569be8231989d638106be8df3655349502e6733beaf77f43d68d19bff6b",
+    "W118-samples.bin": "045f7750bd8e2ae2f7a89eef505a898f486b17a552d0f2090d97b5f77d8660a2",
+    "WiredGetTransport.cs": "9199e41c04eb88e7b14b2e68ac134e011362a37bd22b472824deb934e78c1ad0",
+    "build.ps1": "20e59a07367e3c9148fada3733cbfbc520d97ad57b16711083a360a5cb6928a4",
+    "fixture-preview.png": "c09d10b6795a01f51fa817261e14bbc04d1cc04c346535b13fde6560f210e0ed",
+    "functional-preview.png": "8569272f9d52d2d359a2ac272d2330f5cd6dd2cd0c46f119b06ed5463195269a",
+    "selftest.log": "47b356f67a19c54497efe0bd004ebc533af2904a1233cab3725eb842639dd71d"
+  },
+  "functional_local_test_seconds": 15,
+  "hardware_firmware_generated": false,
+  "max_polls_per_GET": 8,
+  "max_slots": 96,
+  "max_windows": 8,
+  "offline_assertions": 1149,
+  "physical_device_tested": false,
+  "sensorlock_claim": false,
+  "title": "ORCUS Monitor 119, read-only host application only",
+  "update_or_receiver_actions": false,
+  "wired_usb_application": "37B0:0042/MI_02"
+}

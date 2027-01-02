@@ -1,0 +1,7 @@
+radio0 mode0 OK
+radio0 mode1 OK
+radio0 mode2 OK
+radio1 mode0 OK
+radio1 mode1 OK
+radio1 mode2 OK
+PASS producer liveness and pause tracking across lift on all links/modes

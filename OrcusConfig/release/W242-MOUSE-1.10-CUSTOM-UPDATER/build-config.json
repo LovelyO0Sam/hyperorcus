@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W242-MOUSE",
+  "note": "W242 experimental 0x0237. 8 kHz wired and Crystal R45 RF phase reference, motion feedback and checked sensor tuning. Offline tests only. No hardware validation.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W242-LAB\\W242.hex",
+    "label": "W242-R1-SYNC-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W242-R1-SYNC-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

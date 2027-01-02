@@ -1,0 +1,696 @@
+{
+  "lead_settled": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "conflicts": {
+    "crc_cases": 5,
+    "peripheral_writes": 0
+  },
+  "wired_cycles": 8,
+  "radio_faults": [
+    "transport",
+    "lost_slots",
+    "late_compare"
+  ],
+  "runs": [
+    {
+      "simulated_edge": null,
+      "hardware_model": false,
+      "start": 56,
+      "drift": 0,
+      "mode": 2,
+      "slots": 400,
+      "acks": 200,
+      "corrections": 0,
+      "end": 56
+    },
+    {
+      "simulated_edge": null,
+      "hardware_model": false,
+      "start": 56,
+      "drift": 0,
+      "mode": 3,
+      "slots": 400,
+      "acks": 200,
+      "corrections": 7,
+      "end": 63
+    },
+    {
+      "simulated_edge": null,
+      "hardware_model": false,
+      "start": 72,
+      "drift": 0,
+      "mode": 3,
+      "slots": 400,
+      "acks": 200,
+      "corrections": 7,
+      "end": 65
+    },
+    {
+      "simulated_edge": null,
+      "hardware_model": false,
+      "start": 60,
+      "drift": -0.015,
+      "mode": 3,
+      "slots": 600,
+      "acks": 300,
+      "corrections": 12,
+      "end": 63.27
+    },
+    {
+      "simulated_edge": null,
+      "hardware_model": false,
+      "start": 68,
+      "drift": 0.015,
+      "mode": 3,
+      "slots": 600,
+      "acks": 300,
+      "corrections": 12,
+      "end": 64.73
+    },
+    {
+      "simulated_edge": null,
+      "hardware_model": false,
+      "start": 48,
+      "drift": 0,
+      "mode": 40,
+      "slots": 400,
+      "acks": 200,
+      "corrections": 7,
+      "end": 41
+    },
+    {
+      "simulated_edge": null,
+      "hardware_model": false,
+      "start": 88,
+      "drift": 0,
+      "mode": 96,
+      "slots": 400,
+      "acks": 200,
+      "corrections": 7,
+      "end": 95
+    },
+    {
+      "simulated_edge": null,
+      "hardware_model": true,
+      "start": 56,
+      "drift": 0,
+      "mode": 3,
+      "slots": 400,
+      "acks": 100,
+      "corrections": 7,
+      "end": 63
+    },
+    {
+      "simulated_edge": null,
+      "hardware_model": true,
+      "start": 72,
+      "drift": 0,
+      "mode": 3,
+      "slots": 400,
+      "acks": 100,
+      "corrections": 7,
+      "end": 65
+    },
+    {
+      "simulated_edge": 77,
+      "hardware_model": false,
+      "start": 56,
+      "drift": 0,
+      "mode": 16,
+      "slots": 400,
+      "acks": 200,
+      "corrections": 7,
+      "end": 63
+    },
+    {
+      "simulated_edge": 83,
+      "hardware_model": false,
+      "start": 72,
+      "drift": 0,
+      "mode": 16,
+      "slots": 400,
+      "acks": 200,
+      "corrections": 7,
+      "end": 65
+    },
+    {
+      "simulated_edge": 77,
+      "hardware_model": true,
+      "start": 56,
+      "drift": 0,
+      "mode": 16,
+      "slots": 400,
+      "acks": 100,
+      "corrections": 7,
+      "end": 63
+    },
+    {
+      "simulated_edge": 83,
+      "hardware_model": true,
+      "start": 72,
+      "drift": 0,
+      "mode": 16,
+      "slots": 400,
+      "acks": 100,
+      "corrections": 7,
+      "end": 65
+    }
+  ],
+  "ordinary": [
+    {
+      "rate": 16,
+      "epoch": 0,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 16,
+      "epoch": 1,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 32,
+      "epoch": 0,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 32,
+      "epoch": 1,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 64,
+      "epoch": 0,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 64,
+      "epoch": 1,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 128,
+      "epoch": 0,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    },
+    {
+      "rate": 128,
+      "epoch": 1,
+      "ordinary_received": 26,
+      "drops": 25,
+      "duplicate_retries": 25,
+      "wrap_confirmed": true,
+      "reset_wrapper_tested": true,
+      "wrapper_clears_pending": false,
+      "full_hardware_reconnect": false
+    }
+  ],
+  "safety": {
+    "full_sessions": 3,
+    "rejected": 5,
+    "queue_retry": 1,
+    "deferred_fault_restore": 1,
+    "actual_event_dispatch": 1,
+    "bounded_recovery_lockout": 1,
+    "no_sof": 1,
+    "stale_rate": 1,
+    "idle": 1,
+    "lift": 1,
+    "bad_quality": 1,
+    "mode": 1,
+    "remaining_pool_total": 178,
+    "native_worker_and_queue_mocked": true,
+    "physical_timing_measured": false,
+    "hardware_tested": false,
+    "firmware_generated": false
+  },
+  "motion_windows": [
+    {
+      "mode": 13,
+      "cycles": 91,
+      "nominal": 91,
+      "slow": 0,
+      "fast": 0
+    },
+    {
+      "mode": 14,
+      "cycles": 91,
+      "nominal": 91,
+      "slow": 0,
+      "fast": 0
+    },
+    {
+      "mode": 15,
+      "cycles": 91,
+      "nominal": 84,
+      "slow": 5,
+      "fast": 2
+    },
+    {
+      "mode": 16,
+      "cycles": 91,
+      "nominal": 91,
+      "slow": 0,
+      "fast": 0
+    }
+  ],
+  "late_stages_restored": 4,
+  "sof_synthetic": {
+    "frames": 128,
+    "max_simulated_irq_delay_us": 7,
+    "max_estimate_error_us": 0,
+    "peripheral_writes": 0,
+    "full_epoch": true
+  },
+  "stall_recovery": [
+    {
+      "mode": 15,
+      "level": 0,
+      "idle": false,
+      "frames": 16,
+      "auto_restore": true
+    },
+    {
+      "mode": 16,
+      "level": 1,
+      "idle": false,
+      "frames": 16,
+      "auto_restore": true
+    },
+    {
+      "mode": 15,
+      "level": 1,
+      "idle": true,
+      "frames": 20,
+      "auto_restore": false
+    },
+    {
+      "mode": 16,
+      "level": 0,
+      "idle": true,
+      "frames": 20,
+      "auto_restore": false
+    }
+  ],
+  "sof_reacquire": {
+    "invalid_clock_reacquire_cases": 24,
+    "requires_two_valid_nonzero_samples": true,
+    "full_epoch": true
+  },
+  "crc_irq_reacquire": {
+    "invalid_clock_reacquire_cases": 24,
+    "requires_two_valid_nonzero_samples": true
+  },
+  "airtime_and_cascade": {
+    "packet_length_comparison": [
+      {
+        "receiver": "R20",
+        "short_phase": 64,
+        "long_phase": 72
+      },
+      {
+        "receiver": "R24",
+        "short_phase": 48,
+        "long_phase": 48
+      }
+    ],
+    "cascade_gate_cases": 180,
+    "radio_register_writes_by_firmware": 0
+  },
+  "resource_evidence": {
+    "native_allocator": {
+      "routes": {
+        "gpio_grtc": {
+          "allocated_and_restored": 128,
+          "rejected_atomically": 384
+        },
+        "grtc_gpio": {
+          "allocated_and_restored": 184,
+          "rejected_atomically": 328
+        },
+        "gpio_timer": {
+          "allocated_and_restored": 128,
+          "rejected_atomically": 384
+        },
+        "grtc_timer": {
+          "allocated_and_restored": 0,
+          "rejected_atomically": 512
+        }
+      },
+      "case_count": 2048,
+      "peripheral_accesses": 0,
+      "isolated_allocator_collision": [
+        3,
+        3
+      ],
+      "physical_owner_verified": false
+    },
+    "reference_gate": {
+      "shared_core_ambiguity_cases": 3,
+      "unidentifiable_exposure_from_ready": true,
+      "reference_lease_races": 128,
+      "hardware_owner_service_integrated": false
+    }
+  },
+  "address_anchor_offline_only": {
+    "native_address_setup": true,
+    "native_capture_before_channel_release": true,
+    "reconstructed_address_cases": 48,
+    "rejected_cases": 432,
+    "modeled_crc_pairing_cases": 180,
+    "additional_peripheral_writes": 0,
+    "native_hook_differential_cases": 72,
+    "state6_and_crc": {
+      "state6_native_paths": 48,
+      "native_crc_rxmatch_cases": 18
+    },
+    "actual_hardware_tested": false,
+    "firmware_generated": false
+  },
+  "native_same_packet_guard": {
+    "native_fresh_and_retry_cases": 32,
+    "native_crc_to_ack_cases": 64,
+    "hardware_anchor_in_flash": true
+  },
+  "address_capture_guard": {
+    "cases": 448,
+    "additional_capture_task_only": "TIMER020 CAPTURE5 on eligible fresh ACK",
+    "new_dppi_writes": 0,
+    "physical_validation": false
+  },
+  "atomic_epoch_guard": {
+    "old": {
+      "cases": 12,
+      "old_aliases": 12,
+      "word_write_atomic": false,
+      "remaining_modulo_us": 32768
+    },
+    "new": {
+      "cases": 12,
+      "old_aliases": 0,
+      "word_write_atomic": true,
+      "remaining_modulo_us": 8388608
+    },
+    "physical_validation": false
+  },
+  "full_epoch_guard": {
+    "cases": 10,
+    "old_alias_intervals_rejected": 60,
+    "masked_publication_writes": 60,
+    "entry_primask_preserved": true,
+    "native_resets": 10,
+    "full_52bit_time": true,
+    "physical_validation": false
+  },
+  "full_epoch_isolation": {
+    "normal_ring_cases": 5400,
+    "native_pipeline_cases": 48,
+    "retired_absolute_words_written_by_unrelated_paths": 0
+  },
+  "r26_ack_compare": [
+    {
+      "case": "tag",
+      "R25": 106,
+      "R26": 123,
+      "identical_ack": true
+    },
+    {
+      "case": "ordinary",
+      "R25": 71,
+      "R26": 71,
+      "identical_ack": true
+    },
+    {
+      "case": "config",
+      "R25": 42,
+      "R26": 42,
+      "identical_ack": true
+    },
+    {
+      "case": "queue",
+      "R25": 107,
+      "R26": 107,
+      "identical_ack": true
+    },
+    {
+      "case": "retry",
+      "R25": 53,
+      "R26": 53,
+      "identical_ack": true
+    }
+  ],
+  "stationary_recovery_guard": {
+    "stationary_frames": 2304,
+    "resumed_motion_frames": 144,
+    "asserted_motion_no_progress_restore": 2,
+    "hardware_tested": false
+  },
+  "dual_actuator_guard": {
+    "commit_cases": 20,
+    "commit_accepted": 4,
+    "two_sample_reacquire": true,
+    "duplicate_provisional_ignored": true,
+    "stamp_wrap": true,
+    "rf_claim_mask_cases": 4,
+    "exact_16_slot_expiry": true,
+    "hardware_tested": false
+  },
+  "spi_completion_hotpath": {
+    "native_cases": 96,
+    "valid_length_cases": 81,
+    "rejected_length_cases": 15,
+    "additional_thumb_instructions": [
+      9,
+      21,
+      46
+    ],
+    "fault_path_added_instructions": [
+      9
+    ],
+    "aligned_word_copy_retained": true,
+    "hardware_tested": false
+  },
+  "rf_link_loss_guard": {
+    "actual_slot_and_commit_cases": 6,
+    "stale_ack_and_reconnect_cases": 3,
+    "claimed_pulse_preserved": true,
+    "hardware_tested": false
+  },
+  "deadline_guard": {
+    "native_completion_order_cases": 7,
+    "late_valid_sample_once": true,
+    "raw_sum_changing_zero_delta_frames": 64,
+    "constant_both_motion_zero_delta_restore_frames": 16,
+    "optical_frame_counter": false,
+    "hardware_tested": false
+  },
+  "mode_transition": {
+    "native_cases": 56,
+    "valid_mode_exit_reports": 21,
+    "rejected_or_stationary": 35,
+    "duplicate_end_replayed": false,
+    "all_restored": true,
+    "hardware_tested": false
+  },
+  "start_deadline": {
+    "old_99us_starts": true,
+    "new_cases": 63,
+    "normal": [
+      {
+        "mode": 1,
+        "W31_instructions_to_start": 66,
+        "W33_instructions_to_start": 67,
+        "W31_IRQ_to_start": 156,
+        "W33_IRQ_to_start": 154,
+        "old_dummy_writes": 2,
+        "new_dummy_writes": 0
+      },
+      {
+        "mode": 11,
+        "W31_instructions_to_start": 66,
+        "W33_instructions_to_start": 67,
+        "W31_IRQ_to_start": 156,
+        "W33_IRQ_to_start": 154,
+        "old_dummy_writes": 2,
+        "new_dummy_writes": 0
+      },
+      {
+        "mode": 12,
+        "W31_instructions_to_start": 66,
+        "W33_instructions_to_start": 67,
+        "W31_IRQ_to_start": 156,
+        "W33_IRQ_to_start": 154,
+        "old_dummy_writes": 2,
+        "new_dummy_writes": 0
+      },
+      {
+        "mode": 13,
+        "W31_instructions_to_start": 66,
+        "W33_instructions_to_start": 67,
+        "W31_IRQ_to_start": 156,
+        "W33_IRQ_to_start": 154,
+        "old_dummy_writes": 2,
+        "new_dummy_writes": 0
+      },
+      {
+        "mode": 14,
+        "W31_instructions_to_start": 66,
+        "W33_instructions_to_start": 67,
+        "W31_IRQ_to_start": 156,
+        "W33_IRQ_to_start": 154,
+        "old_dummy_writes": 2,
+        "new_dummy_writes": 0
+      },
+      {
+        "mode": 15,
+        "W31_instructions_to_start": 66,
+        "W33_instructions_to_start": 67,
+        "W31_IRQ_to_start": 156,
+        "W33_IRQ_to_start": 154,
+        "old_dummy_writes": 2,
+        "new_dummy_writes": 0
+      },
+      {
+        "mode": 16,
+        "W31_instructions_to_start": 66,
+        "W33_instructions_to_start": 67,
+        "W31_IRQ_to_start": 156,
+        "W33_IRQ_to_start": 154,
+        "old_dummy_writes": 2,
+        "new_dummy_writes": 0
+      }
+    ],
+    "late_or_invalid_start_rejected": 49,
+    "recovered": true,
+    "no_physical_latency_measured": true,
+    "remaining_cpu_irq_tail_not_hardware_trigger": true
+  },
+  "commit_atomic": {
+    "cases": 56,
+    "entry_primask_preserved": true,
+    "competing_configurable_interrupt_deferred": true,
+    "maximum_masked_instruction_count": 31,
+    "physical_mask_duration_measured": false,
+    "hardware_trigger": false
+  },
+  "rf_expiry": {
+    "cases": 18,
+    "expiry_and_phase_stamp_outlier_cancel_old_vote": true,
+    "inflight_preserved": true,
+    "mask_and_cooldown_preserved": true,
+    "two_fresh_references_required": true,
+    "hardware_tested": false
+  },
+  "bank_recovery": {
+    "capture_failure_cases": 104,
+    "automatic_bank0_retries": 52,
+    "capture_isolates_periodic_motion": true,
+    "only_bank_select_writes_when_snapshot_invalid": true,
+    "bounded_lockout_and_recovery": true,
+    "hardware_tested": false
+  },
+  "usb_head_guard": {
+    "direct_cases": 600,
+    "ordinary_endpoint_cases": 150,
+    "interleave_cases": 225,
+    "old_duplicate_final_head_cases": 75,
+    "new_duplicate_final_head_cases": 0,
+    "busy_nonempty_instructions_saved": [
+      38
+    ],
+    "empty_free_extra_instructions": [
+      3
+    ],
+    "physical_usb_timing": false,
+    "preemption_order_synthetic": true
+  },
+  "wired_head_guard": {
+    "direct_cases": 1600,
+    "interleave_cases": 150,
+    "old_duplicate_final_head_cases": 50,
+    "new_duplicate_final_head_cases": 0,
+    "busy_nonempty_instructions_saved": [
+      102
+    ],
+    "empty_free_extra_instructions": [
+      3
+    ],
+    "physical_usb_tested": false,
+    "synthetic_preemption": true
+  },
+  "hardware_model_note": "hardware_model=true denotes the offline-only CRCOK-qualified IRQ timestamp variant, not a hardware DPPI capture. R26 uses no added DPPI channels.",
+  "offline_only_r18c_routes": {
+    "reports": 216,
+    "tx": 5760,
+    "rx": 5400,
+    "pipeline": 48,
+    "instructions_saved_to_first_endpoint": [
+      23,
+      46
+    ],
+    "tagged_motion": 48
+  },
+  "routes": {
+    "reports": 216,
+    "tx": 5760,
+    "rx": 5400,
+    "pipeline": 48,
+    "instructions_saved_to_first_endpoint": [
+      23,
+      46
+    ],
+    "tagged_motion": 48
+  },
+  "recipes": {
+    "spi_cases": 96,
+    "recipe_abi_cases": 42,
+    "downshift_sites": 14
+  }
+}

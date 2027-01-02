@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W246-MOUSE",
+  "note": "W246 0x023B experimental. H20 8K 1.10 mouse only, manual 8 kHz arm. Adaptive recovery assumes retained motion through pause. Offline validation only, no receiver update.",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W246-LAB\\W246.hex",
+    "label": "W246-ADAPTIVE-LAB",
+    "title": "LAMZU ORCUS H20 8K Mouse W246-ADAPTIVE-LAB EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

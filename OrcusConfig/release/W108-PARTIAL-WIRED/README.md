@@ -1,0 +1,3 @@
+# W108 partial-window passive diagnostic
+Noncommercial derivative of Qiye-Theideamaker/ViperV4Pro-OpenConfig.
+Target ORCUS ZERO H20 37B0:0042 only, W107 baseline. No receiver change, no new peripheral writes, no changes to authorization or sensor settings. No autonomous sample loop; 12 read-only slots per explicit request. The exact existing 8-us valid aperture remains. A single incoherent counter delta or >8-us aperture is marked with 62 or 30 respectively; no timestamps or exposure observations may be inferred from invalid slots. GRTC flag and active-state guards still reject the entire request. All invalid slots count as misses. Host never bridges gaps or calls a level transition an exposure edge. DPPI3 remains unverified. This is not SensorLock.

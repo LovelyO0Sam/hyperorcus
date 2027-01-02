@@ -1,0 +1,18 @@
+{
+  "timer130_preserved": true,
+  "timer131_irq": "default handler",
+  "free_mask_cases": 256,
+  "feasible_if_exclusive": 93,
+  "actual_allocation": null,
+  "thumb_bytes": 552,
+  "synthetic_cases": 224,
+  "accepted": 5,
+  "stale_rejections": 10,
+  "hardware": false,
+  "linked_to_W165": false,
+  "delay_limits": [
+    12,
+    108
+  ],
+  "route": "TIMER131 + DPPIC133 + SPIM130 register model, no physical enable"
+}

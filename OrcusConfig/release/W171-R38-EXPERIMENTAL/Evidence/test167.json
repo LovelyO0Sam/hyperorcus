@@ -1,0 +1,13 @@
+{
+  "ordinary": 768,
+  "hard_recovery": 16,
+  "bench_guard": 1,
+  "hw_pages": 5,
+  "bench": 6,
+  "boot_init": 2,
+  "random_state_fallback": 2,
+  "hw_feed": 3,
+  "vector421": "0xe087269",
+  "spi_start": "18f02aba",
+  "sha256": "57a5950c39da1a845fc6ec0e386a37696afc627e3c06163a1c9140246b7b916b"
+}

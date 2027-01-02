@@ -1,0 +1,19 @@
+{
+  "images": {
+    "mouse_cpurad": {
+      "base": "0xe067000",
+      "end": "0xe091ea4",
+      "reset": "0xe075650"
+    },
+    "receiver_cpuapp": {
+      "base": "0xe03a800",
+      "end": "0xe045044",
+      "reset": "0xe03cd34"
+    },
+    "receiver_cpurad": {
+      "base": "0xe0b1000",
+      "end": "0xe0c7d84",
+      "reset": "0xe0b5584"
+    }
+  }
+}

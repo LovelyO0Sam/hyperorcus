@@ -1,0 +1,32 @@
+{
+  "mouse": "W169",
+  "based_on": "W168-fixed",
+  "receiver": "R38 unchanged/optional",
+  "hardware_frame_enabled": false,
+  "hardware_frame_requires_3_dppic133_channels": true,
+  "hardware_tested": false,
+  "exposure_lock": false,
+  "spi_hard_recovery_threshold": 64,
+  "sha256": {
+    "Mouse/W169-CPURAD.hex": "fdd5ac659edb1e460fc34018d23ad059649a0a94746f68dd239bb573ca3a6fd5",
+    "Tools/w167_diag.py": "53f4379f75ec9dba81b40fdd3482c7e7916f1d3166b8267755339b44bf42371f",
+    "Tools/W167Panel.cs": "9e571729c548591d253c3271856a3e8ff474ff258c9dc3fad79846720404e61e",
+    "Tools/W167-windows-forms-README.md": "11ef9ee36a391b154e043aea0968cc68b9551a6dd270d658be68002f8891328a",
+    "Evidence/test167.json": "f1c60f28f47aae4453bac3028ad4045e57c06e99db1d3227a8b65b9592c79d08",
+    "README.md": "ec573674356e5e2ca945da9564dcf1a76ad728e844bcd8aa4beea0c1391a48b2",
+    "RECEIVER-HW-SENSORLOCK.md": "48259b43a7e7966d0b1c2327a653932af26c612858a4e715ad9bc704a76faf86",
+    "BUGFIX-W168.md": "ccf079b6417a7f3413521e01b894679a21240034122513fc28aea18fa214ea2f",
+    "Mouse/ORCUS-H20-W169-MOUSE-ONLY.exe": "306f55ec65c5b9496754322bdc29432a30d234a0c0626dafa58efd40767f51b8",
+    "Evidence/updaters.json": "6e48ee1aebf08e1dcf01d8adb70418675e66d9005da18c785c69994878761aad",
+    "Recovery/ORCUS-H20-W134-FIFO-MOUSE.exe": "351544a2c213d2b4c9c719a487008cd76f7058fc6d5c37f4e5b39008b3fac745",
+    "Recovery/W134-RELEASE.hex": "345e7f4c8359bb689df257109a282a0c5b4edbb2323d905c3e79ef5aeb606620",
+    "Recovery/ORCUS-H20-W165-MOUSE-ONLY.exe": "b7fec7c3e5d19f4d471f934b264021c86dab6b6347e5f39e6bfca2a7a0b4fc83",
+    "Recovery/W165-CPURAD.hex": "9a2212617e7b2d352d21ea7e6c2f8dc8a52f7b4acb1de92ae9fcda0a27d911ee",
+    "Recovery/STOCK-mouse.exe": "03d31c468cb49a7a64c17bce9a2881356aaa1d1a2ef9ce10b0c464ead38ec740",
+    "Recovery/STOCK-receiver.exe": "aceed36ff6bb47a7210c29339d3458bf320eb04d203373fc140f515df6282f02",
+    "Panel/OrcusFactory166.exe": "46a4a42366d6d27e03a80ef75c1e41b144d5568b3ba941119b073e62a0f2479b",
+    "Panel/OrcusFactory166.exe.config": "18e0a5249078b46d13840f35edbe7893aa29a120a75a6857c236e82710f9a445",
+    "Panel/ReadOnly.exe": "7af4f7bc431dea540d273c4a64a23a3d65d70452635cf65513d1f0ba95480757",
+    "Recovery/README.md": "a351a0e39bc95a803ce6b95761bc122ef4a24afabe31051758b5843985c1ff2d"
+  }
+}

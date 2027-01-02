@@ -1,0 +1,192 @@
+{
+  "settings": [
+    {
+      "radio": 0,
+      "start": 91,
+      "gain": 2,
+      "threshold": 24,
+      "votes": 126,
+      "center": 105,
+      "writes": 14
+    },
+    {
+      "radio": 0,
+      "start": 90,
+      "gain": 1,
+      "threshold": 40,
+      "votes": 126,
+      "center": 102,
+      "writes": 15
+    },
+    {
+      "radio": 1,
+      "start": 91,
+      "gain": 2,
+      "threshold": 24,
+      "votes": 126,
+      "center": 105,
+      "writes": 14
+    },
+    {
+      "radio": 1,
+      "start": 90,
+      "gain": 1,
+      "threshold": 40,
+      "votes": 126,
+      "center": 102,
+      "writes": 15
+    }
+  ],
+  "busy": {
+    "attempts": 256,
+    "accepted": 192,
+    "merged": 32,
+    "non1": 64
+  },
+  "profiles": [
+    {
+      "radio": 0,
+      "version": 265,
+      "delay": 0,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 0,
+      "version": 265,
+      "delay": 90,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 0,
+      "version": 265,
+      "delay": 130,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 0,
+      "version": 265,
+      "delay": 160,
+      "interrupts": 256,
+      "votes": 0,
+      "skips": 128,
+      "at_risk": 0
+    },
+    {
+      "radio": 0,
+      "version": 266,
+      "delay": 0,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 0,
+      "version": 266,
+      "delay": 90,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 0,
+      "version": 266,
+      "delay": 130,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 0,
+      "version": 266,
+      "delay": 160,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 1,
+      "version": 265,
+      "delay": 0,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 1,
+      "version": 265,
+      "delay": 90,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 1,
+      "version": 265,
+      "delay": 130,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 1,
+      "version": 265,
+      "delay": 160,
+      "interrupts": 256,
+      "votes": 0,
+      "skips": 128,
+      "at_risk": 0
+    },
+    {
+      "radio": 1,
+      "version": 266,
+      "delay": 0,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 1,
+      "version": 266,
+      "delay": 90,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 1,
+      "version": 266,
+      "delay": 130,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    },
+    {
+      "radio": 1,
+      "version": 266,
+      "delay": 160,
+      "interrupts": 654,
+      "votes": 126,
+      "skips": 0,
+      "at_risk": 0
+    }
+  ]
+}

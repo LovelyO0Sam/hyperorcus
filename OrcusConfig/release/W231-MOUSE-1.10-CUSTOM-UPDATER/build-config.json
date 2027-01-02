@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W231-MOUSE",
+  "note": "W231 仅鼠标 CPURAD，需驱动 1.16 手动接管。交替读取实验仅有线，限时调节读取相位，未验证光学曝光，未实机测试。保留 W230 回退。",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\W231.hex",
+    "label": "W231",
+    "title": "LAMZU ORCUS H20 8K Mouse W231 READ PHASE EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

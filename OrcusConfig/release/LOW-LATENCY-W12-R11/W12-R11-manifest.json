@@ -1,0 +1,93 @@
+{
+  "release": "LOW-LATENCY-W12-R11",
+  "experimental": true,
+  "manual_only": true,
+  "hardware_flash_tested": false,
+  "physical_latency_measured": false,
+  "native_sensorlock": false,
+  "firmware": {
+    "mouse": {
+      "file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "1895a77e8b2ba550526aad8d8443cc45715db3d85e894327e4a9b4a49337b5fe"
+    },
+    "receiver_cpurad": {
+      "file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "sha256": "567b0edc59c7ae88a76518df752a47af93cb70c674ca83529841c39f54b4b315"
+    },
+    "receiver_cpuapp": {
+      "file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1"
+    }
+  },
+  "mouse_installer": {
+    "file": "ORCUS-H20-8K-W12-MOUSE-ONLY.exe",
+    "sha256": "342c9ffe23e6d65666404f9c5d94a44864184faf34e7ea1af71ef528dda411ae",
+    "original": "LAMZU ORCUS H20 8K Mouse 00.00.01.09 Fac 37B0 0042 1 20261018_15_45_21.exe",
+    "original_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c",
+    "app_usb_id": "37B0:0042",
+    "bootloader_usb_id": "37B0:0043",
+    "images_in_order": [
+      "mouse"
+    ]
+  },
+  "receiver_installer": {
+    "file": "CRYSTAL-8K-R11-RECEIVER-ONLY.exe",
+    "sha256": "79fcc7e74a4e68975a6590a27b990635f20941f3f124ac80f4b0922f471b60f0",
+    "original": "LAMZU Crystal 8K Receiver 00.00.01.09 Fac 37B0 0036 2 20261018_15_45_21.exe",
+    "original_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93",
+    "app_usb_id": "37B0:0036",
+    "bootloader_usb_id": "37B0:0037",
+    "images_in_order": [
+      "receiver_cpuapp",
+      "receiver_cpurad"
+    ]
+  },
+  "recoveries": {
+    "w5_mouse": {
+      "sha256": "0d5f400730c96f3796cef7a34434667648b3821de9569b6b2fca7ee356780516"
+    },
+    "r4_receiver": {
+      "sha256": "aa840b4dd147d82b410df1bd2aaa8842dc234fe5c8c7cae3a11d1429f81ec809"
+    },
+    "w11_mouse": {
+      "sha256": "5ab5ef1c7e2a859d5bf5f2b0f85bbfa4f7cf3647d05536782e3f6bb3785f70a2"
+    },
+    "r10_receiver": {
+      "sha256": "ebe8a0a0c8c3103209b10b24ddd28f19478fd78fd56ec5d9a5cd148db246b208"
+    }
+  },
+  "validation": {
+    "mouse": {
+      "baseline_sha256": "24eba7366f7bd2918331a56e4de5fafe29f2a02f6079b33cadfbd7ce08d0a652",
+      "hex_sha256": "1895a77e8b2ba550526aad8d8443cc45715db3d85e894327e4a9b4a49337b5fe",
+      "changed_bytes": 72,
+      "queue_cases": 5760,
+      "fixed_copy_instructions_saved": 23
+    },
+    "receiver": {
+      "baseline_sha256": "aa5cc3ad23887c6db2cf5273bc6c6f74aa01ea3c4133a97a9ab94fc2420c9d50",
+      "hex_sha256": "567b0edc59c7ae88a76518df752a47af93cb70c674ca83529841c39f54b4b315",
+      "changed_bytes": 118,
+      "queue_cases": 5400,
+      "fixed_copy_instructions_saved": 53,
+      "rf_cases": 88
+    },
+    "pipeline": {
+      "cases_per_pair": 48,
+      "pairs": 4,
+      "simulated_boundaries": [
+        "RF transfer",
+        "scheduler notification",
+        "USB class endpoint"
+      ],
+      "tx_instructions_saved": [
+        31,
+        51
+      ],
+      "rx_instructions_saved": [
+        53,
+        106
+      ]
+    }
+  }
+}

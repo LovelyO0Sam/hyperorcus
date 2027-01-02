@@ -1,0 +1,82 @@
+[
+  {
+    "radio": 0,
+    "adaptive": false,
+    "phase": 0,
+    "min_ticks": 279,
+    "max_instructions_to_publish": 253,
+    "nominal_cpu_cycles": 5580
+  },
+  {
+    "radio": 1,
+    "adaptive": false,
+    "phase": 0,
+    "min_ticks": 279,
+    "max_instructions_to_publish": 253,
+    "nominal_cpu_cycles": 5580
+  },
+  {
+    "radio": 0,
+    "adaptive": true,
+    "phase": 0,
+    "min_ticks": 231,
+    "max_instructions_to_publish": 331,
+    "nominal_cpu_cycles": 4620
+  },
+  {
+    "radio": 0,
+    "adaptive": true,
+    "phase": 1,
+    "min_ticks": 235,
+    "max_instructions_to_publish": 178,
+    "nominal_cpu_cycles": 4700
+  },
+  {
+    "radio": 0,
+    "adaptive": true,
+    "phase": 2,
+    "min_ticks": 195,
+    "max_instructions_to_publish": 182,
+    "nominal_cpu_cycles": 3900
+  },
+  {
+    "radio": 0,
+    "adaptive": true,
+    "phase": 3,
+    "min_ticks": 158,
+    "max_instructions_to_publish": 200,
+    "nominal_cpu_cycles": 3160
+  },
+  {
+    "radio": 1,
+    "adaptive": true,
+    "phase": 0,
+    "min_ticks": 231,
+    "max_instructions_to_publish": 331,
+    "nominal_cpu_cycles": 4620
+  },
+  {
+    "radio": 1,
+    "adaptive": true,
+    "phase": 1,
+    "min_ticks": 235,
+    "max_instructions_to_publish": 178,
+    "nominal_cpu_cycles": 4700
+  },
+  {
+    "radio": 1,
+    "adaptive": true,
+    "phase": 2,
+    "min_ticks": 195,
+    "max_instructions_to_publish": 182,
+    "nominal_cpu_cycles": 3900
+  },
+  {
+    "radio": 1,
+    "adaptive": true,
+    "phase": 3,
+    "min_ticks": 158,
+    "max_instructions_to_publish": 200,
+    "nominal_cpu_cycles": 3160
+  }
+]

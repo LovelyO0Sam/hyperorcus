@@ -1,0 +1,88 @@
+--- a/w167_diag.py
++++ b/w167_diag.py
+@@ -173,11 +173,22 @@
+                 reason=f'{GUARDS[code-0x20]} observed=0x{read(m,4)[9]:08X}'
+             raise Rejected(f"{exc}, {reason}, mode={state['mode']} status={state['status']} phase={state['phase']}") from exc
+ 
+-def interval(start,finish,dt):
+-    delta={k:(finish[k]-start[k])&0xffffffff for k in ('frames','decoded','callbacks','errors')}
+-    delta.update(seconds=round(dt,6),estimated_frame_hz=round(delta['frames']/dt,1),
+-                 rejected_reads=delta['frames']-delta['decoded']+start['pending']-finish['pending'])
+-    return delta
++def interval(start,finish,dt):
++    if not 0 < dt < float('inf'):
++        raise ValueError('invalid elapsed time')
++    keys=('frames','decoded','callbacks','errors')
++    for k in keys:
++        if any(type(s[k]) is not int or not 0<=s[k]<=0xffffffff for s in (start,finish)):
++            raise ValueError(f'invalid counter {k}')
++        if finish[k]<start[k]:
++            raise RuntimeError(f'inconclusive: counter {k} decreased (reset or wrap)')
++    delta={k:finish[k]-start[k] for k in keys}
++    residual=delta['frames']-delta['decoded']+start['pending']-finish['pending']
++    delta.update(seconds=round(dt,6),estimated_frame_hz=round(delta['frames']/dt,1),
++                 pending_accounted_residual=residual,
++                 rejected_reads=None, counter_epoch_verified=False,
++                 usb_rate_verified=False, exposure_lock_verified=False)
++    return delta
+ 
+ def wait_active(m,timeout=20):
+     st=stats(m)
+@@ -190,25 +201,38 @@
+         time.sleep(.25);st=stats(m)
+     return st
+ 
+-def monitor(m,seconds):
+-    if not 1<=seconds<=86400:raise ValueError('seconds must be 1..86400')
+-    wait_active(m)
+-    t0=time.perf_counter()
+-    start=stats(m)
+-    t0=(t0+time.perf_counter())/2
+-    if start['mode']!=3:raise RuntimeError('SensorLock inactive, check stats')
+-    prev=start
+-    while True:
+-        remain=seconds-(time.perf_counter()-t0)
+-        if remain<=0:break
+-        time.sleep(min(1,remain))
+-        t1=time.perf_counter()
+-        finish=stats(m)
+-        t1=(t1+time.perf_counter())/2
+-        if finish['mode']!=3 or finish['frames']==prev['frames'] or finish['callbacks']==prev['callbacks']:
+-            raise RuntimeError(f'no progress or mode changed: {finish}')
+-        prev=finish
+-    return dict(interval=interval(start,finish,t1-t0),start=start,finish=finish,kept_active=True)
++def monitor(m,seconds):
++    if not 1<=seconds<=86400:raise ValueError('seconds must be 1..86400')
++    wait_active(m)
++    def sample():
++        lo=time.perf_counter()
++        state=stats(m)
++        hi=time.perf_counter()
++        if hi<lo or state['mode']!=3:raise RuntimeError('inactive or invalid clock')
++        return lo,hi,state
++    first=sample()
++    prev=first
++    deadline=(first[0]+first[1])/2+seconds
++    count=1
++    while True:
++        remain=deadline-time.perf_counter()
++        if remain>0: time.sleep(min(1,remain))
++        last=sample()
++        if last[0]<prev[1]:raise RuntimeError('inconclusive: overlapping read windows')
++        dt=(last[0]+last[1]-prev[0]-prev[1])/2
++        step=interval(prev[2],last[2],dt)
++        if step['frames']==0 or step['callbacks']==0:
++            raise RuntimeError('no observed frame or callback progress')
++        count+=1
++        prev=last
++        if last[1]>=deadline:break
++    lo=last[0]-first[1]
++    hi=last[1]-first[0]
++    if lo<=0:raise RuntimeError('inconclusive: endpoint time windows overlap')
++    dt=(last[0]+last[1]-first[0]-first[1])/2
++    result=interval(first[2],last[2],dt)
++    result['frame_hz_bounds']=[result['frames']/hi,result['frames']/lo]
++    return dict(interval=result,start=first[2],finish=last[2],kept_active=True,samples=count)
+ 
+ def compare(m):
+     before=snapshot(m)

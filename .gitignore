@@ -1,6 +1,5 @@
 # Local build, staging and release outputs
-OrcusConfig/bin/
-OrcusConfig/release/
+OrcusConfig/bin/env/
 
 # Python bytecode / local environments
 __pycache__/

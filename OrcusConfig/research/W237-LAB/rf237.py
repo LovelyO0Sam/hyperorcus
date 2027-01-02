@@ -35,7 +35,7 @@ def parse(a, q):
     if a[4] != 58:
         return
     schema = struct.unpack_from('<H', a, 15)[0]
-    if schema not in (0x230, 0x231, 0x232, 0x233, 0x234, 0x235):
+    if not 0x230 <= schema <= 0x251:
         raise RuntimeError(hex(schema))
     return schema, struct.unpack_from('<12I', a, 17)
 
@@ -152,16 +152,36 @@ def run(seconds, out=None):
         start = time.monotonic()
         while True:
             # W240 dropped page 7: its quick probe logs page 8 only.
-            s, v = read(h, 8 if schema == 0x235 else 7)
+            s, v = read(h, 8 if schema >= 0x235 else 7)
             assert s == schema
             t = time.monotonic() - start
-            if schema == 0x235:
+            if schema >= 0x235:
                 p8 = parse8_240(v)
+                if schema>=0x238:
+                    p8.update(gate=bool(v[0]&0x8000),phase_us=(v[0]>>8)&127,releases=v[7])
                 r = dict(t=round(t, 4), mode=p8['mode'], reads=p8['reads'],
                          seq=v[9] & 255, src=v[9] >> 8 & 255,
                          pending=v[9] >> 16 & 255, phase=v[9] >> 24,
                          accepted=p8['accepted'], hit=p8['hit'], miss=p8['miss'],
                          legacy=p8['legacy'], high_dpi=p8['high_dpi'], raw=v)
+                if schema>=0x238:
+                    r.update(gate=p8['gate'],target=p8['phase_us'])
+                    if schema>=0x240 and v[0]&0x800000:
+                        r.update(adaptive=True,early=v[7],late=v[4],u=v[8]&255,
+                                 center=(v[8]>>8)&255,markers=[v[8]>>16&255,v[8]>>24],decoded=v[10])
+                        if schema>=0x244:
+                            r.pop("markers")
+                            r["deadline_skips"]=v[8]>>16
+                    elif schema>=0x23f:
+                        r.update(adaptive=bool(v[0]&0x800000),releases=v[7],
+                                 scheduled=v[8]&255,free_reads=v[4],decoded=v[10])
+                    elif schema>=0x239 and v[0]&0x800000:
+                        r.update(adaptive=True,pauses=v[7],window_us=v[8]&255,
+                                 search_held=bool(v[8]&0xff0000),base=v[0]>>16&127)
+                        if schema in (0x23b,0x23c,0x23d,0x23e,0x23f,0x240,0x241,0x242,0x243,0x244):
+                            r.update(fallback_us=v[8]>>24,hold_runs=(v[8]>>16)&255)
+                    else:
+                        r.update(releases=v[7])
             else:
                 p7 = parse7(v, schema == 0x233)
                 r = dict(t=round(t, 4), mode=(base_mode if schema == 0x233 else v[0] & 255),

@@ -1,0 +1,554 @@
+[
+  {
+    "radio": 0,
+    "gain": 1,
+    "change_at": 91,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 1109,
+        "extra_start": 1109,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 574,
+        "extra_start": 618,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 2,
+    "change_at": 91,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 271,
+        "extra_start": 391,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 239,
+        "extra_start": 263,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 1,
+    "change_at": 278,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 922,
+        "extra_start": 922,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 387,
+        "extra_start": 432,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 2,
+    "change_at": 278,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 84,
+        "extra_start": 204,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 52,
+        "extra_start": 76,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 1,
+    "change_at": 451,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 749,
+        "extra_start": 749,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 212,
+        "extra_start": 259,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 2,
+    "change_at": 451,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 232,
+        "extra_start": 352,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 200,
+        "extra_start": 224,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 1,
+    "change_at": 703,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 497,
+        "extra_start": 497,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 497,
+        "extra_start": 497,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 2,
+    "change_at": 703,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 301,
+        "extra_start": 421,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 5,
+        "multi": 269,
+        "extra_start": 293,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 1,
+    "change_at": 892,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 308,
+        "extra_start": 308,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 308,
+        "extra_start": 308,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 2,
+    "change_at": 892,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 112,
+        "extra_start": 232,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 5,
+        "multi": 80,
+        "extra_start": 104,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 1,
+    "change_at": 1073,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 127,
+        "extra_start": 127,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 127,
+        "extra_start": 127,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 0,
+    "gain": 2,
+    "change_at": 1073,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 5,
+        "multi": 127,
+        "extra_start": 127,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 5,
+        "multi": 127,
+        "extra_start": 127,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 1,
+    "change_at": 91,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 1109,
+        "extra_start": 1109,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 574,
+        "extra_start": 618,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 2,
+    "change_at": 91,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 271,
+        "extra_start": 391,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 239,
+        "extra_start": 263,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 1,
+    "change_at": 278,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 922,
+        "extra_start": 922,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 387,
+        "extra_start": 432,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 2,
+    "change_at": 278,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 84,
+        "extra_start": 204,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 52,
+        "extra_start": 76,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 1,
+    "change_at": 451,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 749,
+        "extra_start": 749,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 212,
+        "extra_start": 259,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 2,
+    "change_at": 451,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 232,
+        "extra_start": 352,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 200,
+        "extra_start": 224,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 1,
+    "change_at": 703,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 497,
+        "extra_start": 497,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 497,
+        "extra_start": 497,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 2,
+    "change_at": 703,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 301,
+        "extra_start": 421,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 5,
+        "multi": 269,
+        "extra_start": 293,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 1,
+    "change_at": 892,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 308,
+        "extra_start": 308,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 308,
+        "extra_start": 308,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 2,
+    "change_at": 892,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 4,
+        "multi": 112,
+        "extra_start": 232,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 5,
+        "multi": 80,
+        "extra_start": 104,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 1,
+    "change_at": 1073,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 2,
+        "multi": 127,
+        "extra_start": 127,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 3,
+        "multi": 127,
+        "extra_start": 127,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  },
+  {
+    "radio": 1,
+    "gain": 2,
+    "change_at": 1073,
+    "pair": [
+      {
+        "n": 1200,
+        "empty": 5,
+        "multi": 127,
+        "extra_start": 127,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      },
+      {
+        "n": 1200,
+        "empty": 5,
+        "multi": 127,
+        "extra_start": 127,
+        "max_end_error_us": 27.0,
+        "min_pause_to_read_ticks": 42
+      }
+    ]
+  }
+]

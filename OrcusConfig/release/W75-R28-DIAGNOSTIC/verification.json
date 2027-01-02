@@ -1,0 +1,53 @@
+{
+  "actual_native_ack_samples": 255,
+  "endpoint_old_new_equal": true,
+  "layout": {
+    "edits": [
+      [
+        "0xe0c5718",
+        208
+      ],
+      [
+        "0xe0c5a38",
+        88
+      ],
+      [
+        "0xe0c5b36",
+        62
+      ],
+      [
+        "0xe0c4b8c",
+        80
+      ],
+      [
+        "0xe0b2f72",
+        4
+      ]
+    ],
+    "host": 235689856,
+    "rec": 587216716,
+    "tag": 587215928
+  },
+  "mmio_accesses_actual": 0,
+  "mouseless_receiver_retention_modeled": true,
+  "native_worker_cases": 6,
+  "ordinary_acknowledged": 208,
+  "physical_tested": false,
+  "request_guard_and_sof_cases": 126,
+  "stock_group0_reads": 6,
+  "usb_head": {
+    "busy_nonempty_instructions_saved": [
+      38
+    ],
+    "direct_cases": 600,
+    "empty_free_extra_instructions": [
+      3
+    ],
+    "interleave_cases": 225,
+    "new_duplicate_final_head_cases": 0,
+    "old_duplicate_final_head_cases": 75,
+    "ordinary_endpoint_cases": 150,
+    "physical_usb_timing": false,
+    "preemption_order_synthetic": true
+  }
+}

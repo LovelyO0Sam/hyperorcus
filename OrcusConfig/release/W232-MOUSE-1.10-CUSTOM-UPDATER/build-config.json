@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "label": "W232-MOUSE",
+  "note": "W232 仅鼠标 CPURAD，驱动 1.17 手动接管。有线 8K 第二次事务时序实验，未实机验证，未证实曝光控制。保留 W231 回退。",
+  "mouse": {
+    "path": "D:\\code\\ViperV4Pro-OpenConfig\\OrcusConfig\\research\\W225-LAB\\W232.hex",
+    "label": "W232",
+    "title": "LAMZU ORCUS H20 8K Mouse W232 TIMING EXPERIMENTAL UPDATER"
+  },
+  "receiver": null
+}

@@ -1,0 +1,97 @@
+{
+  "model_only": true,
+  "hardware_tested": false,
+  "case_count": 10,
+  "cases": [
+    {
+      "length": 6,
+      "synthetic_age": 0,
+      "accepted": true,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    },
+    {
+      "length": 6,
+      "synthetic_age": 2,
+      "accepted": true,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    },
+    {
+      "length": 6,
+      "synthetic_age": 8,
+      "accepted": true,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    },
+    {
+      "length": 6,
+      "synthetic_age": 124,
+      "accepted": true,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    },
+    {
+      "length": 6,
+      "synthetic_age": 125,
+      "accepted": false,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    },
+    {
+      "length": 8,
+      "synthetic_age": 0,
+      "accepted": true,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    },
+    {
+      "length": 8,
+      "synthetic_age": 2,
+      "accepted": true,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    },
+    {
+      "length": 8,
+      "synthetic_age": 8,
+      "accepted": true,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    },
+    {
+      "length": 8,
+      "synthetic_age": 124,
+      "accepted": true,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    },
+    {
+      "length": 8,
+      "synthetic_age": 125,
+      "accepted": false,
+      "busy_at_callback": 1,
+      "busy_at_clear_instruction": 1,
+      "busy_after": 0,
+      "duplicate_count_unchanged": true
+    }
+  ]
+}

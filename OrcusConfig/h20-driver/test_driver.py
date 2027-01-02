@@ -12,7 +12,37 @@ $ErrorActionPreference='Stop'
 $asm=[Reflection.Assembly]::LoadFile((Resolve-Path .\OrcusH20Config.exe).Path)
 $type=$asm.GetType('OrcusH20Config.RadioPair')
 """
-    if '--w240' in sys.argv:
+    if '--w269' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W269.exe')
+    elif '--w266' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W266.exe')
+    elif '--w264' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W264.exe')
+    elif '--w263' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W263.exe')
+    elif '--w258' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W258.exe')
+    elif '--w257' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W257.exe')
+    elif '--w256' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W256.exe')
+    elif '--w248' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W248.exe')
+    elif '--w247' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W247.exe')
+    elif '--w246' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W246.exe')
+    elif '--w245' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W245.exe')
+    elif '--w244' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W244.exe')
+    elif '--w243' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W243.exe')
+    elif '--w242' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W242.exe')
+    elif '--w241' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W241.exe')
+    elif '--w240' in sys.argv:
         header=header.replace('OrcusH20Config.exe','OrcusH20Config-W240-1.24.exe')
     elif '--w239fix' in sys.argv:
         header=header.replace('OrcusH20Config.exe','OrcusH20Config-W239-1.23.exe')
@@ -115,7 +145,7 @@ try {
 """)
 print('PASS unavailable HID, offline demo, 4K guard and W227 timing preset')
 
-if any(x in sys.argv for x in ('--w228','--w229','--w230','--w231','--w232','--w233','--w237','--w238','--w239','--w239fix','--w240')):
+if any(x in sys.argv for x in ('--w228','--w229','--w230','--w231','--w232','--w233','--w237','--w238','--w239','--w239fix','--w240','--w241','--w242','--w243','--w244','--w245','--w246','--w247','--w248')):
     # Relayed page-8 SET must declare 16 bytes; wired/GET keep 8. The W228
     # legacy EXE predates this framing and has no DiagRequest method.
     ps(r"""

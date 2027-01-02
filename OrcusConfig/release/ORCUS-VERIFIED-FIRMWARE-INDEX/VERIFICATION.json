@@ -1,0 +1,74 @@
+{
+  "checksum_manifests": 9,
+  "current_device_access": false,
+  "excluded": {
+    "file": "W88-R38-DIAGNOSTIC/CRYSTAL-8K-R38-RECEIVER-ONLY.exe",
+    "reason": "model_only; original manifest hardware_tested=false; not recommended as verified receiver",
+    "sha256": "a8d59e2754f4683492038bd2ac345ab80227dcd8521f3629e890074126940e15"
+  },
+  "file_count": 150,
+  "firmware_generated": false,
+  "historical_evidence_hashes": {
+    "W131-LAB/HARDWARE-RESULT.md": "b5b21dcb1f670c5259fe1a17b998c4f74f722817119036cd7f8e81e17bf335ba",
+    "W131-LAB/installed.log": "8a04aa7a76417cf1f0b1add135d8fb1b914cd6a5f65faa5ebf168ece33727212",
+    "W134-LAB/HARDWARE-RESULT.md": "9e8c018f001527135dac1fc3f7bcac40c61b362072735c7d06cc9a5f2df07e9c",
+    "W134-LAB/installed.log": "8b9686419daff64ccfb1b957abdfbc20d76dc3b6ea1ca5841553834ff72ff5a7",
+    "W134-LAB/motion.json": "fa754ca24945b5f5ba6e854b18a993a5a48824eccb063b60c734c8d28ed5b2a0",
+    "W134-LAB/usb.json": "0f5cddfbc67de43e663d9c8c6267cc8375587abdf87cef69e819462d8234cc60",
+    "W158-LAB/REPORT.md": "16b2e7906d2899bb08d78d060312444a7bf3354c48df2afc7d335de9c88fa517",
+    "W81-R31-FAST-DIAG-LAB/postflash-mouse-final.csv": "ea44b99cbbe05c5cc719ec126169ad1e59c8bb90a107583030bd6bf664f943fd",
+    "W81-R31-FAST-DIAG-LAB/postflash-receiver.csv": "78fdbd56f6bfdaf8f4dab7feb4d29d068a736132f754316f341001969081ddca",
+    "W81-R31-FAST-DIAG-LAB/wireless-batch.csv": "a9023335a8b43fd506ca26996d9044a805f38b6a82295b64d9b40d086463d86b",
+    "W81-R31-FAST-DIAG-LAB/wireless-postflight.csv": "db031e7c9e1d3fc29d18fd130c1885c1dcaec38c8a0018f27e5f2cf889d84015"
+  },
+  "messages": [
+    "FILES MATCH: W134-FIFO-WIRED (29 files + pinned SHA256SUMS.txt)",
+    "FILES MATCH: W134-RECOVERY (7 files + pinned SHA256SUMS.txt)",
+    "FILES MATCH: W131-PEEK16-WIRED (29 files + pinned SHA256SUMS.txt)",
+    "FILES MATCH: W137-INPUT-CHECK (9 files + pinned SHA256SUMS.txt)",
+    "FILES MATCH: W140-FACTORY-WIRED (21 files + pinned SHA256SUMS.txt)",
+    "VERSIONS MATCH: W134 mouse, W131 rollback + stock mouse fallback; W137 checker and W140 panel/config.",
+    "FILES MATCH: W81-R31-DIAGNOSTIC (15 files + pinned SHA256SUMS.txt)",
+    "FILES MATCH: W81-R31-RECOVERY (5 files + pinned SHA256SUMS.txt)",
+    "FILES MATCH: W80-R30-DIAGNOSTIC (11 files + pinned SHA256SUMS.txt)",
+    "FILES MATCH: W88-R38-DIAGNOSTIC (24 files + pinned SHA256SUMS.txt)",
+    "MATCH: historical W134 installation readback (0x0134, 8000 Hz), W131 rollback evidence, old W81/R31 lab logs; no current device query.",
+    "PASS FILE SET: 150 packaged files + 9 pinned checksum manifests; 11 historical evidence file hashes.",
+    "No file changed or updater executed. R31 is historical only; R38 is excluded experimental. No present receiver version, platform signature, wireless combination, hardware latency or brick-safety certification."
+  ],
+  "mouse": {
+    "app_id": "37B0:0042",
+    "file": "W134-FIFO-WIRED/ORCUS-H20-W134-FIFO-MOUSE.exe",
+    "hardware_record": "2026-12-28 09:18 UTC+8 installed/readback 0x0134, 8000 Hz",
+    "prior_offline_ordinary": {
+      "input": 576,
+      "late": 192,
+      "nested": 6,
+      "wake": 64
+    },
+    "sha256": "351544a2c213d2b4c9c719a487008cd76f7058fc6d5c37f4e5b39008b3fac745"
+  },
+  "mouse_recovery": {
+    "file": "W134-RECOVERY/ORCUS-H20-W131-PEEK16-MOUSE.exe",
+    "sha256": "4d02efd9e9410393be0d37ae2f849d13fcbdb2c389dd75f3c549f2751707308d",
+    "stock": "W134-RECOVERY/STOCK-mouse.exe",
+    "stock_sha256": "bb2116c25eef415b22a2e9c5104b26c71b52c637d8933ae74a3f81c4a525059c"
+  },
+  "package_is_existing_file_index": true,
+  "receiver_historical": {
+    "app_id": "37B0:0036",
+    "bootloader_id": "37B0:0037",
+    "current_installed_version": "unknown",
+    "file": "W81-R31-DIAGNOSTIC/CRYSTAL-8K-R31-RECEIVER-ONLY.exe",
+    "hardware_combination_W134_R31": "not established",
+    "historical_W81_R31_trial_groups": 18,
+    "sha256": "5abde64a6af6bd92716e4c372974ed29f858d2e4ad10ab5c8c141f0fd0c8cf21"
+  },
+  "receiver_recovery": {
+    "file": "W81-R31-RECOVERY/CRYSTAL-8K-R30-RECEIVER-ONLY.exe",
+    "sha256": "96235dd2ea65ccbcbc5a6e7e840b44e67c0e2809b2b91e9bc2a03f67636099d4",
+    "stock": "W81-R31-RECOVERY/STOCK-receiver.exe",
+    "stock_sha256": "7df3f49778a5bc0a0290b6686222636931570a3a5c85e0bfd246d40ff10f8a93"
+  },
+  "updater_executed": false
+}

@@ -1,0 +1,122 @@
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void FUN_0e08a440(undefined4 *param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  byte bVar1;
+  undefined1 uVar2;
+  char cVar3;
+  int *piVar4;
+  int iVar5;
+  undefined1 *puVar6;
+  uint uVar7;
+  undefined4 uVar8;
+  int unaff_r4;
+  int iVar9;
+  int unaff_r5;
+  int iVar10;
+  int unaff_r6;
+  int iVar11;
+  int iVar12;
+  int unaff_r7;
+  uint uVar13;
+  code *UNRECOVERED_JUMPTABLE;
+  
+  param_1 = (undefined4 *)*param_1;
+  *(int *)(unaff_r5 + 0x44) = param_2;
+  *(int *)(param_4 + 0x44) = unaff_r7;
+  uVar2 = (undefined1)unaff_r5;
+  *(undefined1 *)(unaff_r4 + 0x19) = uVar2;
+  param_1 = (undefined4 *)*param_1;
+  *(int *)(unaff_r5 + 0x44) = param_2;
+  param_1 = (undefined4 *)*param_1;
+  *(int *)(unaff_r5 + 0x44) = param_2;
+  *(int *)(param_4 + 0x44) = unaff_r7;
+  *(undefined1 *)(unaff_r4 + 0x19) = uVar2;
+  piVar4 = (int *)*param_1;
+  *(int *)(unaff_r5 + 0x44) = param_2 + 0x5f;
+  iVar5 = *piVar4;
+  *(int *)(unaff_r5 + 0x44) = param_2 + 0xbe;
+  *(int *)(param_4 + 0x44) = unaff_r7;
+  *(undefined1 *)(unaff_r4 + 0x19) = uVar2;
+  iVar5 = *(int *)(iVar5 + 0x5f);
+  *(int *)(unaff_r5 + 0x44) = param_2 + 0xbe;
+  cVar3 = (char)iVar5 + '_';
+  *(char *)(iVar5 + 0x73) = cVar3;
+  *(int *)(unaff_r6 + 0x24) = param_4;
+  *(char *)(unaff_r5 + 0xd) = cVar3;
+  *(int *)(iVar5 + 0x95) = iVar5 + 0x85;
+  *(int *)(unaff_r4 + 0x34) = unaff_r4;
+  *(char *)(unaff_r5 + 0xd) = (char)unaff_r6;
+  iVar11 = *(int *)(unaff_r4 + 0x44);
+  *(int *)(unaff_r6 + 0x92) = unaff_r6 + 0x32;
+  iVar5 = *(int *)(unaff_r5 + 0x44);
+  iVar12 = iVar11 + 0x31;
+  iVar10 = unaff_r5 * 2;
+  *(int *)(iVar10 + 100) = unaff_r6 + 0x32;
+  puVar6 = *(undefined1 **)(*(int *)(unaff_r7 + 0x74) + 0x40);
+  *(int *)(iVar5 + 0x34) = iVar12;
+  iVar9 = *(int *)(iVar10 + 0x34);
+  *puVar6 = (char)puVar6;
+  *(char *)(iVar10 + 9) = (char)iVar10;
+  *(undefined1 **)(puVar6 + 0x54) = puVar6;
+  *(undefined1 **)(puVar6 + 0x100) = puVar6 + 0x90;
+  *(int *)(*(int *)(iVar11 + 0x45) + 0xa0) = *(int *)(iVar11 + 0x45) + 0x30;
+  iVar5 = *(int *)(iVar11 + 0x45);
+  *(int *)(iVar9 * 2 + 0x30) = iVar5;
+  *(int *)(iVar5 + 0xa0) = iVar5 + 0x30;
+  *(int *)(*(int *)(iVar11 + 0x45) + 0xa0) = *(int *)(iVar11 + 0x45) + 0x30;
+  *(int *)(*(int *)(iVar11 + 0x45) + 0xa0) = *(int *)(iVar11 + 0x45) + 0x30;
+  *(int *)(iVar10 + 0x24) = iVar9 + 0x38;
+  bVar1 = *(byte *)(iVar10 + 1);
+  uVar13 = (uint)bVar1;
+  *(int *)(iVar10 + 0x14) = iVar10;
+  *(undefined4 *)(uVar13 + 0x20) = *(undefined4 *)(iVar10 + 0x44);
+  *(int *)(iVar10 + 0x14) = iVar10;
+  *(undefined4 *)(uVar13 + 0x10) = *(undefined4 *)(iVar10 + 0x44);
+  *(int *)(iVar10 + 0x14) = iVar10;
+  uVar7 = *(int *)(iVar10 + 0x44) - 0x39U >> 4;
+  *(byte *)(*(int *)(iVar10 + 0x44) + -0x2d) = bVar1;
+  *(int *)(iVar10 + 0x14) = iVar10;
+  uVar8 = *(undefined4 *)(iVar10 + 100);
+  *(char *)(uVar7 + 0xc) = (char)uVar7;
+  *(undefined4 *)(*(int *)(iVar10 + 0x74) + 0x34) = uVar8;
+  iVar9 = *(int *)(iVar11 + 0x45);
+  *(int *)(iVar11 + 0x85) = iVar12;
+  *(uint *)(uVar7 + 0x60) = uVar7;
+  *(char *)(iVar9 + 0xd) = (char)uVar8;
+  *(int *)(iVar10 + 0x14) = iVar10;
+  iVar5 = *(int *)(iVar10 + 100);
+  *(uint *)(uVar7 + 0x60) = uVar7;
+  *(char *)(iVar9 + 0xd) = (char)iVar5;
+  *(int *)(iVar9 + 0x34) = iVar5;
+  iVar9 = *(int *)(iVar11 + 0x45);
+  *(int *)(iVar11 + 0x85) = iVar12;
+  *(uint *)(uVar7 + 0x60) = uVar7;
+  *(char *)(iVar9 + 0xd) = (char)(iVar5 + 0x2d);
+  *(int *)(iVar9 + 0x34) = iVar5 + 0x2d;
+  iVar9 = *(int *)(iVar11 + 0x45);
+  *(int *)(iVar11 + 0x85) = iVar12;
+  iVar5 = (uVar7 + 0x2d) * 0x10000;
+  *(int *)(iVar11 + 0x45) = iVar5;
+  *(byte *)(iVar9 + 9) = bVar1;
+  *(byte *)(iVar10 + 0x15) = bVar1;
+  cVar3 = (char)(iVar12 * 2);
+  *(char *)(iVar11 + 0x4e) = cVar3;
+  *(int *)(uVar13 + 0x10) = iVar5;
+  *(char *)(iVar12 * 2 + 0x78) = cVar3 + 'd';
+  *(undefined1 *)(iVar9 + 9) = 0;
+  *(int *)(uVar13 + 0x30) = iVar5;
+  *(byte *)((uVar7 + 0x2d) * 0x1000000 + 0x11) = bVar1;
+  _Reserved6 = (uint)bRam00000005;
+  uRam00000009 = 0x24;
+  *(undefined4 *)((iVar12 * 0x10000000 - 0x32U & uVar13) + 0x54) = 0;
+  *(undefined2 *)(iRam00000054 + _DAT_00000044) = 0;
+  _MasterStackPointer = 0;
+                    /* WARNING: Could not recover jumptable at 0x0e08a5ce. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)();
+  return;
+}
+

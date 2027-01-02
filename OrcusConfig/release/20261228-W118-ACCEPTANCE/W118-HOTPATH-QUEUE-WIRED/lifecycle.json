@@ -1,0 +1,12 @@
+{
+  "W112": {
+    "button_usb_fail_retry_disconnect_cases": 64,
+    "auxiliary_enqueue_peek_repeat_pop_full_reject_cases": 320,
+    "nested_private_stack_cases": 72
+  },
+  "W113": {
+    "button_usb_fail_retry_disconnect_cases": 64,
+    "auxiliary_enqueue_peek_repeat_pop_full_reject_cases": 320,
+    "nested_private_stack_cases": 72
+  }
+}

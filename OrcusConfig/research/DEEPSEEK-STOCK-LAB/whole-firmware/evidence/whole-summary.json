@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "scope": "Whole readable ORCUS 0.0.1.9 firmware images, including receiver CPUAPP and both CPURADs",
+  "tool": "Ghidra 12.2_PUBLIC headless, ARM:LE:32:v8-m, raw BinaryLoader, JDK 25",
+  "images": {
+    "mouse_cpurad": {
+      "source_file": "DM198_8K_Mouse_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "hex_sha256": "a79c4593c4ba882f5119e69f28aeb5789821b66d2359c0ffce1cfc85624ad7ed",
+      "defined_bytes": 175770,
+      "raw_span_bytes": 175780,
+      "copies": [
+        {
+          "source": "0xe08a570",
+          "destination": "0x23001c58",
+          "size": 19848
+        },
+        {
+          "source": "0xe08f2f8",
+          "destination": "0x230069e0",
+          "size": 11160
+        }
+      ],
+      "functions": 1663,
+      "decompiled_functions": 1663,
+      "thunks": 134,
+      "instructions": 67388,
+      "instruction_bytes": 172770,
+      "instruction_bytes_outside_functions": 0,
+      "function_body_bytes": 172774,
+      "unresolved_code_references": 0,
+      "unassigned_clusters": [],
+      "decompiled_c_files": 1663,
+      "decompiled_c_bytes": 1753689,
+      "removed_stale_c_files": [],
+      "warning_files": 332,
+      "warning_lines": 737,
+      "warning_categories": {
+        "Could not recover switch/jump table": 242,
+        "Treating indirect jump as call": 242,
+        "Globals overlap smaller symbols": 112,
+        "Bad instruction data in control flow": 55,
+        "Bad instruction truncation": 55,
+        "Removing unreachable block": 12,
+        "Does not return */": 10,
+        "Do-nothing infinite loop block": 7,
+        "Type propagation not settling": 2
+      },
+      "raw_block": {
+        "start": "0xe067000",
+        "end": "0xe091ea4",
+        "size": 175780,
+        "function_body_bytes": 150000,
+        "instruction_bytes": 149998,
+        "other_bytes": 25780
+      },
+      "all_blocks": [
+        {
+          "block": "ram",
+          "start": "0xe067000",
+          "end": "0xe091ea4",
+          "size": "175780",
+          "function_body_bytes": "150000",
+          "instruction_bytes": "149998",
+          "other_bytes": "25780"
+        },
+        {
+          "block": "BOOTCOPY_23001c58",
+          "start": "0x23001c58",
+          "end": "0x230069e0",
+          "size": "19848",
+          "function_body_bytes": "18046",
+          "instruction_bytes": "18046",
+          "other_bytes": "1802"
+        },
+        {
+          "block": "BOOTCOPY_230069e0",
+          "start": "0x230069e0",
+          "end": "0x23009578",
+          "size": "11160",
+          "function_body_bytes": "4728",
+          "instruction_bytes": "4726",
+          "other_bytes": "6432"
+        }
+      ],
+      "raw_instruction_coverage_of_defined_bytes": 85.338,
+      "v5_entries_covered_as_function_starts": 176,
+      "v5_entries_total": 176,
+      "helper_candidates_covered_as_function_starts": 205,
+      "helper_candidates_total": 205,
+      "copy_counterpart_function_pairs": 159
+    },
+    "receiver_cpuapp": {
+      "source_file": "DM198_8K_Dongle_54H20_capuapp_code_v0.0.1.9_20261018.hex",
+      "hex_sha256": "d4745dbdb5012d638a963428730ee2d0ebb26ad59096d44a9236c1c89eb63cf1",
+      "defined_bytes": 43056,
+      "raw_span_bytes": 43076,
+      "copies": [],
+      "functions": 442,
+      "decompiled_functions": 442,
+      "thunks": 10,
+      "instructions": 11957,
+      "instruction_bytes": 31442,
+      "instruction_bytes_outside_functions": 0,
+      "function_body_bytes": 31442,
+      "unresolved_code_references": 0,
+      "unassigned_clusters": [],
+      "decompiled_c_files": 442,
+      "decompiled_c_bytes": 382905,
+      "removed_stale_c_files": [],
+      "warning_files": 46,
+      "warning_lines": 109,
+      "warning_categories": {
+        "Could not recover switch/jump table": 35,
+        "Treating indirect jump as call": 35,
+        "Globals overlap smaller symbols": 22,
+        "Bad instruction data in control flow": 5,
+        "Bad instruction truncation": 5,
+        "Do-nothing infinite loop block": 3,
+        "Does not return */": 2,
+        "Removing unreachable block": 2
+      },
+      "raw_block": {
+        "start": "0xe03a800",
+        "end": "0xe045044",
+        "size": 43076,
+        "function_body_bytes": 31442,
+        "instruction_bytes": 31442,
+        "other_bytes": 11634
+      },
+      "all_blocks": [
+        {
+          "block": "ram",
+          "start": "0xe03a800",
+          "end": "0xe045044",
+          "size": "43076",
+          "function_body_bytes": "31442",
+          "instruction_bytes": "31442",
+          "other_bytes": "11634"
+        }
+      ],
+      "raw_instruction_coverage_of_defined_bytes": 73.026,
+      "v5_entries_covered_as_function_starts": 0,
+      "v5_entries_total": 0,
+      "helper_candidates_covered_as_function_starts": 0,
+      "helper_candidates_total": 0,
+      "copy_counterpart_function_pairs": 0
+    },
+    "receiver_cpurad": {
+      "source_file": "DM198_8K_Dongle_54H20_capurad_code_v0.0.1.9_20261018.hex",
+      "hex_sha256": "3c78ed550e27544dda29ad9ac573768f2088fd6fc899fa7114a72496266bf4d3",
+      "defined_bytes": 93564,
+      "raw_span_bytes": 93572,
+      "copies": [
+        {
+          "source": "0xe0c3abc",
+          "destination": "0x230017a0",
+          "size": 8768
+        },
+        {
+          "source": "0xe0c5cfc",
+          "destination": "0x230039e0",
+          "size": 8320
+        }
+      ],
+      "functions": 1126,
+      "decompiled_functions": 1126,
+      "thunks": 94,
+      "instructions": 31950,
+      "instruction_bytes": 82794,
+      "instruction_bytes_outside_functions": 10,
+      "function_body_bytes": 82784,
+      "unresolved_code_references": 0,
+      "unassigned_clusters": [
+        {
+          "cluster": "0",
+          "start": "0xe0c3200",
+          "end_exclusive": "0xe0c320a",
+          "instructions": "5",
+          "first_mnemonic": "ldr",
+          "second_mnemonic": "lsrs",
+          "preceding_instruction": "0e0c30a4:bx"
+        }
+      ],
+      "decompiled_c_files": 1126,
+      "decompiled_c_bytes": 937568,
+      "removed_stale_c_files": [],
+      "warning_files": 209,
+      "warning_lines": 331,
+      "warning_categories": {
+        "Could not recover switch/jump table": 103,
+        "Treating indirect jump as call": 103,
+        "Do-nothing infinite loop block": 72,
+        "Globals overlap smaller symbols": 20,
+        "Bad instruction data in control flow": 11,
+        "Bad instruction truncation": 11,
+        "Removing unreachable block": 7,
+        "Does not return */": 3,
+        "Possible PIC construction": 1
+      },
+      "raw_block": {
+        "start": "0xe0b1000",
+        "end": "0xe0c7d84",
+        "size": 93572,
+        "function_body_bytes": 74492,
+        "instruction_bytes": 74502,
+        "other_bytes": 19070
+      },
+      "all_blocks": [
+        {
+          "block": "ram",
+          "start": "0xe0b1000",
+          "end": "0xe0c7d84",
+          "size": "93572",
+          "function_body_bytes": "74492",
+          "instruction_bytes": "74502",
+          "other_bytes": "19070"
+        },
+        {
+          "block": "BOOTCOPY_230017a0",
+          "start": "0x230017a0",
+          "end": "0x230039e0",
+          "size": "8768",
+          "function_body_bytes": "7598",
+          "instruction_bytes": "7598",
+          "other_bytes": "1170"
+        },
+        {
+          "block": "BOOTCOPY_230039e0",
+          "start": "0x230039e0",
+          "end": "0x23005a60",
+          "size": "8320",
+          "function_body_bytes": "694",
+          "instruction_bytes": "694",
+          "other_bytes": "7626"
+        }
+      ],
+      "raw_instruction_coverage_of_defined_bytes": 79.627,
+      "v5_entries_covered_as_function_starts": 60,
+      "v5_entries_total": 60,
+      "helper_candidates_covered_as_function_starts": 63,
+      "helper_candidates_total": 63,
+      "copy_counterpart_function_pairs": 108
+    }
+  },
+  "totals": {
+    "functions": 3231,
+    "decompiled_functions": 3231,
+    "decompiled_c_files": 3231,
+    "decompiled_c_bytes": 3074162,
+    "thunks": 238,
+    "instructions": 111295,
+    "instruction_bytes": 287006,
+    "instruction_bytes_outside_functions": 10,
+    "warning_files": 587,
+    "warning_lines": 1177,
+    "warning_categories": {
+      "Could not recover switch/jump table": 380,
+      "Treating indirect jump as call": 380,
+      "Globals overlap smaller symbols": 154,
+      "Do-nothing infinite loop block": 82,
+      "Bad instruction data in control flow": 71,
+      "Bad instruction truncation": 71,
+      "Removing unreachable block": 21,
+      "Does not return */": 15,
+      "Type propagation not settling": 2,
+      "Possible PIC construction": 1
+    },
+    "unresolved_code_references": 0,
+    "unassigned_instruction_clusters": 1
+  },
+  "known_entry_coverage": {
+    "v5_entries": 236,
+    "v5_entries_covered_as_function_starts": 236,
+    "helper_candidates": 268,
+    "helper_candidates_covered_as_function_starts": 268
+  },
+  "missing_inputs": {
+    "mouse_cpuapp": "No separate stock mouse CPUAPP HEX is registered, embedded in the factory mouse installer, or present in the scanned readable inputs; only mouse CPURAD is available.",
+    "r38_receiver": "No matching published R38 plain image was in the readable inputs; R38 is a modified experimental receiver variant, outside this stock 0.0.1.9 analysis."
+  },
+  "limitations": [
+    "Ghidra auto-analysis plus vector/direct-call/pointer/prologue/seed expansion recovered all instructions it disassembled; this is not a formal proof that an unreachable leaf function with no pointer/call/prologue signature does not exist somewhere in unclassified data.",
+    "Decompiled C is Ghidra pseudo-C with warnings; some functions contain indirect jumps, unresolved switch recovery, bad-instruction segments, or overlapping globals. It is not original source code and not guaranteed recompilable.",
+    "Copy-source and SRAM runtime copies were both seeded where counterparts exist; function starts can therefore be duplicated by design (see copy_counterpart_function_pairs).",
+    "No device I/O, flashing, firmware output, or physical timing/ownership validation was performed."
+  ],
+  "files": {
+    "all_functions_tsv": "ALL-FUNCTIONS.tsv",
+    "function_index_md": "FUNCTION-INDEX.md",
+    "decompiled_root": "ghidra-output/<role>/functions/",
+    "coverage_summaries": [
+      "ghidra-output/mouse_cpurad/coverage-summary.txt",
+      "ghidra-output/receiver_cpuapp/coverage-summary.txt",
+      "ghidra-output/receiver_cpurad/coverage-summary.txt"
+    ],
+    "input_provenance": "evidence/input-provenance.json"
+  }
+}

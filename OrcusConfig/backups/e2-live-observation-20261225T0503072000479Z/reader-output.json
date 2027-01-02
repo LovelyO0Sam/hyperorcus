@@ -1,0 +1,51 @@
+{
+  "device": {
+    "vid": "37B0",
+    "pid": "0042",
+    "usb_bcd": "0401",
+    "interface": 2,
+    "usage_page": "ffff",
+    "feature_bytes": 65,
+    "mode": "wired USB",
+    "native_version": "0.0.1.9",
+    "identity_query_matches_baseline": true,
+    "firmware_family": "ZERO beta10-compatible (not image attestation)"
+  },
+  "experiment": "E2 resource_timed one-shot read-only",
+  "observation": {
+    "nonce": 99632621,
+    "raw_payload_hex": "0033ed45f005d8000200090000000d000000fb00000080600000bc0000000c0000000000000077bacc0300000000",
+    "dppic134_raw": 9,
+    "dppic132_raw": 13,
+    "dppic130_raw": 251,
+    "grtc_free_mask_raw": 24704,
+    "gpio_dir": 188,
+    "pin_cnf": 12,
+    "p0_08_native_metadata_raw": 0,
+    "grtc_after_read": 63748727,
+    "grtc_high_raw": 0,
+    "grtc_after_is_not_edge_timestamp": true,
+    "assessment": {
+      "software_route_assessment": "candidate_only_further_ownership_and_route_proof_required",
+      "gpio_pullup_input_unchanged": true,
+      "dppic130_bit3_present": true,
+      "dppic132_bit3_present": true,
+      "dppic134_bit3_present": true,
+      "native_grtc_mask_bits": [
+        7,
+        13,
+        14
+      ],
+      "p0_08_native_callback_flag_raw": false,
+      "unknown_mask_bits_present": false,
+      "live_channel_availability_verified": false,
+      "actual_permission_verified": false,
+      "independent_counter_route_verified": false,
+      "atomic_snapshot": false,
+      "frame_clock_verified": false
+    }
+  },
+  "host_request_ms": 31.5,
+  "host_request_time_is_not_motion_latency": true,
+  "frame_clock_verified": false
+}
