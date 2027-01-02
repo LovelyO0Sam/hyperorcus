@@ -1,0 +1,7 @@
+# AUDIT412 — 文档/索引一致性普查（纯测试）
+
+124 个 AUDIT lab；AUDIT363 起每代 README/RESULTS
+齐全、编号无缺口、CHANGELOG 与 RESEARCH-INDEX
+均有条目；RESEARCH-INDEX 纯 CRLF。早期缺文档：
+AUDIT309/325/326 无 README（325/326 亦无
+RESULTS），属历史遗留未补。固件不变，池 33B/8B。
