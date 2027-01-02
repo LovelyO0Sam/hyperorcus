@@ -1,5 +1,11 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT302 hw_deferred model (test only)
+
+- Magic/mode/depth gating, stall208 on depth0,
+  single pop + decode counter + stock decode on
+  depth>=1: all PASS. Firmware unchanged, pools 33B/8B.
+
 ## AUDIT301 strict cbz guard (tooling)
 
 - assemble() gains env-gated HYPERORCUS_STRICT_CBZ=1
