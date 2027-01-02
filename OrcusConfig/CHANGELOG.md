@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT386 hw_start gate sequence (test only)
+
+- 20000 sequences exact PASS.
+
 ## AUDIT385 pool reclaim re-evaluation (test only)
 
 - 23 wide-insn candidates all justified, no reclaim.
