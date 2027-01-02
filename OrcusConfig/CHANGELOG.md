@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT363 edge281 exact differential (test only)
+
+- 40000 beats vs model, gate+adaptive, full HW PASS.
+
 ## AUDIT362 overnight stage summary (docs)
 
 - W293 + driver 1.83, audits through AUDIT361.
