@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT474 pool reclaim re-eval + doc/index census 5 (no firmware change)
+
+- Fragments 33B/8B exact, tail-share not worth it; AUDIT363-473 docs complete.
+
 ## CFG188 configurator 1.88 manual-arm refusal + v187/v188 ps1 (no firmware change)
 
 - ApplyAll refuses arming W261/W273-W276; test_r1_v187/v188.ps1 added.
