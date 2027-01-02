@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT296 冷启动/arm 纪元/stop 审计（纯测试，W292 固件不变）
+
+垃圾 RAM 模型：hw_init selector2 清 208B+magic+INIT 配置（phase20/U90/gain1、模式关、mode0），其他 selector 不动状态（暖复位跳过 selector2 为残余，实机断电读 page8 验证）；arm_a 拒绝一切非零 mode/坏 magic；arm_b 纪元计数全清、配置/legacy 保留、IPR421 保存+置 0x20，TARGET/spare/排空计数为有意保留并记录；stop_c 清 mode/diag。残余不变。不声称零 bug。
+
 ## AUDIT295 DMA/预算/中断/计数审计（纯测试，W292 固件不变）
 
 DMA 描述符 phase 0–7×模式指针+长度恒在 32B 缓冲内；每段发布预算重算：门控关门/默认释放 39 tick，Period 92 释放段仅 23 tick（1.44µs，迟到由守卫强制释放计数不暂停，实机以分桶增量验证）；NVIC 字面量全分配清点（IPR421 仅 arm/stop 配对、pend418、清 pending421）；计数宽度/回绕/饱和清点（u16 8.2s@8kHz，2s 采样增量精确）。残余不变。不声称零 bug。

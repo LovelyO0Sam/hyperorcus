@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [AUDIT296 cold boot / arm epoch / stop guards](research/AUDIT296-LAB/README.md) — garbage-RAM models, no firmware change
+
 - [AUDIT295 DMA bounds / budgets / IRQ / counters](research/AUDIT295-LAB/README.md) — min publish budget 23 ticks at Period 92, no firmware change
 
 - [AUDIT294 config word / cfg_set / sampling map](research/AUDIT294-LAB/README.md) — 131584 exhaustive cases, no firmware change
