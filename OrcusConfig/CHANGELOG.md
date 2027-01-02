@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT373 getXY sequential drain (test only)
+
+- 12757 pops, 3000 rings to empty PASS.
+
 ## AUDIT372 hw_realign exact differential (test only)
 
 - 30000 invocations vs model PASS.
