@@ -1,10 +1,12 @@
 # ORCUS research archive — 2026-12-30
 
-This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W284 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
+This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W285 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
 
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+
+- [W285 idle probe gate-bit fix](research/W285-LAB/README.md) — probe fires in continuous mode only; gate-only no longer triggers it
 
 - [PureSync items 6/7 audit](research/AUDIT67-LAB/README.md) — wheel debounce and Q16 flattening skipped with quantified rationale and reopen conditions
 

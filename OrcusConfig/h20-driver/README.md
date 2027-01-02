@@ -1,3 +1,9 @@
+# W285 有线与无线 SensorLock · 配置器 1.69（实验版，未实机验证）
+
+[研究说明与回退](../research/W285-LAB/README.md) · [离线验证](../research/W285-LAB/RESULTS.md)
+
+协议 0x0260。空闲探针 gate 位修复代：探针仅连续模式触发。预设卡/只读探针继承配置器 1.67/1.68。池剩 38B/最大连续 8B，旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w285` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W284 有线与无线 SensorLock · 配置器 1.68（实验版，未实机验证）
 
 [只读探针说明](../research/CFG168-LAB/README.md) · [W284 研究说明](../research/W284-LAB/README.md)

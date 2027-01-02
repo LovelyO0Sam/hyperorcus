@@ -48,7 +48,7 @@ def barrier_action(incoming_flags):
     return 'merge' if (incoming_flags & 0x88) == 0x80 else 'drop'
 
 
-def producer(b):
+def producer(b, gate_check=False):
     # recipe276 producer with the merge barrier inlined in the
     # merge block; idle-probe wrapper identical to recipe282.
     pend = b.symbols['pend418'] if 'pend418' in b.symbols else \
@@ -79,7 +79,10 @@ def producer(b):
     return b.code('idle282', [
         'cbnz r6,tail282',
         'ldrb r1,[r5,#1]', 'tst r1,#0x88', 'bne tail282',
-        'ldr r0,[r4,#124]', 'lsls r0,#16', 'bmi tail282',
+        'ldr r0,[r4,#124]',
+        # W285: check the gate bit (word bit7), not adaptive
+        # (bit15); cfg_set8 enforces adaptive => gate.
+        'lsls r0,#24' if gate_check else 'lsls r0,#16', 'bmi tail282',
         'ldrb r0,[r4,#160]', 'tst r0,#16', 'beq tail282',
         'orr r1,#128', 'strb r1,[r5,#1]',
         'ldrh.w r0,[r4,#146]', 'adds r0,#1', 'strh.w r0,[r4,#146]',
