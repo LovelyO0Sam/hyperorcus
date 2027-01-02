@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT460 pool reclaim re-eval + doc/index census 3 (no firmware change)
+
+- Fragments 33B/8B exact, tail-share not worth it; AUDIT363-459 docs complete.
+
 ## CFG186 configurator 1.86 R1Name future schema + adaptive warning (no firmware change)
 
 - Future schema naming from W293 anchor; W273/W274/W276 warning in adaptive branch too.
