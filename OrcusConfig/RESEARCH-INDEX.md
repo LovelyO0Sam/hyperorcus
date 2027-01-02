@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT384: historical rebuild under AUDIT383 guards PASS.
 - AUDIT383: immediate/bitfield truncation guards PASS.
 - AUDIT382: overnight stage summary 2, W293 + driver 1.83.
 - AUDIT381: hw_deferred exact differential PASS.

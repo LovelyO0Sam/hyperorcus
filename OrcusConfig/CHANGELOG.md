@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT384 historical rebuild rerun (test only)
+
+- 21 generations byte-identical under new guards.
+
 ## AUDIT383 immediate truncation guards (test only)
 
 - assemble() rejects >32-bit imm, ubfx/sbfx overflow.
