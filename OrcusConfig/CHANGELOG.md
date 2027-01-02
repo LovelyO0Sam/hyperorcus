@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT454 historical rebuild under AUDIT453 guard (no firmware change)
+
+- 21 generations byte-identical under AUDIT453 guard.
+
 ## AUDIT453 immediate-expression/label-offset guard (no firmware change)
 
 - assemble() evaluates imm expressions, rejects label+offset forms; W293 hash unchanged.
