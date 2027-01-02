@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- CFG192: strict auto-options parse (configurator 1.92) PASS.
 - AUDIT501: long-run 56x55000 upgrade-preempt simulation PASS.
 - AUDIT500: mixed walk 500x550 upgrade-preempt combo PASS.
 - AUDIT499: historical rebuild under AUDIT498 guard PASS.

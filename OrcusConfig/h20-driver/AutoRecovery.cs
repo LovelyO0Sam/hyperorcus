@@ -446,12 +446,36 @@ namespace OrcusH20Config {
             try {
                 string p = AutoOptionsPath();
                 if (File.Exists(p)) {
+                    // CFG192: strict options parse. The
+                    // old scan ignored unknown lines and
+                    // duplicate keys last-won, so a
+                    // truncated or tampered options file
+                    // could silently enable auto-restore
+                    // and drift auto-apply. Require
+                    // exactly enabled/driftAuto once
+                    // each with 0/1; anything else keeps
+                    // both off.
+                    int enabled = -1, driftAuto = -1;
+                    bool ok = true;
                     foreach (string raw in File.ReadAllLines(p)) {
                         string line = raw.Trim();
-                        if (line == "enabled=0") autoEngine.Enabled = false;
-                        if (line == "enabled=1") autoEngine.Enabled = true;
-                        if (line == "driftAuto=1") autoEngine.DriftAutoApply = true;
-                        if (line == "driftAuto=0") autoEngine.DriftAutoApply = false;
+                        if (line.Length == 0) continue;
+                        string[] kv = line.Split('=');
+                        int v;
+                        if (kv.Length != 2 ||
+                            !int.TryParse(kv[1], out v) ||
+                            (v != 0 && v != 1)) { ok = false; break; }
+                        if (kv[0] == "enabled" && enabled < 0) enabled = v;
+                        else if (kv[0] == "driftAuto" && driftAuto < 0) driftAuto = v;
+                        else { ok = false; break; }
+                    }
+                    if (ok && enabled >= 0 && driftAuto >= 0) {
+                        autoEngine.Enabled = enabled == 1;
+                        autoEngine.DriftAutoApply = driftAuto == 1;
+                    } else {
+                        autoEngine.Enabled = false;
+                        autoEngine.DriftAutoApply = false;
+                        AutoLog("auto options invalid, auto-restore off");
                     }
                 }
             } catch { }

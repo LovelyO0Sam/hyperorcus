@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## CFG192 strict auto-options parse (configurator 1.92)
+
+- enabled/driftAuto exactly once 0/1 or both off; truncated/tampered options cannot enable auto-restore.
+
 ## AUDIT501 long-run upgrade-preempt simulation 3 (no firmware change)
 
 - 56x55000 ops upgrade-preempt combo stacked exact.
