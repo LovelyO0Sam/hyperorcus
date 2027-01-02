@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT494: long-run 48x50000 downgrade-preempt simulation PASS.
 - AUDIT493: mixed walk 450x500 downgrade-preempt combo PASS.
 - AUDIT492: historical rebuild under AUDIT491 guard PASS.
 - AUDIT491: coproc2/cps-mode/alias-range/symbol-adr guard PASS.
