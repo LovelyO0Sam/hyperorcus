@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT407 literal-pool census (test only)
+
+- 122 literals classified, no wild pointers PASS.
+
 ## AUDIT406 stack-frame census (test only)
 
 - Max frame 40B, sp adjusts bounded PASS.
