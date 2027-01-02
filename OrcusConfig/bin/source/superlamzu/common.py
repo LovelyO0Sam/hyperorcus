@@ -341,16 +341,22 @@ def assemble(source, address):
             int(m.group(1)[1:]) if m.group(1)[1:].isdigit()
             else -1)
         regs = []
+        _alias447 = {'sp': 13, 'lr': 14, 'pc': 15,
+                     'ip': 12, 'fp': 11, 'sl': 10}
         for tok in m.group(2).split(','):
             tok = tok.strip().lower()
-            rm = re.fullmatch(r"r(\d+)-r(\d+)", tok)
+            rm = re.fullmatch(
+                r"(r\d+|sp|lr|pc|ip|fp|sl)-"
+                r"(r\d+|sp|lr|pc|ip|fp|sl)", tok)
             if rm:
-                regs.extend(range(int(rm.group(1)),
-                                  int(rm.group(2)) + 1))
+                _lo = _alias447.get(rm.group(1)) or int(
+                    rm.group(1)[1:])
+                _hi = _alias447.get(rm.group(2)) or int(
+                    rm.group(2)[1:])
+                regs.extend(range(_lo, _hi + 1))
             elif re.fullmatch(r"r\d+|sp|lr|pc|ip|fp|sl", tok):
-                regs.append({'sp': 13, 'lr': 14, 'pc': 15,
-                             'ip': 12, 'fp': 11, 'sl': 10}.get(
-                    tok, int(tok[1:])))
+                regs.append(_alias447[tok] if tok in _alias447
+                            else int(tok[1:]))
         if base in regs:
             raise ValueError(
                 f"stm writeback base in list at {address:#x} "
@@ -630,10 +636,12 @@ def assemble(source, address):
         _regs = []
         for _tok in m.group(2).split(','):
             _tok = _tok.strip().lower()
-            _rm = re.fullmatch(r"r(\d+)-r(\d+)", _tok)
+            _rm = re.fullmatch(
+                r"(r\d+|sp|lr|pc|ip|fp|sl)-"
+                r"(r\d+|sp|lr|pc|ip|fp|sl)", _tok)
             if _rm:
-                _regs.extend(range(int(_rm.group(1)),
-                                   int(_rm.group(2)) + 1))
+                _regs.extend(range(_reg(_rm.group(1)),
+                                   _reg(_rm.group(2)) + 1))
             elif re.fullmatch(r"r\d+|sp|lr|pc|ip|fp|sl", _tok):
                 _regs.append(_reg(_tok))
         if _reg(m.group(1)) in _regs:
@@ -904,6 +912,51 @@ def assemble(source, address):
                     f"target verification silently)")
             _branch_wanted.append(
                 (_bm.group(1).lower(), _bm.group(2)))
+    # AUDIT491: probe round 16. Coprocessor
+    # 2-suffix forms (mrc2/mcr2/mcrr2/mrrc2/cdp2/
+    # ldc2/stc2) bypass the A-profile guard;
+    # cps #mode and cpsie i,#mode are A-profile
+    # mode changes; sel/vmov with pc/sp operand
+    # are UNPREDICTABLE yet encode; non-ASCII
+    # source crashes the Keystone binding with
+    # UnicodeEncodeError; alias register ranges
+    # (push {r0-sl,r5}) bypass the duplicate-list
+    # guard (fixed there and in the stm check,
+    # whose eager dict.get default also crashed
+    # on {sp}/{lr}/{pc}/{ip} lists); adr/ldr to
+    # a numeric symbol far wraps and the bl
+    # variant decode wraps identically, masking
+    # it (intended now taken from the symbol
+    # table below); and emitted output over
+    # 1MiB (.rept+.space expansion) makes the
+    # verification passes a build-time DoS.
+    # Reject all; cpsie/cpsid i/f, sel/vmov
+    # ordinary regs, alias ranges without
+    # duplicates, stm {lr} list and ASCII
+    # comments stay allowed.
+    if any(ord(_c) > 127 for _c in source):
+        raise ValueError(
+            f"non-ASCII source at {address:#x} "
+            f"(assembler binding crashes)")
+    if re.search(r"(?im)^\s*(?:mrc2|mcr2|mcrr2|mrrc2|"
+                 r"cdp2|ldc2|stc2)"
+                 r"(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|"
+                 r"lt|gt|le|al|hs|lo)?(?:\.\w+)*\b",
+                 source) or \
+            re.search(r"(?im)^\s*cps(?:ie|id)?\b[^\n]*#",
+                      source) or \
+            re.search(r"(?im)^\s*sel(?:eq|ne|cs|cc|mi|pl|"
+                      r"vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
+                      r"(?:\.[wn])?\s+(?:pc|sp|r13|r15)\s*,",
+                      source) or \
+            re.search(r"(?im)^\s*vmov(?:eq|ne|cs|cc|mi|pl|"
+                      r"vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
+                      r"(?:\.[wn])?\s+[^\n]*\b(?:pc|sp|r13|"
+                      r"r15)\b", source):
+        raise ValueError(
+            f"coproc2/cps-mode/sel-vmov-pc form at "
+            f"{address:#x} (encodes silently, faults "
+            f"or UNPREDICTABLE on the M-class target)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
@@ -913,6 +966,11 @@ def assemble(source, address):
             f"assembly emitted no bytes at {address:#x} "
             f"(conditional/macro source drops code "
             f"silently): {source}")
+    if len(data) > (1 << 20):
+        raise ValueError(
+            f"assembly emitted {len(data)} bytes at "
+            f"{address:#x} (over the 1MiB pool-code "
+            f"cap; expansion defeats verification)")
     if _branch_wanted:
         _labels = sorted({lab for _, lab in _branch_wanted
                           if lab not in symbols})
@@ -1187,16 +1245,22 @@ def assemble(source, address):
     # architecturally irrelevant and stays allowed.
     for m in re.finditer(r"\{([^{}]*)\}", source):
         regs = []
+        _alias360 = {'sp': 13, 'lr': 14, 'pc': 15,
+                     'ip': 12, 'fp': 11, 'sl': 10}
         for tok in m.group(1).split(','):
             tok = tok.strip().lower()
-            rm = re.fullmatch(r"r(\d+)-r(\d+)", tok)
+            rm = re.fullmatch(
+                r"(r\d+|sp|lr|pc|ip|fp|sl)-"
+                r"(r\d+|sp|lr|pc|ip|fp|sl)", tok)
             if rm:
-                regs.extend(range(int(rm.group(1)),
-                                  int(rm.group(2)) + 1))
+                _lo = _alias360.get(rm.group(1)) or int(
+                    rm.group(1)[1:])
+                _hi = _alias360.get(rm.group(2)) or int(
+                    rm.group(2)[1:])
+                regs.extend(range(_lo, _hi + 1))
             elif re.fullmatch(r"r\d+|sp|lr|pc|ip|fp|sl", tok):
-                regs.append({'sp': 13, 'lr': 14, 'pc': 15,
-                             'ip': 12, 'fp': 11, 'sl': 10}.get(
-                    tok, int(tok[1:]) if tok[1:].isdigit() else tok))
+                regs.append(_alias360[tok] if tok in _alias360
+                            else int(tok[1:]))
         if len(regs) != len(set(regs)):
             raise ValueError(
                 f"duplicated register in list {{{m.group(1)}}} "
@@ -1310,7 +1374,8 @@ def assemble(source, address):
                                         'ldrb.w', 'ldrh',
                                         'ldrh.w', 'ldrsb', 'ldrsb.w', 'ldrsh', 'ldrsh.w', 'pld', 'pli', 'vldr', 'ldrd', 'ldc', 'stc'):
                     continue
-                intended = int(vi.op_str[1:], 0)
+                intended = symbols.get(
+                    label, int(vi.op_str[1:], 0))
                 if len(vdata) != len(data):
                     # Narrow insn replaced by wide bl: a
                     # forward label shifts by the total

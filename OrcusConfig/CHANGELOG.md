@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT491 coproc2/cps-mode/alias-range/symbol-adr guard (no firmware change)
+
+- Probe round 16: coproc2 forms, cps #mode, sel/vmov pc/sp, non-ASCII crash, alias-range dup/base-in-list, stm list crash, adr symbol far wrap, >1MiB output rejected; W293 hash unchanged.
+
 ## AUDIT490 stage summary 13 (no firmware change)
 
 - AUDIT484-489 + CFG190 summary; W293/1.90.
