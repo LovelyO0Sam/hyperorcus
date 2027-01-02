@@ -1,3 +1,9 @@
+# W287 有线与无线 SensorLock · 配置器 1.71（实验版，未实机验证）
+
+[研究说明与回退](../research/W287-LAB/README.md) · [离线验证](../research/W287-LAB/RESULTS.md)
+
+协议 0x0262。空 spare XY 清零代：深度1 空样本存入时 XY 清零，合并基不再假设为零。池剩 25B/最大连续 8B，旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w287` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W286 有线与无线 SensorLock · 配置器 1.70（实验版，未实机验证）
 
 [研究说明与回退](../research/W286-LAB/README.md) · [离线验证](../research/W286-LAB/RESULTS.md)

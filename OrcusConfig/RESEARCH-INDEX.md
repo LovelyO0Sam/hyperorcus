@@ -1,10 +1,12 @@
 # ORCUS research archive — 2026-12-30
 
-This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W286 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
+This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W287 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
 
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+
+- [W287 empty spare XY zeroing](research/W287-LAB/README.md) — merge base zero by construction, empty-XY assumption retired for the producer merge
 
 - [W286 idle probe shift revert](research/W286-LAB/README.md) — W285 shift-24 tested the watchdog counter bit; do not enable the probe on W285
 
