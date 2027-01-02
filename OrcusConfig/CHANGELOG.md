@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT377 motion_watch exact differential (test only)
+
+- 30000 invocations vs model PASS.
+
 ## AUDIT376 dispatcher exact reply (test only)
 
 - 1042 cases, real reply tails, packet exact PASS.
