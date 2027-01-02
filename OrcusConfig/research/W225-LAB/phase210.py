@@ -6,7 +6,7 @@ from pair import M,assemble
 import phase_obs_firmware as e
 import struct
 
-def install(b,corrected=False,probe=False,paired=False,r1=False,w236=False,w238=False,dup_fix=False,gate=False,clear_lift=False,strict_ref=False,ref_seed=False):
+def install(b,corrected=False,probe=False,paired=False,r1=False,w236=False,w238=False,dup_fix=False,gate=False,clear_lift=False,strict_ref=False,ref_seed=False,slim284=False):
     # Producer runs under PRIMASK. r0=transport, r1=sequence, r2=reported phase.
     # W238 appends read-only rejection counters at 0x23024080 (free RAM above
     # stock's RAM end 0x230239A8) and stops long same-seq retransmissions from
@@ -14,9 +14,12 @@ def install(b,corrected=False,probe=False,paired=False,r1=False,w236=False,w238=
     ref_ops=[
       'ldr r3,=0x23024000','ldr r5,[r3,#0x30]','ldr r6,=0x57313637','cmp r5,r6','bne out',
       'ldrb r5,[r3]','cmp r5,#3','bne out',
-      f'ldr r5,={e.TRANSPORT:#x}','ldrb r5,[r5]','cmp r5,r0','bne out',
-      f'ldr r5,={M.TICKS:#x}','ldrb r5,[r5]','cmp r5,#8','bne bad',
-      f'ldr r5,={M.DIVIDER:#x}','ldrb r5,[r5]','cmp r5,#1','bne bad',
+      *(['ldr r5,=0x2300e70c','ldrb r6,[r5]','cmp r6,r0','bne out',
+         'ldrb r6,[r5,#7]','cmp r6,#1','bne bad',
+         'sub.w r5,r5,#0x518','ldrb r6,[r5]','cmp r6,#8','bne bad'] if slim284 else
+        [f'ldr r5,={e.TRANSPORT:#x}','ldrb r5,[r5]','cmp r5,r0','bne out',
+         f'ldr r5,={M.TICKS:#x}','ldrb r5,[r5]','cmp r5,#8','bne bad',
+         f'ldr r5,={M.DIVIDER:#x}','ldrb r5,[r5]','cmp r5,#1','bne bad']),
       f'ldr r5,={e.GRTC:#x}','ldrd r5,r6,[r5]','lsrs r6,#20','bne bad',
       'ldr r6,[r3,#20]','subs r6,r5,r6',
       'ldrh r7,[r3,#36]','adds r0,#1',
@@ -230,7 +233,7 @@ GATE_FALLBACK=[
     'ldr r0,[r4,#124]','bic r0,r0,#0x8000','str r0,[r4,#124]',
     'gw_pass:']
 
-def watchdog(b, extended=False, tracking=False):
+def watchdog(b, extended=False, tracking=False, slim284=False):
     # IRQ418 opportunities, including real TIMER130 ticks. Check again masked.
     stall_ops=[
       'push {r0-r4,lr}','mov r4,r2','.hword 0xf3ef,0x8310','cpsid i',
@@ -254,4 +257,10 @@ def watchdog(b, extended=False, tracking=False):
       'reset:','movs r0,#0','str r0,[r4,#36]',
       'progress:','movs r0,#0','strb r0,[r4,#120]',
       'out:']
+    if slim284:
+        # W284 pool reclaim (equivalent): TIMER = SPIM-0x2000 and
+        # r1 holds SPIM at both TIMER literal loads.
+        stall_ops=[op.replace('ldr r2,=0x5f9a3000','sub.w r2,r1,#0x2000')
+                     .replace('ldr r1,=0x5f9a3000','sub.w r1,r1,#0x2000')
+                   for op in stall_ops]
     return b.code('stall208',stall_ops+['.hword 0xf383,0x8810','pop {r0-r4,pc}','.ltorg'])

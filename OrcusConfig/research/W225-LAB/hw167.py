@@ -1,7 +1,7 @@
 """W167 hardware FrameSync capability snapshot / DPPIC133 ownership probe."""
 from pair import assemble, M
 import recipe269
-import recipe270, recipe271, recipe272, recipe273, recipe274, recipe276, recipe277, recipe278, recipe280, recipe281, recipe282
+import recipe270, recipe271, recipe272, recipe273, recipe274, recipe276, recipe277, recipe278, recipe280, recipe281, recipe282, recipe284
 HW_MAGIC=0x7f50
 PACKET=0x2300D340
 SCHEMA=0x0225
@@ -47,7 +47,7 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
     if early:
         extended = 244
     r1=extended in (235,236,237,238,239,240,241,242,243,244)
-    schema=0x025e if gen>=283 else 0x025d if gen>=282 else 0x025c if tracking==281 else 0x025b if tracking>=280 else 0x025a if tracking==279 else 0x0259 if tracking==278 else 0x0258 if tracking==277 else 0x0257 if tracking==276 else 0x0256 if tracking==274 else 0x0255 if tracking==273 else 0x0254 if tracking==272 else 0x0253 if tracking==271 else 0x0252 if tracking==270 else 0x0251 if tracking==269 else 0x0250 if tracking==268 else 0x024f if tracking==267 else 0x024e if tracking in (266,267,268,269,270,271,272,273,274,276,277,278,279,280,281) else 0x024d if tracking==265 else 0x024c if tracking==264 else 0x024b if tracking==263 else 0x024a if tracking==262 else 0x0249 if tracking==261 else 0x0248 if tracking==260 else 0x0247 if tracking==259 else 0x0246 if tracking==258 else 0x0245 if tracking==257 else 0x0244 if tracking==256 else 0x0243 if tracking==255 else 0x0242 if tracking==254 else 0x0241 if tracking>=253 else 0x0240 if tracking==252 else 0x023f if tracking==251 else 0x023e if tracking==250 else 0x023d if tracking==248 else 0x023c if tracking==247 else 0x023b if tracking else 0x023a if early else 0x0239 if extended==244 else 0x0238 if extended==243 else 0x0237 if extended==242 else 0x0236 if extended==241 else 0x0235 if extended==240 else 0x0234 if extended==239 else 0x0233 if extended==238 else 0x0232 if extended==237 else 0x0231 if extended in (236,237) else 0x0230 if r1 else 0x022D if extended==233 else 0x022C if extended==232 else 0x022B if extended in (231,232,233) else 0x022A if extended==230 else 0x0229 if extended==229 else 0x0228 if extended==228 else 0x0227 if extended==227 else 0x0226 if extended else SCHEMA
+    schema=0x025f if gen>=284 else 0x025e if gen>=283 else 0x025d if gen>=282 else 0x025c if tracking==281 else 0x025b if tracking>=280 else 0x025a if tracking==279 else 0x0259 if tracking==278 else 0x0258 if tracking==277 else 0x0257 if tracking==276 else 0x0256 if tracking==274 else 0x0255 if tracking==273 else 0x0254 if tracking==272 else 0x0253 if tracking==271 else 0x0252 if tracking==270 else 0x0251 if tracking==269 else 0x0250 if tracking==268 else 0x024f if tracking==267 else 0x024e if tracking in (266,267,268,269,270,271,272,273,274,276,277,278,279,280,281) else 0x024d if tracking==265 else 0x024c if tracking==264 else 0x024b if tracking==263 else 0x024a if tracking==262 else 0x0249 if tracking==261 else 0x0248 if tracking==260 else 0x0247 if tracking==259 else 0x0246 if tracking==258 else 0x0245 if tracking==257 else 0x0244 if tracking==256 else 0x0243 if tracking==255 else 0x0242 if tracking==254 else 0x0241 if tracking>=253 else 0x0240 if tracking==252 else 0x023f if tracking==251 else 0x023e if tracking==250 else 0x023d if tracking==248 else 0x023c if tracking==247 else 0x023b if tracking else 0x023a if early else 0x0239 if extended==244 else 0x0238 if extended==243 else 0x0237 if extended==242 else 0x0236 if extended==241 else 0x0235 if extended==240 else 0x0234 if extended==239 else 0x0233 if extended==238 else 0x0232 if extended==237 else 0x0231 if extended in (236,237) else 0x0230 if r1 else 0x022D if extended==233 else 0x022C if extended==232 else 0x022B if extended in (231,232,233) else 0x022A if extended==230 else 0x0229 if extended==229 else 0x0228 if extended==228 else 0x0227 if extended==227 else 0x0226 if extended else SCHEMA
     legacy_save=0
     legacy_load_fn=0
     if extended in (240,241,242,243,244):
@@ -498,9 +498,17 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
             # 32B b2, so split it into feed tail / route head /
             # body3 check and allocate smallest-fragment-first.
             b.pools.sort(key=lambda s:s[1]-s[0])
-            feed278=b.code('hw167_feed278',[f'bl #{arm:#x}','cbz r0,feed_bad',
-              f'b.w #{ok_ctrl:#x}','feed_bad:',f'b.w #{_reject:#x}'])
-            if gen>=282:
+            if gen>=284:
+                # W284: merge feed tail into b2 (36B, one fragment;
+                # same checks, destinations and registers).
+                b2=body3=b.code('hw167_b2',['ldr r0,[r4,#8]','cbz r0,body3_bad',
+                  'ldrh r7,[r4,#12]',f'movw r1,#{HW_MAGIC+10}','cmp r7,r1',
+                  'it eq','cmpeq r5,#0x16','beq feed284',f'b.w #{run:#x}',
+                  'feed284:',f'bl #{arm:#x}','cbz r0,body3_bad',
+                  f'b.w #{ok_ctrl:#x}','body3_bad:',f'b.w #{_reject:#x}'])
+            elif gen>=282:
+                feed278=b.code('hw167_feed278',[f'bl #{arm:#x}','cbz r0,feed_bad',
+                  f'b.w #{ok_ctrl:#x}','feed_bad:',f'b.w #{_reject:#x}'])
                 # W282: idle block leaves no 12B fragment for a
                 # separate body3, so merge the word8 check into
                 # b2 (26B, fits the surviving fragment) and fold
@@ -509,7 +517,9 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
                   'ldrh r7,[r4,#12]',f'movw r1,#{HW_MAGIC+10}','cmp r7,r1',
                   'it eq','cmpeq r5,#0x16','beq feed278',f'b.w #{run:#x}',
                   'feed278:',f'b.w #{feed278:#x}','body3_bad:',f'b.w #{_reject:#x}'])
-            else:
+            elif gen<282:
+                feed278=b.code('hw167_feed278',[f'bl #{arm:#x}','cbz r0,feed_bad',
+                  f'b.w #{ok_ctrl:#x}','feed_bad:',f'b.w #{_reject:#x}'])
                 b2=b.code('hw167_b2',['ldrh r7,[r4,#12]',f'movw r1,#{HW_MAGIC}',
                   'subs r7,r7,r1','cmp r5,#0x16','it eq','cmpeq r7,#10',
                   'beq feed278',f'b.w #{run:#x}','feed278:',f'b.w #{feed278:#x}'])
@@ -636,8 +646,8 @@ def _bench(b,extended,early=False,tracking=False,gen=0):
     import recipe252
     import recipe253
     gated=extended in (243,244)
-    slew=phase210.install(b,gate=gated,strict_ref=tracking>=248,ref_seed=tracking>=269,clear_lift=early,w236=extended in (236,237,238,239,240,241,242,243,244),r1=r1,paired=extended==233,probe=r1 or extended in (231,232,233),corrected=extended in (227,228,229,230,231,232,233,237,238,239,240,241,242,243,244),w238=extended==238,dup_fix=extended in (240,241,242,243,244))
-    stall=phase210.watchdog(b,extended,tracking=tracking)
+    slew=phase210.install(b,gate=gated,strict_ref=tracking>=248,ref_seed=tracking>=269,slim284=gen>=284,clear_lift=early,w236=extended in (236,237,238,239,240,241,242,243,244),r1=r1,paired=extended==233,probe=r1 or extended in (231,232,233),corrected=extended in (227,228,229,230,231,232,233,237,238,239,240,241,242,243,244),w238=extended==238,dup_fix=extended in (240,241,242,243,244))
+    stall=phase210.watchdog(b,extended,tracking=tracking,slim284=gen>=284)
     # W249: clear the lift bit of ISR-deferred samples exactly like the queue
     # dispatch mask. A raw lift byte reaching the native callback enters the
     # stock lift state machine (0xE06A0A4) which stops all motion delivery
@@ -712,7 +722,7 @@ def _bench(b,extended,early=False,tracking=False,gen=0):
       *(['cbnz r0,done',f'bl #{slew:#x}'] if early else []),*([] if r1 else ['cmp r3,#1','bne done',f'bl #{slew:#x}']),
       'done:',f'b.w #{kick_ret:#x}' if kick_ret else 'pop {r0-r6,pc}','.ltorg'])
     import recipe233
-    recovery=b.code('hw_realign',[
+    realign_ops=[
       f'ldr r2,={TIMER:#x}','movs r1,#0','str.w r1,[r2,#0xd4]','strb r1,[r4,#122]',
       *(['str r1,[r4,#84]'] if early else ['movs r1,#0','str r1,[r4,#84]'] if gated else []),
       # Relearn the window on recovery, but keep completed writes
@@ -723,7 +733,20 @@ def _bench(b,extended,early=False,tracking=False,gen=0):
       'ldr r0,[r4,#8]','adds r0,#1','str r0,[r4,#8]',
       'cmp r3,#5','bhs failed','movs r3,#5',f'b.w #{advance:#x}',
       'failed:',f'ldr r2,={SPIM:#x}','movs r0,#0','str.w r0,[r2,#0x108]','str.w r0,[r2,#0x104]','str.w r0,[r2,#0x100]',
-      'ldr r0,=0xffffffff','str.w r0,[r2,#0x308]','movs r0,#2','strb r0,[r4]',f'b.w #{kick_ret:#x}' if kick_ret else 'pop {r0-r6,pc}','.ltorg'])
+      'ldr r0,=0xffffffff','str.w r0,[r2,#0x308]','movs r0,#2','strb r0,[r4]',f'b.w #{kick_ret:#x}' if kick_ret else 'pop {r0-r6,pc}','.ltorg']
+    if gen>=284:
+        # W284 pool reclaim (equivalent): SPIM = TIMER+0x2000;
+        # r2 holds TIMER at the SPIM load, r1 holds SPIM at the
+        # second TIMER load and on the failed path.
+        realign_ops=[op.replace(f'ldr r1,={SPIM:#x}','add.w r1,r2,#0x2000')
+                     for op in realign_ops]
+        i=realign_ops.index(f'ldr r2,={TIMER:#x}',
+                            realign_ops.index('add.w r1,r2,#0x2000'))
+        realign_ops[i]='sub.w r2,r1,#0x2000'
+        i=realign_ops.index('failed:')
+        assert realign_ops[i+1]==f'ldr r2,={SPIM:#x}'
+        realign_ops[i+1]='mov r2,r1'
+    recovery=b.code('hw_realign',realign_ops)
     probe_ops=[]
     if r1:
         if extended==238:
@@ -802,7 +825,7 @@ def _bench(b,extended,early=False,tracking=False,gen=0):
     if tracking in (266,267,268,269,270,271,272,273,274,276,277,278,279,280,281):
         # Keep the DMA sample live until status and lift have been validated.
         p3_ops=['ldr r5,=0x2fc0e814','ldrb r6,[r4,#104]']+p3_ops[p3_ops.index('status:'):]
-        enqueue=(recipe282 if gen>=282 else recipe281 if tracking==281 else recipe280 if tracking>=280 else recipe278 if tracking in (278,279) else recipe277 if tracking==277 else recipe276 if tracking==276 else recipe274 if tracking==274 else recipe273 if tracking==273 else recipe272 if tracking==272 else recipe271 if tracking==271 else recipe267 if tracking in (267,268,269,270) else recipe266).producer(b)
+        enqueue=(recipe284 if gen>=284 else recipe282 if gen>=282 else recipe281 if tracking==281 else recipe280 if tracking>=280 else recipe278 if tracking in (278,279) else recipe277 if tracking==277 else recipe276 if tracking==276 else recipe274 if tracking==274 else recipe273 if tracking==273 else recipe272 if tracking==272 else recipe271 if tracking==271 else recipe267 if tracking in (267,268,269,270) else recipe266).producer(b)
     p3=b.code('hw_isr_p3',p3_ops+[
       # On lift, suppress the control pulse until a valid on-surface motion sample.
       ('ldrb r0,[r5,#1]' if extended else 'ldrb r0,[r4,#0x59]'),'tst r0,#8','beq landed',
@@ -887,6 +910,11 @@ def _bench(b,extended,early=False,tracking=False,gen=0):
       *( ([] if tracking>=260 else
           (['hw_isr_stock:','pop {r0-r6,lr}','b.w #0x0e06d7c4'] if tracking==259 else
            ['hw_isr_stock:','pop {r0-r6,lr}','ldr r3,=0xe06d7c5','bx r3'])) ),'.ltorg']
+    if gen>=284:
+        # W284 pool reclaim (equivalent): GPIO = SPIM-0x6d000 and
+        # r1 holds SPIM at all three GPIO literal loads in the ISR.
+        isr_ops=[op.replace(f'ldr r2,={GPIO:#x}','sub.w r2,r1,#0x6d000')
+                 for op in isr_ops]
     isr=b.code('hw_isr',isr_ops)
     # ---- arm_a: gates, DPPIC channel probe, channel select, hardware CS ----
     a=[
@@ -949,7 +977,8 @@ def _bench(b,extended,early=False,tracking=False,gen=0):
         ['str.w r0,[r5,#0x100]','str.w r0,[r5,#0x104]',
          'str.w r0,[r5,#0x108]']),'str.w r0,[r5,#0x500]',
       'ldr r0,=0xffffffff','str.w r0,[r5,#0x610]','movs r0,#7','str.w r0,[r5,#0x500]','movs r0,#0',
-      *(['add.w r2,r5,#0x100','stmia r2!,{r0}','stmia r2!,{r0}',
+      *(['subs r2,#12','stmia r2!,{r0}','stmia r2!,{r0}',
+         'stmia r2!,{r0}'] if gen>=284 else ['add.w r2,r5,#0x100','stmia r2!,{r0}','stmia r2!,{r0}',
          'stmia r2!,{r0}'] if tracking>=280 else
         ['str.w r0,[r5,#0x100]','str.w r0,[r5,#0x104]',
          'str.w r0,[r5,#0x108]']),
@@ -976,8 +1005,7 @@ def _bench(b,extended,early=False,tracking=False,gen=0):
       # recovery/pending; HW+76 is in reset_diag, HW+136 merge
       # counter shares the HW+138 word store).
       *(['str r0,[r4,#116]','strh.w r0,[r4,#82]','addw r2,r4,#136','str r0,[r2]','strh r0,[r2,#6]']
-        +(['strh r0,[r2,#8]'] if gen>=283 else [])
-        +['strh r0,[r2,#10]','str r0,[r2,#12]'] if gen>=282 else
+        +(['strd r0,r0,[r2,#8]'] if gen>=284 else ['strh r0,[r2,#8]','strh r0,[r2,#10]','str r0,[r2,#12]'] if gen>=283 else ['strh r0,[r2,#10]','str r0,[r2,#12]']) if gen>=282 else
         ['str r0,[r4,#116]','strh.w r0,[r4,#82]','str.w r0,[r4,#136]','strh.w r0,[r4,#142]'] if tracking>=280 else []),
       *(['str.w r0,[r4,#148]'] if tracking>=281 and gen<282 else []),  # W281 skip buckets, same epoch
       # W226: reset only the watchdog byte, preserving page 8 at HW+125/126.

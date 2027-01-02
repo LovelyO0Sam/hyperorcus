@@ -1,3 +1,9 @@
+# W284 有线与无线 SensorLock · 配置器 1.66（实验版，未实机验证）
+
+[研究说明与回退](../research/W284-LAB/README.md) · [离线验证](../research/W284-LAB/RESULTS.md)
+
+协议 0x025f。合并屏障代：深度≥2 空/抬鼠样本不再合并进 spare 位移，屏障计数 HW+145 采样显示；点击/滚轮不经合并。空闲流探针（默认关，接收器转发未实机验证）/分桶/lead 继承 W283，降级前先关探针。池剩 38B/最大连续 8B，旧代字节不变；未实机验证，曝光/L 未测。配置器需在 Windows 上 `build_driver.py --w284` 构建（OrcusH20Config-W284.exe），默认 exe 尚未切换。以下为历史记录。
+
 # W283 有线与无线 SensorLock · 配置器 1.65（实验版，未实机验证）
 
 [研究说明与回退](../research/W283-LAB/README.md) · [离线验证](../research/W283-LAB/RESULTS.md)

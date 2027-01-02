@@ -114,7 +114,7 @@ def integrate(b,sync_handler,extended=False,sync_after=False):
   from recipes210 import pack
   pack(b,start,tail,pairs[132:260],'tailB' if entry in (0xe0867ea,0xe08794e) else 'tailA',hex(entry))
  from watchdog import install
- install(b,slim277=extended in (277,278,279,280,281),slim280=extended>=280,slim281=extended>=281)
+ install(b,slim277=extended in (277,278,279,280,281),slim280=extended>=280,slim281=extended>=281,slim284=gen>=284)
  # W167: replace the W166 route/bus snapshot with the extended hardware pages.
  # W167: clear the recovery-suppression byte at every fresh motion SPI start.
  tramp=b.code('spi_start_clear',['ldr r3,=0x23024000','movs r12,#0','strb.w r12,[r3,#0x20]',

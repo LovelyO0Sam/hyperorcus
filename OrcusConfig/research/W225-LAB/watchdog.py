@@ -1,5 +1,5 @@
 """W166. Motion-only watchdog, no polling loops, no change to IRQ enables or priority."""
-def install(b,slim277=False,slim280=False,slim281=False):
+def install(b,slim277=False,slim280=False,slim281=False,slim284=False):
  assert b.image.u32(0xe067000+4*(16+421))==0xe06d7c5
  assert b.image.get(0xe07f06a,4).hex()=='0f4b1070'
  assert b.image.get(0xe06d7f6,4).hex()=='2bb10e4a'
@@ -107,6 +107,19 @@ def install(b,slim277=False,slim280=False,slim281=False):
  'movs r0,#0','ldr r3,=0x2300df68','strb r0,[r2]','b.w #0xe07f06e',
  'release:','.hword 0xf387,0x8810','pop.w {r4-r7,r8,lr}','b.w #0xe07f07c',
  'exit:','.hword 0xf387,0x8810','pop.w {r4-r7,r8,lr}','b.w #0xe07f068','.ltorg']
+ if slim284:
+  # W284 pool reclaim (equivalent): the two stock-state bytes at
+  # 0x2300e1eb must be exactly 6,1; one halfword compare covers
+  # both (r0 dead after, flags consumed by the branch). The
+  # foreign tail branches through the W280 narrow trampoline.
+  i=guard_ops.index('hw_not_bench:')
+  assert guard_ops[i:i+5]==['hw_not_bench:','ldr r6,=0x2300e1eb','ldrb r0,[r6]','cmp r0,#6','bne.w stock']
+  assert guard_ops[i+5:i+8]==['ldrb r0,[r6,#1]','cmp r0,#1','bne.w stock']
+  guard_ops[i:i+8]=['hw_not_bench:','ldr r6,=0x2300e1eb','ldrh r0,[r6]',
+                    'cmp.w r0,#0x106','bne.w stock']
+  j=guard_ops.index('foreign:')
+  assert guard_ops[j:j+2]==['foreign:','b stock']
+  guard_ops[j+1]='b stock280'
  if slim280:
   # W280 pool reclaim: the six wide conditional branches to the
   # stock tail all sit before 'foreign:', so route them through
