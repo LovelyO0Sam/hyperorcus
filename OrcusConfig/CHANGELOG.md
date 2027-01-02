@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT429 historical rebuild under AUDIT428 guard (test only)
+
+- 21 generations byte-identical under AUDIT428 guard.
+
 ## AUDIT428 swp/lower16/data-label guard (toolchain)
 
 - assemble() rejects swp/lower16/data-label zero forms; W293 hash unchanged.
