@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## CFG189 configurator 1.89 restore-axis arm refusal (no firmware change)
+
+- Full arm-path census; RestoreR1Axis refuses re-arming W261/W273-W276; ps1 names fixed + v189.
+
 ## AUDIT480 long-run downgrade-preempt simulation (no firmware change)
 
 - 32x40000 ops downgrade-preempt combo stacked exact.

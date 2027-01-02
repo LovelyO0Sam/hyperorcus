@@ -1,6 +1,6 @@
 ﻿param([switch]$Packets,[switch]$TimingPackets)
 $ErrorActionPreference='Stop'
-$asm=[Reflection.Assembly]::LoadFile((Resolve-Path .\OrcusH20Config-1.187.exe).Path)
+$asm=[Reflection.Assembly]::LoadFile((Resolve-Path .\OrcusH20Config-1.87.exe).Path)
 $form=[Activator]::CreateInstance($asm.GetType('OrcusH20Config.DriverForm'),[object[]]@('demo'))
 function Get-PrivateField($name){$form.GetType().GetField($name,[Reflection.BindingFlags]'Instance,NonPublic')}
 function Get-FieldValue($name){(Get-PrivateField $name).GetValue($form)}

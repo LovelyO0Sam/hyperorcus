@@ -132,6 +132,16 @@ namespace OrcusH20Config {
             if (!before.R1 || before.Schema<0x241 || !before.SameR1(expected) || before.Mode!=expected.Mode ||
                 (before.Mode!=0 && before.Mode!=3))
                 throw new InvalidDataException("接管状态已变化，请重新读取");
+            // CFG189: restore-axis re-arms when already
+            // armed; refuse the all-mode hang/jump fault
+            // schemas before the sensor reset so the
+            // device is left untouched (manual APPLY and
+            // AutoRecovery already refuse, CFG188/187).
+            if (before.Mode==3 && (before.Schema==0x249 ||
+                (before.Schema>=0x255 && before.Schema<=0x257)))
+                throw new DeviceError(before.Schema==0x249 ?
+                    "W261 启用 SensorLock 即死机（全模式），已拒绝重新接管，请升级 W293。" :
+                    "W273/W274/W276 合并分支误编码跳野（全模式），已拒绝重新接管，请升级 W293。",0);
             if (before.Mode==3) CheckR1Profile(profile);
             // SET 15 forces the native sensor reset even in idle mode.
             Diag(15,true,null);
