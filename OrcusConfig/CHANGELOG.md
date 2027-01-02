@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT405 sampling/AutoRecovery consistency (test only)
+
+- Delta math/guards/constants PASS.
+
 ## AUDIT404 allocation/branch census (test only)
 
 - Reserve overlaps only; 455 targets in flash PASS.
