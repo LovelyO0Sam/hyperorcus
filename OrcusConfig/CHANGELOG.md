@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT497 stage summary 14 (no firmware change)
+
+- AUDIT491-496 + CFG191 summary; W293/1.91.
+
 ## AUDIT496 regression sweep 9 (no firmware change)
 
 - AUDIT491/493/494/495 + CFG191 rerun 5/5 PASS.
