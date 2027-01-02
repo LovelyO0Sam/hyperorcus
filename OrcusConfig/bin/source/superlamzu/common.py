@@ -30,6 +30,35 @@ def assemble(source, address):
         if missing:
             raise ValueError(f"assembler changed absolute branch targets at {address:#x}: "
                              f"{[hex(v) for v in missing]}; use explicit wide label branches")
+    # AUDIT301 strict guard (HYPERORCUS_STRICT_CBZ=1):
+    # Keystone silently truncates cbz/cbnz label offsets
+    # beyond +126 (W280-W292 occupied, W290 guard). The
+    # same-size unconditional 'b label' variant encodes
+    # the intended target; any mismatch is truncation.
+    # Env-gated so historical rebuilds stay byte-identical.
+    import os
+    if os.environ.get('HYPERORCUS_STRICT_CBZ') == '1':
+        pat = re.compile(r'(?im)^(\s*)cb[n]?z\s+r\d+\s*,\s*([A-Za-z_]\w*)\s*$')
+        if pat.search(source):
+            variant = pat.sub(r'\1b \2', source)
+            vdata, _ = Ks(KS_ARCH_ARM,
+                          KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN
+                          ).asm(variant, addr=address)
+            if vdata is not None and len(vdata) == len(data):
+                from capstone import (Cs, CS_ARCH_ARM,
+                                      CS_MODE_THUMB, CS_MODE_MCLASS)
+                md = Cs(CS_ARCH_ARM, CS_MODE_THUMB | CS_MODE_MCLASS)
+                orig = {i.address: i for i in md.disasm(data, address)}
+                for i in md.disasm(bytes(vdata), address):
+                    o = orig.get(i.address)
+                    if o is not None and o.mnemonic in ('cbz', 'cbnz') \
+                            and i.mnemonic == 'b':
+                        ot = int(o.op_str.split('#')[1], 16)
+                        vt = int(i.op_str.split('#')[1], 16)
+                        if ot != vt:
+                            raise ValueError(
+                                f"cbz/cbnz truncation at {i.address:#x}: "
+                                f"encoded {ot:#x}, intended {vt:#x}")
     return data
 
 

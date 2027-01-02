@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT301: strict cbz/cbnz truncation guard in assemble() (env-gated, build293 default on); strict W292 rejected, W293 clean.
 - W293 (schema 0x0268, driver 1.80): sync_enter occupied cbnz truncation fix; W280-W292 arm ignored occupied SPI BUSY (AUDIT300). Pools 33B/8B.
 
 - [Configurator 1.79 legacy readback sanitize](research/CFG179-LAB/README.md) — downgrade/corrupt NVM record no longer unreadable

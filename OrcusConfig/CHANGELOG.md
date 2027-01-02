@@ -1,5 +1,14 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT301 strict cbz guard (tooling)
+
+- assemble() gains env-gated HYPERORCUS_STRICT_CBZ=1
+  check: cbz/cbnz label targets compared against a
+  same-size 'b label' variant; Keystone truncation
+  (W290 guard, W280-W292 occupied) now fails the
+  build. build293 enables it by default. Historical
+  rebuilds without the flag stay byte-identical.
+
 ## W293 / configurator 1.80 (schema 0x0268)
 
 - AUDIT300 found sync_enter occupied cbnz truncation:

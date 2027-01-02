@@ -1,7 +1,8 @@
 """Offline ORCUS H20 1.10 mouse build for W293."""
 from pathlib import Path
-import sys, hashlib
+import os, sys, hashlib
 LAB = Path(__file__).resolve().parent
+os.environ.setdefault("HYPERORCUS_STRICT_CBZ", "1")
 sys.path.insert(0, str(LAB.parent / "W225-LAB"))
 sys.path.insert(0, str(LAB.parent.parent / "bin" / "source"))
 import firmware87
