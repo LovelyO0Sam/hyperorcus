@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT456 label-prefix/0b/=expr/alias/A-profile guard (no firmware change)
+
+- assemble() rejects guard-bypass syntax, 0b/=expr wrap, alias/UNPREDICTABLE/A-profile forms; W293 hash unchanged.
+
 ## AUDIT455 stage summary 8 (no firmware change)
 
 - AUDIT447-454 + CFG185 summary; W293/1.85.

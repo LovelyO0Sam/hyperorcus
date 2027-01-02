@@ -24,7 +24,7 @@ def assemble(source, address):
     # with lsb+width > 32 are architecturally
     # UNPREDICTABLE yet assemble silently; reject too.
     for m in re.finditer(
-            r"[#=](-?(?:0x[0-9a-f]+|[0-9]+))\b", source, re.I):
+            r"[#=](-?(?:0x[0-9a-f]+|0b[01]+|[0-9]+))\b", source, re.I):
         v = int(m.group(1), 0)
         if not (-(1 << 31) <= v < (1 << 32)):
             raise ValueError(
@@ -281,8 +281,9 @@ def assemble(source, address):
             if rm:
                 regs.extend(range(int(rm.group(1)),
                                   int(rm.group(2)) + 1))
-            elif re.fullmatch(r"r\d+|sp|lr|pc", tok):
-                regs.append({'sp': 13, 'lr': 14, 'pc': 15}.get(
+            elif re.fullmatch(r"r\d+|sp|lr|pc|ip|fp|sl", tok):
+                regs.append({'sp': 13, 'lr': 14, 'pc': 15,
+                             'ip': 12, 'fp': 11, 'sl': 10}.get(
                     tok, int(tok[1:])))
         if base in regs:
             raise ValueError(
@@ -371,7 +372,7 @@ def assemble(source, address):
             return a ^ b
         raise ValueError('expr')
 
-    for m in re.finditer(r"#([^,\]}\n;]+)", source):
+    for m in re.finditer(r"[#=]([^,\]}\n;]+)", source):
         expr = m.group(1).strip()
         if not re.search(r"<<|>>|[*%&|^~]|(?<=[\w)])\s*[+-]\s*[\w(]",
                          expr):
@@ -387,6 +388,150 @@ def assemble(source, address):
             raise ValueError(
                 f"immediate expression #{expr} wraps "
                 f"at {address:#x} (assembler truncates silently)")
+    # AUDIT456: probe round 11. A label prefix
+    # (x: adr r0,#4096), semicolon separator
+    # (nop; swp ...) or block comment (/*c*/ adr ...)
+    # bypasses every line-anchored guard above (adr
+    # wrap, swp garbage, cbz truncation, .arm switch,
+    # .hword vanish all encode silently); 0b literals
+    # wrap past 32 bits (AUDIT383 missed them, fixed
+    # there); =expressions vanish/wrap the pool word
+    # (ldr =1<<32, =A*16; AUDIT453 eval extended to
+    # =); bl/blx label+offset wraps past +-16MiB;
+    # symbol redefinition defeats the expression
+    # checks (symbols dict is last-wins, Keystone
+    # uses the value at the use site); ip/fp/sl
+    # aliases defeat the duplicate-list (fixed
+    # there) and writeback guards; ldrd/strd
+    # writeback base in the pair and strex rd
+    # overlap are UNPREDICTABLE yet encode
+    # (non-consecutive pairs are shipped practice
+    # and stay allowed); A-profile/coprocessor/VFP-double/
+    # NEON forms (setend/rfe/srs/hvc, mrc/mcr/ldc/
+    # stc, vadd.f64/vpush {d0}/vadd.i8 q0) encode
+    # silently but fault on the M-class target.
+    # Reject all; one instruction per line, label
+    # alone on its line, quoted semicolons, in-range
+    # 0b, bl label, ldrd pair, strex
+    # distinct regs and single-precision VFP stay
+    # allowed.
+    _stripped = re.sub(r'"(?:[^"\\]|\\.)*"', '""', source)
+    if ';' in _stripped or '/*' in _stripped:
+        raise ValueError(
+            f"semicolon/block-comment form at {address:#x} "
+            f"(bypasses line-anchored guards silently; "
+            f"one instruction per line)")
+    for _line in _stripped.splitlines():
+        _lm = re.match(r"[ \t]*[A-Za-z_]\w*[ \t]*:[ \t]*(.*)$",
+                       _line)
+        if _lm and _lm.group(1) and not _lm.group(1).startswith(
+                ('@', '//')):
+            raise ValueError(
+                f"label-prefixed instruction at {address:#x} "
+                f"(bypasses line-anchored guards silently; "
+                f"label alone on its line)")
+    if re.search(r"(?im)^\s*(?:bl|blx|b[a-z]{0,2})"
+                 r"(?:\.w)?\s+[A-Za-z_]\w*\s*[+-]", source):
+        raise ValueError(
+            f"branch label+offset form at {address:#x} "
+            f"(assembler wraps far targets silently)")
+    _seen_sym = {}
+    for m in re.finditer(
+            r"(?im)^\s*(?:\.(?:set|equ)\s+([A-Za-z_]\w*)\s*,|"
+            r"([A-Za-z_]\w*)\s*=)\s*"
+            r"(-?(?:0x[0-9a-f]+|[0-9]+))\s*$", source):
+        _name, _val = m.group(1) or m.group(2), int(m.group(3), 0)
+        if _name in _seen_sym and _seen_sym[_name] != _val:
+            raise ValueError(
+                f"symbol {_name} redefined at {address:#x} "
+                f"(expression guards would use the wrong value)")
+        _seen_sym[_name] = _val
+    if re.search(r"(?im)^\s*(?:setend|rfe|srs|hvc|mrc|mcr|"
+                 r"mcrr|mrrc|cdp|ldc|stc)(?:\.\w+)?\b(?!\s*:)",
+                 source) or re.search(
+            r"(?im)^\s*v\w+(?:\.\w+)?\s+[^\n]*\b[dq]\d+\b",
+            source):
+        raise ValueError(
+            f"A-profile/coprocessor/VFP-double form at "
+            f"{address:#x} (encodes silently, faults on "
+            f"the M-class target)")
+    _alias = {'sp': 13, 'lr': 14, 'pc': 15,
+              'ip': 12, 'fp': 11, 'sl': 10}
+
+    def _reg(tok):
+        tok = tok.lower()
+        return _alias[tok] if tok in _alias else int(tok[1:])
+    _regpat = r"(r\d+|sp|lr|pc|ip|fp|sl)"
+    for m in re.finditer(
+            r"(?im)^\s*ldr(?:b|h|sb|sh)?(?:\.w)?\s+" + _regpat
+            + r"\s*,\s*\[" + _regpat + r"\b[^\]]*\]\s*(!|,)",
+            source):
+        if _reg(m.group(1)) == _reg(m.group(2)):
+            raise ValueError(
+                f"writeback base==destination (alias) at "
+                f"{address:#x} (UNPREDICTABLE)")
+    for m in re.finditer(
+            r"(?im)^\s*str(?:b|h)?(?:\.w)?\s+" + _regpat
+            + r"\s*,\s*\[" + _regpat + r"\b[^\]]*\]\s*!",
+            source):
+        if _reg(m.group(1)) == _reg(m.group(2)):
+            raise ValueError(
+                f"writeback base==destination (alias) at "
+                f"{address:#x} (UNPREDICTABLE)")
+    for m in re.finditer(
+            r"(?im)^\s*(?:stm|ldm)(?:ia|ea|db|fd|ib|ed|da|fa)?"
+            r"(?:\.w)?\s+" + _regpat + r"!\s*,\s*\{([^{}]*)\}",
+            source):
+        _regs = []
+        for _tok in m.group(2).split(','):
+            _tok = _tok.strip().lower()
+            _rm = re.fullmatch(r"r(\d+)-r(\d+)", _tok)
+            if _rm:
+                _regs.extend(range(int(_rm.group(1)),
+                                   int(_rm.group(2)) + 1))
+            elif re.fullmatch(r"r\d+|sp|lr|pc|ip|fp|sl", _tok):
+                _regs.append(_reg(_tok))
+        if _reg(m.group(1)) in _regs:
+            raise ValueError(
+                f"stm/ldm writeback base in list at "
+                f"{address:#x} (UNPREDICTABLE)")
+    for m in re.finditer(
+            r"(?im)^\s*(ldrd|strd)(?:\.w)?\s+" + _regpat
+            + r"\s*,\s*" + _regpat + r"\s*,\s*\["
+            + _regpat + r"\b[^\]]*\]\s*(!?)", source):
+        _rt, _rt2, _rn = (_reg(m.group(2)), _reg(m.group(3)),
+                          _reg(m.group(4)))
+        if m.group(5) and _rn in (_rt, _rt2):
+            raise ValueError(
+                f"{m.group(1)} pair/writeback form at "
+                f"{address:#x} (UNPREDICTABLE)")
+    for m in re.finditer(
+            r"(?im)^\s*strex(?:b|h)?\s+" + _regpat + r"\s*,\s*"
+            + _regpat + r"\s*,\s*\[" + _regpat + r"\b",
+            source):
+        if _reg(m.group(1)) in (_reg(m.group(2)),
+                                _reg(m.group(3))):
+            raise ValueError(
+                f"strex rd overlap at {address:#x} "
+                f"(UNPREDICTABLE)")
+    for m in re.finditer(
+            r"(?im)^\s*strexd\s+" + _regpat + r"\s*,\s*"
+            + _regpat + r"\s*,\s*" + _regpat + r"\s*,\s*\["
+            + _regpat + r"\b", source):
+        _a, _b, _c, _rn = (_reg(m.group(1)), _reg(m.group(2)),
+                           _reg(m.group(3)), _reg(m.group(4)))
+        if _c != _b + 1 or _a in (_b, _c, _rn):
+            raise ValueError(
+                f"strexd pair/rd form at {address:#x} "
+                f"(UNPREDICTABLE)")
+    for m in re.finditer(
+            r"(?im)^\s*ldrexd\s+" + _regpat + r"\s*,\s*"
+            + _regpat + r"\s*,\s*\[" + _regpat + r"\b",
+            source):
+        if _reg(m.group(2)) != _reg(m.group(1)) + 1:
+            raise ValueError(
+                f"ldrexd pair form at {address:#x} "
+                f"(UNPREDICTABLE)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
@@ -524,8 +669,9 @@ def assemble(source, address):
             if rm:
                 regs.extend(range(int(rm.group(1)),
                                   int(rm.group(2)) + 1))
-            elif re.fullmatch(r"r\d+|sp|lr|pc", tok):
-                regs.append({'sp': 13, 'lr': 14, 'pc': 15}.get(
+            elif re.fullmatch(r"r\d+|sp|lr|pc|ip|fp|sl", tok):
+                regs.append({'sp': 13, 'lr': 14, 'pc': 15,
+                             'ip': 12, 'fp': 11, 'sl': 10}.get(
                     tok, int(tok[1:]) if tok[1:].isdigit() else tok))
         if len(regs) != len(set(regs)):
             raise ValueError(
