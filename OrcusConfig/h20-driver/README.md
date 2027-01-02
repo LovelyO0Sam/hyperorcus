@@ -1,3 +1,9 @@
+# W284 有线与无线 SensorLock · 配置器 1.68（实验版，未实机验证）
+
+[只读探针说明](../research/CFG168-LAB/README.md) · [W284 研究说明](../research/W284-LAB/README.md)
+
+协议 0x025f，固件 W284 不变。配置器 1.68：手动只读探针转储诊断页 4/8，零写入不轮询；预设卡继承 1.67。配置器需在 Windows 上 `build_driver.py --v168` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W284 有线与无线 SensorLock · 配置器 1.67（实验版，未实机验证）
 
 [预设卡说明](../research/CFG167-LAB/README.md) · [W284 研究说明](../research/W284-LAB/README.md)

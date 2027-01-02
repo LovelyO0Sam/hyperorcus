@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## 配置器 1.68（W284 固件不变，实验版，未实机验证）
+
+PureSync 可搬清单⑧只读寄存器探针：统计组新增「只读探针」按钮，手动点击才读诊断页 4（delivery 计数）与页 8（配置字）并十六进制转储；默认关、不自动轮询、零写入（ProbePage 只允许 GET 页 4/8）。核实当前固件路径仅分发页 4/8，旧 diag4/5/6/7 快照块未分配，故不需固件改动、零池成本。纯配置器，协议 0x025f/W284 hex 不变；exe 本机未编译（无 csc），Windows 上 `build_driver.py --v168`。见 research/CFG168-LAB。
+
 ## 配置器 1.67（W284 固件不变，实验版，未实机验证）
 
 PureSync 可搬清单⑤预设卡扩充：单个「填入建议值」扩为四张预设卡（连续稳妥/自适应建议/门控默认 lead U91/门控保守 lead U88 提前释放），全部 fill-only（APPLY 才写入）、schema≥0x241 门控、强制关闭空闲流探针、保留接管开关与高级调节。统计组增高 36px，自动恢复行下移。纯配置器，协议 0x025f/W284 hex 不变；exe 本机未编译（无 csc），Windows 上 `build_driver.py --v167`。见 research/CFG167-LAB。

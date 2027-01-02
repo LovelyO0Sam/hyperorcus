@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [Configurator 1.68 read-only probe](research/CFG168-LAB/README.md) — manual GET dump of diag pages 4/8, zero writes, no polling
+
 - [Configurator 1.67 preset cards](research/CFG167-LAB/README.md) — four fill-only presets (continuous/adaptive/gate default/gate conservative), idle probe forced off
 
 - [W284 merge barrier](research/W284-LAB/README.md) — empty/lift samples no longer merge into spare displacement, barrier counter HW+145; clicks bypass merging (ordering residual open)

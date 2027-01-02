@@ -70,6 +70,13 @@ namespace OrcusH20Config {
     }
 
     sealed partial class OrcusDevice {
+        internal int[] ProbePage(int page) {
+            // Read-only probe surface: GET only, pages 4/8 only.
+            if (page!=4 && page!=8) throw new InvalidOperationException();
+            if (page==4 && lastSchema<0x24c)
+                throw new DeviceError("页 4 需要 W264 及以上",0);
+            return Diag(page,false,null);
+        }
         internal int[] DeliveryCounters() {
             if (lastSchema<0x24c || !SensorCfg.IsR1(lastSchema)) throw new InvalidOperationException();
             return Diag(4,false,null);
@@ -142,7 +149,7 @@ namespace OrcusH20Config {
         ComboBox rRun;
         CheckBox rEnable,rGate,rAdaptive,rIdle;
         Label rHeader,rNote,rStats,rState,rPeriodTitle,rRunTitle;
-        Button rMeasure,rRestoreAxis,rPreset,rPresetCont,rPresetGate,rPresetSafe;
+        Button rMeasure,rRestoreAxis,rPreset,rPresetCont,rPresetGate,rPresetSafe,rProbe;
         // Preset cards (configurator 1.67): gate, adaptive, phase,
         // period U, gain, run threshold. Fill-only; APPLY writes.
         static readonly int[][] R1PresetTable=new int[][]{
@@ -204,6 +211,9 @@ namespace OrcusH20Config {
             rRestoreAxis=ButtonAt(stats,"恢复方向",466,58,120,28);
             tip.SetToolTip(rRestoreAxis,"重新初始化传感器。已接管时按当前参数重新接管，不写配置档。");
             rRestoreAxis.Click+=delegate { RestoreAxis(); };
+            rProbe=ButtonAt(stats,"只读探针",466,96,120,28);
+            tip.SetToolTip(rProbe,"手动读取诊断页 4（delivery 计数）与页 8（配置字）并以十六进制转储。只读、无写入、不自动轮询。");
+            rProbe.Click+=delegate { ProbeR1(); };
             rPresetCont=ButtonAt(stats,"预设：连续稳妥",330,20,120,28);
             tip.SetToolTip(rPresetCont,"关闭逐拍门控与自适应，填入 20 µs、U 91、增益 2、门槛 24，空闲流探针关闭。保留高级调节和接管开关。点击 APPLY 后写入。");
             rPresetCont.Click+=delegate { FillR1Preset(0); };
@@ -226,6 +236,7 @@ namespace OrcusH20Config {
         }
         void ClearR1() {
 
+            rProbe.Visible=rProbe.Enabled=false;
             rRestoreAxis.Visible=rRestoreAxis.Enabled=rPreset.Visible=rPreset.Enabled=rPresetCont.Visible=rPresetCont.Enabled=rPresetGate.Visible=rPresetGate.Enabled=rPresetSafe.Visible=rPresetSafe.Enabled=false;
             rAdaptive.Visible=false; rAdaptive.Checked=false;
             rGate.Visible=false; rGate.Checked=false;
@@ -244,7 +255,7 @@ namespace OrcusH20Config {
             rGate.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x238;
             rAdaptive.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x239;
             rIdle.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x25d;
-            rPreset.Enabled=rPresetCont.Enabled=rPresetGate.Enabled=rPresetSafe.Enabled=rAdaptive.Enabled && st.Cfg.Schema>=0x241;
+            rPreset.Enabled=rPresetCont.Enabled=rPresetGate.Enabled=rPresetSafe.Enabled=rProbe.Enabled=rAdaptive.Enabled && st.Cfg.Schema>=0x241;
             rSync=false;
         }
         void FillR1Preset(int which) {
@@ -257,6 +268,21 @@ namespace OrcusH20Config {
             rRun.SelectedItem=v[5];
             string[] names=new string[]{"连续稳妥","自适应建议","门控默认","门控保守"};
             rStats.Text="已填入预设："+names[which]+"。确认允许接管后点击 APPLY。";
+        }
+        void ProbeR1() {
+            // Read-only register probe (configurator 1.68): manual
+            // click only, GET pages 4/8, zero writes, no polling.
+            if (!rProbe.Enabled || loading) return;
+            try {
+                string text="只读探针（手动触发，无写入）";
+                foreach (int page in new int[]{4,8}) {
+                    int[] w=dev.ProbePage(page);
+                    text+="\n页"+page+":";
+                    for (int i=0;i<w.Length;i++)
+                        text+=(i%4==0 ? "\n" : " ")+w[i].ToString("X8");
+                }
+                rStats.Text=text;
+            } catch (Exception ex) { rStats.Text="只读探针失败："+ex.Message; }
         }
         void UpdateRunAvailability() {
             // Preserve the selected threshold in the payload even while gain is zero.
@@ -405,7 +431,7 @@ namespace OrcusH20Config {
             rIdle.Visible=c.Schema>=0x25d;
             rIdle.Checked=c.Schema>=0x25d && (c.LegacyFlags&0x10)!=0;
             UpdateGateNote();
-            rRestoreAxis.Visible=rPreset.Visible=rPresetCont.Visible=rPresetGate.Visible=rPresetSafe.Visible=c.Schema>=0x241;
+            rRestoreAxis.Visible=rPreset.Visible=rPresetCont.Visible=rPresetGate.Visible=rPresetSafe.Visible=rProbe.Visible=c.Schema>=0x241;
             rRestoreAxis.Enabled=c.Schema>=0x241 && edit && (c.Mode==0 || c.Mode==3);
             rMeasure.Enabled=c.Mode==3;
             rStats.Text=c.Mode==3 ? "已解码 "+(uint)c.Words[10]+" 次    ·    "+
