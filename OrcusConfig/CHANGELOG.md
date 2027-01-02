@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT398 hw_arm_a gate/fault exact differential (test only)
+
+- 8000 mutated environments vs model PASS.
+
 ## AUDIT397 hw_arm_b final-state exact differential (test only)
 
 - 3000 final states vs model PASS.
