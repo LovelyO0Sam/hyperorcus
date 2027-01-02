@@ -296,13 +296,27 @@ namespace OrcusH20Config {
             if (text == null) return null;
             var d = new DesiredConfig();
             bool versionOk = false;
+            // CFG191: strict desired-file parse. A
+            // truncated/corrupt file previously parsed
+            // with default-zero fields (missing phase/
+            // period/lock) and duplicate keys were
+            // last-wins, so auto-restore could write
+            // parameters nobody captured. Require
+            // every Serialize key exactly once, bool
+            // fields 0/1 and a known polling rate.
+            var seen = new System.Collections.Generic.HashSet<string>();
             foreach (string raw in text.Split('\n')) {
                 string line = raw.Trim();
+                if (line.Length == 0) continue;
                 int eq = line.IndexOf('=');
-                if (eq <= 0) continue;
+                if (eq <= 0) return null;
                 string k = line.Substring(0, eq), v = line.Substring(eq + 1);
+                if (!seen.Add(k)) return null;
                 int n;
                 if (!int.TryParse(v, out n)) return null;
+                if ((k == "receiver" || k == "lock" ||
+                     k == "gate" || k == "adaptive") &&
+                    n != 0 && n != 1) return null;
                 switch (k) {
                     case "version": versionOk = n == 1; break;
                     case "schema": d.Schema = n; break;
@@ -323,7 +337,12 @@ namespace OrcusH20Config {
                     default: return null;
                 }
             }
-            if (!versionOk || d.Schema == 0 || d.Schema == 0x234) return null;
+            if (!versionOk || seen.Count != 16 ||
+                d.Schema == 0 || d.Schema == 0x234) return null;
+            if (d.PollingHz != 125 && d.PollingHz != 250 &&
+                d.PollingHz != 500 && d.PollingHz != 1000 &&
+                d.PollingHz != 2000 && d.PollingHz != 4000 &&
+                d.PollingHz != 8000) return null;
             try { d.Validate(); } catch { return null; }
             return d;
         }

@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## CFG191 configurator 1.91 strict desired-file parse (no firmware change)
+
+- DesiredConfig.Parse requires 16 keys exactly once, bool 0/1, known polling; truncated/duplicate desired file refused; v191 ps1 + build entry.
+
 ## AUDIT494 long-run downgrade-preempt simulation 2 (no firmware change)
 
 - 48x50000 ops downgrade-preempt combo stacked exact.
