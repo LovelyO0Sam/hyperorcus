@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT513 historical rebuild (no firmware change)
+
+- 21 generations byte-identical.
+
 ## AUDIT512 probe round 19 pure audit (no firmware change)
 
 - No silent mis-encoding; W293 hash unchanged.
