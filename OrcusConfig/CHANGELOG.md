@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT486 mixed walk upgrade-preempt combo 2 (no firmware change)
+
+- 400x450 walk, cfg shallow-upgrade preemption, cfg-branch deep downgrade, merge/lift producer, stacked exact.
+
 ## AUDIT485 historical rebuild under AUDIT484 guard (no firmware change)
 
 - 21 generations byte-identical; cbz/cbnz target verification strict-gated like AUDIT301 (W280-W292 shipped truncation rebuilds unchanged).

@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT486: mixed walk 400x450 upgrade-preempt combo PASS.
 - AUDIT485: historical rebuild under AUDIT484 guard PASS.
 - AUDIT484: branch-label/ldrsb-pld-vldr/quad/value guard PASS.
 - AUDIT483: stage summary 12 (AUDIT477-482 + CFG189).
