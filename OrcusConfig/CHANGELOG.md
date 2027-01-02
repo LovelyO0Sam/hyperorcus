@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT323 HW offset census (test only)
+
+- State offsets bounded: PASS. Firmware unchanged.
+
 ## AUDIT322 clobber census (test only)
 
 - Callee-saved write set pinned per allocation: PASS.
