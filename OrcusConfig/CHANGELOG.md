@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT403 build reproducibility/HEX validity (test only)
+
+- Two strict builds identical, HEX valid PASS.
+
 ## AUDIT402 write_delta interpreter exact differential (test only)
 
 - 5000 interpretations vs model PASS.
