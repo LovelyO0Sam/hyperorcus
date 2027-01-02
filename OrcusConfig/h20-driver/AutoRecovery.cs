@@ -190,6 +190,14 @@ namespace OrcusH20Config {
         public bool FaultDispatcher {
             get { return Schema >= 0x25d && Schema <= 0x262; }
         }
+        // W280-W292 (0x25b-0x267) sync_enter occupied cbnz
+        // truncation: arm ignores an occupied SPI BUSY and
+        // writes the sync table concurrently. Auto-restore
+        // after wake/hot-plug is exactly when stock config
+        // writes may be in flight; refuse, upgrade W293.
+        public bool FaultOccupied {
+            get { return Schema >= 0x25b && Schema <= 0x267; }
+        }
 
         public static DesiredConfig Capture(SensorCfg cfg, StatusData st, bool receiver) {
             if (cfg == null || !cfg.Supported || cfg.Schema == 0x234) return null;
@@ -585,6 +593,10 @@ namespace OrcusH20Config {
             }
             if (desired.FaultDispatcher) {
                 detail = "W282-W287 dispatcher fault schema, refusing to re-apply; upgrade to W288";
+                return RestoreOutcome.Refused;
+            }
+            if (desired.FaultOccupied) {
+                detail = "W280-W292 sync BUSY occupied-gate fault schema, refusing auto-restore; upgrade to W293";
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultIdle) {

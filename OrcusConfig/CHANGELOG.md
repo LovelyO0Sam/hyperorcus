@@ -1,5 +1,13 @@
 # ORCUS ZERO 变更记录
 
+## Configurator 1.81 (CFG181)
+
+- AutoRecovery refuses auto-restore on W280-W292
+  (sync BUSY occupied-gate fault, fixed W293):
+  wake/hot-plug restore is exactly when stock config
+  writes may be in flight. Manual APPLY unaffected.
+  Driver exe not compiled locally (no csc).
+
 ## AUDIT305 slew208 model (test only)
 
 - CC5 deadzone/earlier/later commits, close counter,
