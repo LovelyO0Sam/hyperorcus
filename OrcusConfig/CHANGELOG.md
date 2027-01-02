@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT387 hw_arm_a2 exact differential (test only)
+
+- 5000 invocations vs model PASS.
+
 ## AUDIT386 hw_start gate sequence (test only)
 
 - 20000 sequences exact PASS.
