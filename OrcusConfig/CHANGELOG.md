@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT395 hw_sensor_reinit exact differential (test only)
+
+- 10000 invocations vs model PASS.
+
 ## AUDIT394 hw_stop_a/b exact differentials (test only)
 
 - 10000 invocations vs model PASS.

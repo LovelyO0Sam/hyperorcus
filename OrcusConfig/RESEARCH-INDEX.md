@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT395: hw_sensor_reinit exact differential PASS.
 - AUDIT394: hw_stop_a/b exact differentials PASS.
 - AUDIT393: quiesce/stop_b2/stop_c exact differentials PASS.
 - AUDIT392: snapshot_words/stamp210 exact differentials PASS.
