@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT451 pool reclaim re-eval + doc/index census 2 (no firmware change)
+
+- Fragments 33B/8B exact, tail-share not worth it; AUDIT363-450 docs complete.
+
 ## CFG185 configurator 1.85 W276-W279 note dead-branch fix (no firmware change)
 
 - Warning prefix group; W276-W279 descriptions reachable, upgrade targets preserved.
