@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT401 small-stub exact differentials (test only)
+
+- block/clear/boot/pend418/kick PASS.
+
 ## AUDIT400 stage summary 3 (docs only)
 
 - AUDIT383-399 summary; W293/1.83 unchanged.
