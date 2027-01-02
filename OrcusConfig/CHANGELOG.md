@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT372 hw_realign exact differential (test only)
+
+- 30000 invocations vs model PASS.
+
 ## AUDIT371 control242 exact differential (test only)
 
 - 40000 invocations vs model PASS.
