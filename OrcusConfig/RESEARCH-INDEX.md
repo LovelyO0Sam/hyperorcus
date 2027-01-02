@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [AUDIT299 stall208 watchdog model](research/AUDIT299-LAB/README.md) — all paths + long-silence cadence, no firmware change
+
 - [AUDIT298 producer/consumer queue integration](research/AUDIT298-LAB/README.md) — 24000 random ops vs model, no firmware change
 
 - [AUDIT297 adaptive closed-loop drift simulation](research/AUDIT297-LAB/README.md) — +-5% drift tracking err <=1U, no firmware change
