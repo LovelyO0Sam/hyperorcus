@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT472 mixed walk upgrade combo (no firmware change)
+
+- 300x350 walk, cfg rate-upgrade preemption, deeper downgrade, stacked exact.
+
 ## AUDIT471 historical rebuild under AUDIT470 guard (no firmware change)
 
 - 21 generations byte-identical under AUDIT470 guard.

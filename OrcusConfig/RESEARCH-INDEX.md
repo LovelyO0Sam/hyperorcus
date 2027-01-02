@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT472: mixed walk upgrade combo PASS.
 - AUDIT471: historical rebuild under AUDIT470 guard PASS.
 - AUDIT470: dollar-label/alias-reg/bitfield-expr guard PASS.
 - AUDIT469: stage summary 10 (AUDIT463-468 + CFG187).
