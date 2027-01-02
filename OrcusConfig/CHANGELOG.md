@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT477 comment/dotted-label/cond-adr/far-pool guard (no firmware change)
+
+- Probe round 14: trailing-comment/dotted/paren/cond label, =label far pool, branch-expr, comparison-expr, hex-fill, altmacro forms rejected; W293 hash unchanged.
+
 ## AUDIT476 stage summary 11 (no firmware change)
 
 - AUDIT470-475 + CFG188 summary; W293/1.88.
