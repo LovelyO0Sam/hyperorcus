@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT492: historical rebuild under AUDIT491 guard PASS.
 - AUDIT491: coproc2/cps-mode/alias-range/symbol-adr guard PASS.
 - AUDIT490: stage summary 13 (AUDIT484-489 + CFG190).
 - AUDIT489: regression sweep 8 5/5 PASS.
