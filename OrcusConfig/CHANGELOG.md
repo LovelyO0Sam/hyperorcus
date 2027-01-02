@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT330 realign model (test only)
+
+- Recovery/failed paths: PASS.
+
 ## AUDIT329 p3 model (test only)
 
 - Gates/routing: PASS.
