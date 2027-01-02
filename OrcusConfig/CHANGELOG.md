@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT442 historical rebuild under AUDIT441 guard (no firmware change)
+
+- 21 generations byte-identical under AUDIT441 guard.
+
 ## AUDIT441 symbol-value/rept/err/section guard (no firmware change)
 
 - assemble() rejects symbol truncation/rept/err/section forms; W293 hash unchanged.
