@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT409 historical rebuild rerun (test only)
+
+- 21 generations byte-identical under AUDIT408 guard.
+
 ## AUDIT408 post-index truncation guard (toolchain)
 
 - assemble() rejects post-index offsets outside -255..255.
