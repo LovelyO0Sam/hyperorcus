@@ -1,4 +1,11 @@
-# W278 有线与无线 SensorLock · 配置器 1.59（实验版，未实机验证）
+# W279 有线与无线 SensorLock · 配置器 1.60（实验版，未实机验证）
+
+[研究说明与回退](../research/W279-LAB/README.md) · [离线验证](../research/W279-LAB/RESULTS.md)
+
+协议 0x025a（线格式同 W278）。代码池等价瘦身回收代：行为同 W278（PureSync 快门门控默认关、关门 288 tick/释放 400 tick/U 固定 91，自适应与连续模式不变），仅回收池空间为 lead 可调预留。池总剩余 32B→142B、最大连续 12B→64B，旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w279` 构建，默认 exe 尚未切换。以下为历史记录。
+
+## W278（历史）
+
 
 [研究说明与回退](../research/W278-LAB/README.md) · [离线验证](../research/W278-LAB/RESULTS.md)
 
