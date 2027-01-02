@@ -1,3 +1,9 @@
+# 配置器 1.74（纯配置器，W289 固件不变）
+
+[说明](../research/CFG174-LAB/README.md)
+
+采样显示健壮性：屏障增量掩码、全模式显示屏障计数、保中心说明修正。Windows 上 `build_driver.py --v174` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W289 有线与无线 SensorLock · 配置器 1.73（实验版，未实机验证）
 
 [研究说明与回退](../research/W289-LAB/README.md) · [离线验证](../research/W289-LAB/RESULTS.md)

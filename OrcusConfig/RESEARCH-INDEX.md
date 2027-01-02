@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [Configurator 1.74 sampling display robustness](research/CFG174-LAB/README.md) — masked barrier delta, barrier shown in all modes, keep-center note
+
 - [W289 empty first-sample and probe XY zeroing](research/W289-LAB/README.md) — no stored sample carries empty-frame XY
 
 - [W288 dispatcher page extraction fix](research/W288-LAB/README.md) — W282–W287 GET/APPLY routes dead (r7 held magic+page), restored

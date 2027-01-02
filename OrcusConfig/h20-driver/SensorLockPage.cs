@@ -316,6 +316,7 @@ namespace OrcusH20Config {
                         st.Cfg.Schema==0x246 ? "每拍一次位移、三次帧标记。SPI 中断保持 0x20，接管中断恢复原厂射频泵与调度 poke，无线发送环不再积压。" :
                         st.Cfg.Schema==0x245 ? "每拍一次位移、三次帧标记。无线时 SPI 中断保持原厂优先级，优先射频，辅助跳过可能增加。" : "每拍一次位移、三次帧标记。时间不足时跳过剩余辅助操作。")+
                         (rGain.Value==0 ? "固定 U，仍统计标记。" :
+                        st.Cfg.Schema>=0x256 ? "同向第 4 票起增益加 1，连续 12 拍无法判向时保留已学习中心 U（不重置）。" :
                         st.Cfg.Schema>=0x24c ? "同向第 4 票起增益加 1，连续 12 拍无法判向时重置中心 U。" :
                         "前 3 拍将起始 U 降一级。连续 20 拍无法判向时重置中心 U。");
                     return;
@@ -474,6 +475,12 @@ namespace OrcusH20Config {
         public static int DeadlineSkips(int first,int last) {
             return ((last>>16)-(first>>16))&65535;
         }
+        // Merge-barrier counter is a saturating byte at HW+145
+        // (delivery word6 byte1); mask the delta like the gate
+        // buckets so an arm-epoch reset cannot display negative.
+        public static int BarrierDelta(int first,int last) {
+            return ((last>>8)-(first>>8))&255;
+        }
         static uint Delta(int[] a,int[] b,int k) { return unchecked((uint)(b[k]-a[k])); }
         void RestoreAxis() {
             if (dirty || loading || preview || !canWrite || !dev.IsOpen) {
@@ -564,6 +571,8 @@ namespace OrcusH20Config {
                             long residual=(long)close-release-skipped;
                             extra="\n恢复 "+recovery+"（静止时看门狗重开也会增长）· pending "+pending+
                                 (residual==pending ? " · 计数恒等式成立" : " · 计数差 "+residual+"，检查丢失/恢复");
+                            if (z.Schema>=0x25f)
+                                extra+="\n合并屏障 "+BarrierDelta(linkFirst[6],linkLast[6])+" 次（饱和字节增量，空/抬鼠样本未合并）";
                             if (z.Schema>=0x25c) {
                                 int[] bk=new int[4];
                                 for (int i=0;i<4;i++) bk[i]=((linkLast[7]>>(8*i))-(linkFirst[7]>>(8*i)))&255;
@@ -602,7 +611,7 @@ namespace OrcusH20Config {
                                 "% · 跳过 "+skipped+"/"+reads+(skipped==0?"":" "+stage)+
                                 "\n中心 U "+((z.Words[8]>>8)&255)+(u==0 ? " · 待写" : " · 当前 U "+u)+
                                 " · "+status+(z.Schema>=0x257 ?
-                                " · 合并 深度2 "+((linkLast[8]-linkFirst[8])&65535)+"/失效 "+(((linkLast[8]>>16)-(linkFirst[8]>>16))&65535)+"/排空 "+((linkLast[9]-linkFirst[9])&65535) :
+                                " · 合并 深度2 "+((linkLast[8]-linkFirst[8])&65535)+"/失效 "+(((linkLast[8]>>16)-(linkFirst[8]>>16))&65535)+"/排空 "+((linkLast[9]-linkFirst[9])&65535)+(z.Schema>=0x25f ? "/屏障 "+BarrierDelta(linkFirst[6],linkLast[6]) : "") :
                                 " · END/服务 "+linkLast[8]+"/"+linkLast[9]+" tick");
                             return;
                         }
@@ -620,7 +629,7 @@ namespace OrcusH20Config {
                         int[] linkLast=dev.DeliveryCounters();
                         int probe=((linkLast[6]>>16)-(linkFirst[6]>>16))&65535;
                         idleText="\n空闲流探针 "+probe+" 次（"+((z.LegacyFlags&0x10)!=0 ? "已开" : "默认关")+"；接收器转发未实机验证）"+
-                            (z.Schema>=0x25f ? "\n合并屏障 "+(((linkLast[6]>>8)&255)-((linkFirst[6]>>8)&255))+" 次（饱和字节增量，空/抬鼠样本未合并）" : "");
+                            (z.Schema>=0x25f ? "\n合并屏障 "+BarrierDelta(linkFirst[6],linkLast[6])+" 次（饱和字节增量，空/抬鼠样本未合并）" : "");
                     }
                     rStats.Text=(live ? name : "参考未确认")+" "+refs+" 次"+endText+
                         "\n读取 "+(reads/seconds).ToString("F0")+" Hz · 解码 "+(decode/seconds).ToString("F0")+" Hz"+
