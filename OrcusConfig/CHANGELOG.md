@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT356 queue Unicorn differential (test only)
+
+- 12000 randomized produce/consume ops vs model PASS.
+
 ## AUDIT355 pool reclaim census (test only)
 
 - No equivalent slimming worth W294; pools 33B/8B.
