@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT465 mixed walk larger + stacked combo (no firmware change)
+
+- 250x300 walk, lift-biased producer preemption at saturation, cfg downgrade preemption, exact.
+
 ## AUDIT464 historical rebuild under AUDIT463 guard (no firmware change)
 
 - 21 generations byte-identical under AUDIT463 guard.
