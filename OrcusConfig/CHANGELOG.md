@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## W280 有线与无线 SensorLock · 配置器 1.61（实验版，未实机验证）
+
+协议 0x025b。审计修复代。**W276–W279 自适应模式不要刷/不要用**：守卫迟到/跨拍路径 adr/bx 偶地址 INVSTATE fault（B1，Unicorn 已复现），W280 两处 adr 后 adds r12,#1 修复；另修复守卫 cbnz/cbz 远距入口被 Keystone 静默截断、dispatcher reject trampoline 地址扫描。B2：门控关门 288→256 tick，两段发布预算均 39 tick（原释放段仅 7 tick）；迟到段强制释放（capture+48，封顶 96）不再跳过导致传感器永久暂停。B4：门控 Period 改为释放 lead 调节（release=1856−16·min(Period,92)，91=101.8 µs 默认，有效 80–92，U 固定 91；自适应仍为起始 U）。B5：计数恒等式 close=release+skip+pending 恒成立（pending HW+142、丢失拍下拍计数、arm 统一纪元重置）。B6：64 拍无运动帧进度看门狗重开门，恢复计数 HW+138 经 page4 读出（静止时也会增长）。B3 仓库内无定义，未猜测。池总剩余 142B→38B、最大连续 10B；W253/W269/W274/W276/W277/W278/W279 重建逐字节一致，既有事件测试全过。未实机验证，曝光/L 未测，不声称零 bug。
+
 ## W279 有线与无线 SensorLock · 配置器 1.60（实验版，未实机验证）
 
 协议 0x025a（线格式同 W278，逐代升版命名）。代码池等价瘦身回收代：行为同 W278（PureSync 快门门控/自适应/连续三模式、时序、计数全不变），仅回收池空间为 lead 可调预留。回收来源：分支窄编码 cbz/cbnz 匹配修复（W277/W278 含 cbz 的块被静默跳过窄编码）+同块重复字面量共享（Keystone 不去重）+窄内存编码/mov.w #-1+dispatcher 三块合并回一块+64B 预留保留到构建末。池总剩余 32B→142B（净回收 110B）、最大连续 12B→64B。等价证据：构建期逐块归一化指令序列校验（不一致构建失败）；语义 diff 88 块一致，仅合并 dispatcher/body 目标改名/schema 字不同；Unicorn 双镜像差分（门控调度/守卫迟到跳过/delivery/getXY 排空/producer 合并/consumer/dispatcher/arm_a 失败/stop_c）观测全等；W253/W269/W274/W276/W277/W278 重建逐字节一致。未实机验证，不声称零 bug。

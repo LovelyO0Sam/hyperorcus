@@ -1,4 +1,11 @@
-# W279 有线与无线 SensorLock · 配置器 1.60（实验版，未实机验证）
+# W280 有线与无线 SensorLock · 配置器 1.61（实验版，未实机验证）
+
+[研究说明与回退](../research/W280-LAB/README.md) · [离线验证](../research/W280-LAB/RESULTS.md)
+
+协议 0x025b。审计修复代：**W276–W279 自适应模式不要刷/不要用**（守卫 INVSTATE fault，配置器对 0x257–0x25a 自适应显示警告）；门控关门 256 tick、迟到强制释放、Period 改释放 lead 调节（91=101.8 µs，有效 80–92，U 固定 91）、计数恒等式、64 拍看门狗重开门（静止时恢复计数也会增长）。采样显示关门/释放/跳过/恢复增量、pending 与恒等式校验。池剩 38B/最大连续 10B，旧代字节不变；未实机验证，曝光/L 未测。配置器需在 Windows 上 `build_driver.py --w280` 构建，默认 exe 尚未切换。以下为历史记录。
+
+## W279（历史）
+
 
 [研究说明与回退](../research/W279-LAB/README.md) · [离线验证](../research/W279-LAB/RESULTS.md)
 

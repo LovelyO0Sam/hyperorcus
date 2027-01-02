@@ -28,7 +28,7 @@ def axis_guard(b):
     return guard
 
 
-def sync_enter(axis,legacy_apply,wr,gate278=False):
+def sync_enter(axis,legacy_apply,wr,gate278=False,gate280=False):
     # hw_arm_a passes the HW base in r4. Retain it through the table loop
     # so adaptive mode uses the requested period even before the first ISR.
     # 0D:48 belongs to the stock profile. Reject pending profile writes at
@@ -43,7 +43,11 @@ def sync_enter(axis,legacy_apply,wr,gate278=False):
         f'ldr r6,={wr|1:#x}','adr r5,tab_cfg',
         'loop:','ldrb r0,[r5]','cmp r0,#255','beq finish',
         'ldrb r1,[r5,#1]','cmp r0,#0x42','bne send',
-        *(['ldr r3,[r4,#124]','ubfx r2,r3,#16,#7','lsls r3,#16',
+        *(['ldr r3,[r4,#124]','lsls r3,#8','bmi use_seed280',
+           'lsls r3,#8','bpl send','movs r1,#91','b send',
+           'use_seed280:','ubfx r2,r3,#24,#7','mov r1,r2']
+          if gate280 else
+          ['ldr r3,[r4,#124]','ubfx r2,r3,#16,#7','lsls r3,#16',
            'bpl send','mov r1,r2']
           if gate278 else
           ['ldrb r2,[r4,#126]','subs r2,#128','it hs','movhs r1,r2']),

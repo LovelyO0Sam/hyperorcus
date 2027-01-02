@@ -1,5 +1,5 @@
 """W166. Motion-only watchdog, no polling loops, no change to IRQ enables or priority."""
-def install(b,slim277=False):
+def install(b,slim277=False,slim280=False):
  assert b.image.u32(0xe067000+4*(16+421))==0xe06d7c5
  assert b.image.get(0xe07f06a,4).hex()=='0f4b1070'
  assert b.image.get(0xe06d7f6,4).hex()=='2bb10e4a'
@@ -45,7 +45,7 @@ def install(b,slim277=False):
  'movs r0,#7','bl #0xe08047e','ldr r0,=0x2300bb84','movs r1,#1','bl #0xe0804da','movs r0,#1','pop {pc}','.ltorg'])
  # r2=failure byte, r3=incremented miss count. Save native callee state.
  # Success at 0xe07f036 resets the counter. Do not touch foreign transactions.
- guard=b.code('motion_watch',[
+ guard_ops=[
  'push {r4-r7,r8,lr}','mov r4,r2','mov r5,r3',
  '.hword 0xf3ef,0x8710','cpsid i',
  'ldr r0,=0x23024000','ldr r1,[r0,#0x30]','ldr r2,=0x57313637','cmp r1,r2','bne.w hw_not_bench',
@@ -89,5 +89,14 @@ def install(b,slim277=False):
  'stock:','.hword 0xf387,0x8810','mov r2,r4','pop.w {r4-r7,r8,lr}',
  'movs r0,#0','ldr r3,=0x2300df68','strb r0,[r2]','b.w #0xe07f06e',
  'release:','.hword 0xf387,0x8810','pop.w {r4-r7,r8,lr}','b.w #0xe07f07c',
- 'exit:','.hword 0xf387,0x8810','pop.w {r4-r7,r8,lr}','b.w #0xe07f068','.ltorg'])
+ 'exit:','.hword 0xf387,0x8810','pop.w {r4-r7,r8,lr}','b.w #0xe07f068','.ltorg']
+ if slim280:
+  # W280 pool reclaim: the six wide conditional branches to the
+  # stock tail all sit before 'foreign:', so route them through
+  # a narrow trampoline in the dead spot after its unconditional
+  # branch. Same destinations, flags and registers.
+  guard_ops=[op.replace('bne.w stock','bne stock280') for op in guard_ops]
+  i=guard_ops.index('inspect:')
+  guard_ops[i:i]=['stock280:','b.w stock']
+ guard=b.code('motion_watch',guard_ops)
  b.branch(0xe07f06a,guard,'motion watchdog')

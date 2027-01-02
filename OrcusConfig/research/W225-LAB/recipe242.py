@@ -3,7 +3,7 @@
 HW+80 scheduled U, +81 consecutive strong samples, +82 correction TTL,
 +83 pending empty. Do not integrate error from the continuous-frame mode.
 """
-def controller(b,adaptive=0,edge=False,split_weak=False,gate278=False):
+def controller(b,adaptive=0,edge=False,split_weak=False,gate278=False,slim280=False):
     # W244 shares the RX validation, motion detector and counters.
     def route(kind):
         if not adaptive: return []
@@ -15,7 +15,7 @@ def controller(b,adaptive=0,edge=False,split_weak=False,gate278=False):
             return ['ldr r0,[r4,#124]','lsls r0,#16',f'bpl plain{kind}',
                     f'movs r0,#{kind}',f'b.w #{adaptive:#x}',f'plain{kind}:']
         return ['cmp r2,#128',f'blo plain{kind}',f'movs r0,#{kind}',f'b.w #{adaptive:#x}',f'plain{kind}:']
-    return b.code('control242',[
+    ops=[
         *([] if edge else ['ldr r1,=0x2300d398','ldrb r0,[r1]','cbz r0,sample',
         'ldr r0,[r4,#64]','adds r0,#1','str r0,[r4,#64]']),
         'sample:','ldrb r2,[r4,#126]','ldr r1,=0x2fc0e814',
@@ -46,4 +46,18 @@ def controller(b,adaptive=0,edge=False,split_weak=False,gate278=False):
         'reset:',*route(0),'ldrb r0,[r4,#80]','str r0,[r4,#80]',
         'choose:','movs r3,#0','ldrb r0,[r4,#80]','cmp r0,r2','beq done',
         'strb r2,[r4,#80]','ldr r0,=0x2fc0e809','strb r2,[r0]','movs r3,#1',
-        'done:','bx lr','.ltorg'])
+        'done:','bx lr','.ltorg']
+    if slim280:
+        # W280 pool reclaim: r6 = HW+64 base so byte accesses at
+        # HW+64..127 use narrow encodings. r6 is dead here (the
+        # caller zeroes it in hw_advance; edge controllers reload
+        # it before use). Same registers/values/flags otherwise.
+        import re
+        def narrow(op):
+            m = re.fullmatch(r'(ldrb|strb) (r\d+),\[r4,#(\d+)\]', op)
+            if m and 64 <= int(m[3]) <= 95:
+                return f'{m[1]} {m[2]},[r6,#{int(m[3]) - 64}]'
+            return op
+        i = ops.index('sample:')
+        ops = ops[:i + 1] + ['addw r6,r4,#64'] + [narrow(op) for op in ops[i + 1:]]
+    return b.code('control242', ops)
