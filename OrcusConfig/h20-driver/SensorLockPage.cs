@@ -66,7 +66,7 @@ namespace OrcusH20Config {
             return r;
         }
         public bool SameR1(SensorCfg c) {
-            return Schema==c.Schema && Gate==c.Gate && Adaptive==c.Adaptive && Phase==c.Phase && Period==c.Period && Gain==c.Gain && Run==c.Run &&
+            return c!=null && Schema==c.Schema && Gate==c.Gate && Adaptive==c.Adaptive && Phase==c.Phase && Period==c.Period && Gain==c.Gain && Run==c.Run &&
                 LegacyFlags==c.LegacyFlags && LegacyHighDpi==c.LegacyHighDpi;
         }
     }

@@ -236,7 +236,7 @@ namespace OrcusH20Config {
             byte[] data = SensorCfg.PackR1Ex(Schema, Phase, Period, Gain, Run,
                 Schema == 0x260 ? LegacyFlags & ~0x10 : LegacyFlags, LegacyHighDpi);
             if (Schema >= 0x238 && Gate) data[0] |= 128;
-            if (Schema >= 0x239 && Gate && Adaptive) data[1] |= 128;
+            if (Schema >= 0x239 && Gate && Adaptive && !SensorCfg.FaultAdaptiveSchema(Schema)) data[1] |= 128;
             if (Schema >= 0x259 && Schema <= 0x25a && Gate && !Adaptive) data[1] = 91;
             return data;
         }

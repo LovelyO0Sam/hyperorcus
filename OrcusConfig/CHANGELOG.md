@@ -1,5 +1,21 @@
 # ORCUS ZERO 变更记录
 
+## 配置器 1.77（纯配置器，W292 固件不变）
+
+SameR1(null) 返回 false 不再空引用；AutoRecovery R1Payload 在 W271–W290 故障 schema 永不置自适应位（纵深防御，恢复本已拒绝）。exe 本机未编译，Windows 上 `build_driver.py --v177` 后跑 test_r1_v177.ps1。见 research/CFG177-LAB。
+
+## AUDIT292 primask/basepri 配对扫描（纯测试，W292 固件不变）
+
+全分配扫描 mrs/msr primask 与 basepri 配对（W292 delivery 类）、分支目标与 push/pop 平衡，全清。残余：点击顺序/探针接收器转发/曝光，实机方法见 AUDIT291。不声称零 bug。
+
+## W292（协议 0x0267，配置器同步）
+
+delivery primask 修复：W276 瘦身删 mrs/cpsid 却保留 msr primask,r7，r7 为调用者任意值（现 GET page4 调用方 r7=4 偶数潜伏，奇数会关中断返回）；本版删除 msr（-4B），池 37B/8B。模式行为不变。exe 本机未编译，Windows 上 `build_driver.py --w292` 后跑 test_r1_w292.ps1。见 research/W292-LAB。
+
+## AUDIT291 对抗复审（纯测试，W291 固件不变）
+
+分支目标扫描（cbz/条件分支截断类）+ push/pop 平衡扫描 + cfg_set8/drain 模型扫（15120/384 例）全清；此前 guard 19740、自适应 edge 61440、门控 edge 600、连续 controller 27000、分发畸形矩阵、cfg_set 全扫 41580、drain 全扫 3200 例在 W290/W291 修复后全清。点击/滚轮与合并运动顺序、探针接收器转发记录实机验证方法（见 research/AUDIT291-LAB），离线不能关闭。不声称零 bug。
+
 ## 配置器 1.75（纯配置器，W291 固件不变）
 
 W271–W290 自适应守卫/edge 故障此前只警告+AutoRecovery 拒绝恢复，手动 APPLY 仍可置自适应位。本版在 schema 0x253–0x265 禁用自适应勾选、自适应预设只填门控、R1Payload 永不置自适应位；连续/门控与 W291+ 自适应不变。exe 本机未编译，Windows 上 `build_driver.py --v175` 后跑 test_r1_v175.ps1。见 research/CFG175-LAB。

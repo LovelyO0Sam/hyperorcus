@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [Configurator 1.77 robustness](research/CFG177-LAB/README.md) — SameR1 null guard, AutoRecovery adaptive clear
+
 - [AUDIT292 primask/basepri pairing scan](research/AUDIT292-LAB/README.md) — no firmware change
 
 - [W292 delivery primask fix](research/W292-LAB/README.md) — schema 0x0267, pools 37B/8B

@@ -1,3 +1,9 @@
+# 配置器 1.77（纯配置器，W292 固件不变）
+
+[说明](../research/CFG177-LAB/README.md)
+
+SameR1 null 守卫 + AutoRecovery 自适应故障清除。Windows 上 `build_driver.py --v177` 构建。以下为历史记录。
+
 # W292（协议 0x0267）
 
 [说明](../research/W292-LAB/README.md)
