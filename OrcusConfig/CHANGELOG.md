@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT389 legacy_apply exact differential (test only)
+
+- 20000 invocations, failure injection PASS.
+
 ## AUDIT388 configurator consistency expansion (test only)
 
 - PackR1/ParseR1/probe/version checks PASS.
