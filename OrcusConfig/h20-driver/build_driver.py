@@ -13,6 +13,7 @@ versions['--v179'] = 'OrcusH20Config-1.79.exe'  # configurator-only, W292 firmwa
 versions['--v180'] = 'OrcusH20Config-1.80.exe'  # W293 firmware
 versions['--v181'] = 'OrcusH20Config-1.81.exe'  # configurator-only, W293 firmware
 versions['--v182'] = 'OrcusH20Config-1.82.exe'  # configurator-only, W293 firmware
+versions['--v183'] = 'OrcusH20Config-1.83.exe'  # configurator-only, W293 firmware
 if len(sys.argv)>2 or (len(sys.argv)==2 and sys.argv[1] not in versions):
     sys.exit('Specify one supported --wNNN output name or omit for OrcusH20Config.exe')
 exe = lab / (versions[sys.argv[1]] if len(sys.argv)==2 else 'OrcusH20Config.exe')

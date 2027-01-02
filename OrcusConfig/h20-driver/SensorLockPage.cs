@@ -319,7 +319,7 @@ namespace OrcusH20Config {
             // adaptive: dispatcher-dead and adaptive-fault
             // schemas otherwise look healthy in gate/continuous.
             string warn=(st.Cfg.Schema>=0x25b && st.Cfg.Schema<=0x267 ? "警告：W280–W292 arm 时 BUSY 占用门控失效，请升级 W293。" : "")+(st.Cfg.Schema>=0x25d && st.Cfg.Schema<=0x262 ? "警告：W282–W287 分发页号提取错误，GET/APPLY 路由失效，请升级 W288。" : "")+
-                (SensorCfg.FaultAdaptiveSchema(st.Cfg.Schema) ? "警告：W271–W290 自适应守卫 cbz 截断且 edge pop 返回栈字，自适应请升级 W291；连续/门控不受影响。" : "");
+                (SensorCfg.FaultAdaptiveSchema(st.Cfg.Schema) ? "警告：W271–W290 自适应守卫 cbz 截断且 edge pop 返回栈字，自适应请升级 W291；连续/门控不受影响。" : "")+(st.Cfg.Schema>=0x255 && st.Cfg.Schema<=0x257 ? "警告：W273/W274/W276 深度≥2 合并分支误编码跳野（全模式），不要刷/不要用，请升级 W277。" : "");
             bool edge=st.Cfg.Schema>=0x240 && rAdaptive.Checked;
             rRunTitle.Text=edge && st.Cfg.Schema>=0x241 ? "净偏差门槛 (分)" : edge ? "净偏差门槛 (拍)" : "连续位移门槛 (拍)";
             UpdateRunAvailability();

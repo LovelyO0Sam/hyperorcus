@@ -198,6 +198,13 @@ namespace OrcusH20Config {
         public bool FaultOccupied {
             get { return Schema >= 0x25b && Schema <= 0x267; }
         }
+        // W273/W274/W276 (0x255-0x257) producer depth>=2
+        // merge branch bhs.w #merge is mis-encoded by
+        // Keystone and branches wild in every mode (fixed
+        // W277). Refuse auto-restore outright.
+        public bool FaultMerge {
+            get { return Schema >= 0x255 && Schema <= 0x257; }
+        }
 
         public static DesiredConfig Capture(SensorCfg cfg, StatusData st, bool receiver) {
             if (cfg == null || !cfg.Supported || cfg.Schema == 0x234) return null;
@@ -593,6 +600,10 @@ namespace OrcusH20Config {
             }
             if (desired.FaultDispatcher) {
                 detail = "W282-W287 dispatcher fault schema, refusing to re-apply; upgrade to W288";
+                return RestoreOutcome.Refused;
+            }
+            if (desired.FaultMerge) {
+                detail = "W273/W274/W276 merge-branch fault schema, refusing auto-restore; upgrade to W277";
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultOccupied) {

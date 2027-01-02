@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## Configurator 1.83 (CFG183)
+
+- W273/W274/W276 merge-branch wild fault: all-mode warning\n  + AutoRecovery refusal. Driver exe not compiled locally.
+
 ## AUDIT353 historical rebuild under new guards (test only)
 
 - 21 generations byte-identical; W274/W276 known bhs.w\n  fault rebuilds via cond-branch opt-out only.
