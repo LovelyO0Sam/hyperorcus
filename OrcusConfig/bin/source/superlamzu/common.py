@@ -164,6 +164,39 @@ def assemble(source, address):
             raise ValueError(
                 f".{m.group(1)} fill {m.group(2)} out of range "
                 f"at {address:#x} (assembler truncates silently)")
+    # AUDIT441: symbol values bypass the AUDIT383
+    # immediate range guard (.set VAL,0x100000000 then
+    # mov r0,#VAL encodes #0; .word VAL vanishes;
+    # expression RHS 1<<32 truncates likewise), .rept
+    # with a negative count emits the body once and a
+    # huge count hangs, .err/.error are silently
+    # ignored, and .bss/.comm/.lcomm section switches
+    # are ignored while following bytes still emit.
+    # Reject all; in-range numeric or label symbol
+    # values and bounded .rept stay allowed.
+    if re.search(r"(?im)^\s*\.(?:err|error|bss|comm|lcomm)\b",
+                 source):
+        raise ValueError(
+            f"err/section form at {address:#x} "
+            f"(assembler ignores it silently)")
+    for m in re.finditer(
+            r"(?im)^\s*(?:\.(?:set|equ)\s+[A-Za-z_]\w*\s*,|"
+            r"[A-Za-z_]\w*\s*=)\s*([^\n;]+)$", source):
+        rhs = m.group(1).strip()
+        if re.fullmatch(r"[A-Za-z_]\w*", rhs):
+            continue
+        if not re.fullmatch(r"-?(?:0x[0-9a-f]+|[0-9]+)", rhs, re.I) \
+                or not (-(1 << 31) <= int(rhs, 0) < (1 << 32)):
+            raise ValueError(
+                f"symbol value {rhs} at {address:#x} "
+                f"(assembler truncates silently)")
+    for m in re.finditer(r"(?im)^\s*\.rept\s+([^\n;]+)$", source):
+        tok = m.group(1).strip()
+        if not re.fullmatch(r"-?(?:0x[0-9a-f]+|[0-9]+)", tok, re.I) \
+                or not (0 <= int(tok, 0) <= 10000):
+            raise ValueError(
+                f".rept count {tok} at {address:#x} "
+                f"(assembler emits once or hangs)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")

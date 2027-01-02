@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT441 symbol-value/rept/err/section guard (no firmware change)
+
+- assemble() rejects symbol truncation/rept/err/section forms; W293 hash unchanged.
+
 ## AUDIT440 stage summary 6 (no firmware change)
 
 - AUDIT431-439 + CFG184 summary; W293/1.84.
