@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT343 edge bucket expanded (test only)
+
+- 20000 combos PASS.
+
 ## AUDIT342 adaptive long drift (test only)
 
 - 300k beats tracking err 1.0U.
