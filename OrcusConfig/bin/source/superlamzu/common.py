@@ -140,6 +140,26 @@ def assemble(source, address):
                 f"literal pool load mismatch at {address:#x}: "
                 f"{[hex(v) for v in missing_lit]} not loaded "
                 "(pool out of PC-relative range?)")
+    # AUDIT360: a duplicated register in a push/pop/ldm/stm
+    # list is silently deduplicated by Keystone (stderr
+    # warning only), changing the stack frame size versus
+    # the written list. Reject duplicates; list order is
+    # architecturally irrelevant and stays allowed.
+    for m in re.finditer(r"\{([^{}]*)\}", source):
+        regs = []
+        for tok in m.group(1).split(','):
+            tok = tok.strip().lower()
+            rm = re.fullmatch(r"r(\d+)-r(\d+)", tok)
+            if rm:
+                regs.extend(range(int(rm.group(1)),
+                                  int(rm.group(2)) + 1))
+            elif re.fullmatch(r"r\d+|sp|lr|pc", tok):
+                regs.append({'sp': 13, 'lr': 14, 'pc': 15}.get(
+                    tok, int(tok[1:]) if tok[1:].isdigit() else tok))
+        if len(regs) != len(set(regs)):
+            raise ValueError(
+                f"duplicated register in list {{{m.group(1)}}} "
+                f"at {address:#x} (assembler deduplicates silently)")
     # AUDIT301 strict guard (HYPERORCUS_STRICT_CBZ=1):
     # Keystone silently truncates cbz/cbnz label offsets
     # beyond +126 (W280-W292 occupied, W290 guard). The

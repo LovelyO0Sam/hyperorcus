@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT360 register-list duplicate guard (test only)
+
+- assemble() rejects duplicated registers in {...} lists.
+
 ## AUDIT359 cold-boot garbage scan (test only)
 
 - 400 hw_init + 400 arm_a randomized cases PASS.
