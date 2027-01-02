@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT313 bucket invariants (test only)
+
+- 3000 gate edge combos: PASS. Firmware unchanged,
+  pools 33B/8B.
+
 ## AUDIT312 guard invariants (test only)
 
 - 4000 extreme guard combos bounded: PASS.
