@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT328 wrap model (test only)
+
+- Phase/capture rules: PASS.
+
 ## AUDIT327 quiesce model (test only)
 
 - Quiet/stuck paths: PASS.
