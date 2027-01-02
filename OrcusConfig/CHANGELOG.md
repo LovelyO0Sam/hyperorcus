@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT348 census rerun (test only)
+
+- Branch/literal/stack/primask/fault PASS.
+
 ## AUDIT347 strict cbz sweep (test only)
 
 - Clean: W253/W269/W293; W274-W292 known truncations.
