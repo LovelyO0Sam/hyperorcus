@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT463 dot-label/dot-n/IT-cond/macro-arg guard (no firmware change)
+
+- assemble() rejects .L/$ label bypass, .n/IT-cond forms, space/plus/paren imm wrap, macro-arg/equiv/inst/p2align/cpu-arch-fpu forms, pop-sp/long-mul UNPREDICTABLE; W293 hash unchanged.
+
 ## AUDIT462 stage summary 9 (no firmware change)
 
 - AUDIT456-461 + CFG186 summary; W293/1.86.
