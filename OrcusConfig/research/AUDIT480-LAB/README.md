@@ -3,7 +3,7 @@
 AUDIT479 降档抢占组合长时版：32×40000
 （128 万 op，计数多次回绕、队列/环稳态），
 种子 480，抢占+抬放/barrier+饱和+升/降档
-全叠加。每 op 精确（pre_prod 73641、pre_cfg/
-down_pre 42051、pre_adv 11367、stacked
-17437）。固件不变，W293/池 33B/8B。
+全叠加。每 op 精确（pre_prod 73009、pre_cfg/
+down_pre 42104、pre_adv 11507、stacked
+17234）。固件不变，W293/池 33B/8B。
 **W273/W274/W276 不要刷**。
