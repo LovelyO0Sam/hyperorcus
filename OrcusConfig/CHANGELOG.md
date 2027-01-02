@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT507 mixed walk downgrade-preempt combo 3 (no firmware change)
+
+- 550x600 walk downgrade preemption stacked exact.
+
 ## AUDIT506 historical rebuild (no firmware change)
 
 - 21 generations byte-identical.
