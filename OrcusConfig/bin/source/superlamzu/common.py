@@ -37,6 +37,16 @@ def assemble(source, address):
             raise ValueError(
                 f"bitfield lsb+width {m.group(1)}+{m.group(2)} "
                 f"exceeds 32 at {address:#x} (UNPREDICTABLE)")
+    # AUDIT408: post-indexed load/store offsets are imm8
+    # (-255..255); Keystone silently wraps larger values
+    # modulo 256 (ldr r0,[r1],#256 encodes #0). Reject.
+    for m in re.finditer(r"\]\s*,\s*#(-?(?:0x[0-9a-f]+|[0-9]+))",
+                         source, re.I):
+        if not (-255 <= int(m.group(1), 0) <= 255):
+            raise ValueError(
+                f"post-index offset {m.group(1)} outside "
+                f"-255..255 at {address:#x} "
+                f"(assembler truncates silently)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")

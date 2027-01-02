@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT408 post-index truncation guard (toolchain)
+
+- assemble() rejects post-index offsets outside -255..255.
+
 ## AUDIT407 literal-pool census (test only)
 
 - 122 literals classified, no wild pointers PASS.
