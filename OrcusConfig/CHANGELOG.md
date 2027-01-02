@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT425 adr/ldr label truncation guard (toolchain)
+
+- assemble() verifies adr/ldr label targets; W293 hash unchanged.
+
 ## AUDIT424 cold/warm boot sequence (test only)
 
 - Repeated hw_init with residual state exact PASS.

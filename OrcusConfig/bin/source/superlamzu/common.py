@@ -63,6 +63,13 @@ def assemble(source, address):
             f"numeric adr/add-pc immediate at {address:#x} "
             f"(assembler wraps offset modulo 4096 silently; "
             f"use label adr or addw/subw)")
+    if re.search(r"(?im)^\s*(?:str|strb|strh)"
+                 r"(?:\.w)?\s+(?:r\d+|lr|pc|sp)\s*,\s*"
+                 r"[A-Za-z_]\w*\s*$", source):
+        raise ValueError(
+            f"store label form at {address:#x} "
+            f"(assembler wraps PC offset silently; "
+            f"use =value literal pool)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
@@ -236,6 +243,77 @@ def assemble(source, address):
                             raise ValueError(
                                 f"cbz/cbnz truncation at {i.address:#x}: "
                                 f"encoded {ot:#x}, intended {vt:#x}")
+    # AUDIT425: adr label beyond imm12 silently wraps
+    # modulo 4096 (adr +6000 -> addw #1904; adr -4092
+    # -> subw #0), and ldr/ldrb label beyond PC range
+    # returns wrong register/offset bytes. Reject store
+    # label forms and verify each adr/ldr label target
+    # (and ldr register) by re-assembling with that
+    # line as bl label, whose encoded target is exact.
+    adr_lines = [m for m in re.finditer(
+        r"(?im)^[ \t]*(?:adr|ldr|ldrb|ldrh)(?:\.w)?\s+"
+        r"(r\d+|lr|sp|pc)\s*,\s*([A-Za-z_]\w*)[ \t]*$",
+        source)]
+    if adr_lines:
+        from capstone import (Cs, CS_ARCH_ARM,
+                              CS_MODE_THUMB, CS_MODE_MCLASS)
+        md = Cs(CS_ARCH_ARM, CS_MODE_THUMB | CS_MODE_MCLASS)
+        orig = {i.address: i for i in md.disasm(data, address)}
+        for m in adr_lines:
+            reg, label = m.group(1).lower(), m.group(2)
+            variant = (source[:m.start()] + f"bl {label}"
+                       + source[m.end():])
+            vdata, _ = Ks(KS_ARCH_ARM,
+                          KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN
+                          ).asm(variant, addr=address)
+            if vdata is None:
+                continue
+            for vi in md.disasm(bytes(vdata), address):
+                o = orig.get(vi.address)
+                if o is None or vi.mnemonic != 'bl' \
+                        or o.mnemonic not in ('adr', 'addw',
+                                              'subw', 'ldr',
+                                              'ldr.w', 'ldrb',
+                                              'ldrb.w', 'ldrh',
+                                              'ldrh.w'):
+                    continue
+                intended = int(vi.op_str[1:], 0)
+                if len(vdata) != len(data):
+                    # Narrow insn replaced by wide bl: a
+                    # forward label shifts by the total
+                    # length change (alignment padding
+                    # before the label may absorb part).
+                    definition = re.search(
+                        r"(?m)^[ \t]*" + re.escape(label)
+                        + r"[ \t]*:", source)
+                    if definition and \
+                            definition.start() > m.start():
+                        intended -= len(vdata) - len(data)
+                base = (o.address + 4) & ~3
+                if o.mnemonic.startswith('ldr'):
+                    pm = re.search(
+                        r"\[pc(?:, #(-?0x[0-9a-f]+|-?[0-9]+))?\]",
+                        o.op_str)
+                    off = int(pm.group(1), 0) \
+                        if pm and pm.group(1) else 0
+                    encoded = base + off
+                    got_reg = o.op_str.split(',')[0].strip()
+                    if got_reg != reg:
+                        raise ValueError(
+                            f"ldr label register mismatch at "
+                            f"{o.address:#x}: encoded {got_reg}, "
+                            f"written {reg}")
+                else:
+                    imm = int(o.op_str.rsplit('#', 1)[1], 0)
+                    encoded = base - imm \
+                        if o.mnemonic == 'subw' else base + imm
+                if encoded != intended:
+                    raise ValueError(
+                        f"adr/ldr label truncation at "
+                        f"{o.address:#x}: encoded "
+                        f"{encoded:#x}, intended "
+                        f"{intended:#x}")
+                break
     return data
 
 
