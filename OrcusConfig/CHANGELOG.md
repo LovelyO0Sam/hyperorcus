@@ -1,5 +1,11 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT305 slew208 model (test only)
+
+- CC5 deadzone/earlier/later commits, close counter,
+  lift/invalid neutral commit, err sweep invariant:
+  PASS. Firmware unchanged, pools 33B/8B.
+
 ## AUDIT304 ack208/sof208 model (test only)
 
 - E1 ACK gates, plain/ordinary stock tails, SOF
