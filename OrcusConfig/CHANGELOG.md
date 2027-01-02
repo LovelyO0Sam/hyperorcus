@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT414 cfg_set8 stateful walk (test only)
+
+- 1000 walks x 50 ops vs model PASS.
+
 ## AUDIT413 regression sweep (test only)
 
 - AUDIT363/366/371/375/377/381 rerun 6/6 PASS.
