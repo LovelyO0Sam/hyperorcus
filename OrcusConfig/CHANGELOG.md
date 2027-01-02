@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT375 dispatch gate differential (test only)
+
+- 20000 invocations vs model PASS.
+
 ## AUDIT374 putXY sequential producer (test only)
 
 - 22936 puts, 3000 rings exact PASS.
