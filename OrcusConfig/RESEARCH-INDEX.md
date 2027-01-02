@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT482: regression sweep 7 5/5 PASS.
 - AUDIT481: pool reclaim re-eval + doc/index census 6 PASS.
 - CFG189: configurator 1.89 restore-axis arm refusal + ps1 fix.
 - AUDIT480: long-run 32x40000 downgrade-preempt simulation PASS.
