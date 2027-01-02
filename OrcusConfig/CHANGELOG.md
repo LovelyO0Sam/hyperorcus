@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT336 summary update (note)
+
+- AUDIT325-335 models/audits summarized.
+
 ## AUDIT335 counter wrap audit (note)
 
 - Delta masking consistent; saturating bytes are
