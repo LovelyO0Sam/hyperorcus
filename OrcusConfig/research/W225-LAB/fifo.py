@@ -1,6 +1,6 @@
 """Private motion-only Thumb paths. No edits to common kernel code."""
 from pair import assemble
-def patch(b,q):
+def patch(b,q,drain=False):
  assert q.SAMPLE==0x2300e04c and q.Q==0x2300de70 and q.BUF==0x2300de98
  assert b.image.get(q.THREAD,36)==q.OLD_THREAD
  extra=set()
@@ -43,10 +43,41 @@ def patch(b,q):
    'and r0,r0,#28','ldr r1,=0x2300e048','ldr r2,[r1]',
    'movs r3,#15','lsls r3,r0','bics r2,r3','ldrb r3,[r6,#-4]',
    'lsls r3,r0','orrs r2,r3','str r2,[r1]','b.w #0xe07d480','.ltorg'])
- get=clone('getXY',0xe07d4cc,0xe07d4e8,[
+ if drain:
+  # W276 worker drain-merge: still under the stock BASEPRI lock,
+  # after popping the first slot, merge contiguous same-token
+  # backlog slots into the destination XY (ssat per axis, same
+  # bound as the depth-2 merge) so a stalled worker emits one
+  # report instead of a back-to-back burst. Armed only (HW state
+  # 3); token/lift change stops; merged extras counted HW+140.
+  # Read pointer is left on the last merged slot and count
+  # decremented per extra, so the stock tail at 0xe07d4f2
+  # advances past it and decrements once more, exactly as for a
+  # single pop. r7 (queue+8, needed by the tail wake path) holds
+  # the token-nibble base during the loop and is restored at
+  # done; lr is scratch (return address is on the stack).
+  get_ops=[
+   'bne queued','b.w #0xe07d560','queued:','ldr r1,[r4,#24]','ldr r2,[r1]','str r2,[r0]',
+   'and r1,r1,#28','ldr r7,=0x2300e048','ldr r3,[r7]','lsrs r3,r1','and r3,r3,#15',
+   *latch,
+   'ldr r12,=0x23024000','ldrb r1,[r12]','cmp r1,#3','bne done',
+   'drain:','ldr r1,[r4,#0x20]','cmp r1,#1','bls done',
+   'ldr r1,[r4,#0x18]','adds r1,#4','ldr r2,[r4,#0x14]','cmp r1,r2',
+   'it eq','ldreq r1,[r4,#0x10]',
+   'and r2,r1,#28','ldr r5,[r7]','lsrs r5,r2','and r5,r5,#15','cmp r5,r3','bne done',
+   'movs r2,#2',
+   'axis:','ldrsh r5,[r0,r2]','ldrsh.w lr,[r1,r2]','adds r5,lr',
+   'ssat r5,#16,r5','strh r5,[r0,r2]','subs r2,#2','bpl axis',
+   'str r1,[r4,#0x18]','ldr r2,[r4,#0x20]','subs r2,#1','str r2,[r4,#0x20]',
+   'ldrh.w r2,[r12,#140]','adds r2,#1','strh.w r2,[r12,#140]',
+   'b drain',
+   'done:','add.w r7,r4,#8','b.w #0xe07d4f2','.ltorg']
+ else:
+  get_ops=[
    'bne queued','b.w #0xe07d560','queued:','ldr r1,[r4,#24]','ldr r2,[r1]','str r2,[r0]',
    'and r1,r1,#28','ldr r3,=0x2300e048','ldr r3,[r3]','lsrs r3,r1','and r3,r3,#15',
-   *latch,'b.w #0xe07d4f2','.ltorg'])
+   *latch,'b.w #0xe07d4f2','.ltorg']
+ get=clone('getXY',0xe07d4cc,0xe07d4e8,get_ops)
  # Capture callback before the final token load. A subsequent producer cannot
  # change the in-flight XY or token until this worker waits again.
  # W223: force the sample lift byte passed to the native callback to 0. W2xx
@@ -79,6 +110,12 @@ def patch(b,q):
     'cmp r0,#0','bne wait','add.w r0,sp,#2', ])
  # W202 installs the worker callback wrapper at +28 after allocating the SPI routines.
  edit(q.THREAD+32,4,['nop',f'b #{q.THREAD+6:#x}'])
+ if drain:
+  # Reserve contiguous fragments for hw_start (46B) and
+  # hw167_body (48B); install_hw releases each slice first.
+  b.body_reserve276=b.alloc('body_reserve276',bytes(94),2)
+  for _a in range(b.body_reserve276,b.body_reserve276+94):
+   b.changes.pop(_a,None); b.reasons.pop(_a,None)
  return extra
 
 

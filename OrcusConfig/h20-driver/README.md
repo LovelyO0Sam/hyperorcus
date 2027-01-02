@@ -1,4 +1,10 @@
-# W274 有线与无线 SensorLock · 配置器 1.56（实验版，未实机验证）
+# W276 有线与无线 SensorLock · 配置器 1.57（实验版，未实机验证）
+
+[研究说明与回退](../research/W276-LAB/README.md) · [离线验证](../research/W276-LAB/RESULTS.md)
+
+协议 0x0257。worker 排空合并：接管中 msgq 积压的同 token 样本合并为一报（HW+140 计数），消除 worker 停滞后的背靠背突发（模型 899→0）；采样显示深度2/投票失效/排空三合并计数增量（page4 槽 8/9，此前 136/138 不可读）。stale 保中心、carryover 关闭、阈值 1984、领先 +48 继承 W274。真构建池剩 10B，旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w276` 构建，默认 exe 尚未切换。以下为历史记录。
+
+## W274（历史）
 
 [研究说明与回退](../research/W274-LAB/README.md) · [离线验证](../research/W274-LAB/RESULTS.md)
 

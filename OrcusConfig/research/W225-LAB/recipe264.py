@@ -29,12 +29,16 @@ def elastic(b,miss):
         'drop:','ldr r0,=0x5f938004','movs r2,#128','str r2,[r0]',
         'movs r0,#0','str r0,[r4,#64]',f'b.w #{miss:#x}', '.ltorg'])
 
-def install(b,clamp=5,clamp_hi=None,carryover=False,keep_center=False):
+def install(b,clamp=5,clamp_hi=None,carryover=False,keep_center=False,slim=False):
     # clamp bounds the late side (r3 >= -clamp, TARGET <= 1628+36*clamp);
     # clamp_hi optionally widens the early side (r3 <= clamp_hi).
+    # slim (W276): r7 = HW+96 base so byte accesses at HW+96..127
+    # use narrow encodings (edge 390B -> 376B measured). Leaf function, single exit, so
+    # push/pop {r7} preserves the caller's register; no calls are
+    # made with the temporarily misaligned stack.
     if clamp_hi is None: clamp_hi=clamp
     streak=4
-    return b.code('edge264',[
+    ops=[
         # recipe242 passes 0 for rejection, 1 for motion, 2 for no motion.
         'ldrb r1,[r4,#81]','cbnz r1,paired','and r1,r2,#127','b discard',
         'paired:','cbz r0,discard','ldrb r3,[r4,#106]','cbnz r3,discard',
@@ -92,7 +96,18 @@ def install(b,clamp=5,clamp_hi=None,carryover=False,keep_center=False):
         'ldr r1,=0x5f9a3544',f'movw r3,#{WRITE}','str r3,[r1]',
         f'movw r3,#{EARLY}','str r3,[r1,#12]','adds r3,#252','str r3,[r1,#8]',
         'subs r0,r0,r2','strb r0,[r4,#123]','movs r3,#2','strb r2,[r4,#80]',
-        'ldr r0,=0x2fc0e809','strb r2,[r0]','bx lr','.ltorg'])
+        'ldr r0,=0x2fc0e809','strb r2,[r0]','bx lr','.ltorg']
+    if slim:
+        import re
+        def narrow(op):
+            m = re.fullmatch(r'(ldrb|strb) (r\d+),\[r4,#(\d+)\]', op)
+            if m and 96 <= int(m[3]) <= 127:
+                return f'{m[1]} {m[2]},[r7,#{int(m[3]) - 96}]'
+            return op
+        ops = ['push {r7}', 'addw r7,r4,#96'] + [narrow(op) for op in ops]
+        assert ops[-2] == 'bx lr'
+        ops[-2] = 'pop {r7,pc}'
+    return b.code('edge276' if slim else 'edge264', ops)
 
 # 0 -> early address -> data -> [U] -> late address -> data -> 0.
 # The 0x07 address and dummy share CS. HW+121 resets on each motion.
