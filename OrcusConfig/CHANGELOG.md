@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT392 snapshot_words/stamp210 exact differentials (test only)
+
+- 15000 invocations vs model PASS.
+
 ## AUDIT391 axis253/rf_sum253 exact differentials (test only)
 
 - 30000 invocations vs model PASS.
