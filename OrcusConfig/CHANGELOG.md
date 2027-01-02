@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT380 producer/consumer preemption census (test only)
+
+- Anomalies unreachable under primask guard PASS.
+
 ## AUDIT379 motion_hard write sequence (test only)
 
 - 2000 sequences exact order+values PASS.
