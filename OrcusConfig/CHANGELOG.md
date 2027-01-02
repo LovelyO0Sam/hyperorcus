@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT485 historical rebuild under AUDIT484 guard (no firmware change)
+
+- 21 generations byte-identical; cbz/cbnz target verification strict-gated like AUDIT301 (W280-W292 shipped truncation rebuilds unchanged).
+
 ## AUDIT484 branch-label/ldrsb-pld-vldr/quad/value guard (no firmware change)
 
 - Probe round 15: branch label/symbol far wrap, ldrsb/sh/pld/pli/vldr/ldrd far label, strd/vstr label, .quad/.8byte hang/wrap, .value label, rfe/srs suffix, f-double, cbz dot/next, shift/div expr wrap, macro/if/rept branch, zero-byte source rejected/verified; W293 hash unchanged.

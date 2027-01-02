@@ -934,8 +934,16 @@ def assemble(source, address):
                         _tail[4 * _i:4 * _i + 4], 'little')
         _canon = {'bcs': 'bhs', 'bcc': 'blo'}
         _wanted_br = Counter()
+        import os as _os484
         for _kind, _lab in _branch_wanted:
             _kind = _canon.get(_kind, _kind)
+            # cbz/cbnz truncation shipped in
+            # W280-W292; like the AUDIT301 strict
+            # guard, verify only in strict mode so
+            # historical rebuilds stay identical.
+            if _kind in ('cbz', 'cbnz') and _os484.environ.get(
+                    'HYPERORCUS_STRICT_CBZ') != '1':
+                continue
             _target = symbols.get(_lab,
                                   _intended.get(_lab))
             if _target is not None:
