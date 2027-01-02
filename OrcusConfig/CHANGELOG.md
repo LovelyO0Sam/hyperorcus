@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT479 mixed walk downgrade-preempt combo (no firmware change)
+
+- 350x400 walk, cfg deep-downgrade preemption, barrier-biased producer, stacked exact.
+
 ## AUDIT478 historical rebuild under AUDIT477 guard (no firmware change)
 
 - 21 generations byte-identical under AUDIT477 guard.
