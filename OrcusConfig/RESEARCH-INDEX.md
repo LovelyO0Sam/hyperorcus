@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT480: long-run 32x40000 downgrade-preempt simulation PASS.
 - AUDIT479: mixed walk 350x400 downgrade-preempt combo PASS.
 - AUDIT478: historical rebuild under AUDIT477 guard PASS.
 - AUDIT477: comment/dotted-label/cond-adr/far-pool guard PASS.
