@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT419 configurator sampling-parse expansion (test only)
+
+- EndError/buckets/legacy-sanitize exhaustive mirrors PASS.
+
 ## AUDIT418 DMA descriptor invariants/write order (test only)
 
 - 256 exhaustive cases, exact write order + invariants PASS.
