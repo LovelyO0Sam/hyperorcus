@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT424 cold/warm boot sequence (test only)
+
+- Repeated hw_init with residual state exact PASS.
+
 ## AUDIT423 counter saturation combination (test only)
 
 - Saturating/wrapping counters interleaved, no cross-talk PASS.
