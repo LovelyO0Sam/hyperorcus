@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT473 long-run upgrade simulation (no firmware change)
+
+- 24x30000 ops upgrade combo stacked exact.
+
 ## AUDIT472 mixed walk upgrade combo (no firmware change)
 
 - 300x350 walk, cfg rate-upgrade preemption, deeper downgrade, stacked exact.
