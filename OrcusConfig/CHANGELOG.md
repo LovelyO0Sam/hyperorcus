@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT396 hw_init cold-boot exact differential (test only)
+
+- 5000 invocations vs model PASS.
+
 ## AUDIT395 hw_sensor_reinit exact differential (test only)
 
 - 10000 invocations vs model PASS.
