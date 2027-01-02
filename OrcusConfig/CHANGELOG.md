@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT334 measure display audit (note)
+
+- MeasureR1 fields consistent with page maps.
+
 ## AUDIT333 worker dead code (note)
 
 - Auto worker unreachable in current image; occupied
