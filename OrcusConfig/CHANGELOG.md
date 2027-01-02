@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT397 hw_arm_b final-state exact differential (test only)
+
+- 3000 final states vs model PASS.
+
 ## AUDIT396 hw_init cold-boot exact differential (test only)
 
 - 5000 invocations vs model PASS.

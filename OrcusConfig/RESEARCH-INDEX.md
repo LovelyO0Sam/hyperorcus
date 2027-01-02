@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT397: hw_arm_b final-state exact differential PASS.
 - AUDIT396: hw_init cold-boot exact differential PASS.
 - AUDIT395: hw_sensor_reinit exact differential PASS.
 - AUDIT394: hw_stop_a/b exact differentials PASS.
