@@ -1,5 +1,11 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT306 branch census (test only)
+
+- Recursive branch targets over 81 allocations land
+  on entries except intentional tail entries: PASS.
+  Firmware unchanged, pools 33B/8B.
+
 ## Configurator 1.81 (CFG181)
 
 - AutoRecovery refuses auto-restore on W280-W292
