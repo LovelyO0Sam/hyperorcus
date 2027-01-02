@@ -29,7 +29,7 @@ def elastic(b,miss):
         'drop:','ldr r0,=0x5f938004','movs r2,#128','str r2,[r0]',
         'movs r0,#0','str r0,[r4,#64]',f'b.w #{miss:#x}', '.ltorg'])
 
-def install(b,clamp=5,clamp_hi=None,carryover=False):
+def install(b,clamp=5,clamp_hi=None,carryover=False,keep_center=False):
     # clamp bounds the late side (r3 >= -clamp, TARGET <= 1628+36*clamp);
     # clamp_hi optionally widens the early side (r3 <= clamp_hi).
     if clamp_hi is None: clamp_hi=clamp
@@ -62,7 +62,7 @@ def install(b,clamp=5,clamp_hi=None,carryover=False):
         'repeat:','cmp r5,r6','bne stale','cmp r3,#2','bhi stale',
            'ldrb r0,[r4,#66]','and r0,r0,#7','cmp r0,#4','bne center',
            'ldrb r2,[r4,#80]','b schedule','stale:','cmp r3,#12',
-        'blo center','and r1,r2,#127','b discard',
+        'blo center',*([] if keep_center else ['and r1,r2,#127']),'b discard',
         'vote:','movs r3,#0','strb r3,[r4,#122]',
         'ldrb r3,[r4,#127]','ands r6,r3,#7','beq center',
         'ands r3,r3,#248','it eq','moveq r3,#40',

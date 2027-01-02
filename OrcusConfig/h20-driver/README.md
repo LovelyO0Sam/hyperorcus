@@ -1,4 +1,10 @@
-# W273 有线与无线 SensorLock · 配置器 1.55（实验版，未实机验证）
+# W274 有线与无线 SensorLock · 配置器 1.56（实验版，未实机验证）
+
+[研究说明与回退](../research/W274-LAB/README.md) · [离线验证](../research/W274-LAB/RESULTS.md)
+
+协议 0x0256。stale 保学习中心：12 拍未判定不再把中心重置回种子（温度漂移下静止/抬鼠清零学习成果、重捕获空帧/多帧的极限环消除；模型漂移 ±5% 偏离拍数 408→20）；新增投票失效计数 HW+138，区分慢性延迟冻结投票与标记无效。守卫 264B、edge 388B，旧模式字节不变。其余继承 W273。离线模型+Keystone+py_compile 通过；未镜像构建、未实机验证。 配置器需在 Windows 上 `build_driver.py --w274` 构建，默认 exe 尚未切换。以下为历史记录。
+
+## W273（历史）
 
 [研究说明与回退](../research/W273-LAB/README.md) · [离线验证](../research/W273-LAB/RESULTS.md)
 
