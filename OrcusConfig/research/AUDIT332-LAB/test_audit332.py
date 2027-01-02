@@ -29,6 +29,7 @@ def main():
 
         def run(page):
             m.uc.mem_write(0x2300DF78, struct.pack('<I', 0))
+            m.uc.mem_write(0x2300F37D, bytes([0]))
             m.setreg('r7', page)
             m.run(b.symbols['hw_sensor_reinit'])
             return m.reg('r0'), m.u32(0x2300DF78)
@@ -36,10 +37,15 @@ def main():
         assert run(9) == (1, 0)
         print('PASS reinit page9 stop-only')
         assert run(15) == (1, 0)
+        assert m.byte(0x2300F37D) == 1  # restore flag set
         print('PASS reinit page15 restore, BUSY released')
-        m.uc.mem_write(0xE06DAE0, RET0)
+        # AUDIT358: rewriting executed code hits Unicorn's
+        # stale JIT cache (WR kept returning 1, failure
+        # path never ran). Stub via hook instead.
+        m.stub(0xE06DAE0, 0)
         rc, busy = run(15)
         assert busy == 0
+        assert m.byte(0x2300F37D) == 0  # WR failed: no flag
         print('PASS reinit WR failure still releases BUSY')
     print('pools 33B/8B unchanged')
 

@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT358 Unicorn JIT-cache stub census (test only)
+
+- AUDIT332 WR-failure path genuinely exercised via hook.
+
 ## AUDIT357 cfg_set8 malformed scan (test only)
 
 - 20000 Unicorn cases vs model PASS, atomic commit/reject.
