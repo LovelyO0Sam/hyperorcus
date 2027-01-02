@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [PureSync items 6/7 audit](research/AUDIT67-LAB/README.md) — wheel debounce and Q16 flattening skipped with quantified rationale and reopen conditions
+
 - [Configurator 1.68 read-only probe](research/CFG168-LAB/README.md) — manual GET dump of diag pages 4/8, zero writes, no polling
 
 - [Configurator 1.67 preset cards](research/CFG167-LAB/README.md) — four fill-only presets (continuous/adaptive/gate default/gate conservative), idle probe forced off
