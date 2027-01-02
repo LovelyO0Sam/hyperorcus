@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT366 hw_advance exact differential (test only)
+
+- 20000 invocations vs model PASS, sentinel windows.
+
 ## AUDIT365 delivery saturation scan (test only)
 
 - 20000 snapshots exact; saturate/wrap driven PASS.
