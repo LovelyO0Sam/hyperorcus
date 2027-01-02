@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT436 pool reclaim re-eval + doc/index census (no firmware change)
+
+- Fragments 33B/8B exact, tail-share not worth it; AUDIT363-435 docs complete.
+
 ## CFG184 configurator 1.84 stale upgrade targets (no firmware change)
 
 - 18 upgrade phrases W277/W280/W286/W288/W291 -> W293; do-not-flash preserved.
