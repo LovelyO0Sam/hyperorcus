@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT400: stage summary 3 (AUDIT383-399).
 - AUDIT399: hw_sync_enter exact differential PASS.
 - AUDIT398: hw_arm_a gate/fault exact differential PASS.
 - AUDIT397: hw_arm_b final-state exact differential PASS.

@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT400 stage summary 3 (docs only)
+
+- AUDIT383-399 summary; W293/1.83 unchanged.
+
 ## AUDIT399 hw_sync_enter exact differential (test only)
 
 - 12000 invocations, failure injection PASS.
