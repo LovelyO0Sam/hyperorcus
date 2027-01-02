@@ -1,5 +1,11 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT308 literal census (test only)
+
+- All reachable PC-relative literals classify as
+  RAM/MMIO/NVIC/code/known constants: PASS.
+  Firmware unchanged, pools 33B/8B.
+
 ## Configurator 1.82 (CFG182)
 
 - SensorArm retries status 0x16 (SPI BUSY occupied,
