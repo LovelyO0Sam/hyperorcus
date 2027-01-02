@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT378 motion_completion differential (test only)
+
+- 30000 invocations vs model PASS.
+
 ## AUDIT377 motion_watch exact differential (test only)
 
 - 30000 invocations vs model PASS.
