@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT357 cfg_set8 malformed scan (test only)
+
+- 20000 Unicorn cases vs model PASS, atomic commit/reject.
+
 ## AUDIT356 queue Unicorn differential (test only)
 
 - 12000 randomized produce/consume ops vs model PASS.
