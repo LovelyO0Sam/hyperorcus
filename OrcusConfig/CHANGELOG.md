@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT335 counter wrap audit (note)
+
+- Delta masking consistent; saturating bytes are
+  lower bounds as labelled.
+
 ## AUDIT334 measure display audit (note)
 
 - MeasureR1 fields consistent with page maps.
