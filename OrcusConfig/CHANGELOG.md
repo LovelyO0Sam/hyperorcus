@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT508 long-run downgrade-preempt simulation 3 (no firmware change)
+
+- 64x60000 ops downgrade-preempt combo stacked exact.
+
 ## AUDIT507 mixed walk downgrade-preempt combo 3 (no firmware change)
 
 - 550x600 walk downgrade preemption stacked exact.
