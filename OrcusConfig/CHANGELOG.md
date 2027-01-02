@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT388 configurator consistency expansion (test only)
+
+- PackR1/ParseR1/probe/version checks PASS.
+
 ## AUDIT387 hw_arm_a2 exact differential (test only)
 
 - 5000 invocations vs model PASS.
