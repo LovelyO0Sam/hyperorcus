@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT362 overnight stage summary (docs)
+
+- W293 + driver 1.83, audits through AUDIT361.
+
 ## AUDIT361 configurator text consistency (test only)
 
 - Fault ranges, R1Name mapping, 1.83 header PASS.
