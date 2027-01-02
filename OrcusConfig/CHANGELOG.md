@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT448 historical rebuild under AUDIT447 guard (no firmware change)
+
+- 21 generations byte-identical under AUDIT447 guard.
+
 ## AUDIT447 space-fill/balignw/float/shift0/symbol-expr guard (no firmware change)
 
 - assemble() rejects fill-truncate/float-overflow/location/shift0/symbol-wrap/writeback forms; W293 hash unchanged.
