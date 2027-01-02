@@ -1,4 +1,10 @@
-# W276 有线与无线 SensorLock · 配置器 1.57（实验版，未实机验证）
+# W277 有线与无线 SensorLock · 配置器 1.58（实验版，未实机验证）
+
+[研究说明与回退](../research/W277-LAB/README.md) · [离线验证](../research/W277-LAB/RESULTS.md)
+
+协议 0x0258（线格式同 W276）。代码池回收代：行为同 W276（worker 排空合并、三合并计数、stale 保中心继承），池总剩余 10B→94B、最大连续 64B 预留下一代；修复 W273–W276 producer 深度2 合并分支 Keystone 误编码（跳野地址）。旧代字节不变；未实机验证。配置器需在 Windows 上 `build_driver.py --w277` 构建，默认 exe 尚未切换。以下为历史记录。
+
+## W276（历史）
 
 [研究说明与回退](../research/W276-LAB/README.md) · [离线验证](../research/W276-LAB/RESULTS.md)
 

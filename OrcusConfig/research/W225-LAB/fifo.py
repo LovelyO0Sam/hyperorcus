@@ -1,6 +1,6 @@
 """Private motion-only Thumb paths. No edits to common kernel code."""
 from pair import assemble
-def patch(b,q,drain=False):
+def patch(b,q,drain=False,slim277=False):
  assert q.SAMPLE==0x2300e04c and q.Q==0x2300de70 and q.BUF==0x2300de98
  assert b.image.get(q.THREAD,36)==q.OLD_THREAD
  extra=set()
@@ -56,10 +56,14 @@ def patch(b,q,drain=False):
   # single pop. r7 (queue+8, needed by the tail wake path) holds
   # the token-nibble base during the loop and is restored at
   # done; lr is scratch (return address is on the stack).
+  # W277: latch through r7+4 (SAMPLE = nibble word + 4); r7 is
+  # restored at done either way, so the extra early load is inert
+  # on the disarmed path and saves the latch base load + literal.
+  latch277=['ldrb r2,[r7,#4]','cmp r2,#128','beq blocked','strb r3,[r7,#4]','blocked:']
   get_ops=[
    'bne queued','b.w #0xe07d560','queued:','ldr r1,[r4,#24]','ldr r2,[r1]','str r2,[r0]',
    'and r1,r1,#28','ldr r7,=0x2300e048','ldr r3,[r7]','lsrs r3,r1','and r3,r3,#15',
-   *latch,
+   *(latch277 if slim277 else latch),
    'ldr r12,=0x23024000','ldrb r1,[r12]','cmp r1,#3','bne done',
    'drain:','ldr r1,[r4,#0x20]','cmp r1,#1','bls done',
    'ldr r1,[r4,#0x18]','adds r1,#4','ldr r2,[r4,#0x14]','cmp r1,r2',
@@ -115,6 +119,15 @@ def patch(b,q,drain=False):
   # hw167_body (48B); install_hw releases each slice first.
   b.body_reserve276=b.alloc('body_reserve276',bytes(94),2)
   for _a in range(b.body_reserve276,b.body_reserve276+94):
+   b.changes.pop(_a,None); b.reasons.pop(_a,None)
+ if slim277:
+  # W277 reclaim reserve: held until after the last allocation
+  # (firmware87 releases it) so reclaimed space stays contiguous.
+  b.reclaim_bytes277=64
+  b.reclaim_reserve277=b.alloc('reclaim_reserve277',
+                              bytes(b.reclaim_bytes277),2)
+  for _a in range(b.reclaim_reserve277,
+                  b.reclaim_reserve277+b.reclaim_bytes277):
    b.changes.pop(_a,None); b.reasons.pop(_a,None)
  return extra
 
