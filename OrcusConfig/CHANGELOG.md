@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT411 queue random walk (test only)
+
+- 1000 walks x 50 ops vs model PASS.
+
 ## AUDIT410 assembler probe round 2 (test only)
 
 - No new silent truncation found PASS.
