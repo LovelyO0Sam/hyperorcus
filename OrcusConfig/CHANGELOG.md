@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT364 hw_isr event interleaving (test only)
+
+- 18000 invocations, 600 sequences, 6 routes PASS.
+
 ## AUDIT363 edge281 exact differential (test only)
 
 - 40000 beats vs model, gate+adaptive, full HW PASS.
