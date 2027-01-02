@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT345 DesiredConfig audit (note)
+
+- Fault ranges consistent.
+
 ## AUDIT344 ParseR1 audit (note)
 
 - Validation consistent with cfg_set accept set.
