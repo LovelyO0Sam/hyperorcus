@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT317 arm gates (test only)
+
+- arm_a gate matrix PASS. Firmware unchanged,
+  pools 33B/8B.
+
 ## AUDIT316 ISR matrix (test only)
 
 - END/STOPPED/forced/bad-length routing: PASS.
