@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT369 hw_wrap exact differential (test only)
+
+- 30000 invocations vs model PASS, exit r6 exact.
+
 ## AUDIT368 NEXT exact differential (test only)
 
 - 30000 NEXT invocations via END path PASS.
