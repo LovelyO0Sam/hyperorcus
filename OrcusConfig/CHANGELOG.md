@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT413 regression sweep (test only)
+
+- AUDIT363/366/371/375/377/381 rerun 6/6 PASS.
+
 ## AUDIT412 documentation/index census (test only)
 
 - AUDIT363+ complete, CRLF index PASS.
