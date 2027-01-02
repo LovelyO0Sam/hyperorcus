@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT322 clobber census (test only)
+
+- Callee-saved write set pinned per allocation: PASS.
+
 ## AUDIT321 residual checklist (docs)
 
 - Real-device verification items consolidated.
