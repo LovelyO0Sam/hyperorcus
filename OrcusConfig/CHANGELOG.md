@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT339 guard expanded random (test only)
+
+- 20000 combos bounded.
+
 ## AUDIT338 dispatcher full grid (test only)
 
 - Pages 0-255 routing PASS.
