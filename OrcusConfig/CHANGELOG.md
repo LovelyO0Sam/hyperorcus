@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## 配置器 1.79（纯配置器，W292 固件不变）
+
+legacy 读回清洗：NVM 记录由新固件写入（如降级前持久化的空闲探针 bit4）或损坏时，ParseR1 此前抛错导致设备读不了；本版读回时清洗到 cfg_set 接受子集（清 bits0-1、降档/死区值 3、schema<0x25d 清 bit4、highDpi>4 置 0），写入校验仍严格，APPLY 重写清洗值。exe 本机未编译，Windows 上 `build_driver.py --v179` 后跑 test_r1_v179.ps1。见 research/CFG179-LAB。
+
 ## AUDIT299 stall 看门狗审计（纯测试，W292 固件不变）
 
 stall208 全路径模型：未接管不动、进度重置 streak、<16 拍仅计数、END/STOPPED pending 触发 IRQ421 并记录看门狗字节（255→0 不进位污染配置字节）、强制 STOP 握手、空闲 DMA 仅计数时重启；长静默每 16 拍一次记录、streak 有界。残余不变。不声称零 bug。

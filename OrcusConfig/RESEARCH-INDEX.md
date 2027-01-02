@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [Configurator 1.79 legacy readback sanitize](research/CFG179-LAB/README.md) — downgrade/corrupt NVM record no longer unreadable
+
 - [AUDIT299 stall208 watchdog model](research/AUDIT299-LAB/README.md) — all paths + long-silence cadence, no firmware change
 
 - [AUDIT298 producer/consumer queue integration](research/AUDIT298-LAB/README.md) — 24000 random ops vs model, no firmware change

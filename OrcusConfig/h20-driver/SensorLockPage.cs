@@ -46,7 +46,21 @@ namespace OrcusH20Config {
                 }
             }
             PackR1(schema,c.Phase,c.Period,c.Gain,c.Run);
-            if (schema>=0x235) c.SetLegacy(w[11]);
+            if (schema>=0x235) {
+                // Sanitize the persisted legacy record on
+                // read: a record written by newer firmware
+                // (e.g. idle-probe bit4 before a downgrade)
+                // or corruption must not make the device
+                // unreadable. PackR1Ex stays strict for
+                // writes; APPLY rewrites the cleaned value.
+                int lf=w[11]&255, lh=(w[11]>>8)&255;
+                lf&=~3;
+                if ((lf&12)==12) lf&=~12;
+                if ((lf&192)==192) lf&=~192;
+                if (schema<0x25d) lf&=~0x10;
+                if (lh>4) lh=0;
+                c.SetLegacy(lf|lh<<8);
+            }
             // W250: reply word 4 is repointed to HW+116 (live gate stall
             // depth); the busy counter that used to sit there is unused.
             if (schema==0x23E) c.WatchStreak=(int)((uint)w[4]&0xffff);

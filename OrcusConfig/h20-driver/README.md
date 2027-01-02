@@ -1,3 +1,9 @@
+# 配置器 1.79（纯配置器，W292 固件不变）
+
+[说明](../research/CFG179-LAB/README.md)
+
+legacy 读回清洗（降级 bit4/损坏记录不再读不了）。Windows 上 `build_driver.py --v179` 构建。以下为历史记录。
+
 # 配置器 1.78（纯配置器，W292 固件不变）
 
 [说明](../research/CFG178-LAB/README.md)
