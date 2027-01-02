@@ -29,7 +29,7 @@ def elastic(b,miss):
         'drop:','ldr r0,=0x5f938004','movs r2,#128','str r2,[r0]',
         'movs r0,#0','str r0,[r4,#64]',f'b.w #{miss:#x}', '.ltorg'])
 
-def install(b,clamp=5,clamp_hi=None,carryover=False,keep_center=False,slim=False):
+def install(b,clamp=5,clamp_hi=None,carryover=False,keep_center=False,slim=False,fix_pop=False):
     # clamp bounds the late side (r3 >= -clamp, TARGET <= 1628+36*clamp);
     # clamp_hi optionally widens the early side (r3 <= clamp_hi).
     # slim (W276): r7 = HW+96 base so byte accesses at HW+96..127
@@ -104,7 +104,11 @@ def install(b,clamp=5,clamp_hi=None,carryover=False,keep_center=False,slim=False
             if m and 96 <= int(m[3]) <= 127:
                 return f'{m[1]} {m[2]},[r7,#{int(m[3]) - 96}]'
             return op
-        ops = ['push {r7}', 'addw r7,r4,#96'] + [narrow(op) for op in ops]
+        # W291 fix_pop: push lr too so pop {r7,pc} returns to
+        # lr with sp balanced; push {r7} alone popped the
+        # caller's stack word as pc (saved r0 in the ISR).
+        ops = [('push {r7,lr}' if fix_pop else 'push {r7}'),
+               'addw r7,r4,#96'] + [narrow(op) for op in ops]
         assert ops[-2] == 'bx lr'
         ops[-2] = 'pop {r7,pc}'
     return b.code('edge276' if slim else 'edge264', ops)

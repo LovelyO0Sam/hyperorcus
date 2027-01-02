@@ -33,11 +33,11 @@ share_tails = recipe266.share_tails
 NEXT = recipe267.NEXT
 TX = recipe268.TX
 AFTER_READ = []
-def install(b):
+def install(b,fix_pop=False):
     # W274 vote/streak controller with narrow byte encodings.
     import recipe264
     return recipe264.install(b, clamp=3, clamp_hi=5, carryover=True,
-                             keep_center=True, slim=True)
+                             keep_center=True, slim=True, fix_pop=fix_pop)
 
 
 def guard(b, route):

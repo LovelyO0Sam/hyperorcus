@@ -1,10 +1,12 @@
 # ORCUS research archive — 2026-12-30
 
-This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W290 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
+This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W291 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
 
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+
+- [W291 adaptive edge pop-return fix](research/W291-LAB/README.md) — slim edge popped caller stack word as pc since W276, push lr same size
 
 - [W290 adaptive guard phase0 cbz truncation fix](research/W290-LAB/README.md) — Keystone silently truncated cbz offset since W271, cmp/beq same size
 

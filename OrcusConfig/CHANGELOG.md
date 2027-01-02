@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## W291 有线与无线 SensorLock · 配置器 1.76（实验版，未实机验证）
+
+协议 0x0266。自适应 edge 对抗复审发现 pop 返回栈字：W276 slim edge 只 `push {r7}` 却 `pop {r7,pc}`，自适应 edge 返回调用者栈字（ISR 保存的 r0）且 sp+4，W276–W290 自适应首拍即跳飞（门控 edge 走 bx lr 不受影响，连续不受影响）。W291 改 `push {r7,lr}` 同码长，sp 平衡、r7 保留。edge 全扫 61440 例（kind/中心/端点/missed/stale/gain/balance/streak 极端）U/中心/TARGET 有界，池剩 33B/最大连续 8B，W253–W290 重建逐字节一致。配置器对 W271–W290 自适应显示守卫/edge 警告，AutoRecovery 拒绝自适应恢复。未实机验证，不声称零 bug。见 research/W291-LAB。
+
 ## W290 有线与无线 SensorLock · 配置器 1.75（实验版，未实机验证）
 
 协议 0x0265。守卫对抗复审发现自适应 phase0 cbz 截断：守卫 in-time phase0 早退用 `cbz r3,ok_j`（ok_j 跳 ok274），cbz 前向范围只有 +126B、ok_j 在分支后方，Keystone 静默截断编码偏移不报错。W271 守卫长大后 ok274 超出 cbz 范围，准时 phase0 事件落入守卫中段——W271–W278 进 check274 路由加载、W280–W288 进恢复计数自增（HW+138+1、跳过 HW+82+1、keep_cont 把 CC 改写 capture+64）、W289 落在 `adds r2,#1` 把陈旧 r2 存 HW+138。连续/门控 classic 路径用 cmp/beq 不受影响。W290 改 cmp/beq ok274 并删 ok_j stub，同码长（deadline290 334B），池剩 33B/最大连续 8B。守卫全扫差分 19740 例仅 200 例不同（全为自适应 phase0 in-time，W290 计数/CC 不动），W253–W289 重建逐字节一致。配置器对 W271–W289 自适应显示 cbz 警告，AutoRecovery 拒绝自适应恢复。未实机验证，不声称零 bug。见 research/W290-LAB。

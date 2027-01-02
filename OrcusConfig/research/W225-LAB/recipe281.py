@@ -56,13 +56,13 @@ def bucket_for(phase, capture_plus_48):
     return phase - 1 if phase in (2, 3) else OTHER
 
 
-def install(b):
+def install(b,fix_pop=False):
     # recipe280.install with the lost-beat skip partitioned into
     # the HW+148..151 saturating bucket bytes by HW+143 reason.
     # r1 is dead at edge entry (store280 reloads it); r0 kind and
     # r2 period stay live. Reason is only ever written 0..3 by
     # the guard/arm/edge/NEXT paths, so no clamp is needed.
-    edge = recipe276.install(b)
+    edge = recipe276.install(b,fix_pop=fix_pop)
     return b.code('edge281', [
         'cmp r2,#128', 'blo gate281', f'b.w #{edge:#x}',
         'gate281:',
