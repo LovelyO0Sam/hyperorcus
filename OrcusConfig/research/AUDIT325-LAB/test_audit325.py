@@ -14,7 +14,7 @@ import firmware87
 from pair import Arm, S
 
 HW = 0x23024000
-BUF = 0x2300E000
+BUF = 0x2300D000
 
 
 def main():
