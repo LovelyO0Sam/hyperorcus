@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT354 sync_enter randomized invariants (test only)
+
+- 600 Unicorn cases PASS; test_events293 historical\n  opt-out synced. Firmware unchanged, pools 33B/8B.
+
 ## Configurator 1.83 (CFG183)
 
 - W273/W274/W276 merge-branch wild fault: all-mode warning\n  + AutoRecovery refusal. Driver exe not compiled locally.

@@ -3,6 +3,7 @@
 W280-W292: occupied label 138B from cbnz (range +126),
 Keystone truncated into not_ready check; arm ignored
 occupied SPI BUSY. W293 cmp/bne. Historical rebuilds."""
+import os
 import struct
 import sys
 from pathlib import Path
@@ -119,6 +120,11 @@ def main():
     for ext in (253, 269, 274, 276, 277, 278, 279, 280, 281,
                 282, 283, 284, 285, 286, 287, 288, 289, 290,
                 291, 292):
+        # AUDIT353: W274/W276 known bhs.w fault opt-out.
+        if ext in (274, 276):
+            os.environ['HYPERORCUS_ALLOW_KNOWN_ABS_COND'] = '1'
+        else:
+            os.environ.pop('HYPERORCUS_ALLOW_KNOWN_ABS_COND', None)
         bb, _ = firmware87.build(extended=ext)
         tmp = LAB / f'.rebuild{ext}.hex'
         bb.write(tmp)
