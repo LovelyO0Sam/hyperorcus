@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT415 stage summary 4 (docs only)
+
+- AUDIT401-414 summary; W293/1.83 unchanged.
+
 ## AUDIT414 cfg_set8 stateful walk (test only)
 
 - 1000 walks x 50 ops vs model PASS.
