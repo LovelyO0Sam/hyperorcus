@@ -205,6 +205,14 @@ namespace OrcusH20Config {
         public bool FaultMerge {
             get { return Schema >= 0x255 && Schema <= 0x257; }
         }
+        // W261 (0x249) deadline guard overwrites r7, which
+        // the takeover ISR does not save: arming hangs the
+        // mouse on the first tick in every mode (fixed
+        // W262). Refuse auto-restore that would re-arm;
+        // lock-off param restore stays allowed.
+        public bool Fault261 {
+            get { return Schema == 0x249 && LockOn; }
+        }
 
         public static DesiredConfig Capture(SensorCfg cfg, StatusData st, bool receiver) {
             if (cfg == null || !cfg.Supported || cfg.Schema == 0x234) return null;
@@ -604,6 +612,10 @@ namespace OrcusH20Config {
             }
             if (desired.FaultMerge) {
                 detail = "W273/W274/W276 merge-branch fault schema, refusing auto-restore; upgrade to W293";
+                return RestoreOutcome.Refused;
+            }
+            if (desired.Fault261) {
+                detail = "W261 guard r7 hang schema, refusing to re-arm; upgrade to W293";
                 return RestoreOutcome.Refused;
             }
             if (desired.FaultOccupied) {

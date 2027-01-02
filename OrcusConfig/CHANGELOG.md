@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## CFG187 configurator 1.87 W261 warning + auto-restore refusal (no firmware change)
+
+- W261 hang warning in gate/continuous too; Fault261 refuses re-arm auto-restore.
+
 ## AUDIT466 long-run stacked simulation (no firmware change)
 
 - 16x25000 ops stacked preemption/lift/saturation/downgrade exact.
