@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT350 motion_watch audit (note)
+
+- Gates consistent.
+
 ## AUDIT349 stage summary (note)
 
 - W293 + driver 1.82, audits through AUDIT348.
