@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT470 dollar-label/alias-reg/bitfield-expr guard (no firmware change)
+
+- assemble() rejects $ label-reference, adr ip/fp/sl, pop {r13}, ubfx hex/expr, post-index expr, float-like imm forms; W293 hash unchanged.
+
 ## AUDIT469 stage summary 10 (no firmware change)
 
 - AUDIT463-468 + CFG187 summary; W293/1.87.

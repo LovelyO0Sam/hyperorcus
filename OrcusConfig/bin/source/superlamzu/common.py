@@ -55,7 +55,7 @@ def assemble(source, address):
     # r0,#6 -> subw r0,pc,#0xffe). Reject the numeric
     # forms; label adr and explicit addw/subw rd,pc
     # encode exactly and stay allowed.
-    if re.search(r"(?im)^\s*adr(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?(?:\.[wn])?\s+(?:r\d+|lr|sp)\s*,\s*#",
+    if re.search(r"(?im)^\s*adr(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?(?:\.[wn])?\s+(?:r\d+|lr|sp|ip|fp|sl)\s*,\s*#",
                  source) or re.search(
             r"(?im)^\s*add(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?(?:\.[wn])?\s+(?:r\d+|lr)\s*,\s*pc\s*,\s*#",
             source):
@@ -313,11 +313,11 @@ def assemble(source, address):
     # and small =label offsets stay allowed.
     if re.search(r"(?im)^\s*(?:adr|ldr|ldrb|ldrh|cbz|cbnz)"
                  r"(?:\.[wn])?\s+(?:r\d+|lr|sp|pc)\s*,\s*"
-                 r"\.?[A-Za-z_]\w*\s*[+-]", source):
+                 r"\.?[A-Za-z_][\w$]*\s*[+-]", source):
         raise ValueError(
             f"label+offset adr/ldr/cbz form at {address:#x} "
             f"(assembler wraps far targets silently)")
-    for m in re.finditer(r"=(\.?[A-Za-z_]\w*)\s*([+-])\s*"
+    for m in re.finditer(r"=(\.?[A-Za-z_][\w$]*)\s*([+-])\s*"
                          r"(0x[0-9a-f]+|[0-9]+)\b", source, re.I):
         if m.group(1) not in symbols and \
                 int(m.group(3), 0) > 0xFFFF:
@@ -431,7 +431,7 @@ def assemble(source, address):
                 f"(bypasses line-anchored guards silently; "
                 f"label alone on its line)")
     if re.search(r"(?im)^\s*(?:bl|blx|b[a-z]{0,2})"
-                 r"(?:\.[wn])?\s+\.?[A-Za-z_]\w*\s*[+-]", source):
+                 r"(?:\.[wn])?\s+\.?[A-Za-z_][\w$]*\s*[+-]", source):
         raise ValueError(
             f"branch label+offset form at {address:#x} "
             f"(assembler wraps far targets silently)")
@@ -574,9 +574,9 @@ def assemble(source, address):
     if re.search(r"(?im)^\s*(?:pop|ldm(?:ia|ea|db|fd|ib|ed|da|fa)?)"
                  r"(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
                  r"(?:\.[wn])?\s+(?:r\d+|sp|lr|pc|ip|fp|sl)!?\s*,?\s*"
-                 r"\{[^}]*\bsp\b", source) or \
+                 r"\{[^}]*\b(?:sp|r13)\b", source) or \
             re.search(r"(?im)^\s*pop(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)?"
-                      r"(?:\.[wn])?\s*\{[^}]*\bsp\b", source):
+                      r"(?:\.[wn])?\s*\{[^}]*\b(?:sp|r13)\b", source):
         raise ValueError(
             f"pop/ldm sp-in-list at {address:#x} "
             f"(UNPREDICTABLE, assembler encodes silently)")
@@ -589,6 +589,68 @@ def assemble(source, address):
             raise ValueError(
                 f"long-multiply rdlo==rdhi at {address:#x} "
                 f"(UNPREDICTABLE, assembler encodes silently)")
+    # AUDIT470: probe round 13. $-containing label
+    # references (adr/cbz/ldr a$b far, bl a$b+offset,
+    # ldr =a$b+2^32) bypass the label guards above
+    # (label charset extended there); adr ip/fp/sl
+    # numeric and label forms bypass the AUDIT420/
+    # 425 guards (alias regs added there); pop
+    # {r13} is sp-in-list via the r13 spelling
+    # (AUDIT463 regex extended); ubfx/sbfx hex,
+    # binary, symbol and expression lsb/width
+    # (AUDIT383 only saw decimal) encode
+    # lsb+width>32 UNPREDICTABLE; post-index
+    # expression offsets (#200+100) wrap modulo
+    # 256 past the AUDIT408 literal check; and
+    # float-like immediates (#1.5, #2e3, #0x1p4,
+    # ldr =1.5) silently encode #0 / drop the pool
+    # word. Reject all; near $ labels, adr ip
+    # label in range, ubfx #0x8,#0x8, post-index
+    # #100+100 and pop {r15} stay allowed.
+    if re.search(
+            r"[#=]\s*[+-]?(?:\d+\.\d*|\.\d+|"
+            r"\d+(?:\.\d*)?[eE][+-]?\d+|"
+            r"0[xX][0-9a-fA-F]+(?:\.[0-9a-fA-F]*)?[pP][+-]?\d+|"
+            r"0[xX][0-9a-fA-F]*\.[0-9a-fA-F]+)",
+            _stripped):
+        raise ValueError(
+            f"float-like immediate at {address:#x} "
+            f"(assembler encodes #0 / drops pool silently)")
+    for m in re.finditer(
+            r"(?im)^\s*[su]bfx(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|"
+            r"ge|lt|gt|le|al|hs|lo)?(?:\.[wn])?\s+"
+            r"(?:r\d+|sp|lr|pc|ip|fp|sl)\s*,\s*"
+            r"(?:r\d+|sp|lr|pc|ip|fp|sl)\s*,\s*"
+            r"#([^,\n;]+),\s*#([^\n;]+)$", source):
+        try:
+            _lsb = _eval(_ast.parse(
+                m.group(1).strip().replace('/', '//'),
+                mode='eval'))
+            _wid = _eval(_ast.parse(
+                m.group(2).strip().replace('/', '//'),
+                mode='eval'))
+        except Exception:
+            continue
+        if _lsb + _wid > 32:
+            raise ValueError(
+                f"bitfield lsb+width {_lsb}+{_wid} "
+                f"exceeds 32 at {address:#x} (UNPREDICTABLE)")
+    for m in re.finditer(r"\]\s*,\s*#([^\n;@]+)$",
+                         source, re.M):
+        _expr = m.group(1).split('//')[0].strip()
+        if not re.search(r"<<|>>|[*%&|^~]|(?<=[\w)])\s*[+-]"
+                         r"\s*[\w(]|^[+(]", _expr):
+            continue
+        try:
+            _off = _eval(_ast.parse(
+                _expr.replace('/', '//'), mode='eval'))
+        except Exception:
+            continue
+        if not (-255 <= _off <= 255):
+            raise ValueError(
+                f"post-index offset expression {_expr} "
+                f"outside -255..255 at {address:#x} "
+                f"(assembler truncates silently)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
@@ -690,7 +752,7 @@ def assemble(source, address):
     # emitted pool.
     wanted_lit = Counter(int(m.group(1), 0) & 0xFFFFFFFF
                            for m in re.finditer(
-                               r"(?im)^\s*ldr(?:\.[wn])?\s+r\d+\s*,\s*=\s*"
+                               r"(?im)^\s*ldr(?:\.[wn])?\s+(?:r\d+|lr|sp|ip|fp|sl)\s*,\s*=\s*"
                                r"([+-]?(?:0x[0-9a-f]+|[0-9]+))\s*$", source))
     if wanted_lit:
         from capstone import Cs, CS_ARCH_ARM, CS_MODE_THUMB, CS_MODE_MCLASS
@@ -742,7 +804,7 @@ def assemble(source, address):
     # Env-gated so historical rebuilds stay byte-identical.
     import os
     if os.environ.get('HYPERORCUS_STRICT_CBZ') == '1':
-        pat = re.compile(r'(?im)^(\s*)cb[n]?z(?:\.[wn])?\s+r\d+\s*,\s*(\.?[A-Za-z_]\w*)\s*$')
+        pat = re.compile(r'(?im)^(\s*)cb[n]?z(?:\.[wn])?\s+r\d+\s*,\s*(\.?[A-Za-z_][\w$]*)\s*$')
         if pat.search(source):
             variant = pat.sub(r'\1b \2', source)
             vdata, _ = Ks(KS_ARCH_ARM,
@@ -772,7 +834,7 @@ def assemble(source, address):
     # line as bl label, whose encoded target is exact.
     adr_lines = [m for m in re.finditer(
         r"(?im)^[ \t]*(?:adr|ldr|ldrb|ldrh)(?:\.[wn])?\s+"
-        r"(r\d+|lr|sp|pc)\s*,\s*(\.?[A-Za-z_]\w*)[ \t]*$",
+        r"(r\d+|lr|sp|pc|ip|fp|sl)\s*,\s*(\.?[A-Za-z_][\w$]*)[ \t]*$",
         source)]
     if adr_lines:
         from capstone import (Cs, CS_ARCH_ARM,
