@@ -10,8 +10,8 @@ namespace OrcusH20Config {
         public int LegacyFlags, LegacyHighDpi;
         public int[] Words;
         public bool R1 { get { return IsR1(Schema); } }
-        public static bool IsR1(int schema) { return schema>=0x230 && schema<=0x25c; }
-        public string R1Name { get { return Schema==0x25c ? "W281" : Schema==0x25b ? "W280" : Schema==0x25a ? "W279" : Schema==0x259 ? "W278" : Schema==0x258 ? "W277" : Schema==0x257 ? "W276" : Schema==0x256 ? "W274" : Schema==0x255 ? "W273" : Schema==0x254 ? "W272" : Schema==0x253 ? "W271" : Schema==0x252 ? "W270" : Schema==0x251 ? "W269" : Schema==0x250 ? "W268" : Schema==0x24f ? "W267" : Schema==0x24e ? "W266" : Schema==0x24d ? "W265" : Schema==0x24c ? "W264" : Schema==0x24b ? "W263" : Schema==0x24a ? "W262" : Schema==0x249 ? "W261" : Schema==0x248 ? "W260" : Schema==0x247 ? "W259" : Schema==0x246 ? "W258" : Schema==0x245 ? "W257" : Schema==0x244 ? "W256" : Schema==0x243 ? "W255" : Schema==0x242 ? "W254" : Schema==0x241 ? "W253" : Schema==0x240 ? "W252" : Schema==0x23F ? "W251" : Schema==0x23E ? "W250" : "W"+(235+Schema-0x230); } }
+        public static bool IsR1(int schema) { return schema>=0x230 && schema<=0x25d; }
+        public string R1Name { get { return Schema==0x25d ? "W282" : Schema==0x25c ? "W281" : Schema==0x25b ? "W280" : Schema==0x25a ? "W279" : Schema==0x259 ? "W278" : Schema==0x258 ? "W277" : Schema==0x257 ? "W276" : Schema==0x256 ? "W274" : Schema==0x255 ? "W273" : Schema==0x254 ? "W272" : Schema==0x253 ? "W271" : Schema==0x252 ? "W270" : Schema==0x251 ? "W269" : Schema==0x250 ? "W268" : Schema==0x24f ? "W267" : Schema==0x24e ? "W266" : Schema==0x24d ? "W265" : Schema==0x24c ? "W264" : Schema==0x24b ? "W263" : Schema==0x24a ? "W262" : Schema==0x249 ? "W261" : Schema==0x248 ? "W260" : Schema==0x247 ? "W259" : Schema==0x246 ? "W258" : Schema==0x245 ? "W257" : Schema==0x244 ? "W256" : Schema==0x243 ? "W255" : Schema==0x242 ? "W254" : Schema==0x241 ? "W253" : Schema==0x240 ? "W252" : Schema==0x23F ? "W251" : Schema==0x23E ? "W250" : "W"+(235+Schema-0x230); } }
         public int WatchStreak;
         public static byte[] PackR1(int schema,int phase,int period,int gain,int run) {
             if (!IsR1(schema) || phase<0 || phase>124 || period<80 || period>105 || gain<0 || gain>4 ||
@@ -22,7 +22,7 @@ namespace OrcusH20Config {
         public static byte[] PackR1Ex(int schema,int phase,int period,int gain,int run,int legacyFlags,int highDpi) {
             var p=PackR1(schema,phase,period,gain,run);
             if (schema<0x234) return p;
-            if (legacyFlags<0 || legacyFlags>255 || (legacyFlags&0x13)!=0 || (legacyFlags&12)==12 || (legacyFlags&192)==192 || highDpi<0 || highDpi>4)
+            if (legacyFlags<0 || legacyFlags>255 || (legacyFlags&(schema>=0x25d?0x03:0x13))!=0 || (legacyFlags&12)==12 || (legacyFlags&192)==192 || highDpi<0 || highDpi>4)
                 throw new InvalidDataException("高级调节参数越界");
             return new byte[]{p[0],p[1],p[2],(byte)legacyFlags,(byte)highDpi};
         }
@@ -140,7 +140,7 @@ namespace OrcusH20Config {
     sealed partial class DriverForm {
         NumericUpDown rPhase,rPeriod,rGain;
         ComboBox rRun;
-        CheckBox rEnable,rGate,rAdaptive;
+        CheckBox rEnable,rGate,rAdaptive,rIdle;
         Label rHeader,rNote,rStats,rState,rPeriodTitle,rRunTitle;
         Button rMeasure,rRestoreAxis,rPreset;
         bool rSync;
@@ -155,13 +155,15 @@ namespace OrcusH20Config {
         }
         TabPage BuildR1() {
             var p=new TabPage("SensorLock") {BackColor=Theme.Bg};
-            rHeader=LabelAt(p,"R1   /   W235 – W280",30,12,386,30);
+            rHeader=LabelAt(p,"R1   /   W235 – W282",30,12,190,30);
             rHeader.Font=new Font("Segoe UI",12,FontStyle.Bold);
             rEnable=CheckAt(p,"允许接管  ·  8000 Hz",30,50,194,23);
             rEnable.CheckedChanged+=delegate {
                 if(!loading && !rSync) chkSensorLock.Checked=rEnable.Checked;
             };
             rGate=CheckAt(p,"逐拍门控（实验）",231,50,168,23);
+            rIdle=CheckAt(p,"空闲流探针（实验）",231,15,168,23);
+            rIdle.CheckedChanged+=delegate { UpdateGateNote(); MarkDirty(); };
             rAdaptive=CheckAt(p,"自适应窗口（实验）",418,15,211,24);
             rAdaptive.CheckedChanged+=delegate {
                 if (rAdaptive.Checked) rGate.Checked=true;
@@ -173,6 +175,7 @@ namespace OrcusH20Config {
             };
             tip.SetToolTip(rAdaptive,"W244 及以上。先释放再暂停，下一拍读取。探测边界时可能空读。增益 0 固定窗口。");
             tip.SetToolTip(rGate,"W243 及以上。若无法移动，完全断电后重连。");
+            tip.SetToolTip(rIdle,"W282 及以上，默认关。连续模式空闲拍发零位移空报告探针；接收器是否转发未实机验证，可能被丢弃/合并/限速或改变唤醒与报告节奏。降级前先关闭。");
             rState=LabelAt(p,"",402,48,230,26);
             var g=GroupAt(p,"帧周期与相位",28,86,608,101);
             rPhase=NumberAt(g,18,"读 END 相位 (µs)",0,124,20);
@@ -210,9 +213,10 @@ namespace OrcusH20Config {
             rRestoreAxis.Visible=rRestoreAxis.Enabled=rPreset.Visible=rPreset.Enabled=false;
             rAdaptive.Visible=false; rAdaptive.Checked=false;
             rGate.Visible=false; rGate.Checked=false;
+            rIdle.Visible=false; rIdle.Checked=false;
             rEnable.Enabled=rPhase.Enabled=rPeriod.Enabled=rGain.Enabled=rRun.Enabled=rMeasure.Enabled=false;
             rState.Text=""; if(chkSensorLock!=null) chkSensorLock.Text="SensorLock (硬件五相)";
-            rHeader.Text="R1   /   W235 – W280";
+            rHeader.Text="R1   /   W235 – W282";
             rStats.Text="请连接支持 R1 的鼠标并重新读取。";
             rNote.Text="有线优先。使用无线时保留 Crystal 接收器并拔掉鼠标线。";
         }
@@ -223,6 +227,7 @@ namespace OrcusH20Config {
             rEnable.Enabled=st.Cfg.R1 && chkSensorLock.Enabled && canWrite;
             rGate.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x238;
             rAdaptive.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x239;
+            rIdle.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x25d;
             rPreset.Enabled=rAdaptive.Enabled && st.Cfg.Schema>=0x241;
             rSync=false;
         }
@@ -250,7 +255,7 @@ namespace OrcusH20Config {
             if (edge) {
                 rPeriodTitle.Text="起始周期 U";
                 if (st.Cfg.Schema>=0x244) {
-                    rNote.Text=(st.Cfg.Schema==0x25c ? "每拍一次位移、两组帧标记。W281 跳过分桶版：门控丢失拍按迟到关门/迟到释放/极端迟到/其他分桶计数（饱和字节，采样页显示增量），计数恒等式与迟到强制释放、lead 调节、64 拍看门狗继承 W280；自适应采样阶段首/末地址细化取消。曝光尚未实测。" : st.Cfg.Schema==0x25b ? "每拍一次位移、两组帧标记。审计修复版：自适应守卫迟到/跨拍路径修复（W276–W279 自适应模式不要刷，存在 INVSTATE fault）；门控关门 256 tick、迟到段强制释放不再永久暂停；门控 Period 改为释放 lead 调节（91=101.8 µs，有效 80–92，U 固定 91）；计数恒等式与 64 拍帧进度看门狗。曝光尚未实测。" : st.Cfg.Schema>=0x257 && st.Cfg.Schema<=0x25a ? "警告：W276–W279 自适应模式不要刷/不要用，守卫迟到/跨拍路径存在 INVSTATE fault，请升级 W280。每拍一次位移、两组帧标记。曝光尚未实测。" : st.Cfg.Schema==0x25a ? "每拍一次位移、两组帧标记。行为与 W278 相同（PureSync 快门门控/自适应/连续三模式不变），仅回收代码池空间（总剩余 142B、最大连续 64B）为 lead 可调预留。曝光尚未实测。" : st.Cfg.Schema==0x259 ? "每拍一次位移、两组帧标记（自适应模式同 W277）。取消自适应、只保留逐拍门控即 PureSync 快门门控：关门 288 tick、释放 400 tick（下一读前 101.8 µs），U 固定 91、投票冻结。曝光尚未实测。" : st.Cfg.Schema==0x258 ? "每拍一次位移、两组帧标记。行为与 W276 相同（worker 排空合并、三合并计数可读），仅回收代码池空间并修复深度2 合并分支编码。stale 保中心、carryover 关闭、阈值 1984、领先 +48 继承。曝光尚未实测。" : st.Cfg.Schema==0x257 ? "每拍一次位移、两组帧标记。worker 排空合并：接管中队列积压的同 token 样本合并为一报，消除停滞后的背靠背突发；深度2/投票失效/worker 合并计数可在采样中读出。stale 保中心、carryover 关闭、阈值 1984、领先 +48 继承。曝光尚未实测。" : st.Cfg.Schema==0x256 ? "每拍一次位移、两组帧标记。静止后保留已学习帧相位中心，不再跳回种子；投票失效有计数。carryover 关闭、阈值 1984、领先 +48、队列合并继承。曝光尚未实测。" : st.Cfg.Schema==0x255 ? "每拍一次位移、两组帧标记。大救援偏移的标记端点不再被下一拍继承投票；生产者合并尾拆分抗碎片。阈值 1984、领先 +48、队列合并继承。曝光尚未实测。" : st.Cfg.Schema==0x254 ? "每拍一次位移、两组帧标记。守卫救援阈值与领先量按发布延迟分析收紧（phase0 阈值 1984、领先 +48），慢性延迟上限提高；极端迟到改写下一拍早期、大救援偏移不投票、队列满合并位移均继承。曝光尚未实测。" : st.Cfg.Schema==0x253 ? "每拍一次位移、两组帧标记。极端迟到辅助相位改写到下一拍早期（96）而非封顶过期值；大救援偏移的样本不参与帧相位投票；投票 TARGET 钳制非对称（1448–1736）；深度2队列满时合并位移而非丢弃。守卫不中止链路、停启对不可达、07:42 隔拍限频均继承。曝光尚未实测。" :
+                    rNote.Text=(st.Cfg.Schema==0x25d ? "每拍一次位移、两组帧标记。W282 空闲流探针版（默认关）：连续模式空闲拍可发零位移空报告并计数，接收器转发未实机验证，开启风险见探针提示；跳过分桶、lead 调节与看门狗继承 W281。自适应采样不再显示跳过阶段名。曝光尚未实测。" : st.Cfg.Schema==0x25c ? "每拍一次位移、两组帧标记。W281 跳过分桶版：门控丢失拍按迟到关门/迟到释放/极端迟到/其他分桶计数（饱和字节，采样页显示增量），计数恒等式与迟到强制释放、lead 调节、64 拍看门狗继承 W280；自适应采样阶段首/末地址细化取消。曝光尚未实测。" : st.Cfg.Schema==0x25b ? "每拍一次位移、两组帧标记。审计修复版：自适应守卫迟到/跨拍路径修复（W276–W279 自适应模式不要刷，存在 INVSTATE fault）；门控关门 256 tick、迟到段强制释放不再永久暂停；门控 Period 改为释放 lead 调节（91=101.8 µs，有效 80–92，U 固定 91）；计数恒等式与 64 拍帧进度看门狗。曝光尚未实测。" : st.Cfg.Schema>=0x257 && st.Cfg.Schema<=0x25a ? "警告：W276–W279 自适应模式不要刷/不要用，守卫迟到/跨拍路径存在 INVSTATE fault，请升级 W280。每拍一次位移、两组帧标记。曝光尚未实测。" : st.Cfg.Schema==0x25a ? "每拍一次位移、两组帧标记。行为与 W278 相同（PureSync 快门门控/自适应/连续三模式不变），仅回收代码池空间（总剩余 142B、最大连续 64B）为 lead 可调预留。曝光尚未实测。" : st.Cfg.Schema==0x259 ? "每拍一次位移、两组帧标记（自适应模式同 W277）。取消自适应、只保留逐拍门控即 PureSync 快门门控：关门 288 tick、释放 400 tick（下一读前 101.8 µs），U 固定 91、投票冻结。曝光尚未实测。" : st.Cfg.Schema==0x258 ? "每拍一次位移、两组帧标记。行为与 W276 相同（worker 排空合并、三合并计数可读），仅回收代码池空间并修复深度2 合并分支编码。stale 保中心、carryover 关闭、阈值 1984、领先 +48 继承。曝光尚未实测。" : st.Cfg.Schema==0x257 ? "每拍一次位移、两组帧标记。worker 排空合并：接管中队列积压的同 token 样本合并为一报，消除停滞后的背靠背突发；深度2/投票失效/worker 合并计数可在采样中读出。stale 保中心、carryover 关闭、阈值 1984、领先 +48 继承。曝光尚未实测。" : st.Cfg.Schema==0x256 ? "每拍一次位移、两组帧标记。静止后保留已学习帧相位中心，不再跳回种子；投票失效有计数。carryover 关闭、阈值 1984、领先 +48、队列合并继承。曝光尚未实测。" : st.Cfg.Schema==0x255 ? "每拍一次位移、两组帧标记。大救援偏移的标记端点不再被下一拍继承投票；生产者合并尾拆分抗碎片。阈值 1984、领先 +48、队列合并继承。曝光尚未实测。" : st.Cfg.Schema==0x254 ? "每拍一次位移、两组帧标记。守卫救援阈值与领先量按发布延迟分析收紧（phase0 阈值 1984、领先 +48），慢性延迟上限提高；极端迟到改写下一拍早期、大救援偏移不投票、队列满合并位移均继承。曝光尚未实测。" : st.Cfg.Schema==0x253 ? "每拍一次位移、两组帧标记。极端迟到辅助相位改写到下一拍早期（96）而非封顶过期值；大救援偏移的样本不参与帧相位投票；投票 TARGET 钳制非对称（1448–1736）；深度2队列满时合并位移而非丢弃。守卫不中止链路、停启对不可达、07:42 隔拍限频均继承。曝光尚未实测。" :
                     st.Cfg.Schema==0x252 ? "每拍一次位移、两组帧标记。迟到的辅助相位在本拍内救援：比较值改写到捕获时刻 +64 tick（封顶 1920）再发布，不再发布已过期比较值滑到下一拍造成精确 4 kHz；跨拍辅助 END 同样救援。守卫不中止链路、停启对不可达、待解码缓存、07:42 隔拍限频与投票映射均继承。曝光尚未实测。" :
                     st.Cfg.Schema==0x251 ? "每拍一次位移、两组帧标记。截止守卫不再中止链路：捕获超时、跨拍或迟到只计入诊断计数（读取照常 8 kHz 送出，跳过不再导致丢拍）；首个有线 SOF 参考直接锚定，参考闭环可自举。停启对不可达、待解码缓存、07:42 隔拍限频、捕获等待 8 次读取与投票映射均继承。曝光尚未实测。" :
                     st.Cfg.Schema==0x250 ? "每拍一次位移、两组帧标记。逐帧/门控模式不再发送 07:40 停启对（W234 实测重启延迟 L≈100-105 µs，是此前 4 kHz 与冻结的根源）；标记读在所有模式下可用，投票映射与 W267 一致。待解码缓存保留非抬鼠样本，07:42 写入隔拍限频，捕获等待 8 次读取。曝光尚未实测。" :
@@ -306,7 +311,7 @@ namespace OrcusH20Config {
             if (st.Cfg.Schema>=0x23F) {
                 rPeriodTitle.Text=rAdaptive.Checked ? "初始窗口 U" : rGate.Checked ? "释放时刻 U" : "周期基值 U";
                 double release=((st.Cfg.Schema>=0x24b ? 576 : 304)+(rAdaptive.Checked ? 210-2*(int)rPeriod.Value : 2*(int)rPeriod.Value-160))/16.0;
-                rNote.Text=!rGate.Checked ? "连续模式 · 倍率 1。U 越大，帧周期越长。增益 0 固定周期。" :
+                rNote.Text=!rGate.Checked ? "连续模式 · 倍率 1。U 越大，帧周期越长。增益 0 固定周期。"+(st.Cfg.Schema>=0x25d ? (rIdle.Checked ? "空闲流探针已开：空闲拍发零位移空报告，接收器转发未实机验证，可能被丢弃/合并/限速。" : "空闲流探针默认关。") : "") :
                     "读后短暂停顿，初始释放点 "+release.ToString("F2")+" µs。空读或抬鼠后连续 4 拍有效运动再恢复。"+
                     (rGain.Value==0 ? "增益 0 固定释放点。" : rAdaptive.Checked ?
                     "达标后缩窗，失败回退等待 "+(rGain.Value==1 ? "32" : "16")+" 组。" : "达标后孤立空读会提前释放。");
@@ -377,6 +382,8 @@ namespace OrcusH20Config {
             rAdaptive.Checked=c.Adaptive;
             rGate.Visible=c.Schema>=0x238;
             rGate.Checked=c.Gate;
+            rIdle.Visible=c.Schema>=0x25d;
+            rIdle.Checked=c.Schema>=0x25d && (c.LegacyFlags&0x10)!=0;
             UpdateGateNote();
             rRestoreAxis.Visible=rPreset.Visible=c.Schema>=0x241;
             rRestoreAxis.Enabled=c.Schema>=0x241 && edit && (c.Mode==0 || c.Mode==3);
@@ -390,6 +397,7 @@ namespace OrcusH20Config {
             int f=0;
             f |= (Math.Min(2,Math.Max(0,cboDownshift.SelectedIndex))&3)<<2;
             if (cboSmoothFix.SelectedIndex==1) f|=0x20;
+            if (rIdle!=null && rIdle.Checked && st.Cfg.Schema>=0x25d) f|=0x10;
             f |= (Math.Min(2,Math.Max(0,cboDead.SelectedIndex))&3)<<6;
             return f;
         }
@@ -456,7 +464,7 @@ namespace OrcusH20Config {
                 double firstMid=sampleClock.Elapsed.TotalSeconds/2;
                 int[] linkFirst=null;
                 double linkMid=0;
-                if (a.Schema>=0x24c && (a.Adaptive || (a.Schema>=0x25b && a.Gate))) {
+                if (a.Schema>=0x24c && (a.Adaptive || (a.Schema>=0x25b && a.Gate) || a.Schema>=0x25d)) {
                     double before=sampleClock.Elapsed.TotalSeconds;
                     linkFirst=dev.DeliveryCounters();
                     linkMid=(before+sampleClock.Elapsed.TotalSeconds)/2;
@@ -533,7 +541,7 @@ namespace OrcusH20Config {
                             double before=sampleClock.Elapsed.TotalSeconds;
                             var linkLast=dev.DeliveryCounters();
                             string link=DeliverySummary(linkFirst,linkLast,(before+sampleClock.Elapsed.TotalSeconds)/2-linkMid,dev.Receiver);
-                            int missed=(linkLast[6]>>16)&255;
+                            int missed=z.Schema>=0x25d ? 0 : (linkLast[6]>>16)&255;  // W282 word6 = probe counter
                             bool second=z.Schema<0x25c && ((linkLast[7]>>8)&255)==2;
                             string stage=missed==1 ? "写 U" : missed==2 ? (z.Schema>=0x25c?"地址":second?"末地址":"首地址") :
                                 missed==3 ? (z.Schema>=0x25c?"数据":second?"末数据":"首数据") : missed==4 ? "捕获或跨拍" : "";
@@ -561,13 +569,19 @@ namespace OrcusH20Config {
                             feedback;
                         return;
                     }
+                    string idleText="";
+                    if (z.Schema>=0x25d && linkFirst!=null) {
+                        int[] linkLast=dev.DeliveryCounters();
+                        int probe=((linkLast[6]>>16)-(linkFirst[6]>>16))&65535;
+                        idleText="\n空闲流探针 "+probe+" 次（"+((z.LegacyFlags&0x10)!=0 ? "已开" : "默认关")+"；接收器转发未实机验证）";
+                    }
                     rStats.Text=(live ? name : "参考未确认")+" "+refs+" 次"+endText+
                         "\n读取 "+(reads/seconds).ToString("F0")+" Hz · 解码 "+(decode/seconds).ToString("F0")+" Hz"+
                         "\n运动命中 "+(hit/seconds).ToString("F0")+" Hz · 无运动 "+miss+" 次"+(hostRate==null ? "（非丢帧数）" : " · 主机位移 "+hostRate+(hostDelta==null?"":" · 单事件Δ "+hostDelta))+
                         (feedback ?? (z.Gate ? "\n释放 "+releases+" 次 · 恢复剩余 "+z.Words[4]+" 拍"+
                         "\n释放点 "+(((z.Schema>=0x24b ? 576 : 304)+(z.Adaptive ? 107-u : 2*(u-80)))/16.0).ToString("F2")+" µs"+
                         (z.Adaptive ? " · 等待 "+((z.Words[8]>>16)&255)+" 组" : "") : "\n调度 U "+u))+
-                        "\n看门狗 "+((z.Words[0]-a.Words[0])&255)+" 次 · 高级调节 0x"+(z.Words[11]&65535).ToString("X4");
+                        "\n看门狗 "+((z.Words[0]-a.Words[0])&255)+" 次 · 高级调节 0x"+(z.Words[11]&65535).ToString("X4")+idleText;
                     return;
                 }
                 rStats.Text=(live ? name+" 参考已更新" : "未确认有效参考")+"    ·    "+refs+" 次 / "+frames+" 拍\n"+

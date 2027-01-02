@@ -18,6 +18,8 @@ def build():
  import firmware87
  return firmware87.build()
 def integrate(b,sync_handler,extended=False,sync_after=False):
+ gen=extended if isinstance(extended,int) else 0
+ if gen>=282: extended=281  # W282/W283 reuse the W281 wiring
  # Pack the remaining constant writes only in recipes with a verified original tail.
  old=set(b.changes)
  allowed=set()
@@ -140,7 +142,7 @@ def integrate(b,sync_handler,extended=False,sync_after=False):
   fast8=b.code('forward8_private',ops8)
   b.edit(site8,assemble([f'bl #{fast8:#x}'],site8),'ordinary private compact 8-byte source copy; preserve forward order and generic fallback')
  from hw167 import install_hw
- install_hw(b,sync_handler,sync_handler,None,None,extended,sync_after=sync_after)
+ install_hw(b,sync_handler,sync_handler,None,None,gen if gen>=282 else extended,sync_after=sync_after)
  if extended in (253,254,255,256,257,258,259,260,261,262,263,264):
   import recipe253
   recipe253.protect_rf_sum(b)

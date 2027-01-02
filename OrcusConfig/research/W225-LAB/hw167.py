@@ -1,7 +1,7 @@
 """W167 hardware FrameSync capability snapshot / DPPIC133 ownership probe."""
 from pair import assemble, M
 import recipe269
-import recipe270, recipe271, recipe272, recipe273, recipe274, recipe276, recipe277, recipe278, recipe280, recipe281
+import recipe270, recipe271, recipe272, recipe273, recipe274, recipe276, recipe277, recipe278, recipe280, recipe281, recipe282
 HW_MAGIC=0x7f50
 PACKET=0x2300D340
 SCHEMA=0x0225
@@ -28,6 +28,8 @@ _W265_GROWN = {
 }
 
 def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after=False):
+    gen=extended if isinstance(extended,int) else 0
+    if gen>=282: extended=281  # W282/W283 reuse the W281 wiring
     # W265: the RF-sum stub needs an 18-byte fragment, and by the time the
     # takeover blocks finish nothing that size survives. Build it first,
     # while the proven pools are still wide open; the site patch is
@@ -45,7 +47,7 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
     if early:
         extended = 244
     r1=extended in (235,236,237,238,239,240,241,242,243,244)
-    schema=0x025c if tracking==281 else 0x025b if tracking>=280 else 0x025a if tracking==279 else 0x0259 if tracking==278 else 0x0258 if tracking==277 else 0x0257 if tracking==276 else 0x0256 if tracking==274 else 0x0255 if tracking==273 else 0x0254 if tracking==272 else 0x0253 if tracking==271 else 0x0252 if tracking==270 else 0x0251 if tracking==269 else 0x0250 if tracking==268 else 0x024f if tracking==267 else 0x024e if tracking in (266,267,268,269,270,271,272,273,274,276,277,278,279,280,281) else 0x024d if tracking==265 else 0x024c if tracking==264 else 0x024b if tracking==263 else 0x024a if tracking==262 else 0x0249 if tracking==261 else 0x0248 if tracking==260 else 0x0247 if tracking==259 else 0x0246 if tracking==258 else 0x0245 if tracking==257 else 0x0244 if tracking==256 else 0x0243 if tracking==255 else 0x0242 if tracking==254 else 0x0241 if tracking>=253 else 0x0240 if tracking==252 else 0x023f if tracking==251 else 0x023e if tracking==250 else 0x023d if tracking==248 else 0x023c if tracking==247 else 0x023b if tracking else 0x023a if early else 0x0239 if extended==244 else 0x0238 if extended==243 else 0x0237 if extended==242 else 0x0236 if extended==241 else 0x0235 if extended==240 else 0x0234 if extended==239 else 0x0233 if extended==238 else 0x0232 if extended==237 else 0x0231 if extended in (236,237) else 0x0230 if r1 else 0x022D if extended==233 else 0x022C if extended==232 else 0x022B if extended in (231,232,233) else 0x022A if extended==230 else 0x0229 if extended==229 else 0x0228 if extended==228 else 0x0227 if extended==227 else 0x0226 if extended else SCHEMA
+    schema=0x025d if gen>=282 else 0x025c if tracking==281 else 0x025b if tracking>=280 else 0x025a if tracking==279 else 0x0259 if tracking==278 else 0x0258 if tracking==277 else 0x0257 if tracking==276 else 0x0256 if tracking==274 else 0x0255 if tracking==273 else 0x0254 if tracking==272 else 0x0253 if tracking==271 else 0x0252 if tracking==270 else 0x0251 if tracking==269 else 0x0250 if tracking==268 else 0x024f if tracking==267 else 0x024e if tracking in (266,267,268,269,270,271,272,273,274,276,277,278,279,280,281) else 0x024d if tracking==265 else 0x024c if tracking==264 else 0x024b if tracking==263 else 0x024a if tracking==262 else 0x0249 if tracking==261 else 0x0248 if tracking==260 else 0x0247 if tracking==259 else 0x0246 if tracking==258 else 0x0245 if tracking==257 else 0x0244 if tracking==256 else 0x0243 if tracking==255 else 0x0242 if tracking==254 else 0x0241 if tracking>=253 else 0x0240 if tracking==252 else 0x023f if tracking==251 else 0x023e if tracking==250 else 0x023d if tracking==248 else 0x023c if tracking==247 else 0x023b if tracking else 0x023a if early else 0x0239 if extended==244 else 0x0238 if extended==243 else 0x0237 if extended==242 else 0x0236 if extended==241 else 0x0235 if extended==240 else 0x0234 if extended==239 else 0x0233 if extended==238 else 0x0232 if extended==237 else 0x0231 if extended in (236,237) else 0x0230 if r1 else 0x022D if extended==233 else 0x022C if extended==232 else 0x022B if extended in (231,232,233) else 0x022A if extended==230 else 0x0229 if extended==229 else 0x0228 if extended==228 else 0x0227 if extended==227 else 0x0226 if extended else SCHEMA
     legacy_save=0
     legacy_load_fn=0
     if extended in (240,241,242,243,244):
@@ -229,7 +231,7 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
       *( [f'bl #{legacy_load_fn:#x}'] if extended in (240,241,242,243,244) else []),
       'hw_init_done:','pop {r4,pc}','.ltorg'])
     b.bl(0xe080656,init,'W168 boot state init')
-    isr,arm_a,arm_a2,arm_b,stop_a,stop_b,stop_c,stats=_bench(b,extended,early,tracking)
+    isr,arm_a,arm_a2,arm_b,stop_a,stop_b,stop_c,stats=_bench(b,extended,early,tracking,gen)
     rn=['push {r3-r7,lr}','mov r6,r7','.hword 0xf3ef,0x8710','cpsid i',
         f'bl #{stop_a:#x}','cbnz r0,quiet','.hword 0xf387,0x8810','pop {r3-r7,pc}',
         'quiet:',f'bl #{stop_b:#x}','cbnz r0,restore','cmp r6,#9','bne restore',
@@ -311,7 +313,7 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
     if r1:
         cfg_get_fn,cfg_set_fn=recipe235.protocol(b,page_copy,packed=extended in (236,237,238,239,240,241,242,243,244),
             legacy=extended in (239,240,241,242,243,244),legacy_save=(legacy_save if extended in (240,241,242,243,244) else 0),page8_240=extended in (240,241,242,243,244),atomic=extended in (242,243,244),gate=extended in (243,244),adaptive=extended==244,
-            words13=tracking>=250)
+            words13=tracking>=250,idle=gen>=282)
     elif extended:
         import recipe226
         cfg_get_fn,cfg_set_fn=recipe226.protocol(b)
@@ -357,7 +359,7 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
             _r=b.reclaim_reserve277
             b.pools.insert(0,(_r,_r+b.reclaim_bytes277))
             b.reclaim_bytes277=0
-        pages.append((4,recipe281.delivery(b) if tracking==281 else recipe276.delivery(b) if tracking in (276,277,278,279,280,281) else recipe264.delivery(b)))
+        pages.append((4,recipe282.delivery(b) if gen>=282 else recipe281.delivery(b) if tracking==281 else recipe276.delivery(b) if tracking in (276,277,278,279,280,281) else recipe264.delivery(b)))
     run_ops=['cmp r5,#0x96','beq hw_getdisp','cmp r7,#8','beq hw_cfgset','cmp r7,#9','beq hw_dostop','cmp r7,#15','beq hw_doreinit']
     if extended in (231,232,233):
         import recipe231
@@ -411,10 +413,19 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
         for page_no,page in pages:
             get_ops+=[f'cmp r7,#{page_no}',f'bne next{page_no}',
               f'bl #{page:#x}',f'b.w #{ok_get:#x}',f'next{page_no}:']
-        get_ops+=['cmp r7,#8','bne reject280g',
-          f'bl #{cfg_get_fn:#x}',f'b.w #{ok_get:#x}',
-          'reject280g:',f'b.w #{fail_fn:#x}','.ltorg']
-        get280=b.code('hw167_get_tail',get_ops)
+        if gen>=282:
+            # W282: idle block fragments pools below the 28B get
+            # tail, so split page dispatch from cfg-get dispatch.
+            get_cfg282=b.code('hw167_get_cfg',[
+              'cmp r7,#8','bne reject282g',
+              f'bl #{cfg_get_fn:#x}',f'b.w #{ok_get:#x}',
+              'reject282g:',f'b.w #{fail_fn:#x}','.ltorg'])
+            get280=b.code('hw167_get_tail',get_ops+[f'b.w #{get_cfg282:#x}','.ltorg'])
+        else:
+            get_ops+=['cmp r7,#8','bne reject280g',
+              f'bl #{cfg_get_fn:#x}',f'b.w #{ok_get:#x}',
+              'reject280g:',f'b.w #{fail_fn:#x}','.ltorg']
+            get280=b.code('hw167_get_tail',get_ops)
         i=run_ops.index('hw_getdisp:')
         run_ops=[op.replace('hw_getdisp','get280_j')
                    .replace('hw_cfgset','tail280_j')
@@ -422,8 +433,9 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
                    .replace('hw_doreinit','tail280_j')
                  for op in run_ops[:i]]
         run_ops+=['get280_j:',f'b.w #{get280:#x}',
-          'tail280_j:',f'b.w #{tail280:#x}','reject:',
-          f'b.w #{fail_fn:#x}']
+          'tail280_j:',f'b.w #{tail280:#x}']
+        if gen<282:
+            run_ops+=['reject:',f'b.w #{fail_fn:#x}']  # unreferenced on W282+
         # W281: the split get tail branches to ok_get directly, so
         # the hw_finish trampoline is unreferenced; dropping it
         # (-4B) lets hw167_run fit the surviving 30B fragment.
@@ -479,6 +491,7 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
         for _ins in _md.disasm(_data,run):
             if _ins.mnemonic=='b.w' and int(_ins.op_str.lstrip('#'),0)&~1==fail_fn&~1:
                 _reject=_ins.address; break
+        if gen>=282: _reject=fail_fn  # run reject trampoline dropped; branch direct
         assert _reject,'no reject trampoline in hw167_run'
         if tracking in (278,281):
             # W278/W281 grown blocks fragment every pool below the merged
@@ -487,11 +500,21 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
             b.pools.sort(key=lambda s:s[1]-s[0])
             feed278=b.code('hw167_feed278',[f'bl #{arm:#x}','cbz r0,feed_bad',
               f'b.w #{ok_ctrl:#x}','feed_bad:',f'b.w #{_reject:#x}'])
-            b2=b.code('hw167_b2',['ldrh r7,[r4,#12]',f'movw r1,#{HW_MAGIC}',
-              'subs r7,r7,r1','cmp r5,#0x16','it eq','cmpeq r7,#10',
-              'beq feed278',f'b.w #{run:#x}','feed278:',f'b.w #{feed278:#x}'])
-            body3=b.code('hw167_body3',['ldr r0,[r4,#8]','cbz r0,body3_bad',
-              f'b.w #{b2:#x}','body3_bad:',f'b.w #{_reject:#x}'])
+            if gen>=282:
+                # W282: idle block leaves no 12B fragment for a
+                # separate body3, so merge the word8 check into
+                # b2 (26B, fits the surviving fragment) and fold
+                # the magic compare to magic+10 directly.
+                b2=body3=b.code('hw167_b2',['ldr r0,[r4,#8]','cbz r0,body3_bad',
+                  'ldrh r7,[r4,#12]',f'movw r1,#{HW_MAGIC+10}','cmp r7,r1',
+                  'it eq','cmpeq r5,#0x16','beq feed278',f'b.w #{run:#x}',
+                  'feed278:',f'b.w #{feed278:#x}','body3_bad:',f'b.w #{_reject:#x}'])
+            else:
+                b2=b.code('hw167_b2',['ldrh r7,[r4,#12]',f'movw r1,#{HW_MAGIC}',
+                  'subs r7,r7,r1','cmp r5,#0x16','it eq','cmpeq r7,#10',
+                  'beq feed278',f'b.w #{run:#x}','feed278:',f'b.w #{feed278:#x}'])
+                body3=b.code('hw167_body3',['ldr r0,[r4,#8]','cbz r0,body3_bad',
+                  f'b.w #{b2:#x}','body3_bad:',f'b.w #{_reject:#x}'])
         elif tracking in (277,278,279,280,281):
             # W277/W279: b2+page_route+feedarm in one block (W278
             # split it for fragmentation; W279 reclaim fits merged
@@ -597,7 +620,7 @@ def install_hw(b,handler,route_addr,active,make_active,extended=False,sync_after
     b.branch(M.GROUP1,entry,'W167 hardware snapshot/probe/control')
     return entry
 
-def _bench(b,extended,early=False,tracking=False):
+def _bench(b,extended,early=False,tracking=False,gen=0):
     """Return (isr, arm_a, arm_b, stop, stats, replyfill) code addresses."""
     HW=0x23024000; SPIM=0x5f9a5000; TIMER=0x5f9a3000; DPPIC=0x5f9a1000; GPIO=0x5f938000
     # ---- IRQ421 handler (split into small blocks to fit fragmented pools) ----
@@ -674,15 +697,15 @@ def _bench(b,extended,early=False,tracking=False):
       'cmp r3,#3','it eq','moveq r2,#7']),
       'program:','str.w r0,[r1,#0x73c]','str.w r2,[r1,#0x740]','str.w r2,[r1,#0x708]',
       'dsb sy',
-      f'ldr r2,={GPIO:#x}','movs r0,#0x80','str r0,[r2,#8]',
+      ('sub.w r2,r1,#0x6d000' if gen>=282 else f'ldr r2,={GPIO:#x}'),'movs r0,#0x80','str r0,[r2,#8]',
       # Commit both DMA counts and CS before allowing one compare to launch.
-      f'ldr r2,={route:#x}','ldrb r2,[r2,r3]',f'ldr r0,={TIMER+0x1c0:#x}',
+      f'ldr r2,={route:#x}','ldrb r2,[r2,r3]',('sub.w r0,r1,#0x1e40' if gen>=282 else f'ldr r0,={TIMER+0x1c0:#x}'),
       # CC5 compare is disarmed before subscribing to phase 0 END.
       'cmp r3,#0','beq subscribe','cmp r3,#6','bne publish',
       'subscribe:','ldr r1,=0x80000001','str r1,[r0,#-236]',
       'publish:','ldr r1,[r4,#0x10]','dsb sy','str r1,[r0,r2]',
       'cmp r3,#5','blo ordinary','it hi','movhi r3,#0','strb r3,[r4,#1]',
-      f'ldr r2,={TIMER:#x}','movs r0,#1','str r0,[r2,#0xc]','str r0,[r2]',f'b.w #{kick_ret:#x}' if kick_ret else 'pop {r0-r6,pc}',
+      ('sub.w r2,r0,#0x1c0' if gen>=282 else f'ldr r2,={TIMER:#x}'),'movs r0,#1','str r0,[r2,#0xc]','str r0,[r2]',f'b.w #{kick_ret:#x}' if kick_ret else 'pop {r0-r6,pc}',
       # Only a completed read (previous phase zero) calls slew. CC5
       # was latched by stamp210; the new DMA does not touch that stamp.
       'ordinary:',*(['ldrb r0,[r4,#1]'] if early else []),'strb r3,[r4,#1]',
@@ -711,7 +734,7 @@ def _bench(b,extended,early=False,tracking=False):
             import recipe255
             import recipe268
             adaptive=(recipe281.install(b) if tracking==281 else recipe280.install(b) if tracking>=280 else recipe278.install(b) if tracking in (278,279) else recipe276.install(b) if tracking in (276,277,278,279,280,281) else recipe274.install(b) if tracking==274 else recipe273.install(b) if tracking==273 else recipe272.install(b) if tracking==272 else recipe271.install(b) if tracking==271 else recipe270.install(b) if tracking==270 else recipe269.install(b) if tracking==269 else recipe268.install(b) if tracking==268 else recipe267.install(b) if tracking==267 else recipe264.install(b)) if tracking in (264,265,266,267,268,269,270,271,272,273,274,276,277,278,279,280,281) else recipe256.install(b,schedule=recipe263 if tracking==263 else None) if tracking>=256 else recipe255.install(b) if tracking==255 else recipe253.install(b,coast=tracking>=254) if tracking>=253 else recipe252.install(b) if tracking==252 else recipe246.install(b, fast=tracking>=247) if tracking else recipe244.install(b) if extended==244 else 0
-            probe_ops=([] if early else [f'bl #{slew:#x}'])+[f'bl #{recipe242.controller(b,adaptive,edge=tracking>=252,split_weak=tracking>=253,gate278=tracking in (278,279,280,281),slim280=tracking>=280):#x}']
+            probe_ops=([] if early else [f'bl #{slew:#x}'])+[f'bl #{recipe242.controller(b,adaptive,edge=tracking>=252,split_weak=tracking>=253,gate278=tracking in (278,279,280,281),slim280=tracking>=280,slim282=gen>=282):#x}']
             if tracking in (264,265,266,267): probe_ops+=recipe264.AFTER_READ
             elif tracking==268: probe_ops+=recipe268.AFTER_READ
             elif tracking>=280: probe_ops+=recipe280.AFTER_READ
@@ -779,7 +802,7 @@ def _bench(b,extended,early=False,tracking=False):
     if tracking in (266,267,268,269,270,271,272,273,274,276,277,278,279,280,281):
         # Keep the DMA sample live until status and lift have been validated.
         p3_ops=['ldr r5,=0x2fc0e814','ldrb r6,[r4,#104]']+p3_ops[p3_ops.index('status:'):]
-        enqueue=(recipe281 if tracking==281 else recipe280 if tracking>=280 else recipe278 if tracking in (278,279) else recipe277 if tracking==277 else recipe276 if tracking==276 else recipe274 if tracking==274 else recipe273 if tracking==273 else recipe272 if tracking==272 else recipe271 if tracking==271 else recipe267 if tracking in (267,268,269,270) else recipe266).producer(b)
+        enqueue=(recipe282 if gen>=282 else recipe281 if tracking==281 else recipe280 if tracking>=280 else recipe278 if tracking in (278,279) else recipe277 if tracking==277 else recipe276 if tracking==276 else recipe274 if tracking==274 else recipe273 if tracking==273 else recipe272 if tracking==272 else recipe271 if tracking==271 else recipe267 if tracking in (267,268,269,270) else recipe266).producer(b)
     p3=b.code('hw_isr_p3',p3_ops+[
       # On lift, suppress the control pulse until a valid on-surface motion sample.
       ('ldrb r0,[r5,#1]' if extended else 'ldrb r0,[r4,#0x59]'),'tst r0,#8','beq landed',
@@ -858,7 +881,7 @@ def _bench(b,extended,early=False,tracking=False):
       'bad_length:',*([f'ldr r2,={GPIO:#x}','movs r5,#128','str r5,[r2,#4]'] if tracking>=252 else []),f'b.w #{recovery:#x}',
       'lengths_ok:',('cmp r3,#0' if r1 else 'cmp r3,#3'),'bne write_end',f'b.w #{p3:#x}',
       'write_end:','cmp r3,#5','bhi bad_length','bne normal_write',
-      f'ldr r2,={TIMER:#x}','movs r0,#1','str r0,[r2,#4]',
+      ('sub.w r2,r1,#0x2000' if gen>=282 else f'ldr r2,={TIMER:#x}'),'movs r0,#1','str r0,[r2,#4]',
       'normal_write:',*((recipe281.NEXT if tracking==281 else recipe280.NEXT if tracking>=280 else recipe278.NEXT if tracking in (278,279) else recipe267.NEXT if tracking in (267,268,269,270,271,272,273,274,276,277,278,279,280,281) else recipe264.NEXT) if tracking in (264,265,266,267,268,269,270,271,272,273,274,276,277,278,279,280,281) else recipe256.next_ops(recipe263.MIDDLE) if tracking==263 else recipe256.NEXT if tracking>=256 else recipe255.NEXT if tracking==255 else recipe253.NEXT if tracking>=253 else recipe252.NEXT if tracking==252 else recipe243.NEXT if gated else [('cmp r3,#1' if r1 else 'cmp r3,#4'),'ite eq','moveq r3,#0','addne r3,#1']),f'b.w #{advance:#x}',
       'hw_isr_ret:',f'b.w #{kick_ret:#x}' if kick_ret else 'pop {r0-r6,pc}',
       *( ([] if tracking>=260 else
@@ -870,9 +893,9 @@ def _bench(b,extended,early=False,tracking=False):
       'push {r3-r7,lr}',f'ldr r4,={HW:#x}',
       'ldr r0,[r4,#0x30]','ldr r1,=0x57313637','cmp r0,r1','bne.w hw_a_f1',
       'ldrb r0,[r4]','cmp r0,#0','bne.w hw_a_f1',
-      'ldr r0,=0x2300e1ee','ldrb r0,[r0]','cmp r0,#1','bne.w hw_a_f1',
+      *(['ldr r2,=0x2300e1ec','ldrb.w r0,[r2,#2]'] if gen>=282 else ['ldr r0,=0x2300e1ee','ldrb r0,[r0]']),'cmp r0,#1','bne.w hw_a_f1',
       'ldr r0,=0x2300f37d','ldrb r0,[r0]','cmp r0,#1','bne.w hw_a_f1',
-      'movs r7,#0x17','ldr r0,=0x2300e1ec','ldrb r0,[r0]','cmp r0,#0','bne.w mismatch',
+      'movs r7,#0x17',*(['ldrb r0,[r2]'] if gen>=282 else ['ldr r0,=0x2300e1ec','ldrb r0,[r0]']),'cmp r0,#0','bne.w mismatch',
       'movs r7,#0x20','ldr r2,=0x2300bb78','ldr r1,=0x2fc0e800','ldr r0,[r2,#4]','cmp r0,r1','bne.w mismatch',
       'adds r7,#1','adds r1,#20','ldr r0,[r2]','cmp r0,r1','bne.w mismatch',
       'adds r7,#1','ldr r0,=0x23006d04','ldr r0,[r0]',f'ldr r5,={SPIM:#x}','cmp r0,r5','bne.w mismatch',
@@ -918,9 +941,9 @@ def _bench(b,extended,early=False,tracking=False):
       # Claim the stock busy flag before touching shared DMA or CS.
       '.hword 0xf3ef,0x8710','cpsid i','ldr r2,=0x2300e1ec','ldrb r0,[r2]','cbnz r0,a_busy',
       'movs r0,#1','strb r0,[r2]','.hword 0xf387,0x8810','b a_claimed',
-      'a_busy:','ldr r2,=0x2300df78','movs r0,#0','str r0,[r2]','.hword 0xf387,0x8810','pop {r3-r7,pc}','a_claimed:',
+      'a_busy:',('subw r2,r2,#0x274' if gen>=282 else 'ldr r2,=0x2300df78'),'movs r0,#0','str r0,[r2]','.hword 0xf387,0x8810','pop {r3-r7,pc}','a_claimed:',
       f'ldr r3,={GPIO:#x}','movs r0,#0x80','str r0,[r3,#0x004]',
-      f'ldr r5,={SPIM:#x}','movs r0,#1','str.w r0,[r5,#0x004]','movs r0,#0',
+      ('add.w r5,r3,#0x6d000' if gen>=282 else f'ldr r5,={SPIM:#x}'),'movs r0,#1','str.w r0,[r5,#0x004]','movs r0,#0',
       *(['add.w r2,r5,#0x100','stmia r2!,{r0}','stmia r2!,{r0}',
          'stmia r2!,{r0}'] if tracking>=280 else
         ['str.w r0,[r5,#0x100]','str.w r0,[r5,#0x104]',
@@ -952,8 +975,10 @@ def _bench(b,extended,early=False,tracking=False):
       # W280 B5: counter epoch reset at arm (close/release/skip/
       # recovery/pending; HW+76 is in reset_diag, HW+136 merge
       # counter shares the HW+138 word store).
-      *(['str r0,[r4,#116]','strh.w r0,[r4,#82]','str.w r0,[r4,#136]','strh.w r0,[r4,#142]'] if tracking>=280 else []),
-      *(['str.w r0,[r4,#148]'] if tracking>=281 else []),  # W281 skip buckets, same epoch
+      *(['str r0,[r4,#116]','strh.w r0,[r4,#82]','addw r2,r4,#136','str r0,[r2]','strh r0,[r2,#6]']
+        +['strh r0,[r2,#10]','str r0,[r2,#12]'] if gen>=282 else
+        ['str r0,[r4,#116]','strh.w r0,[r4,#82]','str.w r0,[r4,#136]','strh.w r0,[r4,#142]'] if tracking>=280 else []),
+      *(['str.w r0,[r4,#148]'] if tracking>=281 and gen<282 else []),  # W281 skip buckets, same epoch
       # W226: reset only the watchdog byte, preserving page 8 at HW+125/126.
        ('strb r0,[r4,#124]' if extended else 'str r0,[r4,#124]'),
       'ldr r1,=0x2fc0e800',
@@ -971,8 +996,8 @@ def _bench(b,extended,early=False,tracking=False):
       'movw r0,#0x7ff','str r0,[r1,#0x1c]',
       'movs r0,#0','dsb sy','str r0,[r4,#0x34]','str r0,[r4,#0x58]','str r0,[r4,#0x5c]',
       f'ldr r5,={SPIM:#x}',*(['str.w r1,[r5,#0x73c]'] if extended in (228,229,230,231,232,233) else
-         ['ldr r0,=0x2fc0e800','str.w r0,[r5,#0x73c]']),('movs r0,#7' if r1 else 'movs r0,#2'),
-      'str.w r0,[r5,#0x740]','str.w r0,[r5,#0x708]','ldr r0,=0x2fc0e814','str.w r0,[r5,#0x704]',
+         (['mov r0,r1','str.w r0,[r5,#0x73c]'] if gen>=282 else ['ldr r0,=0x2fc0e800','str.w r0,[r5,#0x73c]'])),('movs r0,#7' if r1 else 'movs r0,#2'),
+      'str.w r0,[r5,#0x740]','str.w r0,[r5,#0x708]',('adds r0,r1,#20' if gen>=282 else 'ldr r0,=0x2fc0e814'),'str.w r0,[r5,#0x704]',
       *(['movs r0,#0','add.w r2,r5,#0x100','stmia r2!,{r0}',
          'stmia r2!,{r0}','stmia r2!,{r0}'] if tracking>=280 else
         ['movs r0,#0','str.w r0,[r5,#0x100]','str.w r0,[r5,#0x104]',
@@ -1001,7 +1026,7 @@ def _bench(b,extended,early=False,tracking=False):
       f'ldr r3,={DPPIC:#x}','ldrb r1,[r4,#2]','str.w r1,[r3,#0x508]','str.w r1,[r3,#0x504]',
       'movs r0,#0','strb r0,[r4,#1]','str r0,[r4,#4]','str r0,[r4,#8]','str r0,[r4,#0xc]','str r0,[r4,#0x1c]','str r0,[r4,#0x60]',
       'movs r0,#3','strb r0,[r4]','movs r0,#4','str.w r0,[r6,#0x200]',
-      f'ldr r3,={GPIO:#x}','movs r0,#0x80','str r0,[r3,#0x008]',
+      ('sub.w r3,r5,#0x6d000' if gen>=282 else f'ldr r3,={GPIO:#x}'),'movs r0,#0x80','str r0,[r3,#0x008]',
       'movs r0,#1',*(['str r0,[r6]'] if extended in (228,229,230,231,232,233) else ['str.w r0,[r6,#0x000]','movs r0,#1']),'pop {r3-r7,pc}','.ltorg']
     if tracking>=281:
         # W281 pool reclaim, all equivalence-preserving: drop the
@@ -1078,10 +1103,10 @@ def _bench(b,extended,early=False,tracking=False):
       'ldr r0,[r4,#0x30]','ldr r1,=0x57313637','cmp r0,r1','bne hw_stop_b_ret',
       'ldrb r0,[r4]','cbnz r0,hw_stop_b_go',
       'hw_stop_b_ret:','movs r0,#0','pop {r3-r7,pc}','hw_stop_b_go:',
-      'ldr r3,=0x5f9a2000','movs r0,#1','str r0,[r3,#4]',
+      *([f'ldr r5,={SPIM:#x}','sub.w r3,r5,#0x3000'] if gen>=282 else ['ldr r3,=0x5f9a2000']),'movs r0,#1','str r0,[r3,#4]',
       'ldr r3,=0xe000e5a5','ldrb r0,[r4,#0x69]','and r0,r0,#0xe0','strb r0,[r3]',
       'movs r0,#0','strb r0,[r4,#0x68]',
-      f'ldr r5,={SPIM:#x}',
+      *([] if gen>=282 else [f'ldr r5,={SPIM:#x}']),
       'str.w r0,[r5,#0x08c]','str.w r0,[r5,#0x090]',
       *(['movs r1,#1','str r1,[r5,#4]','dsb sy'] if r1 else []),
       *(['add.w r2,r5,#0x100','stmia r2!,{r0}','stmia r2!,{r0}',

@@ -1,3 +1,11 @@
+# W282 有线与无线 SensorLock · 配置器 1.64（实验版，未实机验证）
+
+[研究说明与回退](../research/W282-LAB/README.md) · [离线验证](../research/W282-LAB/RESULTS.md)
+
+协议 0x025d。Continuous Idle Stream 探针代：默认关，连续模式空闲拍可发零位移空报告并计数，接收器转发未实机验证（可能丢弃/合并/限速或改变唤醒节奏），降级前先关闭探针；分桶/lead/看门狗继承 W281，自适应采样不再显示跳过阶段名。池剩 36B/最大连续 8B，旧代字节不变；未实机验证，曝光/L 未测。配置器需在 Windows 上 `build_driver.py --w282` 构建（OrcusH20Config-W282.exe），默认 exe 尚未切换。以下为历史记录。
+
+## W281（历史）
+
 # W281 有线与无线 SensorLock · 配置器 1.63（实验版，未实机验证）
 
 [研究说明与回退](../research/W281-LAB/README.md) · [离线验证](../research/W281-LAB/RESULTS.md)

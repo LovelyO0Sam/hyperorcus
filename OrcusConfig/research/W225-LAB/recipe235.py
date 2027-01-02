@@ -10,7 +10,7 @@ DMA=['cmp r3,#5','beq bank7','cmp r3,#1','beq period','movs r2,#7','b program',
 DEADZONE=['ldrb r6,[r4,#125]','subs r0,r0,r6','it mi','addmi r0,#125',
           'cmp r0,#2','bls commit','cmp r0,#123','bhs commit','cmp r0,#62','bhi later']
 
-def protocol(b,copy,packed=False,legacy=False,legacy_save=0,page8_240=False,atomic=False,gate=False,adaptive=False,words13=False):
+def protocol(b,copy,packed=False,legacy=False,legacy_save=0,page8_240=False,atomic=False,gate=False,adaptive=False,words13=False,idle=False):
     # The first table byte is the word count; snapshot_words reads it.
     # W250 appends a 13th word (HW word 29 = gate stall depth/flags).
     get=b.code('cfg_get8',['ldr r6,=0x23024000','adr r2,table',f'b.w #{copy:#x}',
@@ -34,7 +34,7 @@ def protocol(b,copy,packed=False,legacy=False,legacy_save=0,page8_240=False,atom
         # W242 stages both words in callee-saved registers. Commit only
         # after the stock NVM wrapper succeeds; r2 is caller-saved.
         *(['mov r5,r1','ldrb r6,[r4,#18]','cmp r6,#4','bhi locked',
-           'ldrb r0,[r4,#17]','tst r0,#0x13','bne locked',
+           'ldrb r0,[r4,#17]',('tst r0,#0x03' if idle else 'tst r0,#0x13'),'bne locked',
            'and r1,r0,r0,lsr #1','tst r1,#0x44','bne locked',
            'orr r6,r0,r6,lsl #8',
            'ldrh r0,[r2,#160]','cmp r0,r6','beq commit',

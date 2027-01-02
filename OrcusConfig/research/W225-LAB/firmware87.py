@@ -12,6 +12,8 @@ import phase_obs_firmware as e1
 from superlamzu.patch import check_external_recipe_entries,recipe_events
 from unicorn import UC_HOOK_MEM_WRITE,UC_HOOK_MEM_READ
 def build(*, extended=False, sync_after=False):
+ gen=extended if isinstance(extended,int) else 0
+ if gen>=282: extended=281  # W282/W283 reuse the W281 wiring
  from target214 import mouse_builder
  b=mouse_builder()
  if extended in (256,257,258,259,260,261,262,263,264,265,266,267,268,269,270,271,272,273,274,276,277,278,279,280,281): b.recipe_header=10
@@ -54,7 +56,7 @@ def build(*, extended=False, sync_after=False):
  sync_handler=b.code('stock_fallback',['push.w {r4,r5,r6,r7,r8,lr}',f'b.w #{M.GROUP1+4:#x}','.ltorg'])
  sys.path.insert(0,str(LAB))
  from mouse166 import integrate
- b,image=integrate(b,sync_handler,extended,sync_after=sync_after)
+ b,image=integrate(b,sync_handler,gen if gen>=282 else extended,sync_after=sync_after)
  # W223: native global HSFLL boot request 3 -> 0 (320 MHz); one byte only.
  from clock320 import install_mouse
  install_mouse(b)
