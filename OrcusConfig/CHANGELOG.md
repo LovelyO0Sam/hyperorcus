@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT431 arm/2byte/quad/count/expr guard (toolchain)
+
+- assemble() rejects arm-mode/2byte/quad-label/negative-count/data-expr forms; W293 hash unchanged.
+
 ## AUDIT430 stage summary 5 (docs only)
 
 - AUDIT416-429 summary; W293/1.83 unchanged.

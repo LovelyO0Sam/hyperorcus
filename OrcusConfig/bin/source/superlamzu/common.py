@@ -83,6 +83,61 @@ def assemble(source, address):
         raise ValueError(
             f"swp/lower16/data-label form at {address:#x} "
             f"(assembler emits wrong/zero bytes silently)")
+    # AUDIT431: more silent/crashing forms. .2byte with a
+    # label emits zero (AUDIT428 missed it); .quad/.8byte
+    # with a label aborts the process (LLVM relocation
+    # error); .zero with a negative count segfaults and
+    # .align with a negative exponent raises FPE; .fill
+    # with a negative count silently vanishes; overflow
+    # expressions in data directives vanish (.hword
+    # 1<<16 emits nothing) or wrap (.quad 1<<64 emits 1;
+    # .fill value 1<<16 emits zero); .arm/.code 32
+    # silently switch to ARM-state encoding. Reject all;
+    # numeric data, .word/.4byte label+-numeric (exact),
+    # .align 2/.balign 4 and .thumb stay allowed.
+    if re.search(r"(?im)^\s*\.arm\b", source) or \
+            re.search(r"(?im)^\s*\.code\s+(?!16\b)\d+", source) or \
+            re.search(r"(?im)^\s*\.(?:2byte|quad|8byte)\s+"
+                      r"(?:[A-Za-z_]\w*|[^;\n]*,\s*[A-Za-z_]\w*)",
+                      source):
+        raise ValueError(
+            f"arm-mode/2byte/quad-label form at {address:#x} "
+            f"(assembler emits wrong/zero bytes or crashes)")
+    for m in re.finditer(
+            r"(?im)^\s*\.(fill|zero|space|skip|align|balign|"
+            r"p2align)\s+([^\n;]+)$", source):
+        kind, args = m.group(1).lower(), m.group(2).strip()
+        first = args.split(',')[0].strip()
+        if not re.fullmatch(r"-?(?:0x[0-9a-f]+|[0-9]+)", first, re.I):
+            raise ValueError(
+                f".{kind} non-numeric count {first} at "
+                f"{address:#x} (assembler may crash/vanish)")
+        count = int(first, 0)
+        limit = 16 if kind in ('align', 'p2align') else 1 << 20
+        if not (0 <= count <= limit):
+            raise ValueError(
+                f".{kind} count {first} out of range at "
+                f"{address:#x} (assembler crashes/vanishes)")
+        if kind == 'fill' and not re.fullmatch(
+                r"-?(?:0x[0-9a-f]+|[0-9]+)\s*,\s*[0-9]+\s*,\s*"
+                r"-?(?:0x[0-9a-f]+|[0-9]+)", args, re.I):
+            raise ValueError(
+                f".fill non-numeric operands {args} at "
+                f"{address:#x} (assembler truncates silently)")
+    for m in re.finditer(
+            r"(?im)^\s*\.(byte|hword|short|word|long|2byte|"
+            r"4byte|quad|8byte)\s+([^\n;]+)$", source):
+        for tok in m.group(2).split(','):
+            tok = tok.strip()
+            if re.fullmatch(r"-?(?:0x[0-9a-f]+|[0-9]+)", tok, re.I) or \
+                    re.fullmatch(r"[A-Za-z_]\w*", tok) or \
+                    (m.group(1).lower() in ('word', '4byte') and
+                     re.fullmatch(r"[A-Za-z_]\w*\s*[+-]\s*"
+                                  r"(?:0x[0-9a-f]+|[0-9]+)", tok, re.I)):
+                continue
+            raise ValueError(
+                f".{m.group(1)} expression {tok} at {address:#x} "
+                f"(assembler vanishes/wraps silently)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")
