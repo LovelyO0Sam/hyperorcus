@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT355 pool reclaim census (test only)
+
+- No equivalent slimming worth W294; pools 33B/8B.
+
 ## AUDIT354 sync_enter randomized invariants (test only)
 
 - 600 Unicorn cases PASS; test_events293 historical\n  opt-out synced. Firmware unchanged, pools 33B/8B.
