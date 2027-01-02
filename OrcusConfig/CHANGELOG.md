@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT312 guard invariants (test only)
+
+- 4000 extreme guard combos bounded: PASS.
+  Firmware unchanged, pools 33B/8B.
+
 ## AUDIT311 dispatcher matrix (test only)
 
 - GET/SET page routing over malformed grid: PASS.
