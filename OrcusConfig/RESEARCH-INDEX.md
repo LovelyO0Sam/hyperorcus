@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT402: write_delta interpreter exact differential PASS.
 - AUDIT401: small-stub exact differentials PASS.
 - AUDIT400: stage summary 3 (AUDIT383-399).
 - AUDIT399: hw_sync_enter exact differential PASS.

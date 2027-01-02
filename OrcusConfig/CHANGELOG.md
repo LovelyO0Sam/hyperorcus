@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT402 write_delta interpreter exact differential (test only)
+
+- 5000 interpretations vs model PASS.
+
 ## AUDIT401 small-stub exact differentials (test only)
 
 - block/clear/boot/pend418/kick PASS.
