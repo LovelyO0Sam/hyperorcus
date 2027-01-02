@@ -138,6 +138,32 @@ def assemble(source, address):
             raise ValueError(
                 f".{m.group(1)} expression {tok} at {address:#x} "
                 f"(assembler vanishes/wraps silently)")
+    # AUDIT437: .text segfaults Keystone, .uleb128/
+    # .sleb128 with a label abort the process (huge
+    # values hang), .incbin/.include silently emit
+    # nothing, leading-zero literals are octal
+    # (#010 encodes 8), and .align/.balign fill
+    # values truncate to a byte. Reject all; .data,
+    # .global, .thumb_func and in-range fills stay
+    # allowed.
+    if re.search(r"(?im)^\s*\.(?:text|incbin|include|"
+                 r"uleb128|sleb128)\b", source):
+        raise ValueError(
+            f"text/incbin/include/leb128 form at {address:#x} "
+            f"(assembler crashes or emits nothing silently)")
+    if re.search(r"(?<![\w.])0[0-9]+\b", source):
+        raise ValueError(
+            f"leading-zero literal at {address:#x} "
+            f"(assembler reads it as octal silently)")
+    for m in re.finditer(
+            r"(?im)^\s*\.(align|balign|p2align)\s+"
+            r"[0-9]+\s*,\s*(-?(?:0x[0-9a-f]+|[0-9]+))",
+            source, re.I):
+        fill = int(m.group(2), 0)
+        if not (0 <= fill <= 255):
+            raise ValueError(
+                f".{m.group(1)} fill {m.group(2)} out of range "
+                f"at {address:#x} (assembler truncates silently)")
     data, _ = Ks(KS_ARCH_ARM, KS_MODE_THUMB | KS_MODE_LITTLE_ENDIAN).asm(source, addr=address)
     if data is None:
         raise ValueError(f"assembly returned no bytes at {address:#x}: {source}")

@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT437 text/incbin/leb128/octal/align-fill guard (no firmware change)
+
+- assemble() rejects crash/vanish/octal/truncate forms; W293 hash unchanged.
+
 ## AUDIT436 pool reclaim re-eval + doc/index census (no firmware change)
 
 - Fragments 33B/8B exact, tail-share not worth it; AUDIT363-435 docs complete.
