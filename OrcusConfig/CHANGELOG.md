@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT433 expanded mixed walk lift/downgrade/saturation (no firmware change)
+
+- 200x200 drift/late/mode/lift/downgrade/saturation exact PASS.
+
 ## AUDIT432 historical rebuild under AUDIT431 guard (test only)
 
 - 21 generations byte-identical under AUDIT431 guard.
