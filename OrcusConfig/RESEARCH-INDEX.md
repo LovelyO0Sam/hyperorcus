@@ -5,6 +5,7 @@ This snapshot preserves the project's independently written research, implementa
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+- AUDIT435: configurator full-surface census PASS.
 - AUDIT434: interrupt interleave x DMA boundary PASS.
 - AUDIT433: expanded mixed walk lift/downgrade/saturation PASS.
 - AUDIT432: historical rebuild under AUDIT431 guard PASS.

@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT435 configurator full-surface census (no firmware change)
+
+- AutoRecovery boundaries/fuzz, rejection union exact; 18 stale upgrade targets censused for CFG184.
+
 ## AUDIT434 interrupt interleave x DMA boundary (no firmware change)
 
 - Producer/cfg interrupts exact at 386 boundaries; nested-advance tear censused, ISR-side callers only.
