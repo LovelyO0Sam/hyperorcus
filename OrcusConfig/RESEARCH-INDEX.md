@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [Configurator 1.75 adaptive fault block](research/CFG175-LAB/README.md) — manual APPLY cannot set adaptive on W271-W290
+
 - [W291 adaptive edge pop-return fix](research/W291-LAB/README.md) — slim edge popped caller stack word as pc since W276, push lr same size
 
 - [W290 adaptive guard phase0 cbz truncation fix](research/W290-LAB/README.md) — Keystone silently truncated cbz offset since W271, cmp/beq same size

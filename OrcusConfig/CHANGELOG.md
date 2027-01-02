@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## 配置器 1.75（纯配置器，W291 固件不变）
+
+W271–W290 自适应守卫/edge 故障此前只警告+AutoRecovery 拒绝恢复，手动 APPLY 仍可置自适应位。本版在 schema 0x253–0x265 禁用自适应勾选、自适应预设只填门控、R1Payload 永不置自适应位；连续/门控与 W291+ 自适应不变。exe 本机未编译，Windows 上 `build_driver.py --v175` 后跑 test_r1_v175.ps1。见 research/CFG175-LAB。
+
 ## W291 有线与无线 SensorLock · 配置器 1.76（实验版，未实机验证）
 
 协议 0x0266。自适应 edge 对抗复审发现 pop 返回栈字：W276 slim edge 只 `push {r7}` 却 `pop {r7,pc}`，自适应 edge 返回调用者栈字（ISR 保存的 r0）且 sp+4，W276–W290 自适应首拍即跳飞（门控 edge 走 bx lr 不受影响，连续不受影响）。W291 改 `push {r7,lr}` 同码长，sp 平衡、r7 保留。edge 全扫 61440 例（kind/中心/端点/missed/stale/gain/balance/streak 极端）U/中心/TARGET 有界，池剩 33B/最大连续 8B，W253–W290 重建逐字节一致。配置器对 W271–W290 自适应显示守卫/edge 警告，AutoRecovery 拒绝自适应恢复。未实机验证，不声称零 bug。见 research/W291-LAB。

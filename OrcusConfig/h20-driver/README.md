@@ -1,3 +1,9 @@
+# 配置器 1.75（纯配置器，W291 固件不变）
+
+[说明](../research/CFG175-LAB/README.md)
+
+W271–W290 自适应手动 APPLY 封锁：勾选禁用、预设只填门控、payload 不置自适应位。Windows 上 `build_driver.py --v175` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W291 有线与无线 SensorLock · 配置器 1.76（实验版，未实机验证）
 
 [研究说明与回退](../research/W291-LAB/README.md) · [离线验证](../research/W291-LAB/RESULTS.md)

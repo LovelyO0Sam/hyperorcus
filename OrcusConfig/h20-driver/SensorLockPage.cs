@@ -11,6 +11,8 @@ namespace OrcusH20Config {
         public int[] Words;
         public bool R1 { get { return IsR1(Schema); } }
         public static bool IsR1(int schema) { return schema>=0x230 && schema<=0x266; }
+        // W271-W290 adaptive guard cbz / edge pop faults.
+        public static bool FaultAdaptiveSchema(int schema) { return schema>=0x253 && schema<=0x265; }
         public string R1Name { get { return Schema==0x266 ? "W291" : Schema==0x265 ? "W290" : Schema==0x264 ? "W289" : Schema==0x263 ? "W288" : Schema==0x262 ? "W287" : Schema==0x261 ? "W286" : Schema==0x260 ? "W285" : Schema==0x25f ? "W284" : Schema==0x25e ? "W283" : Schema==0x25d ? "W282" : Schema==0x25c ? "W281" : Schema==0x25b ? "W280" : Schema==0x25a ? "W279" : Schema==0x259 ? "W278" : Schema==0x258 ? "W277" : Schema==0x257 ? "W276" : Schema==0x256 ? "W274" : Schema==0x255 ? "W273" : Schema==0x254 ? "W272" : Schema==0x253 ? "W271" : Schema==0x252 ? "W270" : Schema==0x251 ? "W269" : Schema==0x250 ? "W268" : Schema==0x24f ? "W267" : Schema==0x24e ? "W266" : Schema==0x24d ? "W265" : Schema==0x24c ? "W264" : Schema==0x24b ? "W263" : Schema==0x24a ? "W262" : Schema==0x249 ? "W261" : Schema==0x248 ? "W260" : Schema==0x247 ? "W259" : Schema==0x246 ? "W258" : Schema==0x245 ? "W257" : Schema==0x244 ? "W256" : Schema==0x243 ? "W255" : Schema==0x242 ? "W254" : Schema==0x241 ? "W253" : Schema==0x240 ? "W252" : Schema==0x23F ? "W251" : Schema==0x23E ? "W250" : "W"+(235+Schema-0x230); } }
         public int WatchStreak;
         public static byte[] PackR1(int schema,int phase,int period,int gain,int run) {
@@ -253,7 +255,7 @@ namespace OrcusH20Config {
             rEnable.Checked=st.Cfg.R1 && active;
             rEnable.Enabled=st.Cfg.R1 && chkSensorLock.Enabled && canWrite;
             rGate.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x238;
-            rAdaptive.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x239;
+            rAdaptive.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x239 && !SensorCfg.FaultAdaptiveSchema(st.Cfg.Schema);
             rIdle.Enabled=rEnable.Enabled && st.Cfg.Schema>=0x25d && st.Cfg.Schema!=0x260;
             rPreset.Enabled=rPresetCont.Enabled=rPresetGate.Enabled=rPresetSafe.Enabled=rProbe.Enabled=rAdaptive.Enabled && st.Cfg.Schema>=0x241;
             rSync=false;
@@ -261,7 +263,8 @@ namespace OrcusH20Config {
         void FillR1Preset(int which) {
             if (!rPreset.Enabled || st.Cfg.Schema<0x241 || loading) return;
             int[] v=R1PresetTable[which];
-            if (v[1]!=0) { rGate.Checked=true; rAdaptive.Checked=true; }
+            if (v[1]!=0 && !SensorCfg.FaultAdaptiveSchema(st.Cfg.Schema)) { rGate.Checked=true; rAdaptive.Checked=true; }
+            else if (v[1]!=0) { rAdaptive.Checked=false; rGate.Checked=true; }
             else { rAdaptive.Checked=false; rGate.Checked=v[0]!=0; }
             rIdle.Checked=false;
             rPhase.Value=v[2]; rPeriod.Value=v[3]; rGain.Value=v[4];
@@ -455,14 +458,14 @@ namespace OrcusH20Config {
                 byte[] data=SensorCfg.PackR1Ex(schema,(int)rPhase.Value,(int)rPeriod.Value,(int)rGain.Value,
                     run,LegacyFlagsFromUi(),Math.Min(4,Math.Max(0,cboHigh.SelectedIndex)));
                 if (schema>=0x238 && rGate.Checked) data[0]|=128;
-                if (schema>=0x239 && rGate.Checked && rAdaptive.Checked) data[1]|=128;
+                if (schema>=0x239 && rGate.Checked && rAdaptive.Checked && !SensorCfg.FaultAdaptiveSchema(schema)) data[1]|=128;
                 if (schema>=0x259 && schema<=0x25a && rGate.Checked && !rAdaptive.Checked) data[1]=91;
                 return data;
             }
             return SensorCfg.PackR1(schema,(int)rPhase.Value,(int)rPeriod.Value,(int)rGain.Value,run);
         }
         bool MatchesR1(SensorCfg c) {
-            bool ok=c.R1 && c.Gate==rGate.Checked && c.Adaptive==rAdaptive.Checked && c.Schema==st.Cfg.Schema && c.Phase==rPhase.Value && c.Period==(c.Schema>=0x259 && c.Schema<=0x25a && rGate.Checked && !rAdaptive.Checked ? 91 : rPeriod.Value) &&
+            bool ok=c.R1 && c.Gate==rGate.Checked && c.Adaptive==(rAdaptive.Checked && !SensorCfg.FaultAdaptiveSchema(c.Schema)) && c.Schema==st.Cfg.Schema && c.Phase==rPhase.Value && c.Period==(c.Schema>=0x259 && c.Schema<=0x25a && rGate.Checked && !rAdaptive.Checked ? 91 : rPeriod.Value) &&
                 c.Gain==rGain.Value && (c.Schema==0x230 || c.Run==(rRun.SelectedIndex+1)*8);
             if (ok && c.Schema>=0x234)
                 ok=c.LegacyFlags==LegacyFlagsFromUi() &&
