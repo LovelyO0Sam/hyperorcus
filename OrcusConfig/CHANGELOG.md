@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## 配置器 1.62 自动恢复全套（W280 固件不变，实验版，未实机验证）
+
+纯配置器代（PureSync 可搬清单①），协议仍 0x025b、零代码池成本、不刷固件。APPLY 成功后捕获设备读回确认的期望配置并持久化（恢复出厂清除；0x234 沿用 W239 preset 不捕获）；系统睡眠唤醒（WM_POWERBROADCAST）与热插拔（RegisterDeviceNotification，VID_37B0 过滤）自动重连并恢复参数与接管状态，协议/配置档不一致或 W276–W279 自适应故障版一律拒绝写入，已一致则零写入；每 30 秒漂移校验默认只提示、自动重下发可选（5 分钟冷却），未应用更改时暂停不与手动操作打架；重复唤醒合并、失败退避重试上限 5 次、拔插抖动有上限、计数与日志（256KB 轮转）齐全，开关在 SensorLock 页（自动恢复默认开、漂移自动默认关）。本机无 Windows csc 未编译 exe：离线逻辑模型 10 场景+源码断言 14 项通过（test_autorecovery162.py），Windows 构建 `build_driver.py --v162` 后跑 test_autorecovery162.ps1；唤醒/热插拔/漂移均未实机验证。见 research/CFG162-LAB。
+
 ## W280 有线与无线 SensorLock · 配置器 1.61（实验版，未实机验证）
 
 协议 0x025b。审计修复代。**W276–W279 自适应模式不要刷/不要用**：守卫迟到/跨拍路径 adr/bx 偶地址 INVSTATE fault（B1，Unicorn 已复现），W280 两处 adr 后 adds r12,#1 修复；另修复守卫 cbnz/cbz 远距入口被 Keystone 静默截断、dispatcher reject trampoline 地址扫描。B2：门控关门 288→256 tick，两段发布预算均 39 tick（原释放段仅 7 tick）；迟到段强制释放（capture+48，封顶 96）不再跳过导致传感器永久暂停。B4：门控 Period 改为释放 lead 调节（release=1856−16·min(Period,92)，91=101.8 µs 默认，有效 80–92，U 固定 91；自适应仍为起始 U）。B5：计数恒等式 close=release+skip+pending 恒成立（pending HW+142、丢失拍下拍计数、arm 统一纪元重置）。B6：64 拍无运动帧进度看门狗重开门，恢复计数 HW+138 经 page4 读出（静止时也会增长）。B3 仓库内无定义，未猜测。池总剩余 142B→38B、最大连续 10B；W253/W269/W274/W276/W277/W278/W279 重建逐字节一致，既有事件测试全过。未实机验证，曝光/L 未测，不声称零 bug。

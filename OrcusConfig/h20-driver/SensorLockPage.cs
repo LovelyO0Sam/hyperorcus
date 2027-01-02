@@ -201,6 +201,7 @@ namespace OrcusH20Config {
             tip.SetToolTip(rStats,"W264 及以上自适应模式显示本机 RF 接口返回 1 和其他返回值的次数，包含其他业务，不代表接收器确认。跨拍为辅助操作越过周期的次数。跳过后的阶段名是最近一次超时位置。END/服务为最近一次位移读取的两个计时器读数，每微秒 16 tick。");
             rStats.Font=new Font("Microsoft YaHei UI",9);
             LabelAt(p,"帧标记用于估计相位，无法直接测量曝光。W244 起断电后需重新应用时序参数并手动接管。",32,400,610,34).ForeColor=Theme.Muted;
+            BuildAutoRecoveryControls(p);
             ClearR1();
             return p;
         }

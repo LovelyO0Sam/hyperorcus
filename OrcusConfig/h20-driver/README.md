@@ -1,3 +1,11 @@
+# 配置器 1.62 自动恢复全套 · W280 固件（实验版，未实机验证）
+
+[说明与限制](../research/CFG162-LAB/README.md) · [离线验证](../research/CFG162-LAB/RESULTS.md)
+
+纯配置器代，协议 0x025b 不变。唤醒/热插拔自动重连恢复上次 APPLY 的配置与接管状态（协议/配置档不一致拒绝写入，W276–W279 自适应拒绝重下发，已一致零写入）；漂移校验默认只提示、自动重下发可选；退避重试有上限、计数日志齐全、开关在 SensorLock 页。需在 Windows 上 `build_driver.py --v162` 构建（OrcusH20Config-1.62.exe），默认 exe 尚未切换；未实机验证。以下为历史记录。
+
+## W280（历史）
+
 # W280 有线与无线 SensorLock · 配置器 1.61（实验版，未实机验证）
 
 [研究说明与回退](../research/W280-LAB/README.md) · [离线验证](../research/W280-LAB/RESULTS.md)

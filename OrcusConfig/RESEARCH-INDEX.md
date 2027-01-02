@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [Configurator 1.62 auto-recovery](research/CFG162-LAB/README.md) — wake/hot-plug restore + drift detection, W280 firmware unchanged, not hardware-verified
+
 - [W280 audit-fix research](research/W280-LAB/README.md) — **W276–W279 adaptive mode: do not flash** (guard INVSTATE fault, fixed in W280)
 
 - [W279 pool-space reclaim research](research/W279-LAB/README.md)

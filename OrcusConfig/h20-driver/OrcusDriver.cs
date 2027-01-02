@@ -1,4 +1,4 @@
-// ORCUS H20 8K Configuration Tool (unofficial, non-commercial research build)
+﻿// ORCUS H20 8K Configuration Tool (unofficial, non-commercial research build)
 // Layout follows the Endgame Gear OP1 8K v2 Configuration Tool reference UI.
 // Protocol: CompX / LAMZU 37B0 HID feature page-command framing (65-byte report).
 // W222 sensor configuration uses the private diagnostic page 8 (magic 0x7f58).
@@ -583,6 +583,7 @@ namespace OrcusH20Config {
             FormClosed += delegate { dev.Dispose(); };
             BuildUi();
             if (demo != null) LoadDemo(demo); else LoadFromDevice();
+            InitAutoRecovery(demo == null);
         }
 
         static Label LabelAt(Control p, string text, int x, int y, int w, int h) {
@@ -1362,6 +1363,7 @@ namespace OrcusH20Config {
                             (rRun.SelectedIndex+1)*8,LegacyFlagsFromUi(),
                             Math.Min(4,Math.Max(0,cboHigh.SelectedIndex)));
                     }
+                    CaptureDesired(afterCfg);
                     lblStatus.Text = "已应用并校验（" + (dev.Receiver ? "无线中继" : "有线") + "），DPI 档 " + active + "/" + st.Stages.Count + "，消抖 " + deb + " ms" + (afterCfg.Supported ? "，SensorLock " + afterCfg.LockState + (afterCfg.HasSmooth ? "，Set-down 平滑 " + (afterCfg.SmoothMode == 1 ? "修复" : "原厂") : "") : "");
                     lblStatus.ForeColor = Theme.Ok;
                 } else {
@@ -1406,6 +1408,7 @@ namespace OrcusH20Config {
             if (!dev.IsOpen) { MessageBox.Show(this, "未连接 ORCUS H20（请用 USB 线连接）。", "未连接"); return; }
             if (MessageBox.Show(this, "恢复出厂会重置当前配置档的 DPI/回报率/消抖等设置并可能重启设备。\n确认继续？", "Factory Reset",
                 MessageBoxButtons.YesNo, MessageBoxIcon.Warning) != DialogResult.Yes) return;
+            ClearDesired("factory reset");
             loading = true;
             bool ok = dev.FactoryReset();
             Thread.Sleep(500);
