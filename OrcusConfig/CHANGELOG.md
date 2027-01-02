@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT310 primask census (test only)
+
+- mrs/cpsid/msr primask same-register pairing: PASS.
+  Firmware unchanged, pools 33B/8B.
+
 ## AUDIT309 stack census (test only)
 
 - Push/pop register counts pair per allocation except
