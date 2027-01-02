@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT499 historical rebuild under AUDIT498 guard (no firmware change)
+
+- 21 generations byte-identical under AUDIT498 guard.
+
 ## AUDIT498 nul/end/section/org/s-dup guard (no firmware change)
 
 - Probe round 17: NUL truncation, .end code drop, .data/.rodata/.org/.app-file, s-register duplicate lists, vldm/vstm pc base rejected; W293 hash unchanged.
