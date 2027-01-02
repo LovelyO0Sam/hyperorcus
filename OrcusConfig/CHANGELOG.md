@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT324 overnight summary (docs)
+
+- Bugs found/fixed and audit coverage consolidated.
+
 ## AUDIT323 HW offset census (test only)
 
 - State offsets bounded: PASS. Firmware unchanged.
