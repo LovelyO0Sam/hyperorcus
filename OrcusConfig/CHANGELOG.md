@@ -1,5 +1,11 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT351 absolute-branch/directive guards (test only)
+
+- assemble() rejects silent cond-branch widening, cbz #abs
+  truncation, bl/blx wrap, .hword/.word drop, .fill trunc.
+  W293 hex unchanged, pools 33B/8B.
+
 ## AUDIT350 motion_watch audit (note)
 
 - Gates consistent.

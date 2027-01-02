@@ -19,17 +19,82 @@ def assemble(source, address):
     # Fixed dev applies this guard too: Keystone can widen a forward label
     # branch without re-resolving an earlier absolute BL/B.W operand. Reject
     # the resulting +2 target rather than emit an untested instruction entry.
-    wanted = Counter(int(m.group(1), 0) & ~1 for m in re.finditer(
-        r"(?im)^\s*b(?:l|\.w)\s+#(0x[0-9a-f]+|[0-9]+)\s*$", source))
+    # AUDIT351: Keystone also silently mis-encodes absolute
+    # conditional branches once they widen past the narrow
+    # +-254 range (beq #abs and beq.w #abs both land wrong),
+    # truncates cbz/cbnz #abs to +126, and wraps bl/blx #abs
+    # beyond +-16MiB. Verify every absolute branch target,
+    # keyed by mnemonic kind so a coincidental target from a
+    # different branch cannot mask a mis-encoding.
+    cond = r"(?:eq|ne|cs|cc|mi|pl|vs|vc|hi|ls|ge|lt|gt|le|al|hs|lo)"
+    wanted = Counter()
+    for m in re.finditer(
+            r"(?im)^\s*(blx|bl|b\.w|b|b" + cond + r"(?:\.w)?|cb[n]?z\s+r\d+\s*,)"
+            r"\s*#(0x[0-9a-f]+|[0-9]+)\s*$", source):
+        kind = re.sub(r"\s.*", "", m.group(1).lower()).replace(".w", "")
+        if kind == 'blx' and int(m.group(2), 0) % 4:
+            raise ValueError(f"blx target {m.group(2)} not 4-aligned "
+                             f"at {address:#x} (low bits drop silently)")
+        wanted[(kind, int(m.group(2), 0) & ~1)] += 1
     if wanted:
         from capstone import Cs, CS_ARCH_ARM, CS_MODE_THUMB, CS_MODE_MCLASS
         decoded = Cs(CS_ARCH_ARM, CS_MODE_THUMB | CS_MODE_MCLASS).disasm(data, address)
-        actual = Counter(int(i.op_str[1:], 0) & ~1 for i in decoded
-                         if i.mnemonic in ('bl', 'b.w') and i.op_str.startswith('#'))
+        actual = Counter()
+        for i in decoded:
+            kind = i.mnemonic.replace(".w", "")
+            if kind in ('b', 'bl') or re.fullmatch(r"b" + cond, kind):
+                if i.op_str.startswith('#'):
+                    actual[(kind, int(i.op_str[1:], 0) & ~1)] += 1
+            elif kind in ('cbz', 'cbnz') and '#' in i.op_str:
+                actual[(kind, int(i.op_str.split('#')[1], 0) & ~1)] += 1
+        # Capstone does not decode blx #imm; decode the
+        # BLX encoding (11110 S imm10 / 11101 J1 1 J2 imm10L
+        # 0) directly so its target is verified too.
+        if any(k == 'blx' for k, _ in wanted):
+            for off in range(0, len(data) - 3, 2):
+                hw1 = int.from_bytes(data[off:off + 2], 'little')
+                hw2 = int.from_bytes(data[off + 2:off + 4], 'little')
+                if hw1 & 0xF800 == 0xF000 and hw2 & 0xD001 == 0xC000:
+                    s = (hw1 >> 10) & 1
+                    j1, j2 = (hw2 >> 13) & 1, (hw2 >> 11) & 1
+                    i1 = 1 - (j1 ^ s)
+                    i2 = 1 - (j2 ^ s)
+                    imm = (s << 24) | (i1 << 23) | (i2 << 22) \
+                        | ((hw1 & 0x3FF) << 12) | ((hw2 & 0x7FE) << 1)
+                    if s:
+                        imm -= 1 << 25
+                    target = (address + off + 4 + imm) & ~3
+                    actual[('blx', target)] += 1
         missing = wanted - actual
         if missing:
             raise ValueError(f"assembler changed absolute branch targets at {address:#x}: "
-                             f"{[hex(v) for v in missing]}; use explicit wide label branches")
+                             f"{[(k, hex(v)) for k, v in missing]}; "
+                             "use label branches or a narrow in-range target")
+    # AUDIT351: .hword/.short/.word with an out-of-range
+    # value silently emit zero bytes in Keystone (the data
+    # simply vanishes, shifting every later label), and
+    # .fill truncates its value byte. .byte/.long already
+    # error. Reject out-of-range directive values outright.
+    for m in re.finditer(
+            r"(?im)^\s*\.(byte|hword|short|word|long)\s+([^\n;]+)$", source):
+        bits = {'byte': 8, 'hword': 16, 'short': 16,
+                'word': 32, 'long': 32}[m.group(1).lower()]
+        for tok in m.group(2).split(','):
+            tok = tok.strip()
+            if re.fullmatch(r"-?(0x[0-9a-f]+|[0-9]+)", tok, re.I):
+                v = int(tok, 0)
+                if not (-(1 << (bits - 1)) <= v < (1 << bits)):
+                    raise ValueError(
+                        f".{m.group(1)} value {tok} out of {bits}-bit "
+                        f"range at {address:#x} (assembler drops it silently)")
+    for m in re.finditer(
+            r"(?im)^\s*\.fill\s+(-?\d+)\s*,\s*(\d+)\s*,\s*(-?(?:0x[0-9a-f]+|\d+))",
+            source):
+        size, v = int(m.group(2)), int(m.group(3), 0)
+        if size not in (1, 2, 4) or not (0 <= v < (1 << (8 * size))):
+            raise ValueError(
+                f".fill size/value {size}/{m.group(3)} out of range "
+                f"at {address:#x} (assembler truncates silently)")
     # AUDIT301 strict guard (HYPERORCUS_STRICT_CBZ=1):
     # Keystone silently truncates cbz/cbnz label offsets
     # beyond +126 (W280-W292 occupied, W290 guard). The
