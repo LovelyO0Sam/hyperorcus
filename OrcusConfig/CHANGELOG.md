@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT495 pool reclaim re-eval + doc/index census 8 (no firmware change)
+
+- Fragments 33B/8B exact, tail-share not worth it; AUDIT363-494 docs complete; CFG191 test key regex fixed.
+
 ## CFG191 configurator 1.91 strict desired-file parse (no firmware change)
 
 - DesiredConfig.Parse requires 16 keys exactly once, bool 0/1, known polling; truncated/duplicate desired file refused; v191 ps1 + build entry.

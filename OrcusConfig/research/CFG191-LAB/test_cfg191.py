@@ -30,7 +30,7 @@ page = (drv / 'SensorLockPage.cs').read_text(
 # Serialize emits exactly the 16 keys Parse requires.
 ser = auto[auto.index('public string Serialize()'):]
 ser = ser[:ser.index('public static DesiredConfig Parse')]
-keys = re.findall(r'Append\("(\w+)="\)', ser)
+keys = re.findall(r'Append\("(\w+)=', ser)
 assert keys == ['version', 'schema', 'profile',
                 'polling', 'receiver', 'lock', 'gate',
                 'adaptive', 'phase', 'period', 'gain',
