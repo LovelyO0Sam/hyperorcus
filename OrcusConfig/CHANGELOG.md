@@ -1,5 +1,10 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT315 advance invariants (test only)
+
+- DMA descriptor bounded all phases x lift: PASS.
+  Firmware unchanged, pools 33B/8B.
+
 ## AUDIT314 controller invariants (test only)
 
 - 4000 random combos, U bounded 80..105: PASS.
