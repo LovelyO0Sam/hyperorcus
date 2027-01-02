@@ -1,5 +1,19 @@
 # ORCUS ZERO 变更记录
 
+## W293 / configurator 1.80 (schema 0x0268)
+
+- AUDIT300 found sync_enter occupied cbnz truncation:
+  W280 gate lead U selection pushed the occupied label
+  138B from its cbnz (range +126); Keystone silently
+  truncated into the not_ready check. W280-W292 arm
+  ignored an occupied SPI BUSY and wrote the sync/
+  legacy table concurrently; failure paths released
+  the other owner's BUSY. W293 uses cmp/bne (+2B).
+- Pools 33B/8B. Driver 1.80 syncs schema/W293 and
+  warns W280-W292 in all modes. Historical W253-W292
+  rebuilds byte-identical. Driver exe not compiled
+  locally (no csc); Windows build --v180 + ps1 v180.
+
 ## 配置器 1.79（纯配置器，W292 固件不变）
 
 legacy 读回清洗：NVM 记录由新固件写入（如降级前持久化的空闲探针 bit4）或损坏时，ParseR1 此前抛错导致设备读不了；本版读回时清洗到 cfg_set 接受子集（清 bits0-1、降档/死区值 3、schema<0x25d 清 bit4、highDpi>4 置 0），写入校验仍严格，APPLY 重写清洗值。exe 本机未编译，Windows 上 `build_driver.py --v179` 后跑 test_r1_v179.ps1。见 research/CFG179-LAB。

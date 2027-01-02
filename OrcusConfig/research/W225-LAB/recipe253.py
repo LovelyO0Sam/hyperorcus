@@ -28,13 +28,19 @@ def axis_guard(b):
     return guard
 
 
-def sync_enter(axis,legacy_apply,wr,gate278=False,gate280=False):
+def sync_enter(axis,legacy_apply,wr,gate278=False,gate280=False,fix293=False):
     # hw_arm_a passes the HW base in r4. Retain it through the table loop
     # so adaptive mode uses the requested period even before the first ISR.
     # 0D:48 belongs to the stock profile. Reject pending profile writes at
     # 0x2300ded8 or an occupied SPI bus at 0x2300e1ec before bank selection.
+    # W293: gate280 U selection pushed occupied 138B from
+    # the cbnz (range +126); Keystone silently truncated
+    # it into the not_ready check, so W280-W292 ignored
+    # an occupied SPI BUSY and wrote the sync table
+    # anyway. cmp/bne reaches (+2B).
     return [
-        'push {r3-r7,lr}','ldr r7,=0x2300df78','ldr r0,[r7]','cbnz r0,occupied',
+        'push {r3-r7,lr}','ldr r7,=0x2300df78','ldr r0,[r7]',
+        *(['cmp r0,#0','bne occupied'] if fix293 else ['cbnz r0,occupied']),
         'movs r0,#1','str r0,[r7]','dsb sy',
         'ldrb r0,[r7,#628]','cbnz r0,not_ready',
         'ldr r0,[r7,#-160]','cbnz r0,not_ready',
