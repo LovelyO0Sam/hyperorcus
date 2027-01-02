@@ -10,8 +10,8 @@ namespace OrcusH20Config {
         public int LegacyFlags, LegacyHighDpi;
         public int[] Words;
         public bool R1 { get { return IsR1(Schema); } }
-        public static bool IsR1(int schema) { return schema>=0x230 && schema<=0x25b; }
-        public string R1Name { get { return Schema==0x25b ? "W280" : Schema==0x25a ? "W279" : Schema==0x259 ? "W278" : Schema==0x258 ? "W277" : Schema==0x257 ? "W276" : Schema==0x256 ? "W274" : Schema==0x255 ? "W273" : Schema==0x254 ? "W272" : Schema==0x253 ? "W271" : Schema==0x252 ? "W270" : Schema==0x251 ? "W269" : Schema==0x250 ? "W268" : Schema==0x24f ? "W267" : Schema==0x24e ? "W266" : Schema==0x24d ? "W265" : Schema==0x24c ? "W264" : Schema==0x24b ? "W263" : Schema==0x24a ? "W262" : Schema==0x249 ? "W261" : Schema==0x248 ? "W260" : Schema==0x247 ? "W259" : Schema==0x246 ? "W258" : Schema==0x245 ? "W257" : Schema==0x244 ? "W256" : Schema==0x243 ? "W255" : Schema==0x242 ? "W254" : Schema==0x241 ? "W253" : Schema==0x240 ? "W252" : Schema==0x23F ? "W251" : Schema==0x23E ? "W250" : "W"+(235+Schema-0x230); } }
+        public static bool IsR1(int schema) { return schema>=0x230 && schema<=0x25c; }
+        public string R1Name { get { return Schema==0x25c ? "W281" : Schema==0x25b ? "W280" : Schema==0x25a ? "W279" : Schema==0x259 ? "W278" : Schema==0x258 ? "W277" : Schema==0x257 ? "W276" : Schema==0x256 ? "W274" : Schema==0x255 ? "W273" : Schema==0x254 ? "W272" : Schema==0x253 ? "W271" : Schema==0x252 ? "W270" : Schema==0x251 ? "W269" : Schema==0x250 ? "W268" : Schema==0x24f ? "W267" : Schema==0x24e ? "W266" : Schema==0x24d ? "W265" : Schema==0x24c ? "W264" : Schema==0x24b ? "W263" : Schema==0x24a ? "W262" : Schema==0x249 ? "W261" : Schema==0x248 ? "W260" : Schema==0x247 ? "W259" : Schema==0x246 ? "W258" : Schema==0x245 ? "W257" : Schema==0x244 ? "W256" : Schema==0x243 ? "W255" : Schema==0x242 ? "W254" : Schema==0x241 ? "W253" : Schema==0x240 ? "W252" : Schema==0x23F ? "W251" : Schema==0x23E ? "W250" : "W"+(235+Schema-0x230); } }
         public int WatchStreak;
         public static byte[] PackR1(int schema,int phase,int period,int gain,int run) {
             if (!IsR1(schema) || phase<0 || phase>124 || period<80 || period>105 || gain<0 || gain>4 ||
@@ -250,7 +250,7 @@ namespace OrcusH20Config {
             if (edge) {
                 rPeriodTitle.Text="起始周期 U";
                 if (st.Cfg.Schema>=0x244) {
-                    rNote.Text=(st.Cfg.Schema==0x25b ? "每拍一次位移、两组帧标记。审计修复版：自适应守卫迟到/跨拍路径修复（W276–W279 自适应模式不要刷，存在 INVSTATE fault）；门控关门 256 tick、迟到段强制释放不再永久暂停；门控 Period 改为释放 lead 调节（91=101.8 µs，有效 80–92，U 固定 91）；计数恒等式与 64 拍帧进度看门狗。曝光尚未实测。" : st.Cfg.Schema>=0x257 && st.Cfg.Schema<=0x25a ? "警告：W276–W279 自适应模式不要刷/不要用，守卫迟到/跨拍路径存在 INVSTATE fault，请升级 W280。每拍一次位移、两组帧标记。曝光尚未实测。" : st.Cfg.Schema==0x25a ? "每拍一次位移、两组帧标记。行为与 W278 相同（PureSync 快门门控/自适应/连续三模式不变），仅回收代码池空间（总剩余 142B、最大连续 64B）为 lead 可调预留。曝光尚未实测。" : st.Cfg.Schema==0x259 ? "每拍一次位移、两组帧标记（自适应模式同 W277）。取消自适应、只保留逐拍门控即 PureSync 快门门控：关门 288 tick、释放 400 tick（下一读前 101.8 µs），U 固定 91、投票冻结。曝光尚未实测。" : st.Cfg.Schema==0x258 ? "每拍一次位移、两组帧标记。行为与 W276 相同（worker 排空合并、三合并计数可读），仅回收代码池空间并修复深度2 合并分支编码。stale 保中心、carryover 关闭、阈值 1984、领先 +48 继承。曝光尚未实测。" : st.Cfg.Schema==0x257 ? "每拍一次位移、两组帧标记。worker 排空合并：接管中队列积压的同 token 样本合并为一报，消除停滞后的背靠背突发；深度2/投票失效/worker 合并计数可在采样中读出。stale 保中心、carryover 关闭、阈值 1984、领先 +48 继承。曝光尚未实测。" : st.Cfg.Schema==0x256 ? "每拍一次位移、两组帧标记。静止后保留已学习帧相位中心，不再跳回种子；投票失效有计数。carryover 关闭、阈值 1984、领先 +48、队列合并继承。曝光尚未实测。" : st.Cfg.Schema==0x255 ? "每拍一次位移、两组帧标记。大救援偏移的标记端点不再被下一拍继承投票；生产者合并尾拆分抗碎片。阈值 1984、领先 +48、队列合并继承。曝光尚未实测。" : st.Cfg.Schema==0x254 ? "每拍一次位移、两组帧标记。守卫救援阈值与领先量按发布延迟分析收紧（phase0 阈值 1984、领先 +48），慢性延迟上限提高；极端迟到改写下一拍早期、大救援偏移不投票、队列满合并位移均继承。曝光尚未实测。" : st.Cfg.Schema==0x253 ? "每拍一次位移、两组帧标记。极端迟到辅助相位改写到下一拍早期（96）而非封顶过期值；大救援偏移的样本不参与帧相位投票；投票 TARGET 钳制非对称（1448–1736）；深度2队列满时合并位移而非丢弃。守卫不中止链路、停启对不可达、07:42 隔拍限频均继承。曝光尚未实测。" :
+                    rNote.Text=(st.Cfg.Schema==0x25c ? "每拍一次位移、两组帧标记。W281 跳过分桶版：门控丢失拍按迟到关门/迟到释放/极端迟到/其他分桶计数（饱和字节，采样页显示增量），计数恒等式与迟到强制释放、lead 调节、64 拍看门狗继承 W280；自适应采样阶段首/末地址细化取消。曝光尚未实测。" : st.Cfg.Schema==0x25b ? "每拍一次位移、两组帧标记。审计修复版：自适应守卫迟到/跨拍路径修复（W276–W279 自适应模式不要刷，存在 INVSTATE fault）；门控关门 256 tick、迟到段强制释放不再永久暂停；门控 Period 改为释放 lead 调节（91=101.8 µs，有效 80–92，U 固定 91）；计数恒等式与 64 拍帧进度看门狗。曝光尚未实测。" : st.Cfg.Schema>=0x257 && st.Cfg.Schema<=0x25a ? "警告：W276–W279 自适应模式不要刷/不要用，守卫迟到/跨拍路径存在 INVSTATE fault，请升级 W280。每拍一次位移、两组帧标记。曝光尚未实测。" : st.Cfg.Schema==0x25a ? "每拍一次位移、两组帧标记。行为与 W278 相同（PureSync 快门门控/自适应/连续三模式不变），仅回收代码池空间（总剩余 142B、最大连续 64B）为 lead 可调预留。曝光尚未实测。" : st.Cfg.Schema==0x259 ? "每拍一次位移、两组帧标记（自适应模式同 W277）。取消自适应、只保留逐拍门控即 PureSync 快门门控：关门 288 tick、释放 400 tick（下一读前 101.8 µs），U 固定 91、投票冻结。曝光尚未实测。" : st.Cfg.Schema==0x258 ? "每拍一次位移、两组帧标记。行为与 W276 相同（worker 排空合并、三合并计数可读），仅回收代码池空间并修复深度2 合并分支编码。stale 保中心、carryover 关闭、阈值 1984、领先 +48 继承。曝光尚未实测。" : st.Cfg.Schema==0x257 ? "每拍一次位移、两组帧标记。worker 排空合并：接管中队列积压的同 token 样本合并为一报，消除停滞后的背靠背突发；深度2/投票失效/worker 合并计数可在采样中读出。stale 保中心、carryover 关闭、阈值 1984、领先 +48 继承。曝光尚未实测。" : st.Cfg.Schema==0x256 ? "每拍一次位移、两组帧标记。静止后保留已学习帧相位中心，不再跳回种子；投票失效有计数。carryover 关闭、阈值 1984、领先 +48、队列合并继承。曝光尚未实测。" : st.Cfg.Schema==0x255 ? "每拍一次位移、两组帧标记。大救援偏移的标记端点不再被下一拍继承投票；生产者合并尾拆分抗碎片。阈值 1984、领先 +48、队列合并继承。曝光尚未实测。" : st.Cfg.Schema==0x254 ? "每拍一次位移、两组帧标记。守卫救援阈值与领先量按发布延迟分析收紧（phase0 阈值 1984、领先 +48），慢性延迟上限提高；极端迟到改写下一拍早期、大救援偏移不投票、队列满合并位移均继承。曝光尚未实测。" : st.Cfg.Schema==0x253 ? "每拍一次位移、两组帧标记。极端迟到辅助相位改写到下一拍早期（96）而非封顶过期值；大救援偏移的样本不参与帧相位投票；投票 TARGET 钳制非对称（1448–1736）；深度2队列满时合并位移而非丢弃。守卫不中止链路、停启对不可达、07:42 隔拍限频均继承。曝光尚未实测。" :
                     st.Cfg.Schema==0x252 ? "每拍一次位移、两组帧标记。迟到的辅助相位在本拍内救援：比较值改写到捕获时刻 +64 tick（封顶 1920）再发布，不再发布已过期比较值滑到下一拍造成精确 4 kHz；跨拍辅助 END 同样救援。守卫不中止链路、停启对不可达、待解码缓存、07:42 隔拍限频与投票映射均继承。曝光尚未实测。" :
                     st.Cfg.Schema==0x251 ? "每拍一次位移、两组帧标记。截止守卫不再中止链路：捕获超时、跨拍或迟到只计入诊断计数（读取照常 8 kHz 送出，跳过不再导致丢拍）；首个有线 SOF 参考直接锚定，参考闭环可自举。停启对不可达、待解码缓存、07:42 隔拍限频、捕获等待 8 次读取与投票映射均继承。曝光尚未实测。" :
                     st.Cfg.Schema==0x250 ? "每拍一次位移、两组帧标记。逐帧/门控模式不再发送 07:40 停启对（W234 实测重启延迟 L≈100-105 µs，是此前 4 kHz 与冻结的根源）；标记读在所有模式下可用，投票映射与 W267 一致。待解码缓存保留非抬鼠样本，07:42 写入隔拍限频，捕获等待 8 次读取。曝光尚未实测。" :
@@ -295,7 +295,7 @@ namespace OrcusH20Config {
             if (st.Cfg.Schema>=0x25b && rGate.Checked && !rAdaptive.Checked) {
                 rPeriodTitle.Text="释放 lead（门控）";
                 double lead=(1629+16*(Math.Min(92,(int)rPeriod.Value)-91))/16.0;
-                rNote.Text="PureSync 快门门控（实验）：每拍读后关门 256 tick，释放 lead "+lead.ToString("F1")+" µs（Period 91=101.8 µs，有效 80–92，越大 lead 越大，>92 固件钳制；U 固定 91）。迟到段强制释放，不再永久暂停；连续 64 拍无运动看门狗重开门（静止时恢复计数也会增长）。采样看关门/释放/跳过/恢复增量与 pending；若无法移动，完全断电后重连。曝光尚未实测。";
+                rNote.Text="PureSync 快门门控（实验）：每拍读后关门 256 tick，释放 lead "+lead.ToString("F1")+" µs（Period 91=101.8 µs，有效 80–92，越大 lead 越大，>92 固件钳制；U 固定 91）。迟到段强制释放，不再永久暂停；连续 64 拍无运动看门狗重开门（静止时恢复计数也会增长）。采样看关门/释放/跳过/恢复增量与 pending"+(st.Cfg.Schema>=0x25c ? "，跳过按迟到关门/迟到释放/极端迟到/其他分桶" : "")+"；若无法移动，完全断电后重连。曝光尚未实测。";
                 return;
             }
             if (st.Cfg.Schema>=0x259 && rGate.Checked && !rAdaptive.Checked) {
@@ -510,6 +510,13 @@ namespace OrcusH20Config {
                             long residual=(long)close-release-skipped;
                             extra="\n恢复 "+recovery+"（静止时看门狗重开也会增长）· pending "+pending+
                                 (residual==pending ? " · 计数恒等式成立" : " · 计数差 "+residual+"，检查丢失/恢复");
+                            if (z.Schema>=0x25c) {
+                                int[] bk=new int[4];
+                                for (int i=0;i<4;i++) bk[i]=((linkLast[7]>>(8*i))-(linkFirst[7]>>(8*i)))&255;
+                                int bsum=bk[0]+bk[1]+bk[2]+bk[3];
+                                extra+="\n跳过分桶 其他 "+bk[0]+" · 迟到关门 "+bk[1]+" · 迟到释放 "+bk[2]+" · 极端迟到 "+bk[3]+
+                                    (bsum==skipped ? " · 分桶和=跳过" : " · 分桶和 "+bsum+"（饱和或跨纪元时为下限）");
+                            }
                         }
                         rStats.Text="PureSync 门控 · 读取 "+(reads/seconds).ToString("F0")+" Hz · 解码 "+(decode/seconds).ToString("F0")+" Hz · 主机 "+hostRate+
                             "\n关门调度 "+close+" · 释放完成 "+release+" · 跳过/迟到 "+skipped+" / 读取 "+reads+
@@ -527,9 +534,9 @@ namespace OrcusH20Config {
                             var linkLast=dev.DeliveryCounters();
                             string link=DeliverySummary(linkFirst,linkLast,(before+sampleClock.Elapsed.TotalSeconds)/2-linkMid,dev.Receiver);
                             int missed=(linkLast[6]>>16)&255;
-                            bool second=((linkLast[7]>>8)&255)==2;
-                            string stage=missed==1 ? "写 U" : missed==2 ? (second?"末地址":"首地址") :
-                                missed==3 ? (second?"末数据":"首数据") : missed==4 ? "捕获或跨拍" : "";
+                            bool second=z.Schema<0x25c && ((linkLast[7]>>8)&255)==2;
+                            string stage=missed==1 ? "写 U" : missed==2 ? (z.Schema>=0x25c?"地址":second?"末地址":"首地址") :
+                                missed==3 ? (z.Schema>=0x25c?"数据":second?"末数据":"首数据") : missed==4 ? "捕获或跨拍" : "";
                             string phaseName=live ? name : refs>0 ? "间歇参考" : "无参考";
                             string status=!live ? "参考未确认" : late+releases==0 ? "无有效边沿" :
                                 z.Gain==0 ? "固定 U" : "曝光未测";

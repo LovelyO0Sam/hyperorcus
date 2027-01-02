@@ -12,7 +12,9 @@ $ErrorActionPreference='Stop'
 $asm=[Reflection.Assembly]::LoadFile((Resolve-Path .\OrcusH20Config.exe).Path)
 $type=$asm.GetType('OrcusH20Config.RadioPair')
 """
-    if '--w280' in sys.argv:
+    if '--w281' in sys.argv:
+        header=header.replace('OrcusH20Config.exe','OrcusH20Config-W281.exe')
+    elif '--w280' in sys.argv:
         header=header.replace('OrcusH20Config.exe','OrcusH20Config-W280.exe')
     elif '--w279' in sys.argv:
         header=header.replace('OrcusH20Config.exe','OrcusH20Config-W279.exe')

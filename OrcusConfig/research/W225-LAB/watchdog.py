@@ -1,5 +1,5 @@
 """W166. Motion-only watchdog, no polling loops, no change to IRQ enables or priority."""
-def install(b,slim277=False,slim280=False):
+def install(b,slim277=False,slim280=False,slim281=False):
  assert b.image.u32(0xe067000+4*(16+421))==0xe06d7c5
  assert b.image.get(0xe07f06a,4).hex()=='0f4b1070'
  assert b.image.get(0xe06d7f6,4).hex()=='2bb10e4a'
@@ -32,17 +32,34 @@ def install(b,slim277=False,slim280=False):
  'dsb sy','ldr r3,=0xe000e2b4','movs r1,#32','str r1,[r3]',
  'ldr r3,=0x5f938008','movs r1,#0x80','str r1,[r3]'] + (
  ['mov.w r1,#-1'] if slim277 else ['ldr r1,=0xffffffff']) + [
- 'str.w r1,[r2,#0x610]','movs r1,#6','str.w r1,[r2,#0x608]','str.w r1,[r2,#0x554]',
+ 'str.w r1,[r2,#0x610]'] + (
+ # W281 pool reclaim: eleven of the thirteen SPIM register
+ # writes below become a table loop (0x304/0x500 stay explicit
+ # at the tail, in order). Table pairs are (signed word offset
+ # from SPIM+0x580, value byte) in the original write order;
+ # same addresses, values and order. r0/r1/r3/r12/lr are dead
+ # here (lr is stacked, r1 is re-zeroed for the stmia zeros).
+ ['add.w r3,r2,#0x580','adr r12,hard_tab281','movs r0,#11',
+  'hard_loop281:','ldrsb r1,[r12],#1','ldrb lr,[r12],#1',
+  'str lr,[r3,r1,lsl #2]','subs r0,#1','bne hard_loop281',
+  'movs r1,#4','str.w r1,[r2,#0x304]',
+  'movs r1,#7','str.w r1,[r2,#0x500]','movs r1,#0']
+ if slim281 else
+ ['movs r1,#6','str.w r1,[r2,#0x608]','str.w r1,[r2,#0x554]',
  'movs r1,#5','str.w r1,[r2,#0x604]','movs r1,#3','str.w r1,[r2,#0x600]',
  'movs r1,#0xff','str.w r1,[r2,#0x5c0]','movs r1,#2','str.w r1,[r2,#0x52c]','str.w r1,[r2,#0x5b0]',
  'movs r1,#1','str.w r1,[r2,#0x5ac]','movs r1,#0','str.w r1,[r2,#0x5b8]',
  'str.w r1,[r2,#0x740]','str.w r1,[r2,#0x708]','movs r1,#4','str.w r1,[r2,#0x304]',
- 'movs r1,#7','str.w r1,[r2,#0x500]','movs r1,#0'] + (
+ 'movs r1,#7','str.w r1,[r2,#0x500]','movs r1,#0']) + (
  ['add.w r3,r2,#0x100','stmia r3!,{r1}','stmia r3!,{r1}','stmia r3!,{r1}']
  if slim277 else ['str.w r1,[r2,#0x100]','str.w r1,[r2,#0x104]','str.w r1,[r2,#0x108]']) + [
  'ldr r3,=0x23024000','movs r1,#1','strb r1,[r3,#0x20]',
  'movs r1,#0','strb r1,[r6,#1]','strb r1,[r4]',
- 'movs r0,#7','bl #0xe08047e','ldr r0,=0x2300bb84','movs r1,#1','bl #0xe0804da','movs r0,#1','pop {pc}','.ltorg'])
+ 'movs r0,#7','bl #0xe08047e','ldr r0,=0x2300bb84','movs r1,#1','bl #0xe0804da','movs r0,#1','pop {pc}','.ltorg'] + (
+ # Table after .ltorg so the slim279 sequence verifier, which
+ # stops at .ltorg, does not decode table bytes as code.
+ ['hard_tab281:','.byte 34,6, -11,6, 33,5, 32,3, 16,255, -21,2, 12,2, 11,1, 14,0, 112,0, 98,0']
+ if slim281 else []))
  # r2=failure byte, r3=incremented miss count. Save native callee state.
  # Success at 0xe07f036 resets the counter. Do not touch foreign transactions.
  guard_ops=[
