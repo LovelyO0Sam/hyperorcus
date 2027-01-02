@@ -6,6 +6,8 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 
 ## Latest work
 
+- [AUDIT292 primask/basepri pairing scan](research/AUDIT292-LAB/README.md) — no firmware change
+
 - [W292 delivery primask fix](research/W292-LAB/README.md) — schema 0x0267, pools 37B/8B
 
 - [AUDIT291 consolidated adversarial audit](research/AUDIT291-LAB/README.md) — branch/push-pop scans, model sweeps, click-ordering hardware method
