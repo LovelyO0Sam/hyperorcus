@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT432 historical rebuild under AUDIT431 guard (test only)
+
+- 21 generations byte-identical under AUDIT431 guard.
+
 ## AUDIT431 arm/2byte/quad/count/expr guard (toolchain)
 
 - assemble() rejects arm-mode/2byte/quad-label/negative-count/data-expr forms; W293 hash unchanged.
