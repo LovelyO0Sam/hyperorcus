@@ -29,7 +29,10 @@ def elastic(b,miss):
         'drop:','ldr r0,=0x5f938004','movs r2,#128','str r2,[r0]',
         'movs r0,#0','str r0,[r4,#64]',f'b.w #{miss:#x}', '.ltorg'])
 
-def install(b,clamp=5):
+def install(b,clamp=5,clamp_hi=None):
+    # clamp bounds the late side (r3 >= -clamp, TARGET <= 1628+36*clamp);
+    # clamp_hi optionally widens the early side (r3 <= clamp_hi).
+    if clamp_hi is None: clamp_hi=clamp
     streak=4
     return b.code('edge264',[
         # recipe242 passes 0 for rejection, 1 for motion, 2 for no motion.
@@ -81,7 +84,7 @@ def install(b,clamp=5):
         'center:','mov r2,r1',
         'schedule:','strb r1,[r4,#81]','ldrb r0,[r4,#80]',
         'movs r3,#0','strb r3,[r4,#121]','cbz r0,nominal',
-        'adds r3,r0,r2','sub r3,r3,r1,lsl #1',f'cmp r3,#{clamp}','it gt',f'movgt r3,#{clamp}',f'cmn r3,#{clamp}','it lt',f'movlt r3,#-{clamp}',
+        'adds r3,r0,r2','sub r3,r3,r1,lsl #1',f'cmp r3,#{clamp_hi}','it gt',f'movgt r3,#{clamp_hi}',f'cmn r3,#{clamp}','it lt',f'movlt r3,#-{clamp}',
         'nominal:',f'movw r1,#{TARGET}','movs r5,#36','mls r1,r3,r5,r1','str r1,[r4,#112]',
         'ldr r1,=0x5f9a3544',f'movw r3,#{WRITE}','str r3,[r1]',
         f'movw r3,#{EARLY}','str r3,[r1,#12]','adds r3,#252','str r3,[r1,#8]',

@@ -1,3 +1,9 @@
+# W271 有线与无线 SensorLock · 配置器 1.53（实验版，未实机验证）
+
+[研究说明与回退](../research/W271-LAB/README.md) · [离线验证](../research/W271-LAB/RESULTS.md)
+
+协议 0x0253。极端迟到辅助相位（捕获戳 ≥1908）改写到下一拍早期 96，不再发布封顶 1920 的已过期比较；救援偏移超过一个 TARGET 步长（36 tick）的样本失效投票端点；投票 TARGET 钳制非对称 r3∈[-3,+5]（TARGET 1448–1736）；深度2队列满时饱和合并 XY 进 spare 并计数 HW+136，不再静默丢位移。其余继承 W270。配置器需在 Windows 上 `build_driver.py --w271` 构建，默认 exe 尚未切换。以下为历史记录。
+
 # W270 有线与无线 SensorLock · 配置器 1.52（实验版，未实机验证）
 
 [研究说明与回退](../research/W270-LAB/README.md) · [离线验证](../research/W270-LAB/RESULTS.md)
