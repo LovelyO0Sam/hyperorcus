@@ -1,4 +1,10 @@
-# W272 有线与无线 SensorLock · 配置器 1.54（实验版，未实机验证）
+# W273 有线与无线 SensorLock · 配置器 1.55（实验版，未实机验证）
+
+[研究说明与回退](../research/W273-LAB/README.md) · [离线验证](../research/W273-LAB/RESULTS.md)
+
+协议 0x0255。投票 carryover 关闭：大救援 push 时守卫置 HW+42，edge264 消费后该拍 stale 且不继承被平移的标记端点（单次大 push 不再产生偏移投票，模型 38 票含 1 偏移→37 票 0 偏移）；生产者合并尾拆独立块（60B+52B，循环瘦身）抗代码池碎片。守卫 252B、edge carryover 392B，旧模式字节不变。其余继承 W272；看门狗/0x07/worker 未动。离线模型+Keystone+py_compile 通过；source-only 未镜像构建、未实机验证。 配置器需在 Windows 上 `build_driver.py --w273` 构建，默认 exe 尚未切换。以下为历史记录。
+
+## W272（历史）
 
 [研究说明与回退](../research/W272-LAB/README.md) · [离线验证](../research/W272-LAB/RESULTS.md)
 

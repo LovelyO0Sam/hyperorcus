@@ -29,7 +29,7 @@ def elastic(b,miss):
         'drop:','ldr r0,=0x5f938004','movs r2,#128','str r2,[r0]',
         'movs r0,#0','str r0,[r4,#64]',f'b.w #{miss:#x}', '.ltorg'])
 
-def install(b,clamp=5,clamp_hi=None):
+def install(b,clamp=5,clamp_hi=None,carryover=False):
     # clamp bounds the late side (r3 >= -clamp, TARGET <= 1628+36*clamp);
     # clamp_hi optionally widens the early side (r3 <= clamp_hi).
     if clamp_hi is None: clamp_hi=clamp
@@ -42,9 +42,12 @@ def install(b,clamp=5,clamp_hi=None):
         'discard:','movs r0,#0','str r0,[r4,#40]','str r0,[r4,#64]',
         'strb r0,[r4,#122]','b center',
         'usable:','ldrb r0,[r4,#40]','ldrb r5,[r4,#41]','ldrb r6,[r4,#43]',
+        *( ['ldrb r3,[r4,#42]','cbz r3,keep_end','movs r3,#0',
+            'strb r3,[r4,#42]','strb r3,[r4,#40]','b stale_cnt',
+            'keep_end:'] if carryover else []),
         'strb r6,[r4,#40]',
         # Only a single transition with valid endpoints can vote.
-        'ldrb r3,[r4,#122]','adds r3,#1','strb r3,[r4,#122]',
+        'stale_cnt:','ldrb r3,[r4,#122]','adds r3,#1','strb r3,[r4,#122]',
            'cbz r0,stale','cbz r6,stale',
         'cmp r0,#255','beq stale','cmp r6,#255','beq stale',
         'cmp r0,r6','beq repeat',

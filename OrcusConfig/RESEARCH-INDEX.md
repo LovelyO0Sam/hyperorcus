@@ -1,10 +1,12 @@
 # ORCUS research archive — 2026-12-30
 
-This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W272 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
+This snapshot preserves the project's independently written research, implementation, host tools and offline test sources through the local W273 generation. The archive contains historical experiments, including failed and superseded approaches; it is not a supported firmware release. W240B is an offline-tested hotfix, not hardware acceptance evidence. Cross-device sensor exposure lock and physical latency require independent measurement.
 
 The public archive intentionally omits generated firmware/updaters, vendor images, protected packaging implementations, external repository/SDK clones, bulk decompilation dumps, personal capture logs and build caches. Some historical scripts expect those inputs locally and cannot run unchanged from this source-only repository. See the existing third-party notices and upstream licenses. No manufacturer endorsement is implied.
 
 ## Latest work
+
+- [W273 research](research/W273-LAB/README.md)
 
 - [W272 guard threshold/lead research](research/W272-LAB/README.md)
 
@@ -284,6 +286,7 @@ The public archive intentionally omits generated firmware/updaters, vendor image
 - [W270-LAB](research/W270-LAB/)
 - [W271-LAB](research/W271-LAB/)
 - [W272-LAB](research/W272-LAB/)
+- [W273-LAB](research/W273-LAB/)
 - [W25-R23](research/W25-R23/)
 - [W26-R24](research/W26-R24/)
 - [W27-R24](research/W27-R24/)
