@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT439 regression sweep (no firmware change)
+
+- AUDIT431/433/434/436/437 + CFG184 rerun 6/6 PASS.
+
 ## AUDIT438 historical rebuild under AUDIT437 guard (no firmware change)
 
 - 21 generations byte-identical under AUDIT437 guard.
