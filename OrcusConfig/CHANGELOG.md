@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT505 probe round 18 pure audit (no firmware change)
+
+- ~230 forms, no silent mis-encoding; IT 4-pattern exact; W293 hash unchanged.
+
 ## AUDIT504 stage summary 15 (no firmware change)
 
 - AUDIT498-503 + CFG192 summary; W293/1.92/33B-8B.
