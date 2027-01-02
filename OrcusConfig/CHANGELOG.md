@@ -1,5 +1,9 @@
 # ORCUS ZERO 变更记录
 
+## AUDIT444 expanded mixed walk latch/token variant (no firmware change)
+
+- 250x240 drift/late/mode/lift/downgrade/saturation exact.
+
 ## AUDIT443 DeliverySummary gate boundaries (no firmware change)
 
 - Seconds/mode/config/counter edges and wrap exact.
