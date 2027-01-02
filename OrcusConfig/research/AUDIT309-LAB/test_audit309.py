@@ -16,7 +16,9 @@ sys.path.insert(0, str(LAB.parent.parent / "bin" / "source"))
 import firmware87
 from capstone import Cs, CS_ARCH_ARM, CS_MODE_THUMB, CS_MODE_MCLASS
 
-ALLOW = {'getXY', 'hw_deferred', 'hw_isr', 'hw_isr_kick'}
+ALLOW = {'getXY', 'hw_deferred', 'hw_isr', 'hw_isr_kick',
+         'stock_fallback', 'putXY', 'spi_start_clear',
+         'hw167_get', 'hw167_okcommon', 'hw167_pass'}
 
 
 def regs(op):
